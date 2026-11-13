@@ -3,8 +3,9 @@ name = "sarit-sanskrit"
 version = "0.1.0"
 description = "Converter from SARIT TEI XML to Markdown for Buddhist Sanskrit texts"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.10,<3.14"  # Aksharamukha 2.3 needs Python before 3.14
 dependencies = [
+    "aksharamukha>=2.3",
     "click>=8.1.7",
     "lxml>=5.1.0",
     "pyyaml>=6.0.1",

@@ -98,11 +98,17 @@ class TeiConverter:
 
     @staticmethod
     def script(root: etree._Element) -> str:
-        """``devanagari`` or ``romanized``, from the ``xml:lang`` of the ``text`` element."""
-        for text in root.iter(TEI + "text"):
-            lang = text.get(XML_LANG, "")
-            return "devanagari" if "Deva" in lang else "romanized"
-        return "romanized"
+        """``devanagari`` or ``romanized``, from the characters of the text itself.
+
+        Not from ``xml:lang``: some SARIT texts in Devanāgarī carry no language tag.
+        """
+        text = root.find(f".//{TEI}text")
+        if text is None:
+            return "romanized"
+        sample = "".join(text.itertext())
+        devanagari = len(re.findall(r"[\u0900-\u097F]", sample))
+        latin = len(re.findall(r"[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]", sample))
+        return "devanagari" if devanagari > latin else "romanized"
 
     # ------------------------------------------------------------------ inline
 

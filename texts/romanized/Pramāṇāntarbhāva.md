@@ -1,9 +1,16 @@
 ---
 title: Pramāṇāntarbhāva
 category: Buddhist Epistemology and Logic
-sarit_id: pramanantarbhava
+sarit_id: pramanantarbhava-iast
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanantarbhava.xml
 script: romanized
+transliterated_from: texts/devanagari/Pramāṇāntarbhāva.md
+transliteration:
+  tool: Aksharamukha 2.3
+  from: Devanagari
+  to: IAST
+  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are
+    written | and ||.
 source_edition: 'Satīndra Candra Nyāyācārya (ed.). Pramāṇātarbhāva. Calcutta: The Asiatic Society, 1969'
 contributors:
 - 'data entry by: Aurorachana, Auroville'
@@ -16,1874 +23,1874 @@ licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
 changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
   is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted.
+  and line breaks are omitted. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
 ---
 
 # Pramāṇāntarbhāva
 
-## प्रमाणान्तर्भावः
+## pramāṇāntarbhāvaḥ
 
 `[p. 1]`
 
-### प्रथमः परिच्छेदः
+### prathamaḥ paricchedaḥ
 
-यस्य प्रज्ञाप्रकाशः कवलयति जगच्चक्रमेवाकलङ्कः  
-सत्त्वार्थं वा विधातुं यदपर उदयी नासमर्थोऽ[^1]कलङ्कः ।  
-तं[^2] नत्वा स्वार्थसम्पत्सुहितमनुपमो मञ्जुवाग्यो न दीनः  
-प्रत्यक्षं वानुमावेत्यत उदितमिदं येन तुल्यो न[^3]दीनः ॥
+yasya prajñāprakāśaḥ kavalayati jagaccakramevākalaṅkaḥ  
+sattvārthaṃ vā vidhātuṃ yadapara udayī nāsamartho'[^1]kalaṅkaḥ |  
+taṃ[^2] natvā svārthasampatsuhitamanupamo mañjuvāgyo na dīnaḥ  
+pratyakṣaṃ vānumāvetyata uditamidaṃ yena tulyo na[^3]dīnaḥ ||
 
-प्रत्यक्षं चानुमानं च प्रमाणमिदमेव हि ।  
-प्रमाणसंप्लवायोगात् प्रमेयद्वयसंगतेः ॥
+pratyakṣaṃ cānumānaṃ ca pramāṇamidameva hi |  
+pramāṇasaṃplavāyogāt prameyadvayasaṃgateḥ ||
 
-शब्दादिकं प्रमाणं हि भ्रान्तिमात्रात्तदन्यथा ।  
-प्रमाणलक्षणायोगात् प्रमाणाभं बहिः[^4]स्थितेः ॥
+śabdādikaṃ pramāṇaṃ hi bhrāntimātrāttadanyathā |  
+pramāṇalakṣaṇāyogāt pramāṇābhaṃ bahiḥ[^4]sthiteḥ ||
 
-न भ्रान्तिमात्रप्रवारितप्रामाण्यः प्रमाणं प्रमाणाभासः[^5] । अथ कथंचित् प्रामाण्यमुपपद्यते, तथा सत्यनुमानलक्षणसंभवान्न प्रमाणान्तरं, साक्षात्करणवृत्तं हि प्रमाणं,-- तदसंभवे तस्यैव सूचकं, तत्राव्यभिचार[^6]प्रसादतः यदेव स्वार्थेऽस्तित्वमवबोधयति तत्प्रमाणमन्यथा संशयविपर्ययादेर्बोधादप्रमाणता[^7] । यच्च साक्षादुपलभ्यते तदेवास्ति, उपलम्भ एव सत्तेति प्रतिपादनात् । न तत्र संदेहविपर्ययावनुपलभ्यमान एव तयोर्नियतत्वात् । तस्मादुपलभ्यमस्ति ।
+na bhrāntimātrapravāritaprāmāṇyaḥ pramāṇaṃ pramāṇābhāsaḥ[^5] | atha kathaṃcit prāmāṇyamupapadyate, tathā satyanumānalakṣaṇasaṃbhavānna pramāṇāntaraṃ, sākṣātkaraṇavṛttaṃ hi pramāṇaṃ,-- tadasaṃbhave tasyaiva sūcakaṃ, tatrāvyabhicāra[^6]prasādataḥ yadeva svārthe'stitvamavabodhayati tatpramāṇamanyathā saṃśayaviparyayāderbodhādapramāṇatā[^7] | yacca sākṣādupalabhyate tadevāsti, upalambha eva satteti pratipādanāt | na tatra saṃdehaviparyayāvanupalabhyamāna eva tayorniyatatvāt | tasmādupalabhyamasti |
 
-यत्र चोपलभ्यमानतायाः साक्षात्करणलक्षणायाः प्रतिबन्धतो निश्चयस्तदपरमस्तीति नियमस्तेन द्वयमेव प्रमाणम् । तत्रार्थापत्त्यादीनां तथात्वाभावादप्रमाणतेति संक्षेपार्थः । अथ सत्तायोगादेवंप्रकाराभावेऽपि तदस्तीति व्यपदिश्यते तदसत्--
+yatra copalabhyamānatāyāḥ sākṣātkaraṇalakṣaṇāyāḥ pratibandhato niścayastadaparamastīti niyamastena dvayameva pramāṇam | tatrārthāpattyādīnāṃ tathātvābhāvādapramāṇateti saṃkṣepārthaḥ | atha sattāyogādevaṃprakārābhāve'pi tadastīti vyapadiśyate tadasat--
 
-उपलभ्यता न यस्यास्ति सत्तायोगगतिः कथम् ।  
-उपलभ्यभावो यस्यास्ति सत्तायोगो वृथा परः ॥
+upalabhyatā na yasyāsti sattāyogagatiḥ katham |  
+upalabhyabhāvo yasyāsti sattāyogo vṛthā paraḥ ||
 
-अन्यथा खरशृङ्गादेः[^8] सत्तायोगो न किं मतः ।  
-अवस्तुत्वान्मोपगच्छेद् वस्तुत्वे तेन किं पुनः ॥
+anyathā kharaśṛṅgādeḥ[^8] sattāyogo na kiṃ mataḥ |  
+avastutvānmopagacched vastutve tena kiṃ punaḥ ||
 
 `[p. 2]`
 
-न च दृश्यस्य वस्तुत्वमुपलम्भ[^9]विनाकृतम् ।  
-उपलम्भे तदेवास्य वस्तुत्वमपरेण किम् ॥
+na ca dṛśyasya vastutvamupalambha[^9]vinākṛtam |  
+upalambhe tadevāsya vastutvamapareṇa kim ||
 
-तस्मात्सत्त्वोपलभ्यत्वं प्रत्यक्षाभं[^10] तदन्यतःथा ॥
+tasmātsattvopalabhyatvaṃ pratyakṣābhaṃ[^10] tadanyataḥthā ||
 
-प्रत्यक्षपूर्वादेवानुमानात्तत्तत्प्रमाद्वयम् ।  
-अन्यथा प्रतिपत्तिस्तु न तस्याव्यभिचारिणी ॥
+pratyakṣapūrvādevānumānāttattatpramādvayam |  
+anyathā pratipattistu na tasyāvyabhicāriṇī ||
 
-प्रत्यक्षस्मरणाकारव्यतिरिक्ता च[^11] नास्ति धीः ।  
-असंबद्धा[^12] स्मृतिः सर्वा प्रमाणं चेत् प्रमाऽखिला ॥
+pratyakṣasmaraṇākāravyatiriktā ca[^11] nāsti dhīḥ |  
+asaṃbaddhā[^12] smṛtiḥ sarvā pramāṇaṃ cet pramā'khilā ||
 
-संबद्धा चेत् तदा दृष्टा तत्र देशे च साऽनुमा ।  
-सामान्याकारता शब्दादपि सा यदि गम्यते ॥
+saṃbaddhā cet tadā dṛṣṭā tatra deśe ca sā'numā |  
+sāmānyākāratā śabdādapi sā yadi gamyate ||
 
-प्रमाणं[^13] तदपि प्राप्तमनुमानवदेव हि ।  
-तथोपमानार्थापत्त्यादि ततोऽ[^14]युक्तं प्रमाद्वयम् ॥
+pramāṇaṃ[^13] tadapi prāptamanumānavadeva hi |  
+tathopamānārthāpattyādi tato'[^14]yuktaṃ pramādvayam ||
 
-शब्दादेरपि यद्वित्तिः परोक्षार्थस्य विद्यते ।  
-ततोऽनुमानादेवास्य वित्तिरि[^15]त्यतिसाहसा ॥
+śabdāderapi yadvittiḥ parokṣārthasya vidyate |  
+tato'numānādevāsya vittiri[^15]tyatisāhasā ||
 
-तथाहि कुरु किञ्चित् त्वं भावनायां[^17] मतिं[^18] सदा ।  
-नवानेन विनार्थेन व्यवहारः प्रसिध्यति ॥
+tathāhi kuru kiñcit tvaṃ bhāvanāyāṃ[^17] matiṃ[^18] sadā |  
+navānena vinārthena vyavahāraḥ prasidhyati ||
 
-न च वैदिकवाक्यार्थं विना स्वर्गादिसाधनम् ।  
-नास्या[^19]प्रमाणता तेन स्वर्गादिफलभागिनः[^20] ॥
+na ca vaidikavākyārthaṃ vinā svargādisādhanam |  
+nāsyā[^19]pramāṇatā tena svargādiphalabhāginaḥ[^20] ||
 
-अथानुमानतः साध्यः परलोको भवत्यसौ ।  
-नात्र हेतुः क्वचित्सृष्टः संबन्धग्रहणम् न हि ॥
+athānumānataḥ sādhyaḥ paraloko bhavatyasau |  
+nātra hetuḥ kvacitsṛṣṭaḥ saṃbandhagrahaṇam na hi ||
 
-सिद्धेऽपि वा परे लोके कर्मणां नियमः कुतः ।  
-तस्मादागम[^21] एवेष्टः स चेदस्त्वनुमा वृथा ॥
+siddhe'pi vā pare loke karmaṇāṃ niyamaḥ kutaḥ |  
+tasmādāgama[^21] eveṣṭaḥ sa cedastvanumā vṛthā ||
 
-परलोकोऽकृतोऽसिद्धस्तत्संबन्ध[^22]श्च दृक्कृतः ।  
-तस्मादागमतः[^23] सर्वं परलोकस्य वेदनम् ॥
+paraloko'kṛto'siddhastatsaṃbandha[^22]śca dṛkkṛtaḥ |  
+tasmādāgamataḥ[^23] sarvaṃ paralokasya vedanam ||
 
-उपमानादि सर्वै च नानुमालक्षणान्वितम् ।  
-ततः प्रमान्तरास्तित्वे कथं द्वे एव ते इति ॥
+upamānādi sarvai ca nānumālakṣaṇānvitam |  
+tataḥ pramāntarāstitve kathaṃ dve eva te iti ||
 
 `[p. 3]`
 
-प्रमाणान्तरमनुमानाच्छब्द इत्यन्यथा भण्यते[^24]--।  
-कृतकत्वादिवत्स्वार्थमन्याऽपोहेन भाषते ।  
-उत्क्रमे तत्र संबन्धः परलोके न सिध्यति ॥
+pramāṇāntaramanumānācchabda ityanyathā bhaṇyate[^24]--|  
+kṛtakatvādivatsvārthamanyā'pohena bhāṣate |  
+utkrame tatra saṃbandhaḥ paraloke na sidhyati ||
 
-प्रामाण्यं च विवक्षायामिति पश्चाद्वदिष्यते ।  
-लौकिको व्यवहारस्तु वाक्यार्थविषयः सदा ॥
+prāmāṇyaṃ ca vivakṣāyāmiti paścādvadiṣyate |  
+laukiko vyavahārastu vākyārthaviṣayaḥ sadā ||
 
-पदेन व्यवहारस्तु न लोकस्य कदाचन ।  
-वाक्यवाक्यार्थयोः स[^25]र्गापूर्वत्वाद्योगविन्नहि ॥
+padena vyavahārastu na lokasya kadācana |  
+vākyavākyārthayoḥ sa[^25]rgāpūrvatvādyogavinnahi ||
 
-तस्मादपोहविषयः कथं नाम ध्वनिर्मतः ।  
-अथापि पदतद्वाच्यसंबन्धस्य प्रसिद्धता ॥
+tasmādapohaviṣayaḥ kathaṃ nāma dhvanirmataḥ |  
+athāpi padatadvācyasaṃbandhasya prasiddhatā ||
 
-ततोऽनुमानं संबन्धग्रहणे सति किं न तत् ।  
-तदयुक्तं पदस्यापि न प्रमाणत्वमिष्यते ॥
+tato'numānaṃ saṃbandhagrahaṇe sati kiṃ na tat |  
+tadayuktaṃ padasyāpi na pramāṇatvamiṣyate ||
 
-पदमभ्यधिकाभावात् स्मारकान्न विशिष्यते ।  
-अन्वितार्थाभिधानं च सर्वदा कैश्चिदिष्यते ॥
+padamabhyadhikābhāvāt smārakānna viśiṣyate |  
+anvitārthābhidhānaṃ ca sarvadā kaiścidiṣyate ||
 
-विपरीतार्थवाच्यत्वे पश्चात् संबन्धिता कुतः ।  
-उपात्तस्य कुतस्त्यागस्त्यागश्चेत्तद्वृथा पदम् ॥
+viparītārthavācyatve paścāt saṃbandhitā kutaḥ |  
+upāttasya kutastyāgastyāgaścettadvṛthā padam ||
 
-अनन्वितार्थाभिधायां दशदाडिमवाक्यवत् ।  
-न नाम व्यवहारः स्यादसंबन्धाददृष्टितः ॥
+ananvitārthābhidhāyāṃ daśadāḍimavākyavat |  
+na nāma vyavahāraḥ syādasaṃbandhādadṛṣṭitaḥ ||
 
-अथापि पश्चात्संबन्धोऽनन्वितार्थेऽपि विद्यते ।  
-वाक्यार्थ एव तत्रापि वाक्यस्यास्तु प्रमाणता ॥
+athāpi paścātsaṃbandho'nanvitārthe'pi vidyate |  
+vākyārtha eva tatrāpi vākyasyāstu pramāṇatā ||
 
-संबन्धाग्रहणं तत्र पूर्वमेवोपपादितम् ।  
-तस्मान्न वाक्यवाक्यार्थेऽनुमानं भवितुं क्षमम् ॥
+saṃbandhāgrahaṇaṃ tatra pūrvamevopapāditam |  
+tasmānna vākyavākyārthe'numānaṃ bhavituṃ kṣamam ||
 
-पदार्थः सर्व एवेत्थं[^26] पदार्थान्तरसंगतः ।  
-देवकम्बल एवासौ वाक्यार्थः कथमन्यथा ॥
+padārthaḥ sarva evetthaṃ[^26] padārthāntarasaṃgataḥ |  
+devakambala evāsau vākyārthaḥ kathamanyathā ||
 
-अथ प्रकरणापेक्षाप्रतिपत्तिरिहान्यथा ।  
-पदाप्रकरणं नास्ति समप्रकरणे कथम् ॥
+atha prakaraṇāpekṣāpratipattirihānyathā |  
+padāprakaraṇaṃ nāsti samaprakaraṇe katham ||
 
-एवं शब्दान्तरासङ्गे दोषो वाच्यं प्रमाविदा ।  
-समानशब्दान्तरतः कथं नियतवेदनम् ॥
+evaṃ śabdāntarāsaṅge doṣo vācyaṃ pramāvidā |  
+samānaśabdāntarataḥ kathaṃ niyatavedanam ||
 
-न च शब्दार्थसंबन्धस्तदुत्पत्त्यादिलक्षणः ।  
-वाच्यवाचकसंबन्धस्तत्र केवलमिष्यते ॥
+na ca śabdārthasaṃbandhastadutpattyādilakṣaṇaḥ |  
+vācyavācakasaṃbandhastatra kevalamiṣyate ||
 
 `[p. 4]`
 
-न च तस्यानुमानेऽस्ति हेतुभावः प्रमागतः ।  
-अनुमानं हि तादात्म्यतदुत्पत्तिसमन्वयात् ॥
+na ca tasyānumāne'sti hetubhāvaḥ pramāgataḥ |  
+anumānaṃ hi tādātmyatadutpattisamanvayāt ||
 
-धर्मे धर्म[^27]विशिष्टे हि तत्प्रवृत्तिमदीक्ष्यते ।  
-तस्मादननुमानत्वं शब्दे प्रत्यक्षवद्भवेत् ॥
+dharme dharma[^27]viśiṣṭe hi tatpravṛttimadīkṣyate |  
+tasmādananumānatvaṃ śabde pratyakṣavadbhavet ||
 
-त्रैरूप्यरहितत्वेन तादृग्विषयवर्जनात् ।  
-तत्र शब्दे कुतो[^28] यत्नोऽनुमानत्वप्रसिद्धये ॥
+trairūpyarahitatvena tādṛgviṣayavarjanāt |  
+tatra śabde kuto[^28] yatno'numānatvaprasiddhaye ||
 
-विषयोऽन्यादृशस्तावद्दृश्यते शब्दलिङ्गयोः ।  
-सामान्यविषयत्वं हि पदस्य स्थापयिष्यते ॥
+viṣayo'nyādṛśastāvaddṛśyate śabdaliṅgayoḥ |  
+sāmānyaviṣayatvaṃ hi padasya sthāpayiṣyate ||
 
-धर्मी[^29] धर्मविशिष्टश्च लिङ्गीत्येतच्च साधितम् ।  
-अर्थे धर्मिणि शब्दे च तत्र सिद्धेन साध्यता[^30] ॥
+dharmī[^29] dharmaviśiṣṭaśca liṅgītyetacca sādhitam |  
+arthe dharmiṇi śabde ca tatra siddhena sādhyatā[^30] ||
 
-नहि सिद्धस्य साध्यत्वं धर्मिणः क्वचिदिष्यते ।  
-अथ साध्यत्वमर्थस्य न ध्वनेः पक्षधर्मता ॥
+nahi siddhasya sādhyatvaṃ dharmiṇaḥ kvacidiṣyate |  
+atha sādhyatvamarthasya na dhvaneḥ pakṣadharmatā ||
 
-अथ शब्दोऽर्थवत्त्वेन पक्षः कस्मान्न कल्प्यते ।  
-प्रतिज्ञार्थैकदेशो हि हेतुस्तत्र प्रसज्यते ॥
+atha śabdo'rthavattvena pakṣaḥ kasmānna kalpyate |  
+pratijñārthaikadeśo hi hetustatra prasajyate ||
 
-पक्षे धर्मिविशेषे हि सामान्यं हेतुरिष्यते ।  
-शब्दत्वं गमकं नात्र गोशब्दत्वेन-लिङ्गता ॥
+pakṣe dharmiviśeṣe hi sāmānyaṃ heturiṣyate |  
+śabdatvaṃ gamakaṃ nātra gośabdatvena-liṅgatā ||
 
-नहि तेनास्ति संबन्धसिद्धिः सिद्धौ वृथानुमा ।  
-अथकालान्तरत्वेन युक्तः सोऽर्थः प्रसाध्यते ॥
+nahi tenāsti saṃbandhasiddhiḥ siddhau vṛthānumā |  
+athakālāntaratvena yuktaḥ so'rthaḥ prasādhyate ||
 
-कालान्तरस्थितिर्नैव **श्रीहर्षादेः** प्रसिध्यति ।  
-अथ वाक्यार्थ-साध्यत्वं न वाक्यार्थेन योगवित् ॥
+kālāntarasthitirnaiva **śrīharṣādeḥ** prasidhyati |  
+atha vākyārtha-sādhyatvaṃ na vākyārthena yogavit ||
 
-पूर्वं तस्यानुमानत्वं कथमेवं प्रसिध्यति ।  
-तत्र पूर्वार्थसिद्धिर्हि वाक्यादेवोपजायते ॥
+pūrvaṃ tasyānumānatvaṃ kathamevaṃ prasidhyati |  
+tatra pūrvārthasiddhirhi vākyādevopajāyate ||
 
-न वाक्यस्यानुमानत्वमेवं सिध्यति तत्त्वतः ।  
-न पदव्यतिरेकेण वाक्यं[^31] नाम निरूप्यते ॥
+na vākyasyānumānatvamevaṃ sidhyati tattvataḥ |  
+na padavyatirekeṇa vākyaṃ[^31] nāma nirūpyate ||
 
-पदार्थेष्वनुमाभाव[^32]स्तत्र वाक्यार्थता कुतः ।  
-तथाच पक्षधर्मत्वं शब्दस्येह निरूप्यते ॥
+padārtheṣvanumābhāva[^32]statra vākyārthatā kutaḥ |  
+tathāca pakṣadharmatvaṃ śabdasyeha nirūpyate ||
 
-न क्रियाकर्त्तृसंबन्धादृते संबन्धनं क्वचित् ।  
-राजा[^33] भर्त्ता मनुष्यस्य तेन राज्ञः स उच्यते[^35] ॥
+na kriyākarttṛsaṃbandhādṛte saṃbandhanaṃ kvacit |  
+rājā[^33] bharttā manuṣyasya tena rājñaḥ sa ucyate[^35] ||
 
 `[p. 5]`
 
-वृक्षस्तिष्ठति शाखासु ता वा तत्रेति तस्य ताः ।  
-देशेऽग्निमति धूमस्य कर्त्तृत्वं भवनं प्रति ॥
+vṛkṣastiṣṭhati śākhāsu tā vā tatreti tasya tāḥ |  
+deśe'gnimati dhūmasya karttṛtvaṃ bhavanaṃ prati ||
 
-कार्यकारणभावादौ क्रिया सर्वत्र विद्यते ।  
-न चानव गताकारः[^36] संबन्धः कश्चिदिष्यते ॥
+kāryakāraṇabhāvādau kriyā sarvatra vidyate |  
+na cānava gatākāraḥ[^36] saṃbandhaḥ kaścidiṣyate ||
 
-न चास्यसति[^37] संबन्धे षष्ठीतत्पुरुषोऽपि वा ।  
-तस्मान्न[^38] पक्षधर्मोऽयमिति शक्या निरूपणा ॥
+na cāsyasati[^37] saṃbandhe ṣaṣṭhītatpuruṣo'pi vā |  
+tasmānna[^38] pakṣadharmo'yamiti śakyā nirūpaṇā ||
 
-अन्वयोऽपि च[^39] शब्दस्य प्रमेयेण निरूप्यते ।  
-व्यापारेण हि सर्वेषामन्वेतृत्वं[^40] प्रतीयते ॥
+anvayo'pi ca[^39] śabdasya prameyeṇa nirūpyate |  
+vyāpāreṇa hi sarveṣāmanvetṛtvaṃ[^40] pratīyate ||
 
-यत्र धूमोऽस्ति तत्राग्नेरस्तित्वेनान्वयः स्फुटः ।  
-न त्वेवं यत्र शब्दोऽस्ति तत्रार्थोऽस्तीति निश्चयः ॥
+yatra dhūmo'sti tatrāgnerastitvenānvayaḥ sphuṭaḥ |  
+na tvevaṃ yatra śabdo'sti tatrārtho'stīti niścayaḥ ||
 
-भवेन्नित्यविभु[^41]त्वाच्चेत्सर्वार्थेषु च तत् समम् ।  
-तेन सर्वस्य दृष्टत्वाद्[^42] व्यतिरेकस्य वा गतेः ॥
+bhavennityavibhu[^41]tvāccetsarvārtheṣu ca tat samam |  
+tena sarvasya dṛṣṭatvād[^42] vyatirekasya vā gateḥ ||
 
-सर्वशब्दैरशेषार्थप्रति[^43]पत्तिः प्रसज्यते ।  
-व्यतिरेकोऽपि शब्दस्य नैवार्थ[^44]विषयः क्वचित् ॥
+sarvaśabdairaśeṣārthaprati[^43]pattiḥ prasajyate |  
+vyatireko'pi śabdasya naivārtha[^44]viṣayaḥ kvacit ||
 
-नार्थाभावेऽस्ति शब्दानामभाव इति निश्चयात्  
-प्रतीतेरिति चेदेषा प्रतिपत्तिर्न सर्वदा ॥ ॥
+nārthābhāve'sti śabdānāmabhāva iti niścayāt  
+pratīteriti cedeṣā pratipattirna sarvadā || ||
 
-अत्रोच्यते--न युक्तोऽयं पूर्वपक्षः परोदितः ।  
-भावनार्था प्रतीतिर्हि सङ्केतादेव[^45] जायते ॥
+atrocyate--na yukto'yaṃ pūrvapakṣaḥ paroditaḥ |  
+bhāvanārthā pratītirhi saṅketādeva[^45] jāyate ||
 
-पदार्थावगतिः सर्वा न सङ्केतं विना क्वचित् ।  
-व्यञ्जकश्चेत्[^46] स संकेतो न प्रतीपोऽन्यथेक्ष्यते ॥
+padārthāvagatiḥ sarvā na saṅketaṃ vinā kvacit |  
+vyañjakaścet[^46] sa saṃketo na pratīpo'nyathekṣyate ||
 
-नहि प्रतीपसंबन्धः संकेताद्व्यज्यते क्वचित्[^47] ।  
-न[^48]हि प्रत्यक्षतः सिद्धमन्यथा क्रियतेऽन्यदा ॥
+nahi pratīpasaṃbandhaḥ saṃketādvyajyate kvacit[^47] |  
+na[^48]hi pratyakṣataḥ siddhamanyathā kriyate'nyadā ||
 
-प्रत्यक्षेण हि तत्रार्थप्रतीतिरिति युक्तिमत् ।  
-संकेतस्यान्यथाभावे कथमन्यार्थसंगतिः ॥
+pratyakṣeṇa hi tatrārthapratītiriti yuktimat |  
+saṃketasyānyathābhāve kathamanyārthasaṃgatiḥ ||
 
-नानार्थता चेत् सर्वत्र प्रतीतिः[^49] संकुला भवेत् ।  
-न च तस्मात् स्वरूपस्य प्रतीतिर्वस्तुनः क्वचित् ॥
+nānārthatā cet sarvatra pratītiḥ[^49] saṃkulā bhavet |  
+na ca tasmāt svarūpasya pratītirvastunaḥ kvacit ||
 
 `[p. 6]`
 
-इच्छयाह्य[^50]नयात्सर्वो यत्र तत्र प्रवर्त्तते ।  
-सर्वस्य सर्वसंबन्धे दोषः प्रागेव दर्शितः ॥
+icchayāhya[^50]nayātsarvo yatra tatra pravarttate |  
+sarvasya sarvasaṃbandhe doṣaḥ prāgeva darśitaḥ ||
 
-संबन्धस्य च या व्यक्तिः संबन्धकथनं हि तत् ।  
-नापौरुषेये कथनादर्थवत्ता विनिश्चिता ॥
+saṃbandhasya ca yā vyaktiḥ saṃbandhakathanaṃ hi tat |  
+nāpauruṣeye kathanādarthavattā viniścitā ||
 
-न च प्रमाणं पुरुष उपदेष्टा प्रतीयते ।  
-अनादिरेष संबन्ध इति सात्वपरस्परा[^52] ॥
+na ca pramāṇaṃ puruṣa upadeṣṭā pratīyate |  
+anādireṣa saṃbandha iti sātvaparasparā[^52] ||
 
-पदार्थस्याप्रसिद्धौ च वाक्यार्थे सत्यता कुतः ।  
-तथापि स्यात्पदार्थानां विपर्यासो नरोद्भवः ॥
+padārthasyāprasiddhau ca vākyārthe satyatā kutaḥ |  
+tathāpi syātpadārthānāṃ viparyāso narodbhavaḥ ||
 
-वेदे तु पुरुषाभावाद्विपर्यासक्रिया कुतः ।  
-नराणामशये दुष्टे[^53] विपर्यासो हि दृश्यते ॥
+vede tu puruṣābhāvādviparyāsakriyā kutaḥ |  
+narāṇāmaśaye duṣṭe[^53] viparyāso hi dṛśyate ||
 
-वेदस्य[^54] न नरः कर्त्ता विपर्यासो[^55]ऽस्त्वसौ कुतः ।  
-अत्रापि परिहारोऽयमुच्यतेऽन्यैर्विलक्षणैः ॥
+vedasya[^54] na naraḥ karttā viparyāso[^55]'stvasau kutaḥ |  
+atrāpi parihāro'yamucyate'nyairvilakṣaṇaiḥ ||
 
-यथा नात्र विपर्यासः संभवी पुरुषाद्विना ।  
-अथ स्वाभाविकस्तत्राऽविपर्यासो न कारणात् ।  
-तथा स्वाभाविकस्तत्र विपर्यासोऽप्यकारणात् ॥
+yathā nātra viparyāsaḥ saṃbhavī puruṣādvinā |  
+atha svābhāvikastatrā'viparyāso na kāraṇāt |  
+tathā svābhāvikastatra viparyāso'pyakāraṇāt ||
 
-विपर्यासस्तु वेदेऽपि पदार्थानां समीक्ष्यते ।  
-आत्माकाशादिकस्तत्र पदार्थो[^56]ऽसत्य एव हि ॥
+viparyāsastu vede'pi padārthānāṃ samīkṣyate |  
+ātmākāśādikastatra padārtho[^56]'satya eva hi ||
 
-अथापि कुरु किंचित्त्वमितिदृग्व्यवहारभाक् ।  
-प्रमाणान्तरदृष्टोऽर्थस्तत्र तत्र प्रतीयते ॥
+athāpi kuru kiṃcittvamitidṛgvyavahārabhāk |  
+pramāṇāntaradṛṣṭo'rthastatra tatra pratīyate ||
 
-ततो निश्चित्य तस्यार्थं प्रवर्त्तन्ते विचक्षणाः ।  
-वेदे तु न प्रमार्थत्वं कथमत्र प्रवर्त्तताम् ।  
-स एव तत्र मानं चेत् न तस्यास्ति प्रसिद्धता ॥
+tato niścitya tasyārthaṃ pravarttante vicakṣaṇāḥ |  
+vede tu na pramārthatvaṃ kathamatra pravarttatām |  
+sa eva tatra mānaṃ cet na tasyāsti prasiddhatā ||
 
-अथापि वेदादर्थस्य प्रबोध उपजायते ।  
-अवेदादपि किं[^57] नास्ति किं वा तत्र विशेषणम् ॥
+athāpi vedādarthasya prabodha upajāyate |  
+avedādapi kiṃ[^57] nāsti kiṃ vā tatra viśeṣaṇam ||
 
-प्रबोधो वा विकल्पेन नादृष्टार्थ[^58]प्रकाशकः ।  
-अदृष्टकल्पनामात्रात्तदस्तीत्यतिसाहसम् ॥
+prabodho vā vikalpena nādṛṣṭārtha[^58]prakāśakaḥ |  
+adṛṣṭakalpanāmātrāttadastītyatisāhasam ||
 
-अथापि निश्चितः सोऽर्थ इति तत्र प्रमाणता ।  
-निश्चयोऽपि न सर्वस्य तस्मादेवोपजायते ॥
+athāpi niścitaḥ so'rtha iti tatra pramāṇatā |  
+niścayo'pi na sarvasya tasmādevopajāyate ||
 
 `[p. 7]`
 
-कस्यचिन्निश्चयादेव प्रामाण्ये सर्वमानता ।  
-अपौरुषेयतो वाक्यान्निश्चयस्य प्रमाणता ॥
+kasyacinniścayādeva prāmāṇye sarvamānatā |  
+apauruṣeyato vākyānniścayasya pramāṇatā ||
 
-पौरुषेयात्तु[^59] वचनादेवं वेदे नियम्यते ।  
-अपौरुषेयादपि हि नैवमर्थः प्रतीयते ॥
+pauruṣeyāttu[^59] vacanādevaṃ vede niyamyate |  
+apauruṣeyādapi hi naivamarthaḥ pratīyate ||
 
-वेदादेव विकल्पार्थ[^60]-प्रतीतिरिति तत्त्वधीः ।  
-पृथग्[^61] व्याख्यानतो वेदात् क्वचिन्नार्थः प्रतीयते ॥
+vedādeva vikalpārtha[^60]-pratītiriti tattvadhīḥ |  
+pṛthag[^61] vyākhyānato vedāt kvacinnārthaḥ pratīyate ||
 
-एवं व्याख्यातमन्यस्मिन् मयाप्येवमिति स्थितिः ।  
-अल्पाभ्यासात्तु सर्वत्र निश्चयस्य समागमः[^62] ॥
+evaṃ vyākhyātamanyasmin mayāpyevamiti sthitiḥ |  
+alpābhyāsāttu sarvatra niścayasya samāgamaḥ[^62] ||
 
-देवदत्तानयेत्यादिवाक्यार्थस्यास्ति दर्शनम् ।  
-अथापि नास्ति वाक्यार्थे प्रत्यक्षप्रत्ययोदयः ॥
+devadattānayetyādivākyārthasyāsti darśanam |  
+athāpi nāsti vākyārthe pratyakṣapratyayodayaḥ ||
 
-तेन वाक्यैकगम्योऽसावेवं सति न योगवित् ।  
-ततश्च वाक्य[^63]वाक्यार्थसंबन्धग्रहणं कथम् ॥
+tena vākyaikagamyo'sāvevaṃ sati na yogavit |  
+tataśca vākya[^63]vākyārthasaṃbandhagrahaṇaṃ katham ||
 
-पदार्थसंबन्धगतौ वाक्यार्थप्रतिपद् यदि ।  
-संबन्धोऽ[^64]स्यास्त्यसत्योऽपि नदीतीरफलादिकः ॥
+padārthasaṃbandhagatau vākyārthapratipad yadi |  
+saṃbandho'[^64]syāstyasatyo'pi nadītīraphalādikaḥ ||
 
-स तत्र नरयोगाच्चे[^65]दत्र नास्तीति का प्रमा ।  
-पुरुषाभावतस्तत्र सोऽपि नास्तीति का प्रमा ॥
+sa tatra narayogācce[^65]datra nāstīti kā pramā |  
+puruṣābhāvatastatra so'pi nāstīti kā pramā ||
 
-पुरुषाच्च विना तत्र संबन्ध इति साहसम् ।  
-ततोऽर्थलाभो यदि किमनर्थस्यापि नेष्यते ॥
+puruṣācca vinā tatra saṃbandha iti sāhasam |  
+tato'rthalābho yadi kimanarthasyāpi neṣyate ||
 
-यथा सम्बन्धिता नास्ति तथाऽसम्बन्धितापि न ।  
-किं च संकेतकरणे कोऽर्थो वाच्यार्थसंगतेः[^66] ॥
+yathā sambandhitā nāsti tathā'sambandhitāpi na |  
+kiṃ ca saṃketakaraṇe ko'rtho vācyārthasaṃgateḥ[^66] ||
 
-तत्किं तस्य च सद्भावे वाच्यस्यार्थस्य संभवः ।  
-अर्थशून्यो न शब्दस्य प्रयोगः स्यात्तथासति ॥
+tatkiṃ tasya ca sadbhāve vācyasyārthasya saṃbhavaḥ |  
+arthaśūnyo na śabdasya prayogaḥ syāttathāsati ||
 
-न भवत्यर्थशून्यश्चेत् सर्वत्रार्थस्य संभवात् ।  
-पदार्थः सर्वदाऽस्त्येव सामान्यं वाच्यमिष्यते ॥
+na bhavatyarthaśūnyaścet sarvatrārthasya saṃbhavāt |  
+padārthaḥ sarvadā'styeva sāmānyaṃ vācyamiṣyate ||
 
-सामान्यं च पदस्यार्थस्तत्र न व्यभिचारिता ।  
-नैतदस्ति यदा नैवं वाच्यवाचकतेष्यते ॥
+sāmānyaṃ ca padasyārthastatra na vyabhicāritā |  
+naitadasti yadā naivaṃ vācyavācakateṣyate ||
 
 `[p. 8]`
 
-कथं कुतः [^67]क्व वेत्येवं संदेहस्यानिवृत्तितः ।  
-सामान्ये[^68] नैव संदेह इति चेत् क्व भवेदसौ ॥
+kathaṃ kutaḥ [^67]kva vetyevaṃ saṃdehasyānivṛttitaḥ |  
+sāmānye[^68] naiva saṃdeha iti cet kva bhavedasau ||
 
-विशेष इति चेत् कस्मात् तस्य तेन व्यपेक्षणात् ।  
-अर्थादेव स संदेहः पदात् स्वार्थे[^69] विनिश्चयः ॥
+viśeṣa iti cet kasmāt tasya tena vyapekṣaṇāt |  
+arthādeva sa saṃdehaḥ padāt svārthe[^69] viniścayaḥ ||
 
-नन्वर्थकृतसंदेहं स्याद् वाक्यमप्रवर्त्तकम् ।  
-पदवत्सर्वसंदेहान्न स्याद्वाचकता क्वचित् ॥
+nanvarthakṛtasaṃdehaṃ syād vākyamapravarttakam |  
+padavatsarvasaṃdehānna syādvācakatā kvacit ||
 
-देवदत्तादिवाक्ये हि तत्पदार्थकदम्बकम् ।  
-स्वकारणादिसापेक्षमिति संदेहविद्भवेत् ॥
+devadattādivākye hi tatpadārthakadambakam |  
+svakāraṇādisāpekṣamiti saṃdehavidbhavet ||
 
-अभिप्रेते न संदेह[^70] इतिवाक्यात् प्रवर्त्तनम् ।  
-अवाचकं पदं प्राप्तमभिप्रेताविनिश्चयात् ॥
+abhiprete na saṃdeha[^70] itivākyāt pravarttanam |  
+avācakaṃ padaṃ prāptamabhipretāviniścayāt ||
 
-सामान्यप्रतिपत्तिस्तु विप्लवो व्यक्त्त्यनन्वये ।  
-न च व्यक्तिविनाभूतसामान्यप्रतिपत् क्वचित्[^71] ॥
+sāmānyapratipattistu viplavo vyakttyananvaye |  
+na ca vyaktivinābhūtasāmānyapratipat kvacit[^71] ||
 
-वर्णसंस्थानभासे च सामान्यस्य न भासनम् ।  
-तदेव च न सामान्यं व्यावृत्तत्वेन तद्ग्रहात् ॥
+varṇasaṃsthānabhāse ca sāmānyasya na bhāsanam |  
+tadeva ca na sāmānyaṃ vyāvṛttatvena tadgrahāt ||
 
-नह्यन्यवर्णसंस्थानग्रहणेऽन्यस्य वेदनम् ।  
-तस्माद्विशेषसंदेह[^72] एव सामान्यमीक्ष्यते ॥
+nahyanyavarṇasaṃsthānagrahaṇe'nyasya vedanam |  
+tasmādviśeṣasaṃdeha[^72] eva sāmānyamīkṣyate ||
 
-तस्य संदेहकारित्वे वाच्याऽसंदिग्धता कुतः ।  
-अवाचकं ततो वाक्यं कुतस्तस्य प्रमाणता ॥
+tasya saṃdehakāritve vācyā'saṃdigdhatā kutaḥ |  
+avācakaṃ tato vākyaṃ kutastasya pramāṇatā ||
 
-आत्मादिकपदार्थश्च व्ययायैव[^73] च दृश्यते ।  
-अपौरुषेयतआ पूर्वा[^74] यदि नामास्ति तत्त्वतः ॥
+ātmādikapadārthaśca vyayāyaiva[^73] ca dṛśyate |  
+apauruṣeyataā pūrvā[^74] yadi nāmāsti tattvataḥ ||
 
-विपरीतार्थसंबन्धो नेति केन प्रतीयते ।  
-नरादसत्यतेत्येवं सत्यतापि नराद् भवेत् ॥
+viparītārthasaṃbandho neti kena pratīyate |  
+narādasatyatetyevaṃ satyatāpi narād bhavet ||
 
-स्वतन्त्र एव संबन्ध इति न क्वचिदीक्ष्यते ।  
-अग्निर्हिमस्येति वाक्ये दृश्यमानः कथं न सः ॥
+svatantra eva saṃbandha iti na kvacidīkṣyate |  
+agnirhimasyeti vākye dṛśyamānaḥ kathaṃ na saḥ ||
 
-दृश्यमानोऽपि नैवासौ सत्यतामधिगच्छति ।  
-न भवत्येष शब्दार्थो भरतारणिशब्दवत् ॥
+dṛśyamāno'pi naivāsau satyatāmadhigacchati |  
+na bhavatyeṣa śabdārtho bharatāraṇiśabdavat ||
 
-पदार्थनिश्चये हि स्याद् वाक्यार्थस्य विनिश्चयः । `[p. 9]`  
-पदार्थसत्यतायां वा यः प्रतीतः स एव किम् ।  
-वाक्यार्थः कल्पितो यस्मात् पुरुषैरेव दृश्यते ॥
+padārthaniścaye hi syād vākyārthasya viniścayaḥ | `[p. 9]`  
+padārthasatyatāyāṃ vā yaḥ pratītaḥ sa eva kim |  
+vākyārthaḥ kalpito yasmāt puruṣaireva dṛśyate ||
 
-उन्मत्त[^75]वाक्यतो नास्ति संबन्धे सत्यता क्वचित् ।  
-पण्डितैः कल्प्यते काचित् स्वानुरूपप्रभावतः ॥
+unmatta[^75]vākyato nāsti saṃbandhe satyatā kvacit |  
+paṇḍitaiḥ kalpyate kācit svānurūpaprabhāvataḥ ||
 
-उन्मत्तत्वेन संबन्धं न स पश्यति शब्दयोः ।  
-वेदेऽपि नास्ति संबन्धवेदनाऽत्राप्यसत्यता[^76] ॥
+unmattatvena saṃbandhaṃ na sa paśyati śabdayoḥ |  
+vede'pi nāsti saṃbandhavedanā'trāpyasatyatā[^76] ||
 
-उन्मत्तत्वाद् यदा नास्ति तत्र संबन्धदर्शनम् ।  
-अपौरुषेये सुतरां न संबन्धस्य वेदनम् ॥
+unmattatvād yadā nāsti tatra saṃbandhadarśanam |  
+apauruṣeye sutarāṃ na saṃbandhasya vedanam ||
 
-स्वाभाविकश्चेत् संबन्धः किं[^77] न वेदे प्रकल्प्यते ।  
-संबन्धस्तत्र नास्तीति वेदेऽपिस्यात्कथं नु सः ॥
+svābhāvikaścet saṃbandhaḥ kiṃ[^77] na vede prakalpyate |  
+saṃbandhastatra nāstīti vede'pisyātkathaṃ nu saḥ ||
 
-तस्मादुन्मत्तवचसि वेदे वाऽसौ न विद्यते ।  
-नरैः केवलमासाद्य मापाद्य इति सिद्धं समं[^78]द्वयम् ॥
+tasmādunmattavacasi vede vā'sau na vidyate |  
+naraiḥ kevalamāsādya māpādya iti siddhaṃ samaṃ[^78]dvayam ||
 
-तस्मान्न शब्दादर्थस्य प्रतीतिः प्रतिबन्धतः ।  
-प्रतीपादिव नार्थस्य प्रत्यक्षेण प्रतीतता ॥
+tasmānna śabdādarthasya pratītiḥ pratibandhataḥ |  
+pratīpādiva nārthasya pratyakṣeṇa pratītatā ||
 
-अप्रत्यक्षप्रतीतिस्तु कथमस्तीति गम्यते ।  
-किञ्च[^79] वस्तु न संकेतं विना कस्यचिदीक्ष्यते ॥
+apratyakṣapratītistu kathamastīti gamyate |  
+kiñca[^79] vastu na saṃketaṃ vinā kasyacidīkṣyate ||
 
-तत्रार्थयोगः प्राग् दृष्टः पदार्थान्तरसंगतः ।  
-शब्दानां शब्दसंबन्धादस्मिन्नपि तथैव सः ॥
+tatrārthayogaḥ prāg dṛṣṭaḥ padārthāntarasaṃgataḥ |  
+śabdānāṃ śabdasaṃbandhādasminnapi tathaiva saḥ ||
 
-ततोऽनुमानमेवैतदबाह्येऽर्थे प्रवर्त्तते ।  
-विवक्षा रूढ एवार्थे शब्दप्रामाण्यमप्यतः ॥
+tato'numānamevaitadabāhye'rthe pravarttate |  
+vivakṣā rūḍha evārthe śabdaprāmāṇyamapyataḥ ||
 
-वेदेऽपि तत्समानत्वादबाह्यार्थे प्रमाणता ।  
-अनादिरेष संबन्ध इति सा त्वपरंपरा ॥
+vede'pi tatsamānatvādabāhyārthe pramāṇatā |  
+anādireṣa saṃbandha iti sā tvaparaṃparā ||
 
-ततः प्रतीत्यभावे च न संबन्धः प्रसिध्यति ।  
-अर्थप्रतीतेः प्रामाण्यं न बाह्येऽर्थे प्रसिध्यति ॥
+tataḥ pratītyabhāve ca na saṃbandhaḥ prasidhyati |  
+arthapratīteḥ prāmāṇyaṃ na bāhye'rthe prasidhyati ||
 
-घुणाक्षरत्ववद्वेदे तन्नार्थस्य प्रसिद्धता ।  
-अथापि घुणवर्णानां नेयत्ता विद्यते क्वचित् ॥
+ghuṇākṣaratvavadvede tannārthasya prasiddhatā |  
+athāpi ghuṇavarṇānāṃ neyattā vidyate kvacit ||
 
-अतएव हि तत्रापि पौरुषेयत्वमिष्यताम् ।  
-यथा न घुणवर्णत्वं तथा नापौरुषेयता ॥
+ataeva hi tatrāpi pauruṣeyatvamiṣyatām |  
+yathā na ghuṇavarṇatvaṃ tathā nāpauruṣeyatā ||
 
 `[p. 10]`
 
-अपौरुषेयमप्येवं कथं नाम प्रपञ्चवत् ।  
-ततः कृतक एवायमिति वेदः प्रतीयताम् ॥
+apauruṣeyamapyevaṃ kathaṃ nāma prapañcavat |  
+tataḥ kṛtaka evāyamiti vedaḥ pratīyatām ||
 
-पुरुषातिशयासिद्धिर्न तत्रापि प्रमाणता ॥ छ ॥
+puruṣātiśayāsiddhirna tatrāpi pramāṇatā || cha ||
 
-विषयोऽन्यादृशस्तत्र य उक्तो लिङ्गशब्दयोः ।  
-तेनाप्रमाणता शब्दे सर्वथैव प्रसिध्यति ॥
+viṣayo'nyādṛśastatra ya ukto liṅgaśabdayoḥ |  
+tenāpramāṇatā śabde sarvathaiva prasidhyati ||
 
-विकल्पविषयत्वं हि शब्दस्येति प्रसाधितम् ।  
-धर्मी धर्मविशिष्टस्तु साध्य उक्तोऽनुमानतः ॥
+vikalpaviṣayatvaṃ hi śabdasyeti prasādhitam |  
+dharmī dharmaviśiṣṭastu sādhya ukto'numānataḥ ||
 
-शब्दस्यापक्षधर्मत्वे न बाह्येऽर्थेस्ति हेतुता ।  
-नहि धर्मिण्यसिद्धत्वे धूमादर्थः प्रसिध्यति ॥
+śabdasyāpakṣadharmatve na bāhye'rthesti hetutā |  
+nahi dharmiṇyasiddhatve dhūmādarthaḥ prasidhyati ||
 
-धर्मिसंबन्धितायां हि प्रत्यक्षेऽपि प्रमाणता ।  
-न चा[^80]धिष्ठानता नैव प्रत्यक्ष स्या प्रसाधनम्[^81] ॥
+dharmisaṃbandhitāyāṃ hi pratyakṣe'pi pramāṇatā |  
+na cā[^80]dhiṣṭhānatā naiva pratyakṣa syā prasādhanam[^81] ||
 
-प्रत्यक्षेऽप्यनुमानत्वं कया [^82]वा कलयेष्यते ।  
-त्रैरूप्यरहितत्वे च न प्रत्यक्षस्य सिध्यति ॥
+pratyakṣe'pyanumānatvaṃ kayā [^82]vā kalayeṣyate |  
+trairūpyarahitatve ca na pratyakṣasya sidhyati ||
 
-स्वरूप एव प्रत्यक्षमनुमानत्ववर्जितम् ।  
-अर्थवत्त्वेन शब्दस्य पक्षत्वपरिकल्पने ।  
-प्रतिज्ञार्थै[^83]क देशत्वं न शब्दत्वे प्रस[^84]ज्यते ॥
+svarūpa eva pratyakṣamanumānatvavarjitam |  
+arthavattvena śabdasya pakṣatvaparikalpane |  
+pratijñārthai[^83]ka deśatvaṃ na śabdatve prasa[^84]jyate ||
 
-तथाहि शब्दः शब्दत्वात् पूर्वशब्दवदेव हि ।  
-समीपार्थेन संबद्धो[^85] धूमो धूमतया यथा ॥
+tathāhi śabdaḥ śabdatvāt pūrvaśabdavadeva hi |  
+samīpārthena saṃbaddho[^85] dhūmo dhūmatayā yathā ||
 
-गोशब्दत्वमसिद्धं चेत्[^86] लता-तालादि वाचिनाम् ।  
-विशेषार्था प्रसिद्धिः स्यात् तस्माद् युक्ता विशेषता ॥
+gośabdatvamasiddhaṃ cet[^86] latā-tālādi vācinām |  
+viśeṣārthā prasiddhiḥ syāt tasmād yuktā viśeṣatā ||
 
-सामान्येन हि वाक्यार्थसंबन्धः[^87] सिद्ध एव नः ।  
-विशेषेण तु नैवास्ति क्वचित् संबन्धसिद्धता ॥
+sāmānyena hi vākyārthasaṃbandhaḥ[^87] siddha eva naḥ |  
+viśeṣeṇa tu naivāsti kvacit saṃbandhasiddhatā ||
 
-वाक्यस्यैवानुमानत्वमेवं नास्तीत्यसंगतम् ।  
-संबन्ध[^88]साधकः शब्दो वाक्यमित्यभिधीयते ॥
+vākyasyaivānumānatvamevaṃ nāstītyasaṃgatam |  
+saṃbandha[^88]sādhakaḥ śabdo vākyamityabhidhīyate ||
 
-समुदायस्य धर्मित्वमेकदेशस्य हेतुता[^89] ।  
-संबन्धस्य च साध्यत्वं कस्मान्नास्त्यनुमानता ॥
+samudāyasya dharmitvamekadeśasya hetutā[^89] |  
+saṃbandhasya ca sādhyatvaṃ kasmānnāstyanumānatā ||
 
 `[p. 11]`
 
-क्रियाकारकसंबन्धादृते संबन्धनं कथम् ।  
-राजा भर्त्ता मनुष्यस्य पदं वाक्यस्य पूरकम् ।  
-वृक्षस्तिष्ठति शाखासु पदं वाक्ये न किं तथा ॥
+kriyākārakasaṃbandhādṛte saṃbandhanaṃ katham |  
+rājā bharttā manuṣyasya padaṃ vākyasya pūrakam |  
+vṛkṣastiṣṭhati śākhāsu padaṃ vākye na kiṃ tathā ||
 
-देशेऽग्निमति धूमस्य कर्त्तृत्वं भवते[^90]र्यथा ।  
-तथा वाक्येऽपि किं नास्ति पदस्येति निरूप्यते[^91] ॥
+deśe'gnimati dhūmasya karttṛtvaṃ bhavate[^90]ryathā |  
+tathā vākye'pi kiṃ nāsti padasyeti nirūpyate[^91] ||
 
-नचानवगताकारः संबन्धो नापि[^92] लक्ष्यते ।  
-तेनास्ति सति संबन्धे षष्ठीतत्पुरुषोऽपि वा ॥
+nacānavagatākāraḥ saṃbandho nāpi[^92] lakṣyate |  
+tenāsti sati saṃbandhe ṣaṣṭhītatpuruṣo'pi vā ||
 
-ततश्च पक्षधर्मोऽयं शब्दप्राप्तोऽन्यशब्दवत् ।  
-अन्वयो न च शब्दस्येत्यादि सिद्धप्रसाधनम् ॥
+tataśca pakṣadharmo'yaṃ śabdaprāpto'nyaśabdavat |  
+anvayo na ca śabdasyetyādi siddhaprasādhanam ||
 
-वाह्यार्थे नान्वयः क्वापि विनार्थं शब्द ई[^93]क्ष्यते ।  
-भवे[^94]न्नित्यविभुत्वाच्चेत् सर्वार्थेऽप्यन्वयस्तथा ॥
+vāhyārthe nānvayaḥ kvāpi vinārthaṃ śabda ī[^93]kṣyate |  
+bhave[^94]nnityavibhutvāccet sarvārthe'pyanvayastathā ||
 
-ततः सर्वार्थसिद्धत्वे सर्वशब्द-समागमे ।  
-वाच्यवाचकसंबन्ध उक्ते सा त्वपरंपरा[^95] ॥
+tataḥ sarvārthasiddhatve sarvaśabda-samāgame |  
+vācyavācakasaṃbandha ukte sā tvaparaṃparā[^95] ||
 
-व्यतिरेकोऽपि शब्दस्य नास्तीति प्रतिपादितम् ।  
-अन्यथा संविदानोऽपि विवक्षत्यन्यथा यतः ।  
-तस्मादेकान्ततो नास्ति पुं[^96]वाक्यात् तद्धियां [^97]गतिः ॥
+vyatireko'pi śabdasya nāstīti pratipāditam |  
+anyathā saṃvidāno'pi vivakṣatyanyathā yataḥ |  
+tasmādekāntato nāsti puṃ[^96]vākyāt taddhiyāṃ [^97]gatiḥ ||
 
-भ्रान्तस्यान्य[^98]विवक्षायामन्यद्वाक्यं च दृश्यते ।  
-यथाविवक्षमित्येतत् तस्मान्नैव प्रवर्त्तते ॥
+bhrāntasyānya[^98]vivakṣāyāmanyadvākyaṃ ca dṛśyate |  
+yathāvivakṣamityetat tasmānnaiva pravarttate ||
 
-अभ्रान्तत्वे परिज्ञाते अभ्यासादे[^99]र्विकल्पतः ।  
-समानसमयत्वे च विवक्षार्थः प्रतीयते ॥
+abhrāntatve parijñāte abhyāsāde[^99]rvikalpataḥ |  
+samānasamayatve ca vivakṣārthaḥ pratīyate ||
 
-लोकस्य व्यवहारोऽयमेवमेव व्यवस्थितः ।  
-अन्यथा सर्वमेव स्यात् प्रमाणं नेति साधितम् ॥
+lokasya vyavahāro'yamevameva vyavasthitaḥ |  
+anyathā sarvameva syāt pramāṇaṃ neti sādhitam ||
 
-व्यवहारं विना नास्ति ब्रह्मलोकेऽपि जन्मभाक् ॥
+vyavahāraṃ vinā nāsti brahmaloke'pi janmabhāk ||
 
-इत्यर्थ[^100]सङ्गि व्यवहारसिद्धं, शाब्दं, निजार्थेऽनुमिति प्रमाणम् ।  
-बाह्ये तु नैवास्य परं प्रमाणं यथाकथञ्चिज्जगतामिहास्था ॥
+ityartha[^100]saṅgi vyavahārasiddhaṃ, śābdaṃ, nijārthe'numiti pramāṇam |  
+bāhye tu naivāsya paraṃ pramāṇaṃ yathākathañcijjagatāmihāsthā ||
 
-*इति प्रमाणान्तर्भावे शाब्दः[^101] प्रमाणान्तर्भावः प्रथमः परिच्छेदः ॥*
+*iti pramāṇāntarbhāve śābdaḥ[^101] pramāṇāntarbhāvaḥ prathamaḥ paricchedaḥ ||*
 
-### ⟨द्वितीयः परिच्छेदः⟩
+### ⟨dvitīyaḥ paricchedaḥ⟩
 
 `[p. 12]`
 
-उपमापि प्रमा कैश्चिदिष्यते व्यक्त[^102]बुद्धिभिः ।  
-सादृश्येन परिच्छेदः परोक्षेऽर्थे न तां विना ॥
+upamāpi pramā kaiścidiṣyate vyakta[^102]buddhibhiḥ |  
+sādṛśyena paricchedaḥ parokṣe'rthe na tāṃ vinā ||
 
-सादृश्यस्य च वस्तुत्वं न शक्यमप[^103]बाधितुम् ।  
-भूयोऽवयवसामान्ये योगो जात्यन्तरस्य तत् ॥
+sādṛśyasya ca vastutvaṃ na śakyamapa[^103]bādhitum |  
+bhūyo'vayavasāmānye yogo jātyantarasya tat ||
 
-उपमापि हि सादृश्ये परोक्षे वित्तिरीक्ष्यते ।  
-नानुमालक्षणं तत्र प्रथमं सदृशग्रहात् ॥
+upamāpi hi sādṛśye parokṣe vittirīkṣyate |  
+nānumālakṣaṇaṃ tatra prathamaṃ sadṛśagrahāt ||
 
-तस्माद् यत् स्मर्यते तत् स्यात्[^104] सादृश्येन विशेषितम् ।  
-प्रमेयमुपमानस्य सादृश्यं वा तदन्वितम् ॥
+tasmād yat smaryate tat syāt[^104] sādṛśyena viśeṣitam |  
+prameyamupamānasya sādṛśyaṃ vā tadanvitam ||
 
-प्रत्यक्षेणावबुद्धेऽपि सादृश्येन गवि स्मृते ।  
-विशिष्टस्यान्यतोऽसिद्धेरुपमानप्रमाणता ॥
+pratyakṣeṇāvabuddhe'pi sādṛśyena gavi smṛte |  
+viśiṣṭasyānyato'siddherupamānapramāṇatā ||
 
-प्रत्यक्षेऽपि यथा देशे स्मर्यमाणे च [^105]पावके ।  
-विशिष्ट-विषयत्वेन नानुमानाप्रमाणता ॥
+pratyakṣe'pi yathā deśe smaryamāṇe ca [^105]pāvake |  
+viśiṣṭa-viṣayatvena nānumānāpramāṇatā ||
 
-नवै तस्यानुमानत्वं पक्षधर्माद्यसंभवात् ।  
-प्राक् प्रमेयं च सादृश्यं न धर्मत्वेन मीयते ॥
+navai tasyānumānatvaṃ pakṣadharmādyasaṃbhavāt |  
+prāk prameyaṃ ca sādṛśyaṃ na dharmatvena mīyate ||
 
-गवये गृह्यमाणं च न गवामनुमा[^106]पकम् ।  
-प्रतिज्ञार्थैकदेशत्वाद् गोगतस्य[^107] न लिङ्गता ॥
+gavaye gṛhyamāṇaṃ ca na gavāmanumā[^106]pakam |  
+pratijñārthaikadeśatvād gogatasya[^107] na liṅgatā ||
 
-गवयस्याप्यसंबन्धात् न गोर्लिङ्गत्वमृच्छति[^108] ।  
-सादृश्यं न[^109]च सर्वेण पूर्वं दृष्टं तदन्वयि[^110] ॥
+gavayasyāpyasaṃbandhāt na gorliṅgatvamṛcchati[^108] |  
+sādṛśyaṃ na[^109]ca sarveṇa pūrvaṃ dṛṣṭaṃ tadanvayi[^110] ||
 
-एकस्मिन्नपि दृष्टेऽर्थे द्वितीयं पश्यतो वने[^111] ।  
-सादृश्येन सहैवास्मिंस्तदैवोत्पद्यते मतिः ॥
+ekasminnapi dṛṣṭe'rthe dvitīyaṃ paśyato vane[^111] |  
+sādṛśyena sahaivāsmiṃstadaivotpadyate matiḥ ||
 
-इति मीमांसकोपमानम्[^112] ॥ छ ॥
+iti mīmāṃsakopamānam[^112] || cha ||
 
-नैयायिका स्त्वन्यथैव[^113] वर्णयन्त्यस्य लक्षणम् ।  
-प्रसिद्धेन हि साधर्म्यादुपमा साध्यसाधनम् ॥
+naiyāyikā stvanyathaiva[^113] varṇayantyasya lakṣaṇam |  
+prasiddhena hi sādharmyādupamā sādhyasādhanam ||
 
 `[p. 13]`
 
-श्रुतातिदेशवाक्योऽयमीक्षते[^114] गवयं यदा ।  
-प्रत्यक्षैव हि सा वित्तिस्तेनायं सदृशो न तु ॥
+śrutātideśavākyo'yamīkṣate[^114] gavayaṃ yadā |  
+pratyakṣaiva hi sā vittistenāyaṃ sadṛśo na tu ||
 
-समाख्याया हि संबन्धमपूर्वं प्रतिपद्यते ।  
-अयं स गवयस्तेन तदानीं प्रतिपादितः ॥
+samākhyāyā hi saṃbandhamapūrvaṃ pratipadyate |  
+ayaṃ sa gavayastena tadānīṃ pratipāditaḥ ||
 
-यथामुद्गस्तथा मुद्गपर्णी माषो यथा परा ।  
-नामनामवतोर्योगे[^115] व्यवहारार्थमीक्ष्यते ॥
+yathāmudgastathā mudgaparṇī māṣo yathā parā |  
+nāmanāmavatoryoge[^115] vyavahārārthamīkṣyate ||
 
-उपमानस्य विषय एवमन्योऽपि गम्यताम् ।  
-अतिदेशवाक्यतो[^116]नाम प्रागेवैषा गतिर्भवेत् ॥
+upamānasya viṣaya evamanyo'pi gamyatām |  
+atideśavākyato[^116]nāma prāgevaiṣā gatirbhavet ||
 
-तथापि न विशेषेण पूर्वंयोगस्तथागतः ।  
-उपयुक्तोऽयं[^117] मानो हि तुल्यार्थग्रहणे सति ॥
+tathāpi na viśeṣeṇa pūrvaṃyogastathāgataḥ |  
+upayukto'yaṃ[^117] māno hi tulyārthagrahaṇe sati ||
 
-विशिष्टविषयत्वेन संबन्धं प्रतिपद्यते ।  
-सविकल्पकतो नेदं[^118] प्रत्यक्षमनुमा पुनः ॥
+viśiṣṭaviṣayatvena saṃbandhaṃ pratipadyate |  
+savikalpakato nedaṃ[^118] pratyakṣamanumā punaḥ ||
 
-त्रैरूप्यरहितत्वेन विशेषः[^119] स पुरोदितः ।  
-पिण्डस्य हि विशेषेण संप्रत्येव प्रतीयते ॥
+trairūpyarahitatvena viśeṣaḥ[^119] sa puroditaḥ |  
+piṇḍasya hi viśeṣeṇa saṃpratyeva pratīyate ||
 
-संबन्धः संज्ञयेत्येवं[^120] नान्वयव्यतिरेकिता ॥
+saṃbandhaḥ saṃjñayetyevaṃ[^120] nānvayavyatirekitā ||
 
-इति नैयायिकोपमानम्[^121] ॥
+iti naiyāyikopamānam[^121] ||
 
-अत्रोच्यते च सादृश्यं प्रत्यक्षेण प्रतीयते ।  
-पुरोद्वयं पश्यतो हि प्रत्यक्षादेव निश्चयः[^122] ॥
+atrocyate ca sādṛśyaṃ pratyakṣeṇa pratīyate |  
+purodvayaṃ paśyato hi pratyakṣādeva niścayaḥ[^122] ||
 
-ततः परोक्षे[^123] स्मरणमात्रमेवोपजायते ।  
-त[^124] एवावयवा यत्र दृष्टिस्मरणगोचराः[^125] ॥
+tataḥ parokṣe[^123] smaraṇamātramevopajāyate |  
+ta[^124] evāvayavā yatra dṛṣṭismaraṇagocarāḥ[^125] ||
 
-यदापि न द्वयं दृष्टं तस्यैव स्मरणा[^126]त्तदा ।  
-त एवावयवास्तत्र स्मर्यन्ते प्रत्यभिज्ञया ॥
+yadāpi na dvayaṃ dṛṣṭaṃ tasyaiva smaraṇā[^126]ttadā |  
+ta evāvayavāstatra smaryante pratyabhijñayā ||
 
-प्रत्यभिज्ञानमेतच्च व्यवहारेऽनुमैव न ।  
-तद्रूपदर्शनादेव तत्त्वव्यवहृतिः परा ॥
+pratyabhijñānametacca vyavahāre'numaiva na |  
+tadrūpadarśanādeva tattvavyavahṛtiḥ parā ||
 
 `[p. 14]`
 
-अनादिव्यवहारोऽयमिति न प्रथमा गतिः ।  
-प्रत्यक्षं प्रत्यभिज्ञेयं तैरेवाभ्युपगम्यते ॥
+anādivyavahāro'yamiti na prathamā gatiḥ |  
+pratyakṣaṃ pratyabhijñeyaṃ tairevābhyupagamyate ||
 
-अनादिवासनासङ्गद्वयं तु व्यवहारिणः ।  
-अपूर्वं[^127] तत्त्वतो नास्ति प्रमेयं व्यवहारतः ॥
+anādivāsanāsaṅgadvayaṃ tu vyavahāriṇaḥ |  
+apūrvaṃ[^127] tattvato nāsti prameyaṃ vyavahārataḥ ||
 
-प्रामाण्येऽस्याः प्रमाणं हि भवतः सप्रमादकम्[^128] ।  
-अनेनासौ विसदृशः पूर्वस्मादमुकः[^129] परः ॥
+prāmāṇye'syāḥ pramāṇaṃ hi bhavataḥ sapramādakam[^128] |  
+anenāsau visadṛśaḥ pūrvasmādamukaḥ[^129] paraḥ ||
 
-मध्यमः पृथुरत्यन्तदीर्घः कर्कश इत्यपि ॥
+madhyamaḥ pṛthuratyantadīrghaḥ karkaśa ityapi ||
 
-अथ प्रत्यक्षमेवैषानुमानमियमेव[^130] वा ।  
-सादृश्यस्य परिच्छेदे किं प्रमाणान्तरं मतम् ॥
+atha pratyakṣamevaiṣānumānamiyameva[^130] vā |  
+sādṛśyasya paricchede kiṃ pramāṇāntaraṃ matam ||
 
-यथा सादृश्यवस्तुत्वं[^131] न शक्यमपबाधितुम् ।  
-प्रत्यक्षत्वमपि प्राप्तं किं शक्यं बाधितुं त्वया ॥
+yathā sādṛśyavastutvaṃ[^131] na śakyamapabādhitum |  
+pratyakṣatvamapi prāptaṃ kiṃ śakyaṃ bādhituṃ tvayā ||
 
-भूयोऽवयवसामान्ययोगो जात्यन्तरस्य यः ।  
-गवये व्यक्तदृष्टोऽसौ पूर्वं गव्यपि वीक्षितः[^132] ॥
+bhūyo'vayavasāmānyayogo jātyantarasya yaḥ |  
+gavaye vyaktadṛṣṭo'sau pūrvaṃ gavyapi vīkṣitaḥ[^132] ||
 
-यदा[^133]ऽवयव सादृश्यं तदाप्रत्यक्षनिश्चितम्[^134] ।  
-[^135]तदेव गवयेनापि गोसादृश्यमनूनकम् ॥
+yadā[^133]'vayava sādṛśyaṃ tadāpratyakṣaniścitam[^134] |  
+[^135]tadeva gavayenāpi gosādṛśyamanūnakam ||
 
-एकस्य सदृशत्वं हि न पृथक् संप्रतीयते ।  
-अपरापेक्षया[^136] नैव सादृश्यस्य प्रसिद्धता ॥
+ekasya sadṛśatvaṃ hi na pṛthak saṃpratīyate |  
+aparāpekṣayā[^136] naiva sādṛśyasya prasiddhatā ||
 
-अनुमा[^137]लक्षणास्तित्वं यथैवोपमितावह[^138] ।  
-प्रमेयमपि नास्त्येव प्रत्यक्षं यन्न[^139] भासते ॥
+anumā[^137]lakṣaṇāstitvaṃ yathaivopamitāvaha[^138] |  
+prameyamapi nāstyeva pratyakṣaṃ yanna[^139] bhāsate ||
 
-व्यवहारे तु त्स्याः किं[^140] [^141]नानुमालक्षणान्वयः ।  
-तस्माद् यत् स्मर्यते तत्स्यात् सादृश्येन विशेषितम् ॥
+vyavahāre tu tsyāḥ kiṃ[^140] [^141]nānumālakṣaṇānvayaḥ |  
+tasmād yat smaryate tatsyāt sādṛśyena viśeṣitam ||
 
-प्रमेयमुपमानस्य कथं स्मरण[^142]संभवि ।  
-प्रत्यक्षेणावबुद्धेऽपि सादृश्ये गवि च स्मृते[^143] ।  
-विशेषस्यान्यतः सिद्धेरुपमानाप्रमाणता ॥
+prameyamupamānasya kathaṃ smaraṇa[^142]saṃbhavi |  
+pratyakṣeṇāvabuddhe'pi sādṛśye gavi ca smṛte[^143] |  
+viśeṣasyānyataḥ siddherupamānāpramāṇatā ||
 
-प्रत्यक्षे तु पुनर्देशे स्मर्यमाणे[^144]ऽपि पावके । `[p. 15]`  
-विशिष्टविषयत्वेन नानुमानाप्रमाणता ॥
+pratyakṣe tu punardeśe smaryamāṇe[^144]'pi pāvake | `[p. 15]`  
+viśiṣṭaviṣayatvena nānumānāpramāṇatā ||
 
-तच्च तस्यानुमानत्वं पक्षधर्मादिसंभवात् ॥
+tacca tasyānumānatvaṃ pakṣadharmādisaṃbhavāt ||
 
-प्राक्प्रतीते च सादृश्ये तदन्यत्र प्रतीतितः ।  
-गवये तत् प्रतीतं हि गवि व्यवहृतं न किम् ॥
+prākpratīte ca sādṛśye tadanyatra pratītitaḥ |  
+gavaye tat pratītaṃ hi gavi vyavahṛtaṃ na kim ||
 
-गवा तु नानुमेत्येतत् कस्योपालम्भ उच्यते ।  
-प्रतिज्ञार्थैकदेशत्वादात्मनो दूषणं परम् ॥
+gavā tu nānumetyetat kasyopālambha ucyate |  
+pratijñārthaikadeśatvādātmano dūṣaṇaṃ param ||
 
-परेणानभ्युपगमात् परस्य तु न दूषणम् ॥
+pareṇānabhyupagamāt parasya tu na dūṣaṇam ||
 
-गवयस्या[^145]प्यसंबन्धान्न गोलिङ्गत्वमिच्छति ।[^146]  
-यदि किं तावता शक्यमुपमानं प्रमान्तरम् ॥
+gavayasyā[^145]pyasaṃbandhānna goliṅgatvamicchati |[^146]  
+yadi kiṃ tāvatā śakyamupamānaṃ pramāntaram ||
 
-सादृश्यमपि सर्वेण पूर्वं दृष्टं तदन्वयि ।  
-अवश्यं हि क्वचिद् दृष्टे सादृश्यप्रतिपत्तिमान् ॥
+sādṛśyamapi sarveṇa pūrvaṃ dṛṣṭaṃ tadanvayi |  
+avaśyaṃ hi kvacid dṛṣṭe sādṛśyapratipattimān ||
 
-एकस्मिन्नपि दृष्टेऽर्थे द्वितीयं पश्यतो वने ।  
-सादृश्येन सहैवास्मिन् न तदोत्पद्यते मतिः[^147] ॥
+ekasminnapi dṛṣṭe'rthe dvitīyaṃ paśyato vane |  
+sādṛśyena sahaivāsmin na tadotpadyate matiḥ[^147] ||
 
-अपूर्वदर्शनात् तत्र केवलं स्मरणोदयः ।  
-पूर्वपराव्यक्तभावात् प्राग्दृष्टेर्व्यवहारधीः[^148] ॥
+apūrvadarśanāt tatra kevalaṃ smaraṇodayaḥ |  
+pūrvaparāvyaktabhāvāt prāgdṛṣṭervyavahāradhīḥ[^148] ||
 
-सदृशोऽयमितिज्ञानं[^149] वासनाबलसम्भवि ।  
-नहि काचिदसादृश्यप्रतिपत्तिरिहेक्ष्यते[^150] ॥
+sadṛśo'yamitijñānaṃ[^149] vāsanābalasambhavi |  
+nahi kācidasādṛśyapratipattirihekṣyate[^150] ||
 
-कस्यचित् केनचित् क्वापि सोऽवश्यं सदृशग्रहः ।  
-न प्रमाणान्तरं[^151] दृष्टमुपमानं विपश्चिताम् ॥
+kasyacit kenacit kvāpi so'vaśyaṃ sadṛśagrahaḥ |  
+na pramāṇāntaraṃ[^151] dṛṣṭamupamānaṃ vipaścitām ||
 
-सादृश्यं हि न वस्तुभ्यो व्यतिरेकेण विद्यते ।  
-व्यवहारेऽनुमानं[^152] तु नोपमाऽत्र प्रमान्तरम् ॥ छ ॥
+sādṛśyaṃ hi na vastubhyo vyatirekeṇa vidyate |  
+vyavahāre'numānaṃ[^152] tu nopamā'tra pramāntaram || cha ||
 
-नैयायिकोपमानं तु नानुमानात् पृथक् प्रमा ।  
-तथाहि तेन संबन्धः साध्यते नाम तद्वतोः ॥
+naiyāyikopamānaṃ tu nānumānāt pṛthak pramā |  
+tathāhi tena saṃbandhaḥ sādhyate nāma tadvatoḥ ||
 
-स चास्येदमिति ज्ञाना[^153]न्नोपमानं विनास्ति किम् ।  
-तथासंनिहितस्तत्र गवयस्तेन तत्र कः ॥
+sa cāsyedamiti jñānā[^153]nnopamānaṃ vināsti kim |  
+tathāsaṃnihitastatra gavayastena tatra kaḥ ||
 
-संकेतस्यावतारोऽस्ति नामेदमिति संभवि[^154] ।  
-अथास्त्ययमपि न्यायः संकेतस्येति वर्ण्यते ॥
+saṃketasyāvatāro'sti nāmedamiti saṃbhavi[^154] |  
+athāstyayamapi nyāyaḥ saṃketasyeti varṇyate ||
 
 `[p. 16]`
 
-तत्रातिदेशवाचैव संबन्धस्य विनिश्चयः ।  
-सदृशस्तस्य बुद्धिस्थो[^155] यथैव प्रतिभासते ।  
-गवये[^156] तत्र संकेतः सामान्येन गतो न किम् ॥
+tatrātideśavācaiva saṃbandhasya viniścayaḥ |  
+sadṛśastasya buddhistho[^155] yathaiva pratibhāsate |  
+gavaye[^156] tatra saṃketaḥ sāmānyena gato na kim ||
 
-अतद्रूपपरावृत्ते[^157] वस्तुमात्रे हि सर्वदा ।  
-संकेतो गृह्यते पुम्भिर्न विशेषस्य संभवः ॥
+atadrūpaparāvṛtte[^157] vastumātre hi sarvadā |  
+saṃketo gṛhyate pumbhirna viśeṣasya saṃbhavaḥ ||
 
-न विशेषः सदैवास्ति प्रत्यक्षप्रतिपत्तिभाक् ।  
-तत्र संकेतकरणं व्यर्थमेवोपजायते ॥
+na viśeṣaḥ sadaivāsti pratyakṣapratipattibhāk |  
+tatra saṃketakaraṇaṃ vyarthamevopajāyate ||
 
-अयं स गवयार्थश्चेद्[^158] विशेषेणेति गम्यते ।  
-यदि न व्यवहारोऽस्ति संकेतग्रहणागतः ।  
-प्रत्यक्षदृष्टेः संकेतग्रहणेनापि किं तदा ॥
+ayaṃ sa gavayārthaśced[^158] viśeṣeṇeti gamyate |  
+yadi na vyavahāro'sti saṃketagrahaṇāgataḥ |  
+pratyakṣadṛṣṭeḥ saṃketagrahaṇenāpi kiṃ tadā ||
 
-परं प्रति व्यवहृतौ सामान्यं स्यात्तथा सति ।  
-सामान्येन च संबन्धग्रहणादतिदेशतः--।  
-अयं स गवयः पश्चाद्विशेषमवगच्छति ॥
+paraṃ prati vyavahṛtau sāmānyaṃ syāttathā sati |  
+sāmānyena ca saṃbandhagrahaṇādatideśataḥ--|  
+ayaṃ sa gavayaḥ paścādviśeṣamavagacchati ||
 
-अनुमानमिदं मुख्यं सामान्यव्याप्तिपूर्वकम् ।  
-तत्र विशेषग्रहणं[^159] धूमादग्न्यनुमानवत् ॥
+anumānamidaṃ mukhyaṃ sāmānyavyāptipūrvakam |  
+tatra viśeṣagrahaṇaṃ[^159] dhūmādagnyanumānavat ||
 
-महानसे हि संबन्धः सामान्येन प्रतीयते ।  
-पक्षधर्मत्वतः पश्चाद्विशिष्टाग्निपरिग्रहः ॥
+mahānase hi saṃbandhaḥ sāmānyena pratīyate |  
+pakṣadharmatvataḥ paścādviśiṣṭāgniparigrahaḥ ||
 
-सामान्येन हि संबन्धे विशेषेऽनुमितिः कथम् ।  
-अन्येन योगग्रहणे कथमन्यः प्रतीयते ॥
+sāmānyena hi saṃbandhe viśeṣe'numitiḥ katham |  
+anyena yogagrahaṇe kathamanyaḥ pratīyate ||
 
-विचारितमिदं सर्वैर्वस्तुवृत्तं महारथैः ।  
-अतद्रूपपरावृत्तं[^160] वस्तुसामान्यमुच्यते ॥
+vicāritamidaṃ sarvairvastuvṛttaṃ mahārathaiḥ |  
+atadrūpaparāvṛttaṃ[^160] vastusāmānyamucyate ||
 
-अन्तर्भाव्य विशेषं हि सामान्यव्याप्तिराप्यते ।  
-अवश्यं तत्र वस्त्वस्ति किंचिदेवाविशेषितम् ॥
+antarbhāvya viśeṣaṃ hi sāmānyavyāptirāpyate |  
+avaśyaṃ tatra vastvasti kiṃcidevāviśeṣitam ||
 
-तस्मादनुमितिन्यायः समस्त उपमास्वपि ।  
-अङ्गदी कुण्डली यस्तु[^161] स राजेति प्रतीयताम् ॥
+tasmādanumitinyāyaḥ samasta upamāsvapi |  
+aṅgadī kuṇḍalī yastu[^161] sa rājeti pratīyatām ||
 
-विशेषेण हि संबन्ध[^162]प्रतीतौ किं प्रमान्तरम् ।  
-शृङ्गादिसामान्यगतेस्तेनायं सदृशः पुनः ॥
+viśeṣeṇa hi saṃbandha[^162]pratītau kiṃ pramāntaram |  
+śṛṅgādisāmānyagatestenāyaṃ sadṛśaḥ punaḥ ||
 
 `[p. 17]`
 
-शृङ्गादयोऽपि तैक्ष्ण्यादिभावतः सदृशात्मकाः ।  
-तैक्ष्ण्यमन्येन केनापि पर्यन्ते वासनैव हि ॥
+śṛṅgādayo'pi taikṣṇyādibhāvataḥ sadṛśātmakāḥ |  
+taikṣṇyamanyena kenāpi paryante vāsanaiva hi ||
 
-कारणं सदृशत्वेन व्यवहारस्य गम्यताम् ।  
-तस्मादननुमानत्वं नोपमानस्य भाविकम् ॥
+kāraṇaṃ sadṛśatvena vyavahārasya gamyatām |  
+tasmādananumānatvaṃ nopamānasya bhāvikam ||
 
-इति सर्वमिदं सुस्थमकारणमतः परम् ॥
+iti sarvamidaṃ susthamakāraṇamataḥ param ||
 
-इत्यनिन्द्यविधिना निरूपितं  
-नोपमानमनुमानतः परम् ।  
-एवमन्यदपि तेन गीयते  
-प्रज्ञया नहि स दृश्यतेऽधिकः ॥
+ityanindyavidhinā nirūpitaṃ  
+nopamānamanumānataḥ param |  
+evamanyadapi tena gīyate  
+prajñayā nahi sa dṛśyate'dhikaḥ ||
 
-*इत्युपमानान्तर्भावो द्वितीयः परिच्छेदः[^163] ॥ छ ॥*
+*ityupamānāntarbhāvo dvitīyaḥ paricchedaḥ[^163] || cha ||*
 
-### ⟨तृतीयः परिच्छेदः⟩
+### ⟨tṛtīyaḥ paricchedaḥ⟩
 
-प्रमाणषट्क-विज्ञातो यत्रार्थोऽनन्यथाभवन् ।  
-अदृष्टं कल्पयेदन्यं सार्थापत्तिरुदाहृता ॥
+pramāṇaṣaṭka-vijñāto yatrārtho'nanyathābhavan |  
+adṛṣṭaṃ kalpayedanyaṃ sārthāpattirudāhṛtā ||
 
-ननु दृष्टः[^164] श्रुतो वार्थ इति भाष्यकृतो वचः ।  
-तत्कथं दृष्टिमात्रेण सार्थापत्तिर्निरूपिता ॥
+nanu dṛṣṭaḥ[^164] śruto vārtha iti bhāṣyakṛto vacaḥ |  
+tatkathaṃ dṛṣṭimātreṇa sārthāpattirnirūpitā ||
 
-दृष्टः पञ्चभिरित्यस्माद्भेदेनोक्ता श्रुतोद्भवा ।  
-प्रमाणग्राहिणीत्वेन यस्मात्पूर्वविलक्षणा ॥
+dṛṣṭaḥ pañcabhirityasmādbhedenoktā śrutodbhavā |  
+pramāṇagrāhiṇītvena yasmātpūrvavilakṣaṇā ||
 
-तत्र प्रत्यक्षतो ज्ञात्रा देहदाहेन[^165] शक्तिता ।  
-वह्नेरनुमिता[^166] सूर्ये भा[^167]नात्तच्छक्तियोगिता ॥
+tatra pratyakṣato jñātrā dehadāhena[^165] śaktitā |  
+vahneranumitā[^166] sūrye bhā[^167]nāttacchaktiyogitā ||
 
-पीनो दिवा न भुङ्क्ते[^168]चेत्येवमादि वचः श्रुतौ ।  
-रात्रिभोजनविज्ञानं श्रुतार्थापत्तिरुच्यते ॥
+pīno divā na bhuṅkte[^168]cetyevamādi vacaḥ śrutau |  
+rātribhojanavijñānaṃ śrutārthāpattirucyate ||
 
-गवयोपमिताया गोस्तज्ज्ञानग्राह्यशक्तता[^169] ।  
-अभिधानप्रसिद्ध्यर्थमर्थापत्त्यवबोधिता[^170] ॥
+gavayopamitāyā gostajjñānagrāhyaśaktatā[^169] |  
+abhidhānaprasiddhyarthamarthāpattyavabodhitā[^170] ||
 
-शब्दे वाचकसामर्थ्यात् तन्नित्यत्वस्य कल्पना ।  
-प्रमाणाभावनिर्णीतचैत्राभावविशेषितात् ॥
+śabde vācakasāmarthyāt tannityatvasya kalpanā |  
+pramāṇābhāvanirṇītacaitrābhāvaviśeṣitāt ||
 
-गेहाच्चैत्रबहिर्भाव[^171]सिद्धिर्या त्विह वर्ण्यते । `[p. 18]`  
-तामभावोत्थितामन्यामर्थापत्ति[^172]मुदाहरेत् ।  
-पक्षधर्माद्यनङ्गत्वाद्भिन्नैषाऽप्यनुमानतः ॥
+gehāccaitrabahirbhāva[^171]siddhiryā tviha varṇyate | `[p. 18]`  
+tāmabhāvotthitāmanyāmarthāpatti[^172]mudāharet |  
+pakṣadharmādyanaṅgatvādbhinnaiṣā'pyanumānataḥ ||
 
-बहिर्देशविशिष्टेऽर्थे देशे वा तद्विशेषिते ।  
-प्रमेये यो गृहाभावः पक्षधर्मस्त्वसौ कथम् ॥
+bahirdeśaviśiṣṭe'rthe deśe vā tadviśeṣite |  
+prameye yo gṛhābhāvaḥ pakṣadharmastvasau katham ||
 
-तदभावविशिष्टं हि गृहं धर्मो न कस्यचित् ।  
-गृहाभावविशिष्टस्तु तदासौ नैव गम्यते ॥
+tadabhāvaviśiṣṭaṃ hi gṛhaṃ dharmo na kasyacit |  
+gṛhābhāvaviśiṣṭastu tadāsau naiva gamyate ||
 
-पूर्वं न चाविशिष्टस्य धर्मिणः स्यात् प्रमेयता ।  
-न चात्र बाह्यदेशो वा चैत्रो वा गम्यते पुरा ॥
+pūrvaṃ na cāviśiṣṭasya dharmiṇaḥ syāt prameyatā |  
+na cātra bāhyadeśo vā caitro vā gamyate purā ||
 
-जीवतस्तु गृहाभावः पक्षधर्मोऽत्र कल्प्यते[^173] ।  
-तत्संवित्तिर्बहिर्भावे[^174] नव्यबुद्धौ[^175]प्रजायते ॥
+jīvatastu gṛhābhāvaḥ pakṣadharmo'tra kalpyate[^173] |  
+tatsaṃvittirbahirbhāve[^174] navyabuddhau[^175]prajāyate ||
 
-अग्निसत्तानपेक्षा हि धूमसत्ता[^176] प्रतीयते ।  
-तद्ग्रहणस्य वेलायामग्न्यधीनत्वविन्न वा ॥
+agnisattānapekṣā hi dhūmasattā[^176] pratīyate |  
+tadgrahaṇasya velāyāmagnyadhīnatvavinna vā ||
 
-गेहाभावस्तु यः शुद्धो विद्यमानत्ववर्जितः ।  
-स मृतेष्वपि दृष्टत्वाद्बहिर्वृत्ते[^177]र्न साधकः ॥
+gehābhāvastu yaḥ śuddho vidyamānatvavarjitaḥ |  
+sa mṛteṣvapi dṛṣṭatvādbahirvṛtte[^177]rna sādhakaḥ ||
 
-विद्यमानत्वसंसृष्टगेहाभावधियानया ।  
-गेहादुत्का[^178]लितश्चैत्रो विद्येत बहिरेव हि ॥
+vidyamānatvasaṃsṛṣṭagehābhāvadhiyānayā |  
+gehādutkā[^178]litaścaitro vidyeta bahireva hi ||
 
-गेहाभावत्वमात्रं[^179] तु यत् स्वतन्त्रं प्रतीयते ।  
-न तावता बहिर्भावश्चैत्रस्यैवं प्रसिध्यति ॥
+gehābhāvatvamātraṃ[^179] tu yat svatantraṃ pratīyate |  
+na tāvatā bahirbhāvaścaitrasyaivaṃ prasidhyati ||
 
-स्थिते सद्भावविज्ञाने गेहाभावधियाऽत्र तु ।  
-गेहादुत्कालिता सत्ता बहिरेवावतिष्ठते ॥
+sthite sadbhāvavijñāne gehābhāvadhiyā'tra tu |  
+gehādutkālitā sattā bahirevāvatiṣṭhate ||
 
-तेनात्र निरपेक्षस्य[^180] व्यभिचारो मृतादिना ।  
-यस्य त्वव्यभिचारित्वं न ततोऽन्यत्प्रतीयते ॥
+tenātra nirapekṣasya[^180] vyabhicāro mṛtādinā |  
+yasya tvavyabhicāritvaṃ na tato'nyatpratīyate ||
 
-तस्मात् प्रत्यक्षतो गेहे चैत्राभावेऽप्यभावतः ।  
-ज्ञाने यत् तत्त्वविज्ञानं[^181] तदेवेदं बहिःस्थितम् ॥
+tasmāt pratyakṣato gehe caitrābhāve'pyabhāvataḥ |  
+jñāne yat tattvavijñānaṃ[^181] tadevedaṃ bahiḥsthitam ||
 
-पक्षधर्मात्मलाभाय बहिर्भावप्रवेशितः ।  
-तद्विशिष्टोऽनुमेयः स्यात् पक्षधर्मत्ववादिभिः ॥
+pakṣadharmātmalābhāya bahirbhāvapraveśitaḥ |  
+tadviśiṣṭo'numeyaḥ syāt pakṣadharmatvavādibhiḥ ||
 
 `[p. 19]`
 
-पक्षधर्मादिविज्ञानं बहिः संबोधतो यदि ।  
-तैश्च तद्बोधनेत्येवमन्योन्याश्रयता च[^182] तत् ॥
+pakṣadharmādivijñānaṃ bahiḥ saṃbodhato yadi |  
+taiśca tadbodhanetyevamanyonyāśrayatā ca[^182] tat ||
 
-अन्यथानुपपत्तौ तु प्रमेयानुप्रवेशिता ।  
-ताद्रूप्येणैव विज्ञानान्न दोषः प्रतिभाति नः ॥
+anyathānupapattau tu prameyānupraveśitā |  
+tādrūpyeṇaiva vijñānānna doṣaḥ pratibhāti naḥ ||
 
-अविनाभाविता चात्र तदैव परिकल्प्यते ।  
-न प्रागवगतेत्येवं सत्यप्येषा न कारणम् ॥
+avinābhāvitā cātra tadaiva parikalpyate |  
+na prāgavagatetyevaṃ satyapyeṣā na kāraṇam ||
 
-गृहाभाव-बहिर्भावौ न च दृष्टौ नियोगतः ।  
-साहित्येन प्रमाणं हि तयोरन्य[^183]न्न विद्यते ॥
+gṛhābhāva-bahirbhāvau na ca dṛṣṭau niyogataḥ |  
+sāhityena pramāṇaṃ hi tayoranya[^183]nna vidyate ||
 
-अन्यथानुपपत्त्यैव ह्यनेनान्यत्प्रतीयते[^184] ।  
-अन्यत्प्रतीयते तच्चेत् साहित्यं न प्रतीयते ॥
+anyathānupapattyaiva hyanenānyatpratīyate[^184] |  
+anyatpratīyate taccet sāhityaṃ na pratīyate ||
 
-तेन संबन्धवेलायां संबन्ध्यन्यतरो ध्रुवम् ।  
-अर्थापत्त्यावगन्तव्यः पश्चाद्वस्त्वनुमानता[^185] ॥
+tena saṃbandhavelāyāṃ saṃbandhyanyataro dhruvam |  
+arthāpattyāvagantavyaḥ paścādvastvanumānatā[^185] ||
 
-अत्रोच्यते परोक्षार्थादन्यथानुपपत्तितः ।  
-परोक्षकल्पना सैव ह्यर्थापत्तिः परोदिता ॥
+atrocyate parokṣārthādanyathānupapattitaḥ |  
+parokṣakalpanā saiva hyarthāpattiḥ paroditā ||
 
-अन्यथानुपपन्नत्वं तत्रासिद्धस्य नेक्ष्यते[^186] ।  
-प्रमाणेन प्रसिद्धो यः स कथं नोपपत्तिमान् ॥
+anyathānupapannatvaṃ tatrāsiddhasya nekṣyate[^186] |  
+pramāṇena prasiddho yaḥ sa kathaṃ nopapattimān ||
 
-प्रसिद्धोऽनुपपन्नश्चेत्येतदत्यन्तदुर्घटम् ।  
-न दृष्टेऽनुपपन्ने[^187]हि प्रसिद्धिर्भुवनत्रये ॥
+prasiddho'nupapannaścetyetadatyantadurghaṭam |  
+na dṛṣṭe'nupapanne[^187]hi prasiddhirbhuvanatraye ||
 
-यदि न स्यात् परोऽप्यत्र स्यादेवानुपपन्नता ।  
-न चेत् साऽप्यत्र[^188] नास्माकमत्यन्तानुपपत्तिधीः ॥
+yadi na syāt paro'pyatra syādevānupapannatā |  
+na cet sā'pyatra[^188] nāsmākamatyantānupapattidhīḥ ||
 
-ननु चानुपपन्नत्वमेतदन्यव्यपेक्षया ।  
-प्रत्यक्षसिद्धं धूमादौ संबन्धग्रहणं विना ॥
+nanu cānupapannatvametadanyavyapekṣayā |  
+pratyakṣasiddhaṃ dhūmādau saṃbandhagrahaṇaṃ vinā ||
 
-तथा चेदनुमानेन[^189] किं कर्त्तव्यं परेण वः ।  
-अथ संबन्धबोधेन विना नानुपपत्तिधीः ॥
+tathā cedanumānena[^189] kiṃ karttavyaṃ pareṇa vaḥ |  
+atha saṃbandhabodhena vinā nānupapattidhīḥ ||
 
-अर्थापत्तावपि तथेत्यर्थापत्तिर्वृथा तथा ।  
-कार्यहेतौ न दृष्टं चेत् संबन्धग्रहणं विना ॥
+arthāpattāvapi tathetyarthāpattirvṛthā tathā |  
+kāryahetau na dṛṣṭaṃ cet saṃbandhagrahaṇaṃ vinā ||
 
-अन्यथानुपपन्नत्वमर्थापत्तौ तु दृश्यते ॥
+anyathānupapannatvamarthāpattau tu dṛśyate ||
 
-नन्वर्थापत्तिरप्येषा कार्यादेवोपजायते ।  
-शक्तयः सर्वभावानां कार्यार्थापत्तिसाधनाः ॥
+nanvarthāpattirapyeṣā kāryādevopajāyate |  
+śaktayaḥ sarvabhāvānāṃ kāryārthāpattisādhanāḥ ||
 
 [^190] `[p. 20]`
 
-शक्तौ हिच समानायां संबन्धग्रहणं विना ।  
-ज्ञायतेऽनुपपन्नत्वं तत्र कः प्रतिषेधकः ॥
+śaktau hica samānāyāṃ saṃbandhagrahaṇaṃ vinā |  
+jñāyate'nupapannatvaṃ tatra kaḥ pratiṣedhakaḥ ||
 
-यो यथा गृह्यते भावः स तथैवोपपत्तिमान् ।  
-अन्यथा दृश्यमानं हि शक्तः कः कर्त्तुमन्यथा ॥
+yo yathā gṛhyate bhāvaḥ sa tathaivopapattimān |  
+anyathā dṛśyamānaṃ hi śaktaḥ kaḥ karttumanyathā ||
 
-प्रतीतिरनुगन्तव्या पर्यन्ते सर्ववादिभिः ।  
-प्रतीत्युत्क्रमणे वादी न वादी वादिसंसदि ॥
+pratītiranugantavyā paryante sarvavādibhiḥ |  
+pratītyutkramaṇe vādī na vādī vādisaṃsadi ||
 
-अत्रोच्यते,--यथा दृष्टपदार्थावगमे सति ।  
-शक्तेरकल्पनं प्राप्तं दृश्यन्तेच सशक्तिकाः ॥
+atrocyate,--yathā dṛṣṭapadārthāvagame sati |  
+śakterakalpanaṃ prāptaṃ dṛśyanteca saśaktikāḥ ||
 
-यावन्तो यादृशा ये च यदर्थप्रतिपादने ।  
-वर्णाः प्रज्ञातसामर्थ्यास्ते तथैवावबोधकाः ॥
+yāvanto yādṛśā ye ca yadarthapratipādane |  
+varṇāḥ prajñātasāmarthyāste tathaivāvabodhakāḥ ||
 
-अन्यथानुपपत्तिश्च भवत्यर्थमिति प्रति ।  
-तदेवास्या निमित्तं स्यात् जायते यदनन्तरम् ॥
+anyathānupapattiśca bhavatyarthamiti prati |  
+tadevāsyā nimittaṃ syāt jāyate yadanantaram ||
 
-इति यत् स्वयमेवोक्तं घटोऽयं स्फोटदूषणे ।  
-तत्कथं स्मर्यते नैवाचिरकालव्यतीतिमत् ॥
+iti yat svayamevoktaṃ ghaṭo'yaṃ sphoṭadūṣaṇe |  
+tatkathaṃ smaryate naivācirakālavyatītimat ||
 
-अथाप्यकल्पना स्फोटे शक्तिमात्रेण सिद्धितः ।  
-शक्तिं विना तु तत्कार्यं कुत एव भविष्यति ॥
+athāpyakalpanā sphoṭe śaktimātreṇa siddhitaḥ |  
+śaktiṃ vinā tu tatkāryaṃ kuta eva bhaviṣyati ||
 
-कारणादेव तत्कार्यं वृथा शक्तेः प्रकल्पना ।  
-शक्तिं विना कथं कार्यमशक्तेरपि भाविकम् ॥
+kāraṇādeva tatkāryaṃ vṛthā śakteḥ prakalpanā |  
+śaktiṃ vinā kathaṃ kāryamaśakterapi bhāvikam ||
 
-दृश्यतेऽन्यां विना शक्तिं सर्वां शक्तिं विना न किम् ॥
+dṛśyate'nyāṃ vinā śaktiṃ sarvāṃ śaktiṃ vinā na kim ||
 
-अथैकप्रत्ययो दृष्टस्तदेतद्बालजल्पितम् ।  
-न शक्तिप्रत्ययेऽप्येषा भासते तत् कुतः परा ॥
+athaikapratyayo dṛṣṭastadetadbālajalpitam |  
+na śaktipratyaye'pyeṣā bhāsate tat kutaḥ parā ||
 
-न शक्तिरितिबोधस्य विविक्ताकारसंगतिः[^191] ।  
-अथापि व्यक्तिरस्येति व्यतिरेकोपलम्भनम् ॥
+na śaktiritibodhasya viviktākārasaṃgatiḥ[^191] |  
+athāpi vyaktirasyeti vyatirekopalambhanam ||
 
-कायः शिलापुत्रस्येति व्यतिरेकगतिर्न किम् ।  
-न[^192] स्वरूपावभासित्वे व्यतिरेकगतिः क्वचित् ॥
+kāyaḥ śilāputrasyeti vyatirekagatirna kim |  
+na[^192] svarūpāvabhāsitve vyatirekagatiḥ kvacit ||
 
-अथापि मन्त्रतन्त्रादेरग्नेः किं प्रतिपद्यते ।  
-यदि नास्ति परा शक्तिरग्निरूपे हि न क्षतिः ॥
+athāpi mantratantrāderagneḥ kiṃ pratipadyate |  
+yadi nāsti parā śaktiragnirūpe hi na kṣatiḥ ||
 
-तस्मादपैति यद्यस्मिन् सति तद् व्यतिरेकि[^193] तत् ।  
-अन्यथा तस्य हानिः स्यात् कार्यं वा यत्ततो[^194] न सत् ॥
+tasmādapaiti yadyasmin sati tad vyatireki[^193] tat |  
+anyathā tasya hāniḥ syāt kāryaṃ vā yattato[^194] na sat ||
 
 `[p. 21]`
 
-अर्थापत्तिः प्रमाणं चे[^195]दन्योन्याश्रयता भवेत् ।  
-कल्पनामात्रमेवैतत् प्रमाणं केन तन्मतम् ॥
+arthāpattiḥ pramāṇaṃ ce[^195]danyonyāśrayatā bhavet |  
+kalpanāmātramevaitat pramāṇaṃ kena tanmatam ||
 
-ननु शक्तिं विना कार्ये कारणानां ग्रहः कथम् ।  
-अस्मात् कार्यं भवतु तद्व्यवहारोऽस्तु तावता ॥
+nanu śaktiṃ vinā kārye kāraṇānāṃ grahaḥ katham |  
+asmāt kāryaṃ bhavatu tadvyavahāro'stu tāvatā ||
 
-कार्यार्थित्वादुपादानं[^196] न शक्यार्थितया क्वचित् ।  
-अनेन सर्वशक्तीनां प्रत्याख्यातिरनिन्दिता ॥
+kāryārthitvādupādānaṃ[^196] na śakyārthitayā kvacit |  
+anena sarvaśaktīnāṃ pratyākhyātiraninditā ||
 
-तद्रूपदर्शनात् शक्तिव्यवहारः प्रसाध्यताम् ।  
-एवमन्योऽपि वृक्षादिर्व्यवहारस्य गोचरः ॥
+tadrūpadarśanāt śaktivyavahāraḥ prasādhyatām |  
+evamanyo'pi vṛkṣādirvyavahārasya gocaraḥ ||
 
-स्वभावहेतुरेवं च नानुमानत्ववर्जनम् ।  
-कार्ये दर्शनतः शक्ति[^197]व्यवहारः कुकृतः पुरा ॥
+svabhāvaheturevaṃ ca nānumānatvavarjanam |  
+kārye darśanataḥ śakti[^197]vyavahāraḥ kukṛtaḥ purā ||
 
-इहापि कार्यं दृष्ट्वैव[^198] कार्य दृष्ट्यैव व्यवहारः प्रसाध्यताम् ।  
-शब्दादर्थप्रसिद्धिश्च न संबन्धः[^199] पुरा कृतः ॥
+ihāpi kāryaṃ dṛṣṭvaiva[^198] kārya dṛṣṭyaiva vyavahāraḥ prasādhyatām |  
+śabdādarthaprasiddhiśca na saṃbandhaḥ[^199] purā kṛtaḥ ||
 
-संकेताच्च प्रतीतिः सा कथं संबन्धसाधिका ।  
-संकेतो व्यञ्जकः शक्तेरन्वितस्य ध्वनेः सदा ॥
+saṃketācca pratītiḥ sā kathaṃ saṃbandhasādhikā |  
+saṃketo vyañjakaḥ śakteranvitasya dhvaneḥ sadā ||
 
-न संकेतसहस्रेऽपि प्रतिपत्तिरशक्तितः ।  
-कार्यकारणभावोऽयमेवमेवं सदा स्थितः ॥
+na saṃketasahasre'pi pratipattiraśaktitaḥ |  
+kāryakāraṇabhāvo'yamevamevaṃ sadā sthitaḥ ||
 
-तदा व्यञ्जनाभासत्वे[^200] संकेतस्योपमा[^201] कुतः ।  
-न च वाक्यार्थसंवित्तिस्तस्य संबन्धिता कुतः ॥
+tadā vyañjanābhāsatve[^200] saṃketasyopamā[^201] kutaḥ |  
+na ca vākyārthasaṃvittistasya saṃbandhitā kutaḥ ||
 
-विकल्पे ननु संबन्धः कार्यकारणभावभाक् ।  
-तस्मान्न शब्दजा युक्ता सार्थापत्तिः सदर्थिका ॥
+vikalpe nanu saṃbandhaḥ kāryakāraṇabhāvabhāk |  
+tasmānna śabdajā yuktā sārthāpattiḥ sadarthikā ||
 
-नैवार्थापत्तिजाप्येषा नित्यसंबन्धसाधिका ।  
-सांकेतितोऽपि संबन्धो नित्यकार्यस्य साधकः ॥
+naivārthāpattijāpyeṣā nityasaṃbandhasādhikā |  
+sāṃketito'pi saṃbandho nityakāryasya sādhakaḥ ||
 
-अनित्यत्वाद्विघातश्चेदन्यथा[^202] दृश्यते न किम् ।  
-संकेतस्य परित्यागे[^203] नैवार्थ[^204]प्रत्ययः क्वचित् ॥
+anityatvādvighātaścedanyathā[^202] dṛśyate na kim |  
+saṃketasya parityāge[^203] naivārtha[^204]pratyayaḥ kvacit ||
 
-अभावपूर्विकाप्येषा नार्थापत्तिः प्रमान्तरम् ।  
-अभावोऽनुपलब्धि[^205]त्वादनुमानात्परो न हि ॥
+abhāvapūrvikāpyeṣā nārthāpattiḥ pramāntaram |  
+abhāvo'nupalabdhi[^205]tvādanumānātparo na hi ||
 
 `[p. 22]`
 
-न चार्थापत्तिरप्येषा बहिर्भावस्य साधिका ।  
-अनुमानमियं यस्मादेत[^206]त्पश्चाद्वदिष्यते ॥
+na cārthāpattirapyeṣā bahirbhāvasya sādhikā |  
+anumānamiyaṃ yasmādeta[^206]tpaścādvadiṣyate ||
 
-पीनो दिवा न भुङ्क्ते वेत्येवमादि वचः श्रुतौ ।  
-रात्रिभोजनविज्ञानं कार्यं हेतोर्भविष्यति ॥
+pīno divā na bhuṅkte vetyevamādi vacaḥ śrutau |  
+rātribhojanavijñānaṃ kāryaṃ hetorbhaviṣyati ||
 
-ननु वाक्यान्तर परि ज्ञाने कार्यहेतुरयं च कः ।  
-किं वाक्यान्तरकार्यत्वं[^207] वाक्यस्य परमार्थतः ॥
+nanu vākyāntara pari jñāne kāryaheturayaṃ ca kaḥ |  
+kiṃ vākyāntarakāryatvaṃ[^207] vākyasya paramārthataḥ ||
 
-पीनो दिवा न भुङ्क्ते वेत्येतद्वाक्यं श्रुतेः पुरा[^208] ।  
-रात्रिभोजनवाक्यस्य गतिरस्ति परिस्फुटा ॥
+pīno divā na bhuṅkte vetyetadvākyaṃ śruteḥ purā[^208] |  
+rātribhojanavākyasya gatirasti parisphuṭā ||
 
-तत्त्वेव[^209]मुच्यते सद्भिर्भो[^210]वक्रोक्तेरियं गतिः ।  
-वक्रोक्तिनिपुणो योऽन्यः स एवागच्छति ध्रुवम्  
-अन्यस्य तमभिप्रायमात्मवत्[^211] परिगच्छतः ।  
-वाक्यान्तरविवक्षायामेतद्वाक्यप्रवर्त्तनम् ॥
+tattveva[^209]mucyate sadbhirbho[^210]vakrokteriyaṃ gatiḥ |  
+vakroktinipuṇo yo'nyaḥ sa evāgacchati dhruvam  
+anyasya tamabhiprāyamātmavat[^211] parigacchataḥ |  
+vākyāntaravivakṣāyāmetadvākyapravarttanam ||
 
-यथा मम तदेवेत्येवमनुमानमतिः स्फुटा ।  
-कथं हेतुसमुत्पन्नमन्यथा तत्र हीयते ॥
+yathā mama tadevetyevamanumānamatiḥ sphuṭā |  
+kathaṃ hetusamutpannamanyathā tatra hīyate ||
 
-या त्वभावोत्थिता कैश्चिदर्थापत्तिरुदाहृता ।  
-पक्षधर्मादिसद्भावा[^212]न्न भिन्ना साऽनुमानतः ॥
+yā tvabhāvotthitā kaiścidarthāpattirudāhṛtā |  
+pakṣadharmādisadbhāvā[^212]nna bhinnā sā'numānataḥ ||
 
-बहिर्देशविशिष्टेऽर्थे देशे वा तद्विशेषिते ।  
-प्रमेयो यो गृहाभावस्तत्र धर्मः[^213] स[^214] निश्चितः ॥
+bahirdeśaviśiṣṭe'rthe deśe vā tadviśeṣite |  
+prameyo yo gṛhābhāvastatra dharmaḥ[^213] sa[^214] niścitaḥ ||
 
-यदि स नस्यात् स बहिर्भावो गृहे[^215]ऽभावः कथं भवेत् ।  
-एवमव्यभिचारित्वं गृहसंबन्धवेदनम् ॥
+yadi sa nasyāt sa bahirbhāvo gṛhe[^215]'bhāvaḥ kathaṃ bhavet |  
+evamavyabhicāritvaṃ gṛhasaṃbandhavedanam ||
 
-तेन रूपत्रयप्राप्तेरनुमानं न संशयः ॥
+tena rūpatrayaprāpteranumānaṃ na saṃśayaḥ ||
 
-धर्म्यत्र देवदत्तादि कुतश्चित् कार्यतो गतिः ।  
-बहिर्भावस्ततः कार्यात् प्रसिद्धो देशविभ्रमात् ॥
+dharmyatra devadattādi kutaścit kāryato gatiḥ |  
+bahirbhāvastataḥ kāryāt prasiddho deśavibhramāt ||
 
-देशसामान्यसंबन्धादेव तत्राप्रसिद्धितः ।  
-अनुमानप्रसिद्धोऽपि धर्मी भवति कुत्रचित् ॥
+deśasāmānyasaṃbandhādeva tatrāprasiddhitaḥ |  
+anumānaprasiddho'pi dharmī bhavati kutracit ||
 
-अनुमानान्तरं तत्र यतो नैव विचार्यते ।  
-तदभावविशिष्टं हि गृहं धर्म्यत[^216] एव हि ॥
+anumānāntaraṃ tatra yato naiva vicāryate |  
+tadabhāvaviśiṣṭaṃ hi gṛhaṃ dharmyata[^216] eva hi ||
 
 `[p. 23]`
 
-गृहाभावविशिष्टो हि तदासौ वचसो गतः ।  
-पूर्वं नैवागृहीतस्य धर्मिणो[^217]ऽत्र प्रतीतता[^218] ॥
+gṛhābhāvaviśiṣṭo hi tadāsau vacaso gataḥ |  
+pūrvaṃ naivāgṛhītasya dharmiṇo[^217]'tra pratītatā[^218] ||
 
-तथा हि बाह्यदेशो वा चैत्रो वावगम्यते पुरा ।  
-जीवतो हि गृहाभावः पक्षधर्मोऽत्र कल्पितः ॥
+tathā hi bāhyadeśo vā caitro vāvagamyate purā |  
+jīvato hi gṛhābhāvaḥ pakṣadharmo'tra kalpitaḥ ||
 
-तत्संवित्तिर्बहिर्भावं वाचो[^219] बुद्ध्वा हि जायते ।  
-अग्निमात्रां विना यद्वत् धूमवत्ता[^220] प्रतीयते ॥
+tatsaṃvittirbahirbhāvaṃ vāco[^219] buddhvā hi jāyate |  
+agnimātrāṃ vinā yadvat dhūmavattā[^220] pratīyate ||
 
-न तद्ग्रहणवेलायामग्न्यधीनं[^221] हि किंचन ॥
+na tadgrahaṇavelāyāmagnyadhīnaṃ[^221] hi kiṃcana ||
 
-गेहाभावस्तु यः शुद्धो विद्यमानत्ववर्जितः ।  
-स मृतेष्वपि दृष्टत्वाद् बहिर्वृत्तेर्न[^222] साधकः ॥
+gehābhāvastu yaḥ śuddho vidyamānatvavarjitaḥ |  
+sa mṛteṣvapi dṛṣṭatvād bahirvṛtterna[^222] sādhakaḥ ||
 
-विद्यमानत्वसंसृष्टगेहाभावधियाऽत्र तु ।  
-गेहादुत्कालितश्चैत्रो[^223] विद्यते बहिरेव हि ॥
+vidyamānatvasaṃsṛṣṭagehābhāvadhiyā'tra tu |  
+gehādutkālitaścaitro[^223] vidyate bahireva hi ||
 
-जीवतस्तु गृहाभावः प्रसिद्धो यदि नेष्यते ।  
-अर्थापत्तिरपि प्राप्ता न प्रमाणं तथा सति ॥
+jīvatastu gṛhābhāvaḥ prasiddho yadi neṣyate |  
+arthāpattirapi prāptā na pramāṇaṃ tathā sati ||
 
-स्थिते सद्भावविज्ञाने गेहाभावधियात्र तु ।  
-गेहादुत्कालिता सत्ता बहिरेवेत्यसद्वचः ॥
+sthite sadbhāvavijñāne gehābhāvadhiyātra tu |  
+gehādutkālitā sattā bahirevetyasadvacaḥ ||
 
-स्थिते सद्भावविज्ञाने नार्थापत्तेः प्रमाणता ।  
-जीवतो हि गृहाभावो यावत् सिध्येन्न[^224] तत्त्वतः ॥
+sthite sadbhāvavijñāne nārthāpatteḥ pramāṇatā |  
+jīvato hi gṛhābhāvo yāvat sidhyenna[^224] tattvataḥ ||
 
-न तावता बहिर्भावः शक्यः कल्पयितुं परैः ।  
-येनात्र निरपेक्षस्य व्यभिचारो मृतादिना ॥
+na tāvatā bahirbhāvaḥ śakyaḥ kalpayituṃ paraiḥ |  
+yenātra nirapekṣasya vyabhicāro mṛtādinā ||
 
-ननु यो व्यभिचारित्वं निरूप्येच्छति साधनम् ।  
-तस्यायं व्यभिचारोऽस्तु नानुमानमनिच्छतः ॥
+nanu yo vyabhicāritvaṃ nirūpyecchati sādhanam |  
+tasyāyaṃ vyabhicāro'stu nānumānamanicchataḥ ||
 
-यस्य त्वव्यभिचारित्वं साध्यादन्यन्न वाञ्छितम् ॥
+yasya tvavyabhicāritvaṃ sādhyādanyanna vāñchitam ||
 
-जीवतो हि गृहाभावो यस्य सिद्धो न वादिनः ।  
-तस्य प्रत्य क्षतो गेहे चैत्रार्भावेऽप्यभावतः ॥
+jīvato hi gṛhābhāvo yasya siddho na vādinaḥ |  
+tasya pratya kṣato gehe caitrārbhāve'pyabhāvataḥ ||
 
-ज्ञाने यत् सत्त्वविज्ञानं तदेव न बहिः स्थितम् ।  
-सत्त्वविज्ञानमेवात्र स्वस्तिमात्रान्न[^225] सिध्यति ॥
+jñāne yat sattvavijñānaṃ tadeva na bahiḥ sthitam |  
+sattvavijñānamevātra svastimātrānna[^225] sidhyati ||
 
 `[p. 24]`
 
-गेहाभावाद[^226]सद्भावो नाभावाद्भावसाधनम् ।  
-अभावं साधयन्नेव स भावं साधयेत् कथम् ॥
+gehābhāvāda[^226]sadbhāvo nābhāvādbhāvasādhanam |  
+abhāvaṃ sādhayanneva sa bhāvaṃ sādhayet katham ||
 
-प्रत्यक्षं साधयेद्भावं यथा भावं न साधयेत् ।  
-प्रत्यक्षमनुमानं च न भावे साधनं यथा ॥
+pratyakṣaṃ sādhayedbhāvaṃ yathā bhāvaṃ na sādhayet |  
+pratyakṣamanumānaṃ ca na bhāve sādhanaṃ yathā ||
 
-विपर्ययस्य नैवात्र साधनत्वं विपर्यये ।  
-अभावेऽननुमानेन तत्सत्तैव समाश्रिता[^227] ॥
+viparyayasya naivātra sādhanatvaṃ viparyaye |  
+abhāve'nanumānena tatsattaiva samāśritā[^227] ||
 
-अभावो भाव एवेति बहिर्भावो भवेद् यदि ।  
-अर्थापत्तेर्न सर्वत्रेत्येव[^228]मन्योन्यसंश्रयः ॥
+abhāvo bhāva eveti bahirbhāvo bhaved yadi |  
+arthāpatterna sarvatretyeva[^228]manyonyasaṃśrayaḥ ||
 
-यावन्नाभावसंकोचस्तावदेषा न वर्त्तते ।  
-यावदेषानवर्त्तेताऽभावसंकोचिका कुतः ॥ ?
+yāvannābhāvasaṃkocastāvadeṣā na varttate |  
+yāvadeṣānavarttetā'bhāvasaṃkocikā kutaḥ || ?
 
-एतयैव भवेत्सआ चेत् संदेहोऽपि भवेत्क्वचित् ।  
-तस्माज्जीवित्व[^229]संसिद्धेरर्थापत्तिः प्रसिध्यति ।  
-अर्थापत्तिप्रसिद्धौ[^230] वा जीविता[^231]ऽन्योन्यसंश्रयः ॥
+etayaiva bhavetsaā cet saṃdeho'pi bhavetkvacit |  
+tasmājjīvitva[^229]saṃsiddherarthāpattiḥ prasidhyati |  
+arthāpattiprasiddhau[^230] vā jīvitā[^231]'nyonyasaṃśrayaḥ ||
 
-पक्षधर्मात्मलाभाय बहिर्भावः प्रवेशितः ।  
-तद्विशिष्टोऽनुमेयः स्यात् पक्षधर्मान्वयोदितः ॥
+pakṣadharmātmalābhāya bahirbhāvaḥ praveśitaḥ |  
+tadviśiṣṭo'numeyaḥ syāt pakṣadharmānvayoditaḥ ||
 
-पक्षधर्मादिविज्ञानं बहिःसंबोधतो यदि ।  
-तैश्च तद्बोधनेत्येवमन्योन्याश्रयता भवेत् ॥
+pakṣadharmādivijñānaṃ bahiḥsaṃbodhato yadi |  
+taiśca tadbodhanetyevamanyonyāśrayatā bhavet ||
 
-अन्यथानुपपत्तौ तु प्रमेयानुप्रवेशिता ।  
-ताद्रूप्येणैव विज्ञानान्न दोषः प्रतिभाति नः ॥
+anyathānupapattau tu prameyānupraveśitā |  
+tādrūpyeṇaiva vijñānānna doṣaḥ pratibhāti naḥ ||
 
-उक्तमत्र यथात्रापि सोऽन्योन्याश्रयसंभवः ।  
-प्रमेयानुप्रवेशस्तु[^232] न सिद्धः साधकः कथम् ॥
+uktamatra yathātrāpi so'nyonyāśrayasaṃbhavaḥ |  
+prameyānupraveśastu[^232] na siddhaḥ sādhakaḥ katham ||
 
-ताद्रूप्येणैव विज्ञानं किं तद्वचनमात्रकात् ॥
+tādrūpyeṇaiva vijñānaṃ kiṃ tadvacanamātrakāt ||
 
-निर्विवेकस्याकल्पापि यदि नाम न[^233] भासते[^234] ।  
-दोषः किं तावता नास्ति तथाचेन्नाजितं जडैः ॥
+nirvivekasyākalpāpi yadi nāma na[^233] bhāsate[^234] |  
+doṣaḥ kiṃ tāvatā nāsti tathācennājitaṃ jaḍaiḥ ||
 
-समद्यमाननं[^235]यस्य दौर्गन्ध्यं प्रतिभासते ।  
-यदि किं तावता तत्र दौर्गन्ध्यस्य न संभवः ॥
+samadyamānanaṃ[^235]yasya daurgandhyaṃ pratibhāsate |  
+yadi kiṃ tāvatā tatra daurgandhyasya na saṃbhavaḥ ||
 
 `[p. 25]`
 
-अविनाभाविता[^236] चात्र तदैव यदि कल्प्यते ।  
-न प्रागवगतेत्येवं[^237] सत्यप्येषा न कारणम् ॥
+avinābhāvitā[^236] cātra tadaiva yadi kalpyate |  
+na prāgavagatetyevaṃ[^237] satyapyeṣā na kāraṇam ||
 
-अविनाभावितैवात्र प्रागेव परिनिश्चिता ।  
-तदैवावगता[^238] नेयमिति केन न कारणम् ॥
+avinābhāvitaivātra prāgeva pariniścitā |  
+tadaivāvagatā[^238] neyamiti kena na kāraṇam ||
 
-पूर्वदेशानवस्थान[^239]मन्यदेशस्थितिं विना ।  
-न दृष्टमेकसामग्य्रा ⟨… … …⟩॥
+pūrvadeśānavasthāna[^239]manyadeśasthitiṃ vinā |  
+na dṛṣṭamekasāmagyrā ⟨… … …⟩||
 
-दृष्टौहि समाजकालस्थौ नामग्रामौ[^240] तुलात्तयोः ।?  
-गृहाभावबहिर्भावौ न [^241]सापेक्षौ नियोगतः ॥
+dṛṣṭauhi samājakālasthau nāmagrāmau[^240] tulāttayoḥ |?  
+gṛhābhāvabahirbhāvau na [^241]sāpekṣau niyogataḥ ||
 
-अन्या स्थाने प्रतीतिस्तु नियमेनैव जायते ।  
-प्रतीत्या सति[^242] साहित्ये प्रमाणं किं[^243] न विद्यते ॥
+anyā sthāne pratītistu niyamenaiva jāyate |  
+pratītyā sati[^242] sāhitye pramāṇaṃ kiṃ[^243] na vidyate ||
 
-अन्यथानुपपत्त्यैव नैकेनान्यः[^244] प्रतीयते ।  
-प्रत्यक्षानुमयोरेव[^245] प्रामाण्यमिह विद्यते ॥
+anyathānupapattyaiva naikenānyaḥ[^244] pratīyate |  
+pratyakṣānumayoreva[^245] prāmāṇyamiha vidyate ||
 
-तथा न कल्प्यतेतच्चेत् साहित्यं किं[^246] न सिध्यति ।  
-न च संबन्धवेलायां संबन्ध्यन्यतरो[^247] ध्रुवम् ॥
+tathā na kalpyatetaccet sāhityaṃ kiṃ[^246] na sidhyati |  
+na ca saṃbandhavelāyāṃ saṃbandhyanyataro[^247] dhruvam ||
 
-अर्थापत्त्यावगन्तव्यः पश्चादस्त्यनुमानता ॥
+arthāpattyāvagantavyaḥ paścādastyanumānatā ||
 
-योऽत्यन्तमन्त्रजडधीर्न विवेकभाजि,  
-तत्त्वे प्रवर्त्तनमुपैति न मे कथंचित् ।  
-अन्यस्य तस्य न जनआनुमतेर्विशेष-  
-स्तस्य स्खलद्गतिः निवर्त्तनमेतदस्तु ॥
+yo'tyantamantrajaḍadhīrna vivekabhāji,  
+tattve pravarttanamupaiti na me kathaṃcit |  
+anyasya tasya na janaānumaterviśeṣa-  
+stasya skhaladgatiḥ nivarttanametadastu ||
 
-*इति प्रमाणान्तर्गतौ[^248] तृतीयोऽर्थापत्तिपरिच्छेदः ॥ छ ॥*
+*iti pramāṇāntargatau[^248] tṛtīyo'rthāpattiparicchedaḥ || cha ||*
 
-### ⟨चतुर्तः परिच्छेदः⟩
+### ⟨caturtaḥ paricchedaḥ⟩
 
-प्रमाणान्तरभावोऽपि भाष्यकृत्प्रतिपादितः ।  
-अभावेऽपि[^249] प्रमाभावो नास्तीत्येतद्विनिश्चये ॥
+pramāṇāntarabhāvo'pi bhāṣyakṛtpratipāditaḥ |  
+abhāve'pi[^249] pramābhāvo nāstītyetadviniścaye ||
 
-अर्थस्यासंनिकृष्टस्य[^250] तथाचाह कुमारिलः ।  
-भाष्यकारोक्तमेवार्थमुपपत्त्योपदर्शयन् ॥
+arthasyāsaṃnikṛṣṭasya[^250] tathācāha kumārilaḥ |  
+bhāṣyakāroktamevārthamupapattyopadarśayan ||
 
 `[p. 26]`
 
-प्रमाणपञ्चकं यत्र वस्तुरूपे न जायते ।  
-वस्तुसत्तावबोधार्थं तत्राभावप्रमाणता[^251] ॥
+pramāṇapañcakaṃ yatra vasturūpe na jāyate |  
+vastusattāvabodhārthaṃ tatrābhāvapramāṇatā[^251] ||
 
-वस्तुसंकरसिद्धिश्च तत्प्रामाण्यसमाश्रिता समाश्रया ।  
-क्षीरे दध्यादि यन्नास्ति प्रागभावः स उच्यते ॥
+vastusaṃkarasiddhiśca tatprāmāṇyasamāśritā samāśrayā |  
+kṣīre dadhyādi yannāsti prāgabhāvaḥ sa ucyate ||
 
-नास्तिता पयसो दध्नि प्रध्वंसाभावलक्षणम् ।  
-गवि योऽश्वाद्यभावस्तु सोऽन्योन्याभाव उच्यते ॥
+nāstitā payaso dadhni pradhvaṃsābhāvalakṣaṇam |  
+gavi yo'śvādyabhāvastu so'nyonyābhāva ucyate ||
 
-शिरसोऽवयवा निम्ना वृद्धिकाठिन्यवर्जिताः ।  
-शशशृङ्गादिरूपेण सोऽत्यन्ताभाव उच्यते ॥
+śiraso'vayavā nimnā vṛddhikāṭhinyavarjitāḥ |  
+śaśaśṛṅgādirūpeṇa so'tyantābhāva ucyate ||
 
-क्षीरे दधि भवेदेव दध्निक्षीरं घटे पटः[^252] ।  
-शशे शृङ्गं[^253] पृथिव्यादौ चैतन्यं मूर्त्तिरात्मनि ॥
+kṣīre dadhi bhavedeva dadhnikṣīraṃ ghaṭe paṭaḥ[^252] |  
+śaśe śṛṅgaṃ[^253] pṛthivyādau caitanyaṃ mūrttirātmani ||
 
-अप्सु गन्धो रसश्चाग्नौ वायौ रूपं च तैः[^254] सह ।  
-व्योम्नि संस्पर्शता वेति न चेदस्य प्रमाणता ॥
+apsu gandho rasaścāgnau vāyau rūpaṃ ca taiḥ[^254] saha |  
+vyomni saṃsparśatā veti na cedasya pramāṇatā ||
 
-न च स्याद्व्यवहारोऽयं कारणादिविभागतः ॥
+na ca syādvyavahāro'yaṃ kāraṇādivibhāgataḥ ||
 
-प्रागभावादिभेदेन नाभावो विभिद्यते यदि ।  
-न वा वस्तुन एभिः स्युर्भेदास्तेनास्य वस्तुता[^255] ॥
+prāgabhāvādibhedena nābhāvo vibhidyate yadi |  
+na vā vastuna ebhiḥ syurbhedāstenāsya vastutā[^255] ||
 
-कार्यादीनामभावः कार्यो भावः कारणादितः[^256] ।  
-यद्वानुवृत्तिव्यावृत्तिबुद्धिग्राह्यो यदस्त्ययम्[^257] ॥
+kāryādīnāmabhāvaḥ kāryo bhāvaḥ kāraṇāditaḥ[^256] |  
+yadvānuvṛttivyāvṛttibuddhigrāhyo yadastyayam[^257] ||
 
-तस्माद् घटादिवद्वस्तु प्रमेयत्वाच्च गृह्यताम् ॥
+tasmād ghaṭādivadvastu prameyatvācca gṛhyatām ||
 
-न चौप[^258]चारिकं वात्र भ्रान्तिर्वापि यदृच्छया ।  
-भवत्यतो न सामान्यविशेषात्मकता वृथा ॥
+na caupa[^258]cārikaṃ vātra bhrāntirvāpi yadṛcchayā |  
+bhavatyato na sāmānyaviśeṣātmakatā vṛthā ||
 
-प्रत्यक्षादेरनुत्पत्तिः प्रमाणाभाव उच्यते ।  
-आत्मनः परिणामो वा[^259] विज्ञानं स्वान्यवस्तुनि ।  
-स्वरुपपररूपाभ्यां[^260] नित्यं सदसदात्मके ॥
+pratyakṣāderanutpattiḥ pramāṇābhāva ucyate |  
+ātmanaḥ pariṇāmo vā[^259] vijñānaṃ svānyavastuni |  
+svarupapararūpābhyāṃ[^260] nityaṃ sadasadātmake ||
 
-वस्तु विज्ञायते वस्तुनि ज्ञायते कैश्चिद् रूपं किंचित् कदाचन ॥
+vastu vijñāyate vastuni jñāyate kaiścid rūpaṃ kiṃcit kadācana ||
 
-यस्य यत्र यदोद्भूतिर्जिघृक्षा वापि जायते ।  
-विद्यतेऽनुभवस्तस्य तेन च व्यपदिश्यते ॥
+yasya yatra yadodbhūtirjighṛkṣā vāpi jāyate |  
+vidyate'nubhavastasya tena ca vyapadiśyate ||
 
 `[p. 27]`
 
-तस्योपकारकत्वेन वर्त्तते[^261] यस्तदेतरः ।  
-उभयोरपि संवित्त्वाद्[^262] उभयावगमोऽस्त्विति ॥
+tasyopakārakatvena varttate[^261] yastadetaraḥ |  
+ubhayorapi saṃvittvād[^262] ubhayāvagamo'stviti ||
 
-प्रत्यक्षव्यवहारस्तु प्रत्यक्षाद्यवतारस्तु भावांशो गृह्यते यदा ।  
-व्यापारस्तदनुत्पत्तिरभावांशे जिघृक्षिते[^263] ॥
+pratyakṣavyavahārastu pratyakṣādyavatārastu bhāvāṃśo gṛhyate yadā |  
+vyāpārastadanutpattirabhāvāṃśe jighṛkṣite[^263] ||
 
-न तावदिन्द्रियेणैषा नास्तीत्युत्पाद्यते मतिः ।  
-भावांशेनैव संयोगो योग्यत्वादिन्द्रियस्य हि ॥
+na tāvadindriyeṇaiṣā nāstītyutpādyate matiḥ |  
+bhāvāṃśenaiva saṃyogo yogyatvādindriyasya hi ||
 
-ननु भावादभिन्नत्वात् संयोगो नाह्यस्ति तेन च ।  
-न ह्यत्यन्तमभेदोऽस्ति[^264] रूपादिवदिहापि नः ॥
+nanu bhāvādabhinnatvāt saṃyogo nāhyasti tena ca |  
+na hyatyantamabhedo'sti[^264] rūpādivadihāpi naḥ ||
 
-धर्माणां भेद इष्टो हि धर्म्यभेदे[^265]ऽपि नः स्थिते[^266] ।  
-उद्भवाभिभवात्मत्वाद् ग्रहणं वाऽवतिष्ठते ।  
-तत्संबन्धे सदित्येवं सद्रूपत्वं प्रतीयते ॥
+dharmāṇāṃ bheda iṣṭo hi dharmyabhede[^265]'pi naḥ sthite[^266] |  
+udbhavābhibhavātmatvād grahaṇaṃ vā'vatiṣṭhate |  
+tatsaṃbandhe sadityevaṃ sadrūpatvaṃ pratīyate ||
 
-नास्त्यत्रेद[^267]मितीत्थं तु तत् तत्संयोगहेतुकम् ।  
-गृहीत्वा वस्तुसद्भावं स्मृत्वा च प्रतियोगिनम् ।  
-मानसं नास्तिताज्ञानं जायतेऽक्षा[^268]नपेक्षया ॥
+nāstyatreda[^267]mitītthaṃ tu tat tatsaṃyogahetukam |  
+gṛhītvā vastusadbhāvaṃ smṛtvā ca pratiyoginam |  
+mānasaṃ nāstitājñānaṃ jāyate'kṣā[^268]napekṣayā ||
 
-मानं कथमभावश्चेत् प्रमेयं चात्र कीदृशम् ।  
-तत्र यो यदभावः[^269]स्यान्मानमप्येवमिष्यताम् ॥
+mānaṃ kathamabhāvaścet prameyaṃ cātra kīdṛśam |  
+tatra yo yadabhāvaḥ[^269]syānmānamapyevamiṣyatām ||
 
-भावात्मके यथा माने नाभावस्य प्रमाणता ।  
-भावात्मकस्य मानत्वं नच राजाज्ञया स्थितम् ॥
+bhāvātmake yathā māne nābhāvasya pramāṇatā |  
+bhāvātmakasya mānatvaṃ naca rājājñayā sthitam ||
 
-परिच्छेदफलत्वेन[^270] प्रामाण्यं स्याद् द्वयोरपि ॥
+paricchedaphalatvena[^270] prāmāṇyaṃ syād dvayorapi ||
 
-यदि चास्य प्रमाणत्वमभावत्वेन नेष्यते ।  
-वस्तुनः कारणत्वं हि दृष्ट[^271]मित्यभिमानतः ।  
-नैव लिङ्गप्रमेयत्वे भवेतां[^272] तद्वदेव हि ॥
+yadi cāsya pramāṇatvamabhāvatvena neṣyate |  
+vastunaḥ kāraṇatvaṃ hi dṛṣṭa[^271]mityabhimānataḥ |  
+naiva liṅgaprameyatve bhavetāṃ[^272] tadvadeva hi ||
 
-तथा सति समस्तोऽपि व्यवहारो न सिध्यति ।  
-प्रमाणानामनुत्पत्तेर्न चाभावस्य धर्मता[^273] ॥
+tathā sati samasto'pi vyavahāro na sidhyati |  
+pramāṇānāmanutpatterna cābhāvasya dharmatā[^273] ||
 
 `[p. 28]`
 
-यत्राभावोऽस्ति तेनास्याः[^274] संबन्धो नैव सिध्यति ।  
-नचा संनिहित[^275]स्तत्र तस्य धर्मो भवेदयम् ॥
+yatrābhāvo'sti tenāsyāḥ[^274] saṃbandho naiva sidhyati |  
+nacā saṃnihita[^275]statra tasya dharmo bhavedayam ||
 
-न च तस्य प्रमेयत्वं धर्मधर्मित्ववर्जनात् ।  
-अभावे न तु सम्बन्धो[^277] भवेत्तद्विषयत्वतः ॥
+na ca tasya prameyatvaṃ dharmadharmitvavarjanāt |  
+abhāve na tu sambandho[^277] bhavettadviṣayatvataḥ ||
 
-यज्ज्ञानाविषयत्वं च ज्ञाने मेयं न[^278] विद्यते ।  
-संयोगसम[^279]वायादिसंबन्धो नैव विद्यते ॥
+yajjñānāviṣayatvaṃ ca jñāne meyaṃ na[^278] vidyate |  
+saṃyogasama[^279]vāyādisaṃbandho naiva vidyate ||
 
-नागृहीते च धर्मत्वं गृहीते सिद्धसाधनम् ।  
-अभावशब्दवाच्यत्वात् प्रत्यक्षादेव भिद्यते ॥
+nāgṛhīte ca dharmatvaṃ gṛhīte siddhasādhanam |  
+abhāvaśabdavācyatvāt pratyakṣādeva bhidyate ||
 
-न प्रमाणमभावो हि प्रमेयाणामभावतः ।  
-भावोऽपि हि प्रमाणेन स्वानुरूपेण मीयते ॥
+na pramāṇamabhāvo hi prameyāṇāmabhāvataḥ |  
+bhāvo'pi hi pramāṇena svānurūpeṇa mīyate ||
 
-अभावस्य प्रमाणत्वं न प्रमेयाद्यभावतः[^280] ।  
-अभावोऽपि प्रमाणेन स्वानुरूपेण मीयते ॥
+abhāvasya pramāṇatvaṃ na prameyādyabhāvataḥ[^280] |  
+abhāvo'pi pramāṇena svānurūpeṇa mīyate ||
 
-प्रमेयत्वाद्ध्यभावस्तु[^281] तस्माद् भावात्मकात् पृथक्[^282] ॥ इति ॥ छ ॥
+prameyatvāddhyabhāvastu[^281] tasmād bhāvātmakāt pṛthak[^282] || iti || cha ||
 
-अत्रोच्यते यथाऽभावो[^283] न प्रमाणान्तरं मतम् ।  
-न हि स्वरूपं तस्यास्ति परतोऽनुपलब्धितः ॥
+atrocyate yathā'bhāvo[^283] na pramāṇāntaraṃ matam |  
+na hi svarūpaṃ tasyāsti parato'nupalabdhitaḥ ||
 
-एकोपलम्भानुभवादिदं[^284] नोपलभे इति ।  
-बुद्धेरुपलभे वेति कल्पिकायाः समुद्भवः ॥
+ekopalambhānubhavādidaṃ[^284] nopalabhe iti |  
+buddherupalabhe veti kalpikāyāḥ samudbhavaḥ ||
 
-उपलम्भनिषेधश्चेदेवमु[^285]परिनिश्चितः ।  
-तस्मादनुपलम्भात्तु प्रमेयोऽ[^286]भावनिश्चयः ॥
+upalambhaniṣedhaścedevamu[^285]pariniścitaḥ |  
+tasmādanupalambhāttu prameyo'[^286]bhāvaniścayaḥ ||
 
-अत्रोच्यते, विविक्तस्य वेदनाद्धि स निश्चयः ।  
-तदन्यथावेति मतं यतः पक्षान्तरं न हि ॥
+atrocyate, viviktasya vedanāddhi sa niścayaḥ |  
+tadanyathāveti mataṃ yataḥ pakṣāntaraṃ na hi ||
 
-विविक्तस्यो[^287]पलम्भाच्चेज्[^288]ज्ञानभावस्य निश्चयः ।  
-विविक्तस्योपलम्भश्चेत् परतः सिद्धसाधनम् ॥
+viviktasyo[^287]palambhāccej[^288]jñānabhāvasya niścayaḥ |  
+viviktasyopalambhaścet parataḥ siddhasādhanam ||
 
 `[p. 29]`
 
-स्वविविक्तोपलम्भात्तु नाभावस्य विनिश्चयः ।  
-नोपलम्भस्य संदेहे तदभावविनिश्चयः ॥
+svaviviktopalambhāttu nābhāvasya viniścayaḥ |  
+nopalambhasya saṃdehe tadabhāvaviniścayaḥ ||
 
-उपलम्भस्य भावश्चेत् सतस्तस्य निषिद्धता[^289] ।  
-न ह्यन्यान्योपलभ्येषु[^290] नास्तितानुपलम्भतः[^291] ॥
+upalambhasya bhāvaścet satastasya niṣiddhatā[^289] |  
+na hyanyānyopalabhyeṣu[^290] nāstitānupalambhataḥ[^291] ||
 
-न च सोऽनुपलम्भोऽपि प्रतिषेधान्यवस्तुनः ।  
-अभावे तु प्रमाणस्य प्रमेयं नेति तत्कुतः ॥
+na ca so'nupalambho'pi pratiṣedhānyavastunaḥ |  
+abhāve tu pramāṇasya prameyaṃ neti tatkutaḥ ||
 
-प्रमाणाभावोऽन्यथा नो चेदर्थापत्तिरियं सदा ।  
-न चार्थापत्तिरत्रास्ति नादृष्टं सर्वदैव न ॥
+pramāṇābhāvo'nyathā no cedarthāpattiriyaṃ sadā |  
+na cārthāpattiratrāsti nādṛṣṭaṃ sarvadaiva na ||
 
-प्रमाभावे तु साध्ये स्यादभावः कोऽपरः प्रमा ॥
+pramābhāve tu sādhye syādabhāvaḥ ko'paraḥ pramā ||
 
-गृहीत्वा मानसं[^292] भावं स्मृत्वा च प्रतियोगिनम् ।  
-मानसं नास्तिताज्ञानं भवेत्पूर्वग्रहे सति ॥
+gṛhītvā mānasaṃ[^292] bhāvaṃ smṛtvā ca pratiyoginam |  
+mānasaṃ nāstitājñānaṃ bhavetpūrvagrahe sati ||
 
-न चाभावः पुरा दृष्टो भावादेव हि मीयते ।  
-घटमानं पुरा दृष्टमिति चेत् तेन नास्ति तत् ॥
+na cābhāvaḥ purā dṛṣṭo bhāvādeva hi mīyate |  
+ghaṭamānaṃ purā dṛṣṭamiti cet tena nāsti tat ||
 
-प्रामाण्या[^293]भावसिद्धिश्चेत् प्रमेयाभावतः[^294], कथम् ? ।  
-प्रमाणाभावतश्चेत्त दर्थापत्तिर्भवेदियम् ॥
+prāmāṇyā[^293]bhāvasiddhiścet prameyābhāvataḥ[^294], katham ? |  
+pramāṇābhāvataścetta darthāpattirbhavediyam ||
 
-नियमश्च न तत्रास्ति पूर्वमेवोपपादितम् ।  
-एतदेव द्वयाभाव इति तत् साध्य साधनम् ॥
+niyamaśca na tatrāsti pūrvamevopapāditam |  
+etadeva dvayābhāva iti tat sādhya sādhanam ||
 
-अन्योन्यतश्चेन्न भेदस्तथा सति भवेद् द्वयोः ।  
-सहोपलम्भनियमादभेद उपपादितः ॥
+anyonyataścenna bhedastathā sati bhaved dvayoḥ |  
+sahopalambhaniyamādabheda upapāditaḥ ||
 
-सहोपलम्भनियमादभेदोमानमेययोः ॥
+sahopalambhaniyamādabhedomānameyayoḥ ||
 
-सहोपलम्भनियमादेतयोस्तदभावयोः ।  
-अन्योपलम्भतो[^295] वापि किमभावः प्रसिध्यति ॥
+sahopalambhaniyamādetayostadabhāvayoḥ |  
+anyopalambhato[^295] vāpi kimabhāvaḥ prasidhyati ||
 
-तद्विविक्तोपलम्भाच्चे[^296]दर्थेनापि विविक्तता ।  
-प्रमाणभावसंसिद्धिः किमिदानीमनर्थिका ॥
+tadviviktopalambhācce[^296]darthenāpi viviktatā |  
+pramāṇabhāvasaṃsiddhiḥ kimidānīmanarthikā ||
 
-अथ प्रमेयाभावेऽपि केवलग्रहणं भवेत् ।  
-प्रमाणान्तरभावे तु न केवलविदन्वयः ॥
+atha prameyābhāve'pi kevalagrahaṇaṃ bhavet |  
+pramāṇāntarabhāve tu na kevalavidanvayaḥ ||
 
 `[p. 30]`
 
-एवं प्रमाणाभावेऽपि मेयाभावो न सिद्धति ।  
-उपलब्धिलक्षणा[^297]त्तत् समानमुभयोरपि ॥
+evaṃ pramāṇābhāve'pi meyābhāvo na siddhati |  
+upalabdhilakṣaṇā[^297]ttat samānamubhayorapi ||
 
-तस्माद्विविक्ततामात्रमभावव्यपदेशभाक् ।  
-विधिकेन तु निर्द्देशः शीलापुत्रशरीरवत् ॥
+tasmādviviktatāmātramabhāvavyapadeśabhāk |  
+vidhikena tu nirddeśaḥ śīlāputraśarīravat ||
 
-तस्मादनादिसंसारव्यवहारप्रतीतितः ।  
-तद्विकल्पोदयादेव भावव्यवहृतिः परा ॥
+tasmādanādisaṃsāravyavahārapratītitaḥ |  
+tadvikalpodayādeva bhāvavyavahṛtiḥ parā ||
 
-नार्थाभावः प्रमाभावादपरः कश्चिदीक्ष्यते ।  
-तदन्यभाव एवात्र प्रमाभावः प्रमान्वितः ॥
+nārthābhāvaḥ pramābhāvādaparaḥ kaścidīkṣyate |  
+tadanyabhāva evātra pramābhāvaḥ pramānvitaḥ ||
 
-अभावबुद्धिग्राह्यो यः सोऽभाव इति नैव सत् ।  
-अभावबुद्धिः किं काचिद्[^298] रूपादि व्यतिरेकवित् ॥
+abhāvabuddhigrāhyo yaḥ so'bhāva iti naiva sat |  
+abhāvabuddhiḥ kiṃ kācid[^298] rūpādi vyatirekavit ||
 
-यस्याभावोऽपरोऽसिद्धस्तस्य तद्वन्न सिध्यति ।  
-प्रमेयप्रतिभासेन स्फुटं बुद्धिः प्रसाध्यते ॥
+yasyābhāvo'paro'siddhastasya tadvanna sidhyati |  
+prameyapratibhāsena sphuṭaṃ buddhiḥ prasādhyate ||
 
-अन्यथा सर्व एव स्या[^299]दनायासेन वेदकः ।  
-तथासति पदार्थानां निर्णयः सुखसाधनः ॥
+anyathā sarva eva syā[^299]danāyāsena vedakaḥ |  
+tathāsati padārthānāṃ nirṇayaḥ sukhasādhanaḥ ||
 
-कुटकटेत्युच्यते सोऽयं कुटबुद्धौ चकास्ति नः ।  
-एवं घटादिभेदोऽपि परस्परविवेकतः ॥
+kuṭakaṭetyucyate so'yaṃ kuṭabuddhau cakāsti naḥ |  
+evaṃ ghaṭādibhedo'pi parasparavivekataḥ ||
 
-न चकास्त्येव तद्भेदात् समानमुभयोरपि ।  
-अभावव्यवहारोऽयमिति चेदस्ति संगतः[^300] ॥
+na cakāstyeva tadbhedāt samānamubhayorapi |  
+abhāvavyavahāro'yamiti cedasti saṃgataḥ[^300] ||
 
-व्यवहारमात्र[^301]मेतत् तदन्यस्योपलम्भने ।  
-अभावेन विनान्यत्वमथ चेन्न प्रसिध्यति ॥
+vyavahāramātra[^301]metat tadanyasyopalambhane |  
+abhāvena vinānyatvamatha cenna prasidhyati ||
 
-स्वकारणादसिद्धं चेत् तदभावात् कथं तथा ।  
-स्वकारणादेवसिद्धमभावात्तत्प्रतीयते ॥
+svakāraṇādasiddhaṃ cet tadabhāvāt kathaṃ tathā |  
+svakāraṇādevasiddhamabhāvāttatpratīyate ||
 
-स्वभावग्राहिणो[^302] व्यक्तादसिद्धार्थात्कुतोऽन्यजः ।  
-अथ स्वरूपं भावान्न भिन्नं तन्नाप्यभेदवत् ॥
+svabhāvagrāhiṇo[^302] vyaktādasiddhārthātkuto'nyajaḥ |  
+atha svarūpaṃ bhāvānna bhinnaṃ tannāpyabhedavat ||
 
-भेदाभेदावधियोगाद्[^303] भेदाभेदवदिष्यते ।  
-भिन्ना इति परोपाधिरभिन्ना इति वा पुनः ॥
+bhedābhedāvadhiyogād[^303] bhedābhedavadiṣyate |  
+bhinnā iti paropādhirabhinnā iti vā punaḥ ||
 
 `[p. 31]`
 
-भावात्मा वा प्रपञ्चोऽयं संसृष्टेष्वेव लक्ष्यते ।  
-अभावस्य स्वरूपेण यदि तावद्ग्रहः स्वतः ॥
+bhāvātmā vā prapañco'yaṃ saṃsṛṣṭeṣveva lakṣyate |  
+abhāvasya svarūpeṇa yadi tāvadgrahaḥ svataḥ ||
 
-स्वरूपेण प्रतीतस्य भेदकत्वं कथं मतम् ? ।  
-भेदकत्वात् प्रतीतिश्चेत् पृथग्भावोऽप्यथो भवेत् ॥
+svarūpeṇa pratītasya bhedakatvaṃ kathaṃ matam ? |  
+bhedakatvāt pratītiścet pṛthagbhāvo'pyatho bhavet ||
 
-स्वरूपेण प्रतीतस्य भेदकत्वं किमुच्यते[^304] ।  
-तदपेक्षो ऽस्य भेदकश्चेत् परभावो न किं तथा ॥
+svarūpeṇa pratītasya bhedakatvaṃ kimucyate[^304] |  
+tadapekṣo 'sya bhedakaścet parabhāvo na kiṃ tathā ||
 
-स्वरूपसमतायां चेद[^305]भावो न च भेदकः ।  
-न हि तस्यापि रूपेण प्रतीतेर्भेदकस्थितिः ॥
+svarūpasamatāyāṃ ceda[^305]bhāvo na ca bhedakaḥ |  
+na hi tasyāpi rūpeṇa pratīterbhedakasthitiḥ ||
 
-स्वरूपेण प्रतीतोऽपि भेदको नीलपीतवत् ।  
-न नीलपीतरूपेण स्वरूपादतिरिच्यते ॥
+svarūpeṇa pratīto'pi bhedako nīlapītavat |  
+na nīlapītarūpeṇa svarūpādatiricyate ||
 
-भेदकं च स्वरूपेण नेदं कर्त्तृत्वसंगमात् ।  
-अथ स्वरूपं तत्तस्य[^306] कारणादेव जायते ॥
+bhedakaṃ ca svarūpeṇa nedaṃ karttṛtvasaṃgamāt |  
+atha svarūpaṃ tattasya[^306] kāraṇādeva jāyate ||
 
-सर्वत्र कारणादेव भेदाभावः परो वृथा ।  
-कारणादेव भवतीत्येतदप्यतिदुर्घटम् ॥
+sarvatra kāraṇādeva bhedābhāvaḥ paro vṛthā |  
+kāraṇādeva bhavatītyetadapyatidurghaṭam ||
 
-स्वकारणात् स्वयं जातः कथमन्यस्य भेदकः ।  
-दृश्यते भेदकत्वं चेत् ? दृश्यते दृश्यते यदि ॥ ?
+svakāraṇāt svayaṃ jātaḥ kathamanyasya bhedakaḥ |  
+dṛśyate bhedakatvaṃ cet ? dṛśyate dṛśyate yadi || ?
 
-पदार्थाद दर्शनादन्योऽन्योऽ[^307]त्रार्थ उपपद्यते ।  
-स प्रसज्यनिषेधो वा प[^308]र्युदासोऽथवा भवेत् ॥
+padārthāda darśanādanyo'nyo'[^307]trārtha upapadyate |  
+sa prasajyaniṣedho vā pa[^308]ryudāso'thavā bhavet ||
 
-प्रसज्यप्रतिषेधे हि स एवार्थो न विद्यते ।  
-पर्युदासे हि सदृश[^309]स्तदन्योऽर्थः प्रतीयताम् ॥
+prasajyapratiṣedhe hi sa evārtho na vidyate |  
+paryudāse hi sadṛśa[^309]stadanyo'rthaḥ pratīyatām ||
 
-ततोऽस्त्यभावो न परः प्रमाणप्रतिपत्तिभाक् ।  
-अथाभावप्रतीतेर्यो विषयः स तथोच्यते ॥
+tato'styabhāvo na paraḥ pramāṇapratipattibhāk |  
+athābhāvapratīteryo viṣayaḥ sa tathocyate ||
 
-सैवाभावप्रतीतिर्हि प्रसज्यादिविधा भवेत् ।  
-प्रमाणपञ्चकाभावः पर्युदासो न युच्यते ॥
+saivābhāvapratītirhi prasajyādividhā bhavet |  
+pramāṇapañcakābhāvaḥ paryudāso na yucyate ||
 
-न जायत इति प्रोक्तं नेदृशी पर्युदासता ।  
-पर्युदासेऽपि प्राप्तं यत् तदेवानुपलम्भनम् ॥
+na jāyata iti proktaṃ nedṛśī paryudāsatā |  
+paryudāse'pi prāptaṃ yat tadevānupalambhanam ||
 
-प्रमाणपञ्चकाभावात् पररूपेण नेयता ते ? ।  
-तद्वस्तु तत एवास्याःसंकरः[^310] पर्युदासतः ॥
+pramāṇapañcakābhāvāt pararūpeṇa neyatā te ? |  
+tadvastu tata evāsyāḥsaṃkaraḥ[^310] paryudāsataḥ ||
 
 `[p. 32]`
 
-परभावो भवेदत्र यदि तद्रूपता भवेत् ।  
-अभावादेव तत्प्राप्ता वस्त्वसंकर[^311]संस्थितिः ॥
+parabhāvo bhavedatra yadi tadrūpatā bhavet |  
+abhāvādeva tatprāptā vastvasaṃkara[^311]saṃsthitiḥ ||
 
-प्रसज्यप्रतिषेधे[^312]ऽपि वस्त्वसंकरता न किम् ।  
-स एवाभाव इति चेत् पर्युदासः परो यतः परोऽन्यतः ?  
-पर्युदासोऽपि नैवायं[^313] पराभावं विना[^314] कृतः ।  
-तस्यापि पर्युदासत्वे पराभावनिराकृतिः ॥
+prasajyapratiṣedhe[^312]'pi vastvasaṃkaratā na kim |  
+sa evābhāva iti cet paryudāsaḥ paro yataḥ paro'nyataḥ ?  
+paryudāso'pi naivāyaṃ[^313] parābhāvaṃ vinā[^314] kṛtaḥ |  
+tasyāpi paryudāsatve parābhāvanirākṛtiḥ ||
 
-तत्रापीत्यनवस्थेयं कथं[^315] नाम निवार्यताम् ।  
-प्रमाणस्यासमाप्तौ च प्रमेयस्यासमाप्तितः ॥
+tatrāpītyanavastheyaṃ kathaṃ[^315] nāma nivāryatām |  
+pramāṇasyāsamāptau ca prameyasyāsamāptitaḥ ||
 
-क्षीरे दध्यादि नास्तीति दध्यसंसृज्य[^316] पाच्यते ।  
-असंसृष्टं[^317] हि तद्रूपं प्रत्यक्षादेव सिद्धिभाक् ॥
+kṣīre dadhyādi nāstīti dadhyasaṃsṛjya[^316] pācyate |  
+asaṃsṛṣṭaṃ[^317] hi tadrūpaṃ pratyakṣādeva siddhibhāk ||
 
-यदि नाध्य[^318]क्षतः सिद्धिरभावादपि नो भवेत् ॥
+yadi nādhya[^318]kṣataḥ siddhirabhāvādapi no bhavet ||
 
-यथा स्वरूपं तत्तस्य तदभावनिराकृतम् ।  
-तथा स्वरूपं तत्तस्य भावान्तरविनाकृतम् ॥
+yathā svarūpaṃ tattasya tadabhāvanirākṛtam |  
+tathā svarūpaṃ tattasya bhāvāntaravinākṛtam ||
 
-अभावग्रहणे तस्य निषेधो न प्रतीतिभाक् ।  
-भावान्तरस्याग्रहणे विविक्तत्वं प्रसिध्यति ॥
+abhāvagrahaṇe tasya niṣedho na pratītibhāk |  
+bhāvāntarasyāgrahaṇe viviktatvaṃ prasidhyati ||
 
-अयमेवेति यो ह्येष भावे भवति भवेन निश्चयः ।  
-नैष वस्त्वन्तराभावः संसिध्यत्यनुमामृते[^319] ॥
+ayameveti yo hyeṣa bhāve bhavati bhavena niścayaḥ |  
+naiṣa vastvantarābhāvaḥ saṃsidhyatyanumāmṛte[^319] ||
 
-वस्त्वन्तरत्वसिद्धौ हि तदभावावगतिर्भवेत् ।  
-अवधारणसिद्धौ च वस्त्वन्तरतया गतिः ॥
+vastvantaratvasiddhau hi tadabhāvāvagatirbhavet |  
+avadhāraṇasiddhau ca vastvantaratayā gatiḥ ||
 
-एवमन्यतरासिद्धौ[^320] नैकस्यापि प्रसिद्धता ।  
-साधारणत[^321]यार्थःस्याद् यदि नाध्यक्षगोचरः[^322] ॥
+evamanyatarāsiddhau[^320] naikasyāpi prasiddhatā |  
+sādhāraṇata[^321]yārthaḥsyād yadi nādhyakṣagocaraḥ[^322] ||
 
-अध्यक्षा[^323]दन्वयगतौ नाभावोऽपि प्रतीतिभाक् ।  
-नहि तत्रैव तस्यैवाऽभावः[^324] सिध्यति तत्त्वभाक् ॥
+adhyakṣā[^323]danvayagatau nābhāvo'pi pratītibhāk |  
+nahi tatraiva tasyaivā'bhāvaḥ[^324] sidhyati tattvabhāk ||
 
-अवधारणमध्यक्षा[^325]दित्यद्वयनिराक्रिया ॥
+avadhāraṇamadhyakṣā[^325]dityadvayanirākriyā ||
 
 `[p. 33]`
 
-गृहीत्वा वस्तुसद्भावं स्मृत्वा च प्रतियोगिनम् ।  
-मानसं नास्तिताज्ञानं जायतेऽ[^326]क्षानपेक्षया ॥
+gṛhītvā vastusadbhāvaṃ smṛtvā ca pratiyoginam |  
+mānasaṃ nāstitājñānaṃ jāyate'[^326]kṣānapekṣayā ||
 
-गृहीत्वा वस्तुसद्भावं यदि व्यावृत्तिसंगतम् ।  
-तदा तत्साध्वन्यथा नो व्यावृत्तिग्रहणं विना ।  
-वस्त्वसंकरसिद्धिर्या तत्प्रामाण्यसमाश्रिता[^327] ॥
+gṛhītvā vastusadbhāvaṃ yadi vyāvṛttisaṃgatam |  
+tadā tatsādhvanyathā no vyāvṛttigrahaṇaṃ vinā |  
+vastvasaṃkarasiddhiryā tatprāmāṇyasamāśritā[^327] ||
 
-प्रतियोगिस्मृतिः सर्वा प्रतियोगिग्रहात्[^328] सदा ।  
-प्रतियोगिग्रहोऽप्येष नाभावग्रहणाद्विना ॥
+pratiyogismṛtiḥ sarvā pratiyogigrahāt[^328] sadā |  
+pratiyogigraho'pyeṣa nābhāvagrahaṇādvinā ||
 
-ततश्च चक्रक[^329]प्राप्ते नैकमप्यत्र सिध्यति ॥
+tataśca cakraka[^329]prāpte naikamapyatra sidhyati ||
 
-अथाव्याकृतएवार्थो व्यावृत्तत्वेन मीयते ।  
-तर्हि तथाचायमिति दत्त एव जलाञ्जलिः ॥
+athāvyākṛtaevārtho vyāvṛttatvena mīyate |  
+tarhi tathācāyamiti datta eva jalāñjaliḥ ||
 
-अथापि स्यान्निषेधो यः प्रसज्यप्रतिषेधतः ।  
-स एवाभाव इष्टोऽत्र स चाभावः प्रमा ततः ॥
+athāpi syānniṣedho yaḥ prasajyapratiṣedhataḥ |  
+sa evābhāva iṣṭo'tra sa cābhāvaḥ pramā tataḥ ||
 
-प्रसज्य[^330]प्रतिषेधोऽयं, निवृत्तिः कस्य भण्यते ? ।  
-निवृत्तिस्तस्य, तस्मिंश्चाप्रतीते गम्यते कथम् ? ॥
+prasajya[^330]pratiṣedho'yaṃ, nivṛttiḥ kasya bhaṇyate ? |  
+nivṛttistasya, tasmiṃścāpratīte gamyate katham ? ||
 
-प्रतीतेस्तन्निवृत्तिश्चेद्[^331] अनिवृत्तिश्चेत् अनिवृत्तिश्च कीदृशी ।  
-अथापि या स्वतो दृष्टा [^332]तदन्यत्र निषिध्यते ॥
+pratītestannivṛttiśced[^331] anivṛttiścet anivṛttiśca kīdṛśī |  
+athāpi yā svato dṛṣṭā [^332]tadanyatra niṣidhyate ||
 
-तद्द्वयोरपि[^333] दृश्यत्वे निषेधार्थः क उच्यते ।  
-व्यावृत्तेऽव्याकृतो दृष्टो निषेधः कीदृशोऽपरः ।  
-अव्यावृत्ते[^334] तु न [^335]दृष्टो निषेधः कस्य कुत्र वा ॥
+taddvayorapi[^333] dṛśyatve niṣedhārthaḥ ka ucyate |  
+vyāvṛtte'vyākṛto dṛṣṭo niṣedhaḥ kīdṛśo'paraḥ |  
+avyāvṛtte[^334] tu na [^335]dṛṣṭo niṣedhaḥ kasya kutra vā ||
 
-निषेधस्य विधानं चेत् स भेदात्सर्वनष्टता ।  
-निषेधस्य विधानं चेददृष्टस्योपपत्तिमत् ॥
+niṣedhasya vidhānaṃ cet sa bhedātsarvanaṣṭatā |  
+niṣedhasya vidhānaṃ cedadṛṣṭasyopapattimat ||
 
-अन्तरालनियोगश्चे[^336]दन्तरालं[^337] कथं भवेत् ।  
-आकाशमन्तरालं तदतो भेदो न सिध्यति ॥
+antarālaniyogaśce[^336]dantarālaṃ[^337] kathaṃ bhavet |  
+ākāśamantarālaṃ tadato bhedo na sidhyati ||
 
-प्रागभावादिभेदेन संभवी कथमुच्यते ।  
-न शुद्धाकाशदेशस्य सर्वाभावसमानता ॥
+prāgabhāvādibhedena saṃbhavī kathamucyate |  
+na śuddhākāśadeśasya sarvābhāvasamānatā ||
 
 `[p. 34]`
 
-दध्यादिभेदाद्भेदश्चेत् तदसिद्धौ न सिध्यति ।  
-प्रागभावाप्रसिद्धौ च दध्युत्पत्तिः कथं भवेत् ? ॥
+dadhyādibhedādbhedaścet tadasiddhau na sidhyati |  
+prāgabhāvāprasiddhau ca dadhyutpattiḥ kathaṃ bhavet ? ||
 
-उत्पत्तिः[^338] सिध्यते सा चेत्तदा, नास्ति तदा कथम् ? ।  
-नास्तिता पयसो दध्नि क्षीरात् सिद्धौ न सिध्यति ॥
+utpattiḥ[^338] sidhyate sā cettadā, nāsti tadā katham ? |  
+nāstitā payaso dadhni kṣīrāt siddhau na sidhyati ||
 
-प्राक् तस्य सिद्धिर्भूतेति तदाभावो न सिध्यति ।  
-अध्यारोपादभावश्चे[^339]द्वस्तुभावो न सिध्यति ॥
+prāk tasya siddhirbhūteti tadābhāvo na sidhyati |  
+adhyāropādabhāvaśce[^339]dvastubhāvo na sidhyati ||
 
-तदाकारातिरेकेण न चाभावोऽस्ति भाविके ।  
-तस्याभावो बहिः स्याच्चेद्बहिः संवेदनं कुतः ? ॥
+tadākārātirekeṇa na cābhāvo'sti bhāvike |  
+tasyābhāvo bahiḥ syāccedbahiḥ saṃvedanaṃ kutaḥ ? ||
 
-दध्नि [^340]तस्येष्यते भावः केनादः संप्रतीयताम् ? ।  
-अभावेनेति चेत्तत्र त देवेदं विचार्यते ॥
+dadhni [^340]tasyeṣyate bhāvaḥ kenādaḥ saṃpratīyatām ? |  
+abhāveneti cettatra ta devedaṃ vicāryate ||
 
-प्रत्यक्षेण मया दृष्टो भाव इति न विद्यते ।  
-अभावेऽपि प्रतीतिश्चेत् पर्युदासे समाप्यताम् ॥
+pratyakṣeṇa mayā dṛṣṭo bhāva iti na vidyate |  
+abhāve'pi pratītiścet paryudāse samāpyatām ||
 
-नचावस्तुन एते स्युर्भेदादित्यपि सांप्रतम् ।  
-वस्तुत्वं पर्युदासेन तद[^341]स्माभिर्न चेष्यते ॥
+nacāvastuna ete syurbhedādityapi sāṃpratam |  
+vastutvaṃ paryudāsena tada[^341]smābhirna ceṣyate ||
 
-**अथवा--**
+**athavā--**
 
-पारमार्थिकभेदत्वं न सिद्धं नः प्रमाणवत् ।  
-अपारमार्थिको[^342] भेदो न वस्तुत्वस्य साधकः ॥
+pāramārthikabhedatvaṃ na siddhaṃ naḥ pramāṇavat |  
+apāramārthiko[^342] bhedo na vastutvasya sādhakaḥ ||
 
-यद्वानुवृत्ति[^343] व्यावृत्तिबुद्धिग्राह्य इतीरितम् ।  
-न घटादिवदेवास्मा[^344]द्वस्तुत्वस्य प्रसाध्यता[^345] ॥
+yadvānuvṛtti[^343] vyāvṛttibuddhigrāhya itīritam |  
+na ghaṭādivadevāsmā[^344]dvastutvasya prasādhyatā[^345] ||
 
-सांख्यनैयायिकादीनां परस्परविरोधतः[^346] ।  
-भावास्तथा प्रतीयन्ते किं तेषामपि वस्तुता ॥
+sāṃkhyanaiyāyikādīnāṃ parasparavirodhataḥ[^346] |  
+bhāvāstathā pratīyante kiṃ teṣāmapi vastutā ||
 
-तत्रौपचारिकत्वं वा भ्रान्तिर्वापि[^347] यदृच्छया ।  
-न भवत्येव पूर्वोक्ते न भवेद् यदि --- ॥
+tatraupacārikatvaṃ vā bhrāntirvāpi[^347] yadṛcchayā |  
+na bhavatyeva pūrvokte na bhaved yadi --- ||
 
-प्रत्यक्षादेरनुत्पत्तिर्न प्रमाणान्तरात्परा ।  
-प्रत्यक्षान्तरतो वापि ततोऽस्यानुपलब्धिता ॥
+pratyakṣāderanutpattirna pramāṇāntarātparā |  
+pratyakṣāntarato vāpi tato'syānupalabdhitā ||
 
-स्वरूपपररूपाभ्यां वस्तुनः स्यात् परात्मकम् ।  
-स्वरूपेण हि सद्रूपं ततोऽन्या वा सदात्मता ॥
+svarūpapararūpābhyāṃ vastunaḥ syāt parātmakam |  
+svarūpeṇa hi sadrūpaṃ tato'nyā vā sadātmatā ||
 
 `[p. 35]`
 
-ततः स्वरूपमेवास्य परव्यावृत्तिमीक्षते ।  
-यदि स्वरूपाद्व्यावृत्तमसदात्मकता वृथा ॥
+tataḥ svarūpamevāsya paravyāvṛttimīkṣate |  
+yadi svarūpādvyāvṛttamasadātmakatā vṛthā ||
 
-अथाव्यावृत्तमेवेदमसदात्मकता कुतः ? ।  
-यदि तस्योपयोगित्वं[^348] सर्वदा तत् प्रतीयताम् ॥
+athāvyāvṛttamevedamasadātmakatā kutaḥ ? |  
+yadi tasyopayogitvaṃ[^348] sarvadā tat pratīyatām ||
 
-एकत्वे न वस्तुनस्तस्योद्भूतानुद्भूतते[^349] कुतः ? ।  
-नानात्वे वस्तुनस्तस्य कस्मात्तदुभयात्मता[^350] ॥
+ekatve na vastunastasyodbhūtānudbhūtate[^349] kutaḥ ? |  
+nānātve vastunastasya kasmāttadubhayātmatā[^350] ||
 
-जिघृक्षा यदि नाम ः स्या[^351]च्चक्षुः कार्त्स्न्ये हि[^352]तां विना ।  
-न केवलस्य ग्रहणे केनचिद् दृश्यते स्फुटम् ॥
+jighṛkṣā yadi nāma ḥ syā[^351]ccakṣuḥ kārtsnye hi[^352]tāṃ vinā |  
+na kevalasya grahaṇe kenacid dṛśyate sphuṭam ||
 
-तस्योपकारकत्वेन वर्त्तते यस्तदेतरः ।  
-उभयोरपि संवित्त्वा[^353]दुभयानु[^354]गमः कथम् ॥
+tasyopakārakatvena varttate yastadetaraḥ |  
+ubhayorapi saṃvittvā[^353]dubhayānu[^354]gamaḥ katham ||
 
-उभाभ्यामपि संवित्तिर्न भवेदुभ[^355]भावना ।  
-प्रत्यक्षाद्यवतारस्तु भावांशो[^356] गृह्यते यदा ।  
-व्यापारस्तस्य भावांशो न भेदेन कथं भवेत् ॥
+ubhābhyāmapi saṃvittirna bhavedubha[^355]bhāvanā |  
+pratyakṣādyavatārastu bhāvāṃśo[^356] gṛhyate yadā |  
+vyāpārastasya bhāvāṃśo na bhedena kathaṃ bhavet ||
 
-तद्योगादिन्द्रियेणैव नास्तीत्युत्पाद्यते मतिः ।  
-भावांशपर्युदासेऽपि ना[^357]न्यत्राभाव उच्यते ॥
+tadyogādindriyeṇaiva nāstītyutpādyate matiḥ |  
+bhāvāṃśaparyudāse'pi nā[^357]nyatrābhāva ucyate ||
 
-तदन्यत्वं कथं तस्य तद्विलक्षणभावतः ।  
-तद्वै[^358]लक्षण्यमस्यापि देश[^359]कालादिभावतः ॥
+tadanyatvaṃ kathaṃ tasya tadvilakṣaṇabhāvataḥ |  
+tadvai[^358]lakṣaṇyamasyāpi deśa[^359]kālādibhāvataḥ ||
 
-देशभेदादिना भेदो यद्यभावो वृथा भवेत् ।  
-देशादेरप्यभावेन विना भेदः कथं ततः ॥
+deśabhedādinā bhedo yadyabhāvo vṛthā bhavet |  
+deśāderapyabhāvena vinā bhedaḥ kathaṃ tataḥ ||
 
-अभावस्यापि भिन्नत्वे सैव स्यादनवस्थितिः ।  
-[^360]अभावो यदि सर्वात्मनां भेद एव प्रसज्यते ॥
+abhāvasyāpi bhinnatve saiva syādanavasthitiḥ |  
+[^360]abhāvo yadi sarvātmanāṃ bheda eva prasajyate ||
 
-तद्रूपानुप्रवेशेन विना नैव परिस्फुटः ।  
-अनुप्रवेशो भावे हि भेदादन्या गतिः कुतः ॥
+tadrūpānupraveśena vinā naiva parisphuṭaḥ |  
+anupraveśo bhāve hi bhedādanyā gatiḥ kutaḥ ||
 
-कथञ्चित्तस्य भावस्यानुप्रवेशो गतो यदि ।  
-अनुप्रवेशे[^361] तद्रूपे प्रलये च न भेदिता ॥
+kathañcittasya bhāvasyānupraveśo gato yadi |  
+anupraveśe[^361] tadrūpe pralaye ca na bheditā ||
 
 `[p. 36]`
 
-स्वेन रूपेण देशश्चेत् प्रवेशः स कथं मतः ।  
-पररूपेण देशश्चेन्न[^362] तदान्येन वेशिता वेदिता ॥
+svena rūpeṇa deśaścet praveśaḥ sa kathaṃ mataḥ |  
+pararūpeṇa deśaścenna[^362] tadānyena veśitā veditā ||
 
-पररूपेण सति कथं स्वभावो नतु भिद्यते ।  
-सोऽप्येकान्तं[^363] न भिन्नश्चेत् तदेवावर्त्तते पुनः ॥
+pararūpeṇa sati kathaṃ svabhāvo natu bhidyate |  
+so'pyekāntaṃ[^363] na bhinnaścet tadevāvarttate punaḥ ||
 
-धर्मयोर्भेद इष्टश्चेद्[^364] धर्मभेदे[^365] व्यवस्थिते ।  
-धर्मधर्मिव्यवस्थेयं भेदेऽ[^366]सति कथं भवेत् ॥
+dharmayorbheda iṣṭaśced[^364] dharmabhede[^365] vyavasthite |  
+dharmadharmivyavastheyaṃ bhede'[^366]sati kathaṃ bhavet ||
 
-समवायव्यवस्थायां पदार्थान्तरमेव हि ॥
+samavāyavyavasthāyāṃ padārthāntarameva hi ||
 
-गृहीत्वा वस्तुसद्भावं स्मृत्वा च प्रतियोगिनस् म् ।  
-मानसं नास्तिताज्ञानं जायतेऽक्षा[^367]नपेक्षया ॥
+gṛhītvā vastusadbhāvaṃ smṛtvā ca pratiyoginas m |  
+mānasaṃ nāstitājñānaṃ jāyate'kṣā[^367]napekṣayā ||
 
-अन्योन्यसंश्रयः प्रोक्तो जायतेऽ[^368]क्षानपेक्षया ।  
-इत्यनिष्टमतो व्यक्तफलमेतदवस्थितम् ॥
+anyonyasaṃśrayaḥ prokto jāyate'[^368]kṣānapekṣayā |  
+ityaniṣṭamato vyaktaphalametadavasthitam ||
 
-वस्तुनः कारणत्वं हि नास्तीत्यत्रवि निश्चये ।  
-न लिङ्गत्वविनिर्मुक्तस्वभावात् कारण[^369]स्थितिः ॥
+vastunaḥ kāraṇatvaṃ hi nāstītyatravi niścaye |  
+na liṅgatvavinirmuktasvabhāvāt kāraṇa[^369]sthitiḥ ||
 
-केवलं प्रतिभासे हि तदभावे अन्य तदापि वित् ।  
-एतावन्मात्र निष्ठोऽयमभावस्य विनिश्चयः ॥
+kevalaṃ pratibhāse hi tadabhāve anya tadāpi vit |  
+etāvanmātra niṣṭho'yamabhāvasya viniścayaḥ ||
 
-तथैव हि समस्तोऽयं व्यवहारः प्रसिद्धिभाक् ।  
-प्रमाणानामनुत्पत्तेस्तथा भावाभावधर्मता ॥ ?
+tathaiva hi samasto'yaṃ vyavahāraḥ prasiddhibhāk |  
+pramāṇānāmanutpattestathā bhāvābhāvadharmatā || ?
 
-केवलस्य प्रदेशस्य ग्रहणं साध्यसाधने ।  
-अभावोऽनुपलब्धिश्च केवलं प्रतिभासते ॥
+kevalasya pradeśasya grahaṇaṃ sādhyasādhane |  
+abhāvo'nupalabdhiśca kevalaṃ pratibhāsate ||
 
-अत्राभावेऽस्ति तेनास्याः संबन्धे धर्मधर्मिता ।  
-यो न [^370]संनिहितस्तत्र तस्य धर्मस्य नेष्यते ॥
+atrābhāve'sti tenāsyāḥ saṃbandhe dharmadharmitā |  
+yo na [^370]saṃnihitastatra tasya dharmasya neṣyate ||
 
-नैव तस्य प्रमेयत्वं तदभावस्य साधनात् ।  
-अभावेन हि सम्बन्धस्तस्य तादात्म्यलक्षणः ॥
+naiva tasya prameyatvaṃ tadabhāvasya sādhanāt |  
+abhāvena hi sambandhastasya tādātmyalakṣaṇaḥ ||
 
-अतस्तत्रतु तादात्म्याद्[^371] व्यवहारस्य साध्यता ।  
-संयोग[^372]समवायादिसंबन्धः केन नेष्यते ॥
+atastatratu tādātmyād[^371] vyavahārasya sādhyatā |  
+saṃyoga[^372]samavāyādisaṃbandhaḥ kena neṣyate ||
 
 `[p. 37]`
 
-नागृहीतेऽस्ति धर्मत्वं गृहीतेऽ[^373]थाप्यनर्थकम् ।  
-[^374]अभावशब्दवाच्यत्वात् प्र[^375]त्यक्षाद्भिद्यते कथम् ॥
+nāgṛhīte'sti dharmatvaṃ gṛhīte'[^373]thāpyanarthakam |  
+[^374]abhāvaśabdavācyatvāt pra[^375]tyakṣādbhidyate katham ||
 
-प्रमाणआ नामभावोहि प्रमाणेनासहस्थितेः ।  
-अभावो हि प्रमाणेन स्वानुरूपेण विद्यते ॥
+pramāṇaā nāmabhāvohi pramāṇenāsahasthiteḥ |  
+abhāvo hi pramāṇena svānurūpeṇa vidyate ||
 
-प्रमेयत्वादभावो हि न[^376] स्याद् भावात्म[^377]कात् पृथक् ।  
-व्यवहारो भेदतः सिद्धसाधनं परमार्थतः ॥ ?
+prameyatvādabhāvo hi na[^376] syād bhāvātma[^377]kāt pṛthak |  
+vyavahāro bhedataḥ siddhasādhanaṃ paramārthataḥ || ?
 
-असिद्धिर्नहि तत्त्वेन भावाभावस्य भिन्नता ॥
+asiddhirnahi tattvena bhāvābhāvasya bhinnatā ||
 
-इत्यद्भुता[^378]ऽभावनिराक्रियेयं  
-प्रतीतिः संस्पर्शितया प्रबन्धात् ।  
-परीत्य[^379] फल्गु स्फुरितं परेषां  
-सदर्थनीतेरयमेवसारः--॥
+ityadbhutā[^378]'bhāvanirākriyeyaṃ  
+pratītiḥ saṃsparśitayā prabandhāt |  
+parītya[^379] phalgu sphuritaṃ pareṣāṃ  
+sadarthanīterayamevasāraḥ--||
 
-*प्रमाणान्तर्भावः समाप्तः ॥ छ ॥ ठ*
+*pramāṇāntarbhāvaḥ samāptaḥ || cha || ṭha*
 
-[^1]: Ms. ऽकलं कः ।
-[^2]: Ms. तन्नत्वा ।
-[^3]: Ms. न दीनः ।
-[^4]: Ms. वहि ।
-[^5]: Ms. प्रमाणाभावः ।
-[^6]: Ms. अव्यभिचारः प्रसादतः ।
-[^7]: Ms. संशयविपर्ययादबोदादप्रमाणता ।
-[^8]: Ms. स्वरशृङ्गादेः ।
-[^9]: Ms. उपलम्भं विना कृतम् ।
-[^10]: Ms. प्रत्यक्षाभकारं तदन्यत् ।
-[^11]: Ms. व्यतिरिक्तावनास्ति धीः ।
-[^12]: Ms. असंबन्धा ।
-[^13]: Ms. प्रमाणन्तदपि ।
-[^14]: Ms. ततो युक्तं ।
-[^15]: Ms. रत्यति साहसा ।
-[^16]: Ms. किंचित्संभावनायां ।
-[^17]: sic: किञ्चि भावत्त्वं[^16]नायां
-[^18]: Ms. मति ।
-[^19]: Ms. नात्राप्रमाणता ।
-[^20]: Ms. भागिनी ।
-[^21]: Ms. ततस्मागम एवेष्टव्यः ।
-[^22]: Ms. स्तत्संबन्धस्य ।
-[^23]: Ms. तस्मादावगतः ।
-[^24]: Ms. प्रमाणान्तरमानुमानाच्छाब्दमित्यन्यथा भण्यते--।
-[^25]: Ms. सर्वा ।
-[^26]: Ms. वात्थ ।
-[^27]: Ms. धर्मिविशिष्टे ।
-[^28]: Ms. कृतो ।
-[^29]: Ms. अत्र धर्मो इति च संदिग्धलेखो दृश्यते ।
-[^30]: Ms. साध्यते ।
-[^31]: Ms. वाक्यन्नाम ।
-[^32]: Ms. भावो तत्र ।
-[^33]: Ms. राज्य ।
-[^34]: Ms. राहुः ।
-[^35]: sic: तेन राजा[^34] स उच्यते
-[^36]: sic: नचानवगताकारः
-[^37]: sic: नचास्त्यसति
-[^38]: Ms. तस्मात्र ।
-[^39]: Ms. अन्वयोऽनृच ।
-[^40]: Ms. मन्वेतृत्व ।
-[^41]: Ms. न्नित्यवितुत्वा" ।
-[^42]: Ms. दष्टत्वात् ।
-[^43]: Ms. प्रतीपत्तिः ।
-[^44]: Ms. नैव्यर्थ ।
-[^45]: Ms. संकेतावंदेव ।
-[^46]: Ms. व्यञ्जकशवे ।
-[^47]: Ms. क्वचि ।
-[^48]: Ms. न्न ।
-[^49]: Ms. प्रतीतिर्हि ।
-[^50]: Ms. इत्सयासनयात्सर्वो ।
-[^51]: Ms. सान्व ।
-[^52]: sic: इति सात्व[^51]परंपरा
-[^53]: sic: नराणामाशयेदुष्टे
-[^54]: Ms. वेदस्य हि न नरः ।
-[^55]: Ms. विपर्यसोस्त्वसौ ।
-[^56]: Ms. पदार्थो सत्य ।
-[^57]: Ms. किंन्नास्ति ।
-[^58]: Ms. तादृश्यार्थ ।
-[^59]: Ms. पौरुषेया तु ।
-[^60]: Ms. विकल्पार्थं° ।
-[^61]: Ms. किथग ।
-[^62]: Ms. समागमो ।
-[^63]: Ms. वाक्यावाक्यार्थ° ।
-[^64]: Ms. संबन्धोऽस्त्यसत्योऽपि । छन्दोभङ्गभयादत्र सम्बन्धोऽस्ति ह्यसत्योऽपि इति वा पाठः कल्पनीयः ।
-[^65]: Ms. नरयागश्चत् अत्र ।
-[^66]: Ms. संगतिः ।
-[^67]: Ms. कुवेत्येवं ।
-[^68]: Ms. न सामान्येनैव ।
-[^69]: Ms. स्वार्थो विनिश्चयः ।
-[^70]: Ms. संदेहे ।
-[^71]: sic: सामान्यप्रतिपत्कचित्
-[^72]: Ms. संदेहे ।
-[^73]: Ms. व्यवायैव ।
-[^74]: Ms. पूर्वी ।
-[^75]: Ms. उन्मत्ते ।
-[^76]: Ms. संबन्धो वेदाद त्राप्यसत्त्वता ।
-[^77]: Ms. किन्ना ।
-[^78]: Ms. समद्वयम् ।
-[^79]: Ms. किञ्चस्तु । कल्पिस्तु इति वा पाठः । कल्पितस्तु इत्यपि संभाव्यते ।
-[^80]: Ms. निचा । नैवाधिष्ठानता इति संभाव्यते ।
-[^81]: Ms. प्रस्नाधनम् ।
-[^82]: Ms. विकलयिष्यते ।
-[^83]: Ms. प्रतिज्ञार्थेक° ।
-[^84]: Ms. प्रसिज्यते ।
-[^85]: Ms. संबन्धो ।
-[^86]: Ms. गोशब्दमप्रसिद्धत्वं चेत् ।
-[^87]: Ms. संबधुः ।
-[^88]: Ms. संबन्धः ।
-[^89]: Ms. हेतुना ।
-[^90]: Ms. भवते यथा । भवतं यथा ।
-[^91]: Ms. निरूप्यतं ।
-[^92]: Ms. संबन्धोन्नापि ।
-[^93]: Ms. इक्ष्यते ।
-[^94]: Ms. भवोन्नित्य° ।
-[^95]: Ms. वात्वपरम्पग ।
-[^96]: Ms. पुम्वाक्यात् ।
-[^97]: Ms. धियाङ्गतिः ।
-[^98]: Ms. भ्रान्तस्यात्य° ।
-[^99]: Ms. अभ्यासादे विकल्पतः ।
-[^100]: Ms. इत्यथसि ।
-[^101]: sic: प्रमाणान्तर्भावे शाब्दः
-[^102]: Ms. व्यक्ष ।
-[^103]: Ms. मवबाधितुम् ।
-[^104]: Ms. तस्योत्सादृश्येन विशेषतम् ।
-[^105]: Ms. यावके ।
-[^106]: Ms. मायकम् ।
-[^107]: Ms. योगतस्य ।
-[^108]: Ms. गीलिङ्गत्वमर्च्छति । नैयायिकोपमानप्रसङ्गे मिच्छति इति पाठो दृश्यते ।
-[^109]: Ms. सादृश्यन्त ।
-[^110]: Ms. तदन्वपि ।
-[^111]: Ms. वनो ।
-[^112]: sic: मीमांसकोपमानम्
-[^113]: Ms. थैवोपवर्णयंति अस्य लक्षणं ।
-[^114]: Ms. मीक्ष्यते ।
-[^115]: Ms. योगे ।
-[^116]: Ms. अत्र अक्षराधिक्यात् छन्दोदोषः ।
-[^117]: Ms. उपयुक्तोऽय ।
-[^118]: Ms. नेदमुप्रत्यक्षामनुमा पुनः ।
-[^119]: Ms. विशेष ।
-[^120]: Ms. संज्ञायेत्येवं ।
-[^121]: sic: नैयायिकोपमानम्
-[^122]: Ms. निश्चीयते ।
-[^123]: Ms. स्मरणं ।
-[^124]: Ms. तत ।
-[^125]: Ms. दृष्टिः स्मरणगोचरः ।
-[^126]: Ms. स्मरणा तदा ।
-[^127]: Ms. अपूर्वन्तत्वतो ।
-[^128]: Ms. स प्रमादिकम् ।
-[^129]: Ms. अमुक ।
-[^130]: Ms. अनुमानमियमेवै वा ।
-[^131]: Ms. वस्तुत्वन्न ।
-[^132]: Ms. वीक्षित ।
-[^133]: Ms. यया ।
-[^134]: Ms. निश्चित ।
-[^135]: Ms. न्तदेव ।
-[^136]: Ms. अपरापेक्षानैव ।
-[^137]: Ms. अनुमान ।
-[^138]: Ms. -वहम ।
-[^139]: Ms. सन्न ।
-[^140]: sic: व्यवहारेतु तस्याः किं
-[^141]: Ms. किन्नानुमा ।
-[^142]: Ms. स्मरणं संभवि ।
-[^143]: Ms. स्मृतम् ।
-[^144]: Ms. स्मर्यमाणोऽपि ।
-[^145]: Ms. गवयश्चा ।
-[^146]: अयं श्लोकः मीमांसकोपमाने एवमेवास्ति ।
-[^147]: Ms. मातिः ।
-[^148]: Ms. प्राक् दृष्टेः व्यवहारधीः ।
-[^149]: Ms. मिति विज्ञानं ।
-[^150]: Ms. कश्चिदसादृश्यप्रतिपत्तिरिहोत्द्यते ।
-[^151]: Ms. प्रमाणान्तराद्दृष्टमुपमानं ।
-[^152]: Ms. मानन्तु ।
-[^153]: Ms. ज्ञाया ।
-[^154]: Ms. संभवी ।
-[^155]: Ms. बुद्धिस्था ।
-[^156]: Ms. गवयस्तत्र ।
-[^157]: Ms. सतद्रूपपरावृत्ते ।
-[^158]: Ms. गवयार्थश्चेत् ।
-[^159]: Ms. विशेष षं तत्र ग्रहणं । अयं पाठोऽशुद्धः--विशेषे तत्रग्रहणमिति तु कथंचिद्भवितुमर्हति विशेषं तत्र गृह्णाति इति वा ।
-[^160]: Ms. परावृत्तम्वस्तु ।
-[^161]: Ms. यो तु ।
-[^162]: Ms. संबन्धं प्रतीतौ ।
-[^163]: sic: उपमानान्तर्भावो द्वितीयः परिच्छेदः
-[^164]: Ms. दृष्टश्रुतो ।
-[^165]: Ms. ज्ञाता देहाद्देहेन ।
-[^166]: Ms. रनुमितात् ।
-[^167]: Ms. पाना ।
-[^168]: Ms. नभुङ्क्तेत्येवमादि ।
-[^169]: Ms. गोस्तज्ज्ञानग्रह्य ।
-[^170]: Ms. मर्थाप त्रबोधिता ।
-[^171]: Ms. गेहाश्चै बवहिर्भाव ।
-[^172]: Ms. मदाहरेत् ।
-[^173]: Ms. कल्पते ।
-[^174]: Ms. बहिर्भावं ।
-[^175]: Ms. बुद्धौपजायते ।
-[^176]: Ms. चत्ता ।
-[^177]: Ms. बहिवृत्तेन ।
-[^178]: Ms. गेहादुक्त्त्वात ।
-[^179]: Ms. मात्रन्तु ।
-[^180]: Ms. नरपेक्षस्य ।
-[^181]: Ms. विज्ञानन्तदेवेदं ।
-[^182]: Ms. य ।
-[^183]: Ms. रन्यं न ।
-[^184]: sic: नान्यत् प्रतीयते
-[^185]: Ms. पश्चाद्वस्त्वस्त्वनुमानता ।
-[^186]: sic: तत्रासिद्धस्य नेक्षते
-[^187]: Ms. ऽनुपपन्नं हिः ।
-[^188]: sic: नचेत् साऽप्यत्र
-[^189]: sic: तथाचेदनुमानेन
-[^190]: Ms. नातन्यप्रतीयते ।
-[^191]: Ms. सङ्गतिः ।
-[^192]: Ms. नच ।
-[^193]: Ms. व्यतिरेक ।
-[^194]: Ms. मसत्ततो ।
-[^195]: Ms. चे अन्योन्या ।
-[^196]: Ms. कार्याच्छित्वादुपाशनं न शक्यर्थि ।
-[^197]: Ms. शक्त ।
-[^198]: Ms. कार्यदृष्ट्वैव ।
-[^199]: Ms. न संबन्धः शक्तिक्षेपात् पुराकृतः ।
-[^200]: Ms. भासम ।
-[^201]: Ms. पता ।
-[^202]: Ms. चेत् अन्यथा ।
-[^203]: Ms. परित्यागो ।
-[^204]: Ms. नैवार्थः ।
-[^205]: Ms. लब्धत्वात् ।
-[^206]: Ms. देह । दिह इति भवितुमर्हति ।
-[^207]: Ms. कार्यत्वम्वाक्यस्य ।
-[^208]: Ms. परा ।
-[^209]: Ms. तंत्रे च ।
-[^210]: Ms. र्भावक्रोक्ते ।
-[^211]: Ms. आत्मयत् ।
-[^212]: Ms. भावात् न ।
-[^213]: Ms. धर्म ।
-[^214]: Ms. सन्निश्चितः ।
-[^215]: Ms. गृहे भावः ।
-[^216]: Ms. धर्मोऽत एव हि ।
-[^217]: Ms. धर्मणो ।
-[^218]: Ms. प्रतीयता ।
-[^219]: Ms. वा वाचो ।
-[^220]: Ms. प्रमवत्ता ।
-[^221]: Ms. वेलायामत्याधीन ।
-[^222]: Ms. दृष्टत्वात् बहिर्वृत्तेन साधकः ।
-[^223]: Ms. गेहादुत्कलिततश्चैत्रो ।
-[^224]: Ms. सिद्धेन ।
-[^225]: Ms. मात्रान ।
-[^226]: Ms. भावामसद्भावो ।
-[^227]: Ms. सिसाश्रिता ।
-[^228]: Ms. सर्वत्रेत्येन ।
-[^229]: Ms. ज्जीवत्व ।
-[^230]: Ms. प्रसिद्धे ।
-[^231]: Ms. जीवंते ।
-[^232]: Ms. प्रमेयार्थानु प्रवेशस्तु ।
-[^233]: Ms. 8 म ।
-[^234]: Ms. भाषते ।
-[^235]: Ms. मधमानं नमन्य
-[^236]: Ms. भाविना ।
-[^237]: Ms. प्रागेवतेत्येवं ।
-[^238]: Ms. तदैवापगता ।
-[^239]: Ms. स्थानं अन्यदेश ।
-[^240]: Ms. नामी ग्रामौ ।
-[^241]: Ms. नापेक्षौ ।
-[^242]: Ms. सत ।
-[^243]: Ms. किन्न ।
-[^244]: Ms. नैकोनान्य ।
-[^245]: Ms. प्रत्यक्षानुमानयोरेव ।
-[^246]: Ms. किन्न ।
-[^247]: Ms. सन्ध्यतरो ध्रुवम् ।
-[^248]: sic: प्रमाणान्तर्गतौ
-[^249]: Ms. अभावोऽपि ।
-[^250]: Ms. सन्निकृष्स्यट ।
-[^251]: Ms. तत्र भाव प्रमाणात् ।
-[^252]: Ms. घटोपटः ।
-[^253]: Ms. शशशृङ्गं ।
-[^254]: Ms. वैः । वायौ रूपेण तौ सह इति श्लोकवार्त्तिकपाठः ।
-[^255]: Ms. न चावस्तुन एतेस्युरिति श्लोकवार्त्तिकपाठः ।
-[^256]: Ms. कारणादिनः कारणादिना इति च श्लोकवार्त्तिके पाठः ।
-[^257]: Ms. यदस्त्वयम् ।
-[^258]: Ms. कारिकं ।
-[^259]: sic: आत्मनो परिणामो वा
-[^260]: Ms. …स्वरूपाभ्यां ।
-[^261]: Ms. वर्त्तन्तेद्वस्तदेतरः । वर्ततेंशस्तदेतरः इति श्लोकवार्त्तिके पाठः ।
-[^262]: Ms. संवित्तात् ।
-[^263]: Ms. रभुत्पत्तेरभायांशो जिघृक्षते ।
-[^264]: Ms. नह्यन्तत भेदोऽस्ति ।
-[^265]: Ms. धर्मभेदेऽपि ।
-[^266]: Ms. स्थितेः ।
-[^267]: Ms. नास्त्यत्वेद ।
-[^268]: Ms. अक्षा ।
-[^269]: Ms. योयद्भावः ।
-[^270]: Ms. पलत्वेन बलत्वेना ।
-[^271]: Ms. दृष्टि ।
-[^272]: Ms. भवेतान्तद्व ।
-[^273]: Ms. धर्मत्व ।
-[^274]: Ms. यत्र भावोऽस्ति तेनास्य ।
-[^275]: Ms. च सन्निहित ।
-[^276]: Ms. अभावेन तु ।
-[^277]: sic: अभावे[^276] नतु संबन्धो
-[^278]: Ms. ज्ञान मेयेन ।
-[^279]: Ms. समता यादि° संबधौ धे ?
-[^280]: Ms. नाभावस्य प्रमाणत्वं तत्प्रमेयाद्यभावतः--इत्यपि पाठः सम्भवति ।
-[^281]: Ms. भावस्तस्माद्भा° ।
-[^282]: Ms. पृथगिति ।
-[^283]: Ms. यथा भावो ।
-[^284]: Ms. एकोपलम्भानुभावा ।
-[^285]: Ms. सुपरि ।
-[^286]: Ms. प्रमेयो भावनिश्चयः ।
-[^287]: Ms. विविक्तास्यो° ।
-[^288]: Ms. च्चेत ज्ञानभावस्य ।
-[^289]: Ms. निषिद्विहि ।
-[^290]: Ms. नह्यन्यान्युपलभ्येषु ।
-[^291]: Ms. नास्ति नानुपलम्भतः ।
-[^292]: Ms. मानसम्भावं ।
-[^293]: Ms. प्रामाण्यभावः ।
-[^294]: Ms. प्रमेयाभावनितः ।
-[^295]: Ms. अन्योपलम्भावपि किमभावः प्रसिध्यति ।
-[^296]: Ms. चेत् अर्थेनापि ।
-[^297]: Ms. लक्षणादेतत् ।
-[^298]: Ms. काचित् रूपादि ।
-[^299]: Ms. स्यात् अनायासेन ।
-[^300]: Ms. दङ्गतः ।
-[^301]: Ms. व्यवहारमात्रमेवैतत् ।
-[^302]: Ms. ग्राहिण्यो° ।
-[^303]: Ms. भेदाभेदादोयधियोगात् ।
-[^304]: Ms. मिमुच्यते ।
-[^305]: Ms. चेत् अभावो ।
-[^306]: Ms. त्ततस्य ।
-[^307]: Ms. दन्योन्याऽत्रार्थ ।
-[^308]: Ms. पुर्युदासो° ।
-[^309]: Ms. सदृशः तदन्योऽर्थः ।
-[^310]: Ms. °सङ्करः ।
-[^311]: Ms. सङ्कर ।
-[^312]: Ms. °प्रतिषेधोऽपि ।
-[^313]: Ms. नै वायं ।
-[^314]: Ms. विवा ।
-[^315]: Ms. कथन्नाम ।
-[^316]: Ms. दध्यसंसृष्टज्य ।
-[^317]: Ms. असृष्टं ।
-[^318]: Ms. नाव्यक्षतः ।
-[^319]: Ms. संवृसम्बत्यनुमादृते ।
-[^320]: Ms. वृद्धौ ।
-[^321]: Ms. साधारणतार्थस्य यदिनाव्यक्ष ।
-[^322]: Ms. नाव्यक्ष° ।
-[^323]: Ms. अव्यक्षा° ।
-[^324]: Ms. तस्यैवा अभावः ।
-[^325]: Ms. मव्यक्षा ।
-[^326]: Ms. ऽज्ञानपेक्षया ।
-[^327]: Ms. समाशृता ।
-[^328]: Ms. ग्रहण सदा ।
-[^329]: Ms. ततश्चक्रक ।
-[^330]: Ms. प्रसज्य प्रतिषेधोऽयं ।
-[^331]: Ms. श्चेत् ।
-[^332]: Ms. 2स्तदन्यत्र ।
-[^333]: Ms. तद्वयोरपि हि दृश्यत्वे ।
-[^334]: Ms. अव्यावृत्तेषु ।
-[^335]: Ms. नर्दृष्टो ।
-[^336]: Ms. अन्तरात्मनयोगश्चेत् ।
-[^337]: Ms. अनरालं ।
-[^338]: Ms. उत्पत्ते ।
-[^339]: Ms. श्चेत् वस्तु ।
-[^340]: Ms. दस्येष्यते ।
-[^341]: Ms. तस्मास्माभि ।
-[^342]: Ms. अपारमार्थिकभेदो ।
-[^343]: Ms. व्यावृत्त ।
-[^344]: Ms. वास्मात् वस्तु त्वस्य ।
-[^345]: Ms. वस्तु त्वस्य प्रसाध्यताम् ।
-[^346]: Ms. विरोधिनो ।
-[^347]: Ms. °चारिकत्वंभ्रान्तिपूर्वापि यदृच्छ्या
-[^348]: Ms. योगात्पकथं ।
-[^349]: Ms. °स्तस्योद्भूतानुताभूते ।
-[^350]: Ms. कस्मात्तस्योभयात्मता ।
-[^351]: Ms. स्यात् चक्षुः° ।
-[^352]: Ms. सितां ।
-[^353]: Ms. संवित्ता° ।
-[^354]: Ms. °दुभयोरनुगमः
-[^355]: Ms. °भवेदुभपभावना ।
-[^356]: Ms. भावांशो ।
-[^357]: Ms. न तदन्यत्राभाव ।
-[^358]: Ms. तद्वयै° ।
-[^359]: Ms. दशकालादि° ।
-[^360]: छन्दोभङ्गदोषः ।
-[^361]: Ms. 13 अनुवेशे° ।
-[^362]: Ms. देशश्चेत् न ।
-[^363]: Ms. प्येकान्तन्न° ।
-[^364]: Ms. इष्टश्चेत् ।
-[^365]: Ms. धर्मभेदो ।
-[^366]: Ms. भेदे सति ।
-[^367]: Ms. ऽपेक्षानपेक्षया ।
-[^368]: Ms. ऽज्ञा ।
-[^369]: Ms. कारणं ।
-[^370]: Ms. सन्निहित ।
-[^371]: Ms. दातात्म्यात् ।
-[^372]: Ms. संयोगः ।
-[^373]: Ms. गृहीतेष्वप्यनर्थकम् ।
-[^374]: Ms. स भाव° ।
-[^375]: Ms. पक्षादिभिद्यते ।
-[^376]: Ms. नास्याद् ।
-[^377]: Ms. भावात्मता ।
-[^378]: Ms. °द्भुता भाव ।
-[^379]: Ms. विपरीत्य ।
+[^1]: Ms. 'kalaṃ kaḥ |
+[^2]: Ms. tannatvā |
+[^3]: Ms. na dīnaḥ |
+[^4]: Ms. vahi |
+[^5]: Ms. pramāṇābhāvaḥ |
+[^6]: Ms. avyabhicāraḥ prasādataḥ |
+[^7]: Ms. saṃśayaviparyayādabodādapramāṇatā |
+[^8]: Ms. svaraśṛṅgādeḥ |
+[^9]: Ms. upalambhaṃ vinā kṛtam |
+[^10]: Ms. pratyakṣābhakāraṃ tadanyat |
+[^11]: Ms. vyatiriktāvanāsti dhīḥ |
+[^12]: Ms. asaṃbandhā |
+[^13]: Ms. pramāṇantadapi |
+[^14]: Ms. tato yuktaṃ |
+[^15]: Ms. ratyati sāhasā |
+[^16]: Ms. kiṃcitsaṃbhāvanāyāṃ |
+[^17]: sic: kiñci bhāvattvaṃ[^16]nāyāṃ
+[^18]: Ms. mati |
+[^19]: Ms. nātrāpramāṇatā |
+[^20]: Ms. bhāginī |
+[^21]: Ms. tatasmāgama eveṣṭavyaḥ |
+[^22]: Ms. statsaṃbandhasya |
+[^23]: Ms. tasmādāvagataḥ |
+[^24]: Ms. pramāṇāntaramānumānācchābdamityanyathā bhaṇyate--|
+[^25]: Ms. sarvā |
+[^26]: Ms. vāttha |
+[^27]: Ms. dharmiviśiṣṭe |
+[^28]: Ms. kṛto |
+[^29]: Ms. atra dharmo iti ca saṃdigdhalekho dṛśyate |
+[^30]: Ms. sādhyate |
+[^31]: Ms. vākyannāma |
+[^32]: Ms. bhāvo tatra |
+[^33]: Ms. rājya |
+[^34]: Ms. rāhuḥ |
+[^35]: sic: tena rājā[^34] sa ucyate
+[^36]: sic: nacānavagatākāraḥ
+[^37]: sic: nacāstyasati
+[^38]: Ms. tasmātra |
+[^39]: Ms. anvayo'nṛca |
+[^40]: Ms. manvetṛtva |
+[^41]: Ms. nnityavitutvā" |
+[^42]: Ms. daṣṭatvāt |
+[^43]: Ms. pratīpattiḥ |
+[^44]: Ms. naivyartha |
+[^45]: Ms. saṃketāvaṃdeva |
+[^46]: Ms. vyañjakaśave |
+[^47]: Ms. kvaci |
+[^48]: Ms. nna |
+[^49]: Ms. pratītirhi |
+[^50]: Ms. itsayāsanayātsarvo |
+[^51]: Ms. sānva |
+[^52]: sic: iti sātva[^51]paraṃparā
+[^53]: sic: narāṇāmāśayeduṣṭe
+[^54]: Ms. vedasya hi na naraḥ |
+[^55]: Ms. viparyasostvasau |
+[^56]: Ms. padārtho satya |
+[^57]: Ms. kiṃnnāsti |
+[^58]: Ms. tādṛśyārtha |
+[^59]: Ms. pauruṣeyā tu |
+[^60]: Ms. vikalpārthaṃ° |
+[^61]: Ms. kithaga |
+[^62]: Ms. samāgamo |
+[^63]: Ms. vākyāvākyārtha° |
+[^64]: Ms. saṃbandho'styasatyo'pi | chandobhaṅgabhayādatra sambandho'sti hyasatyo'pi iti vā pāṭhaḥ kalpanīyaḥ |
+[^65]: Ms. narayāgaścat atra |
+[^66]: Ms. saṃgatiḥ |
+[^67]: Ms. kuvetyevaṃ |
+[^68]: Ms. na sāmānyenaiva |
+[^69]: Ms. svārtho viniścayaḥ |
+[^70]: Ms. saṃdehe |
+[^71]: sic: sāmānyapratipatkacit
+[^72]: Ms. saṃdehe |
+[^73]: Ms. vyavāyaiva |
+[^74]: Ms. pūrvī |
+[^75]: Ms. unmatte |
+[^76]: Ms. saṃbandho vedāda trāpyasattvatā |
+[^77]: Ms. kinnā |
+[^78]: Ms. samadvayam |
+[^79]: Ms. kiñcastu | kalpistu iti vā pāṭhaḥ | kalpitastu ityapi saṃbhāvyate |
+[^80]: Ms. nicā | naivādhiṣṭhānatā iti saṃbhāvyate |
+[^81]: Ms. prasnādhanam |
+[^82]: Ms. vikalayiṣyate |
+[^83]: Ms. pratijñārtheka° |
+[^84]: Ms. prasijyate |
+[^85]: Ms. saṃbandho |
+[^86]: Ms. gośabdamaprasiddhatvaṃ cet |
+[^87]: Ms. saṃbadhuḥ |
+[^88]: Ms. saṃbandhaḥ |
+[^89]: Ms. hetunā |
+[^90]: Ms. bhavate yathā | bhavataṃ yathā |
+[^91]: Ms. nirūpyataṃ |
+[^92]: Ms. saṃbandhonnāpi |
+[^93]: Ms. ikṣyate |
+[^94]: Ms. bhavonnitya° |
+[^95]: Ms. vātvaparampaga |
+[^96]: Ms. pumvākyāt |
+[^97]: Ms. dhiyāṅgatiḥ |
+[^98]: Ms. bhrāntasyātya° |
+[^99]: Ms. abhyāsāde vikalpataḥ |
+[^100]: Ms. ityathasi |
+[^101]: sic: pramāṇāntarbhāve śābdaḥ
+[^102]: Ms. vyakṣa |
+[^103]: Ms. mavabādhitum |
+[^104]: Ms. tasyotsādṛśyena viśeṣatam |
+[^105]: Ms. yāvake |
+[^106]: Ms. māyakam |
+[^107]: Ms. yogatasya |
+[^108]: Ms. gīliṅgatvamarcchati | naiyāyikopamānaprasaṅge micchati iti pāṭho dṛśyate |
+[^109]: Ms. sādṛśyanta |
+[^110]: Ms. tadanvapi |
+[^111]: Ms. vano |
+[^112]: sic: mīmāṃsakopamānam
+[^113]: Ms. thaivopavarṇayaṃti asya lakṣaṇaṃ |
+[^114]: Ms. mīkṣyate |
+[^115]: Ms. yoge |
+[^116]: Ms. atra akṣarādhikyāt chandodoṣaḥ |
+[^117]: Ms. upayukto'ya |
+[^118]: Ms. nedamupratyakṣāmanumā punaḥ |
+[^119]: Ms. viśeṣa |
+[^120]: Ms. saṃjñāyetyevaṃ |
+[^121]: sic: naiyāyikopamānam
+[^122]: Ms. niścīyate |
+[^123]: Ms. smaraṇaṃ |
+[^124]: Ms. tata |
+[^125]: Ms. dṛṣṭiḥ smaraṇagocaraḥ |
+[^126]: Ms. smaraṇā tadā |
+[^127]: Ms. apūrvantatvato |
+[^128]: Ms. sa pramādikam |
+[^129]: Ms. amuka |
+[^130]: Ms. anumānamiyamevai vā |
+[^131]: Ms. vastutvanna |
+[^132]: Ms. vīkṣita |
+[^133]: Ms. yayā |
+[^134]: Ms. niścita |
+[^135]: Ms. ntadeva |
+[^136]: Ms. aparāpekṣānaiva |
+[^137]: Ms. anumāna |
+[^138]: Ms. -vahama |
+[^139]: Ms. sanna |
+[^140]: sic: vyavahāretu tasyāḥ kiṃ
+[^141]: Ms. kinnānumā |
+[^142]: Ms. smaraṇaṃ saṃbhavi |
+[^143]: Ms. smṛtam |
+[^144]: Ms. smaryamāṇo'pi |
+[^145]: Ms. gavayaścā |
+[^146]: ayaṃ ślokaḥ mīmāṃsakopamāne evamevāsti |
+[^147]: Ms. mātiḥ |
+[^148]: Ms. prāk dṛṣṭeḥ vyavahāradhīḥ |
+[^149]: Ms. miti vijñānaṃ |
+[^150]: Ms. kaścidasādṛśyapratipattirihotdyate |
+[^151]: Ms. pramāṇāntarāddṛṣṭamupamānaṃ |
+[^152]: Ms. mānantu |
+[^153]: Ms. jñāyā |
+[^154]: Ms. saṃbhavī |
+[^155]: Ms. buddhisthā |
+[^156]: Ms. gavayastatra |
+[^157]: Ms. satadrūpaparāvṛtte |
+[^158]: Ms. gavayārthaścet |
+[^159]: Ms. viśeṣa ṣaṃ tatra grahaṇaṃ | ayaṃ pāṭho'śuddhaḥ--viśeṣe tatragrahaṇamiti tu kathaṃcidbhavitumarhati viśeṣaṃ tatra gṛhṇāti iti vā |
+[^160]: Ms. parāvṛttamvastu |
+[^161]: Ms. yo tu |
+[^162]: Ms. saṃbandhaṃ pratītau |
+[^163]: sic: upamānāntarbhāvo dvitīyaḥ paricchedaḥ
+[^164]: Ms. dṛṣṭaśruto |
+[^165]: Ms. jñātā dehāddehena |
+[^166]: Ms. ranumitāt |
+[^167]: Ms. pānā |
+[^168]: Ms. nabhuṅktetyevamādi |
+[^169]: Ms. gostajjñānagrahya |
+[^170]: Ms. marthāpa trabodhitā |
+[^171]: Ms. gehāścai bavahirbhāva |
+[^172]: Ms. madāharet |
+[^173]: Ms. kalpate |
+[^174]: Ms. bahirbhāvaṃ |
+[^175]: Ms. buddhaupajāyate |
+[^176]: Ms. cattā |
+[^177]: Ms. bahivṛttena |
+[^178]: Ms. gehādukttvāta |
+[^179]: Ms. mātrantu |
+[^180]: Ms. narapekṣasya |
+[^181]: Ms. vijñānantadevedaṃ |
+[^182]: Ms. ya |
+[^183]: Ms. ranyaṃ na |
+[^184]: sic: nānyat pratīyate
+[^185]: Ms. paścādvastvastvanumānatā |
+[^186]: sic: tatrāsiddhasya nekṣate
+[^187]: Ms. 'nupapannaṃ hiḥ |
+[^188]: sic: nacet sā'pyatra
+[^189]: sic: tathācedanumānena
+[^190]: Ms. nātanyapratīyate |
+[^191]: Ms. saṅgatiḥ |
+[^192]: Ms. naca |
+[^193]: Ms. vyatireka |
+[^194]: Ms. masattato |
+[^195]: Ms. ce anyonyā |
+[^196]: Ms. kāryācchitvādupāśanaṃ na śakyarthi |
+[^197]: Ms. śakta |
+[^198]: Ms. kāryadṛṣṭvaiva |
+[^199]: Ms. na saṃbandhaḥ śaktikṣepāt purākṛtaḥ |
+[^200]: Ms. bhāsama |
+[^201]: Ms. patā |
+[^202]: Ms. cet anyathā |
+[^203]: Ms. parityāgo |
+[^204]: Ms. naivārthaḥ |
+[^205]: Ms. labdhatvāt |
+[^206]: Ms. deha | diha iti bhavitumarhati |
+[^207]: Ms. kāryatvamvākyasya |
+[^208]: Ms. parā |
+[^209]: Ms. taṃtre ca |
+[^210]: Ms. rbhāvakrokte |
+[^211]: Ms. ātmayat |
+[^212]: Ms. bhāvāt na |
+[^213]: Ms. dharma |
+[^214]: Ms. sanniścitaḥ |
+[^215]: Ms. gṛhe bhāvaḥ |
+[^216]: Ms. dharmo'ta eva hi |
+[^217]: Ms. dharmaṇo |
+[^218]: Ms. pratīyatā |
+[^219]: Ms. vā vāco |
+[^220]: Ms. pramavattā |
+[^221]: Ms. velāyāmatyādhīna |
+[^222]: Ms. dṛṣṭatvāt bahirvṛttena sādhakaḥ |
+[^223]: Ms. gehādutkalitataścaitro |
+[^224]: Ms. siddhena |
+[^225]: Ms. mātrāna |
+[^226]: Ms. bhāvāmasadbhāvo |
+[^227]: Ms. sisāśritā |
+[^228]: Ms. sarvatretyena |
+[^229]: Ms. jjīvatva |
+[^230]: Ms. prasiddhe |
+[^231]: Ms. jīvaṃte |
+[^232]: Ms. prameyārthānu praveśastu |
+[^233]: Ms. 8 ma |
+[^234]: Ms. bhāṣate |
+[^235]: Ms. madhamānaṃ namanya
+[^236]: Ms. bhāvinā |
+[^237]: Ms. prāgevatetyevaṃ |
+[^238]: Ms. tadaivāpagatā |
+[^239]: Ms. sthānaṃ anyadeśa |
+[^240]: Ms. nāmī grāmau |
+[^241]: Ms. nāpekṣau |
+[^242]: Ms. sata |
+[^243]: Ms. kinna |
+[^244]: Ms. naikonānya |
+[^245]: Ms. pratyakṣānumānayoreva |
+[^246]: Ms. kinna |
+[^247]: Ms. sandhyataro dhruvam |
+[^248]: sic: pramāṇāntargatau
+[^249]: Ms. abhāvo'pi |
+[^250]: Ms. sannikṛṣsyaṭa |
+[^251]: Ms. tatra bhāva pramāṇāt |
+[^252]: Ms. ghaṭopaṭaḥ |
+[^253]: Ms. śaśaśṛṅgaṃ |
+[^254]: Ms. vaiḥ | vāyau rūpeṇa tau saha iti ślokavārttikapāṭhaḥ |
+[^255]: Ms. na cāvastuna etesyuriti ślokavārttikapāṭhaḥ |
+[^256]: Ms. kāraṇādinaḥ kāraṇādinā iti ca ślokavārttike pāṭhaḥ |
+[^257]: Ms. yadastvayam |
+[^258]: Ms. kārikaṃ |
+[^259]: sic: ātmano pariṇāmo vā
+[^260]: Ms. …svarūpābhyāṃ |
+[^261]: Ms. varttantedvastadetaraḥ | vartateṃśastadetaraḥ iti ślokavārttike pāṭhaḥ |
+[^262]: Ms. saṃvittāt |
+[^263]: Ms. rabhutpatterabhāyāṃśo jighṛkṣate |
+[^264]: Ms. nahyantata bhedo'sti |
+[^265]: Ms. dharmabhede'pi |
+[^266]: Ms. sthiteḥ |
+[^267]: Ms. nāstyatveda |
+[^268]: Ms. akṣā |
+[^269]: Ms. yoyadbhāvaḥ |
+[^270]: Ms. palatvena balatvenā |
+[^271]: Ms. dṛṣṭi |
+[^272]: Ms. bhavetāntadva |
+[^273]: Ms. dharmatva |
+[^274]: Ms. yatra bhāvo'sti tenāsya |
+[^275]: Ms. ca sannihita |
+[^276]: Ms. abhāvena tu |
+[^277]: sic: abhāve[^276] natu saṃbandho
+[^278]: Ms. jñāna meyena |
+[^279]: Ms. samatā yādi° saṃbadhau dhe ?
+[^280]: Ms. nābhāvasya pramāṇatvaṃ tatprameyādyabhāvataḥ--ityapi pāṭhaḥ sambhavati |
+[^281]: Ms. bhāvastasmādbhā° |
+[^282]: Ms. pṛthagiti |
+[^283]: Ms. yathā bhāvo |
+[^284]: Ms. ekopalambhānubhāvā |
+[^285]: Ms. supari |
+[^286]: Ms. prameyo bhāvaniścayaḥ |
+[^287]: Ms. viviktāsyo° |
+[^288]: Ms. cceta jñānabhāvasya |
+[^289]: Ms. niṣidvihi |
+[^290]: Ms. nahyanyānyupalabhyeṣu |
+[^291]: Ms. nāsti nānupalambhataḥ |
+[^292]: Ms. mānasambhāvaṃ |
+[^293]: Ms. prāmāṇyabhāvaḥ |
+[^294]: Ms. prameyābhāvanitaḥ |
+[^295]: Ms. anyopalambhāvapi kimabhāvaḥ prasidhyati |
+[^296]: Ms. cet arthenāpi |
+[^297]: Ms. lakṣaṇādetat |
+[^298]: Ms. kācit rūpādi |
+[^299]: Ms. syāt anāyāsena |
+[^300]: Ms. daṅgataḥ |
+[^301]: Ms. vyavahāramātramevaitat |
+[^302]: Ms. grāhiṇyo° |
+[^303]: Ms. bhedābhedādoyadhiyogāt |
+[^304]: Ms. mimucyate |
+[^305]: Ms. cet abhāvo |
+[^306]: Ms. ttatasya |
+[^307]: Ms. danyonyā'trārtha |
+[^308]: Ms. puryudāso° |
+[^309]: Ms. sadṛśaḥ tadanyo'rthaḥ |
+[^310]: Ms. °saṅkaraḥ |
+[^311]: Ms. saṅkara |
+[^312]: Ms. °pratiṣedho'pi |
+[^313]: Ms. nai vāyaṃ |
+[^314]: Ms. vivā |
+[^315]: Ms. kathannāma |
+[^316]: Ms. dadhyasaṃsṛṣṭajya |
+[^317]: Ms. asṛṣṭaṃ |
+[^318]: Ms. nāvyakṣataḥ |
+[^319]: Ms. saṃvṛsambatyanumādṛte |
+[^320]: Ms. vṛddhau |
+[^321]: Ms. sādhāraṇatārthasya yadināvyakṣa |
+[^322]: Ms. nāvyakṣa° |
+[^323]: Ms. avyakṣā° |
+[^324]: Ms. tasyaivā abhāvaḥ |
+[^325]: Ms. mavyakṣā |
+[^326]: Ms. 'jñānapekṣayā |
+[^327]: Ms. samāśṛtā |
+[^328]: Ms. grahaṇa sadā |
+[^329]: Ms. tataścakraka |
+[^330]: Ms. prasajya pratiṣedho'yaṃ |
+[^331]: Ms. ścet |
+[^332]: Ms. 2stadanyatra |
+[^333]: Ms. tadvayorapi hi dṛśyatve |
+[^334]: Ms. avyāvṛtteṣu |
+[^335]: Ms. nardṛṣṭo |
+[^336]: Ms. antarātmanayogaścet |
+[^337]: Ms. anarālaṃ |
+[^338]: Ms. utpatte |
+[^339]: Ms. ścet vastu |
+[^340]: Ms. dasyeṣyate |
+[^341]: Ms. tasmāsmābhi |
+[^342]: Ms. apāramārthikabhedo |
+[^343]: Ms. vyāvṛtta |
+[^344]: Ms. vāsmāt vastu tvasya |
+[^345]: Ms. vastu tvasya prasādhyatām |
+[^346]: Ms. virodhino |
+[^347]: Ms. °cārikatvaṃbhrāntipūrvāpi yadṛcchyā
+[^348]: Ms. yogātpakathaṃ |
+[^349]: Ms. °stasyodbhūtānutābhūte |
+[^350]: Ms. kasmāttasyobhayātmatā |
+[^351]: Ms. syāt cakṣuḥ° |
+[^352]: Ms. sitāṃ |
+[^353]: Ms. saṃvittā° |
+[^354]: Ms. °dubhayoranugamaḥ
+[^355]: Ms. °bhavedubhapabhāvanā |
+[^356]: Ms. bhāvāṃśo |
+[^357]: Ms. na tadanyatrābhāva |
+[^358]: Ms. tadvayai° |
+[^359]: Ms. daśakālādi° |
+[^360]: chandobhaṅgadoṣaḥ |
+[^361]: Ms. 13 anuveśe° |
+[^362]: Ms. deśaścet na |
+[^363]: Ms. pyekāntanna° |
+[^364]: Ms. iṣṭaścet |
+[^365]: Ms. dharmabhedo |
+[^366]: Ms. bhede sati |
+[^367]: Ms. 'pekṣānapekṣayā |
+[^368]: Ms. 'jñā |
+[^369]: Ms. kāraṇaṃ |
+[^370]: Ms. sannihita |
+[^371]: Ms. dātātmyāt |
+[^372]: Ms. saṃyogaḥ |
+[^373]: Ms. gṛhīteṣvapyanarthakam |
+[^374]: Ms. sa bhāva° |
+[^375]: Ms. pakṣādibhidyate |
+[^376]: Ms. nāsyād |
+[^377]: Ms. bhāvātmatā |
+[^378]: Ms. °dbhutā bhāva |
+[^379]: Ms. viparītya |

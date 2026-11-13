@@ -5,7 +5,7 @@ converted from TEI P5 XML to Markdown. They are part of [MEOBTIS](https://meobti
 texts in Sanskrit, alongside [meobtis/gretil](https://github.com/meobtis/gretil) and
 [meobtis/dsbc](https://github.com/meobtis/dsbc).
 
-**23 texts**, mostly Buddhist epistemology and logic (the Pramāṇavārttika and its commentaries, Dharmottara, Jitāri,
+**23 texts**, 14 in Devanāgarī and 9 in IAST, and an IAST version of every Devanāgarī text (37 files). Mostly Buddhist epistemology and logic (the Pramāṇavārttika and its commentaries, Dharmottara, Jitāri,
 Ratnakīrti, Jñānaśrīmitra, Mokṣākaragupta), plus the *Tattvasaṅgrahapañjikā*, Āryadeva's *Caryāmelāpakapradīpa*
 and the *Kāvyādarśa* with Ratnaśrījñāna's commentary. See [texts/CATALOG.md](texts/CATALOG.md). The texts are converted
 from SARIT-corpus commit [`1eac9ee0b0`](https://github.com/sarit/SARIT-corpus/tree/1eac9ee0b055c8d11147edac4a75c76008ccc363).
@@ -33,8 +33,8 @@ named in `source_edition`.
 ```
 texts/
 ├── CATALOG.md          catalogue with links to each Markdown file and its TEI XML
-├── devanagari/         texts in Devanāgarī (12)
-└── romanized/          texts in IAST (11)
+├── devanagari/         texts in Devanāgarī (14)
+└── romanized/          texts in IAST: 9 as edited, and 14 transliterated from the Devanāgarī texts
 data/manifest.json      the texts converted: SARIT file, title, category
 src/sarit/              the converter (Python, run with uv)
 ```
@@ -55,6 +55,35 @@ licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 ```
 
+## IAST versions of the Devanāgarī texts
+
+Most of SARIT's Buddhist texts are in Devanāgarī, so each one also has an IAST version in `texts/romanized/`, with the
+same file name. They are **machine transliterations** of the Devanāgarī edition, made with
+[Aksharamukha](https://www.aksharamukha.com/python), and the Devanāgarī text remains the authoritative one. A
+transliterated file says so in its front matter:
+
+```yaml
+sarit_id: jitari-jatinirakrti-iast        # the Devanāgarī text's id, with -iast
+script: romanized
+transliterated_from: texts/devanagari/Tarkabhāṣā.md
+transliteration:
+  tool: Aksharamukha 2.3
+  from: Devanagari
+  to: IAST
+```
+
+Only Devanāgarī characters are transliterated. Markdown, editorial marks, page numbers, numbers and Latin text (for
+example the German or English notes) are unchanged, and the structure of the file stays the same, line for line. Three
+conventions: the dandas `।` and `॥` are written `|` and `||` (as in GRETIL and DSBC; Aksharamukha's own output would be
+`.` and `..`); the abbreviation sign `॰` is written `°` (as in SARIT's own IAST texts); and a nukta is dropped, because in
+Sanskrit texts it is a typing artefact (`गौड़` is *gauḍa*, `गाढ़` *gāḍha*).
+
+To check that Aksharamukha follows the usual IAST conventions, I compared it with the human-keyed IAST of the
+[Digital Sanskrit Buddhist Canon](https://github.com/meobtis/dsbc): for 338 DSBC works with both a Devanāgarī and a
+romanised edition, the transliterated Devanāgarī agrees with the romanised edition word for word in the median case
+(0.999, ignoring spelling of nasals and punctuation). Differences come from the two editions being keyed
+independently.
+
 ## Conversion conventions
 
 TEI is richer than Markdown. The conversion keeps the text readable and keeps what a reader needs to cite it:
@@ -70,6 +99,8 @@ TEI is richer than Markdown. The conversion keeps the text readable and keeps wh
   manuscripts, and line breaks, are omitted; a word split across a line break is joined.
 - **Headings** follow the `div`/`head` structure. Tables become Markdown tables.
 - The text's own characters are kept as they are, except that Markdown and HTML control characters are escaped.
+- Whether a text is `devanagari` or `romanized` is decided from its characters, not from its `xml:lang`: some Devanāgarī
+  texts in SARIT carry no language tag.
 
 What is **not** carried over: manuscript descriptions and other header material beyond the fields above (see the TEI
 XML), and the precise layout of the printed edition.
@@ -85,12 +116,13 @@ SARIT-corpus has 83 texts. This repository has the Buddhist ones, excluding:
 
 ## Usage
 
-Requires [uv](https://docs.astral.sh/uv/).
+Requires [uv](https://docs.astral.sh/uv/). The project pins Python 3.12, because Aksharamukha 2.3 does not run on Python 3.14 or later.
 
 ```bash
 uv sync
 uv run sarit sync       # clone or update SARIT-corpus into data/raw/ (git-ignored)
-uv run sarit convert    # convert the texts in data/manifest.json to texts/
+uv run sarit convert    # convert the texts in data/manifest.json to texts/, then write the IAST versions
+uv run sarit transliterate   # only (re)write the IAST versions of the Devanāgarī texts
 uv run sarit info
 ```
 

@@ -10,6 +10,7 @@ from lxml import etree
 
 from .config import CORPUS_DIR, CORPUS_REPO, CORPUS_WEB, MANIFEST_PATH, RAW_DIR, TEXTS_DIR
 from .converter import TeiConverter, header_authors, header_metadata
+from .translit import capitalise, devanagari_to_iast, tool_version
 
 ILLEGAL = re.compile(r'[/\\:*?"<>|]+')
 
@@ -55,6 +56,10 @@ def convert(only):
     if not (CORPUS_DIR / ".git").exists():
         raise click.ClickException("Run 'sarit sync' first.")
     commit = git("rev-parse", "HEAD", cwd=CORPUS_DIR)
+    if not only:  # start clean, so that a text that changes script does not leave a stale file behind
+        for sub in ("devanagari", "romanized"):
+            for old in (TEXTS_DIR / sub).glob("*.md"):
+                old.unlink()
     entries = [e for e in load_manifest() if not only or e["id"] == only]
     written = []
     for entry in entries:
@@ -92,25 +97,80 @@ def convert(only):
         written.append((entry, script, path, len(conv.notes), path.stat().st_size))
         click.echo(f"  {entry['id']:32} {script:11} {path.stat().st_size // 1024:5} KB  {len(conv.notes):5} notes → {path.relative_to(TEXTS_DIR.parent)}")
 
-    if not only:
-        write_catalog(written, commit)
     click.echo(f"Converted {len(written)} texts.")
+    if not only:
+        make_romanized()
+        write_catalog(commit)
 
 
-def write_catalog(written, commit):
+def read_text(path: Path):
+    """Split a Markdown file into (front matter dict, body)."""
+    _, head, body = path.read_text(encoding="utf-8").split("---\n", 2)
+    return yaml.safe_load(head), body
+
+
+def make_romanized() -> int:
+    """Write an IAST version of every Devanāgarī text to texts/romanized/ (see ``sarit transliterate``)."""
+    count = 0
+    out_dir = TEXTS_DIR / "romanized"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    version = tool_version()
+    for path in sorted((TEXTS_DIR / "devanagari").glob("*.md")):
+        fm, body = read_text(path)
+        target = out_dir / path.name
+        if target.exists() and "transliterated_from" not in read_text(target)[0]:
+            raise click.ClickException(f"{target} exists and is not a transliteration; refusing to overwrite it")
+        new = {}
+        for key, value in fm.items():
+            if key == "sarit_id":
+                new[key] = f"{value}-iast"
+            elif key == "script":
+                new[key] = "romanized"
+                new["transliterated_from"] = f"texts/devanagari/{path.name}"
+                new["transliteration"] = {
+                    "tool": version,
+                    "from": "Devanagari",
+                    "to": "IAST",
+                    "note": "Machine transliteration of the Devanāgarī edition, which is the authoritative text. "
+                    "Dandas are written | and ||.",
+                }
+            elif key == "changes":
+                new[key] = f"{value} Transliterated from Devanāgarī to IAST with {version}."
+            else:
+                new[key] = value
+        head = yaml.dump(new, allow_unicode=True, default_flow_style=False, sort_keys=False, width=100).strip()
+        target.write_text(f"---\n{head}\n---\n{devanagari_to_iast(body)}", encoding="utf-8")
+        count += 1
+        click.echo(f"  IAST   {path.stem[:50]:50} {target.stat().st_size // 1024:5} KB")
+    return count
+
+
+@main.command()
+def transliterate():
+    """Write an IAST version of every Devanāgarī text to texts/romanized/ with Aksharamukha."""
+    n = make_romanized()
+    write_catalog(git("rev-parse", "HEAD", cwd=CORPUS_DIR) if (CORPUS_DIR / ".git").exists() else "")
+    click.echo(f"Transliterated {n} texts.")
+
+
+def write_catalog(commit: str):
+    files = sorted(TEXTS_DIR.glob("*/*.md"), key=lambda p: (read_text(p)[0]["title"].lower(), p.parent.name))
+    commit = commit or read_text(files[0])[0].get("sarit_commit", "")
     lines = [
         "# SARIT Buddhist texts: catalog\n",
         f"Buddhist Sanskrit texts from [SARIT]({CORPUS_WEB}) (Search and Retrieval of Indic Texts), converted to Markdown "
-        f"from commit [`{commit[:10]}`]({CORPUS_WEB}/tree/{commit}).\n",
-        f"**Total texts:** {len(written)}\n",
+        f"from commit [`{commit[:10]}`]({CORPUS_WEB}/tree/{commit}). Every text in Devanāgarī also has an IAST version, "
+        "transliterated with Aksharamukha.\n",
+        f"**Total files:** {len(files)}\n",
         "| Title | Author | Script | Licence | Markdown | TEI XML |",
         "|---|---|---|---|---|---|",
     ]
-    for entry, script, path, _notes, _size in written:
-        fm = yaml.safe_load(path.read_text(encoding="utf-8").split("---", 2)[1])
+    for path in files:
+        fm, _ = read_text(path)
         rel = path.relative_to(TEXTS_DIR)
+        script = fm["script"] + (" (transliterated)" if "transliterated_from" in fm else "")
         lines.append(
-            f"| {entry['title']} | {fm.get('author', '')} | {script} | {fm.get('licence', '')} | "
+            f"| {fm['title']} | {fm.get('author', '')} | {script} | {fm.get('licence', '')} | "
             f"[{rel.stem}]({rel.as_posix().replace(' ', '%20')}) | [XML]({fm['source_url']}) |"
         )
     (TEXTS_DIR / "CATALOG.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
