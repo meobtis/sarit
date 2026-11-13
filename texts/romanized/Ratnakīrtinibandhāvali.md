@@ -1,6 +1,8 @@
 ---
 title: Ratnakīrtinibandhāvali
 category: Buddhist Epistemology and Logic
+buddhist: true
+language: sa
 sarit_id: ratnakirti-nibandhavali
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/ratnakirti-nibandhavali.xml
 script: romanized
@@ -2027,11 +2029,265 @@ ityādivārtikavyākhyānabhāṣyam | ātmavādas tarhi prasakta iti cet | na c
 
 ## References
 
-Erich Frauwallner *Beiträge zur Apohalehre II: Dharmottara* *Wiener Zeitschrift für die Kunde des Morgenlandes* 1937 233--287 44 Gudrun Bühnemann *Der Allwissende Buddha: Ein Beweis und seine Probleme: Ratnakīrti’s Sarvajñasiddhi* 1980 Arbeitskreis für Tibetische und Buddhistische Studien Wien *Tibetan Sanskrit Works Series* 3 Shinya Moriyama *An Annotated Japanese Translation of Ratnakīrti's Citrādvaitaprakāśavāda (1)* *South Asian Classical Studies* 2011 51–92 6 Shinya Moriyama *An Annotated Japanese Translation of Ratnakīrti's Citrādvaitaprakāśavāda (2)* *South Asian Classical Studies* 2012 135–167 7 Ratnākaraśānti's Prajñāpāramitopadeśa. sde dge 4079, sems tsam, hi, 133b7--162b1; Peking 5579, sems tsam, ku, 151a4-184b6 (vol.114, p.236-250); Narthang ku 153b5-187b7; Kinsha 3578, ku 196b1 (p.99-3-1).[^137] Lawrence J. McCrea Parimal G. Patil *Traditionalism and Innovation: Philosophy, Exegesis, and Intellectual History in Jñānaśrīmitra’s Apohaprakaraṇa* *Journal of Indian Philosophy* 2006 303--366 34.4 Citrādvaitaprakāśavāda, in Ratnakīrtinibandhāvaliḥ (Buddhist Nyāya Works of Ratnakīrti), pp. 129--144. Vācaspatimiśra. “Nyāyavārttikatātparyaṭīkā”. In: Nyāyavārttikatātparyaṭīkā of Vācaspatimiśra. Ed. by Anantalal Thakur. New Delhi: Indian Council of Philosophical Research, 1996. Vācaspatimiśra. “Nyāyakaṇikā”. In: Vidhiviveka of Śrī Maṇḍana Miśra With the Commentary Nyāyakaṇikā of Vācaspati Miśra. Ed. by Mahaprabhu Lal Goswami. Varanasi: Tara Printing Works, 1984. Jñānaśrīmitra. “Sākārasiddhiśāstram”. In: Jñānaśrīmitranibandhāvali. Ed. by Anantalal Thakur. 2nd ed. Tibetan Sanskrit Works Series 5. Patna: Kashi Prasad Jayaswal Research Institute, 1987, 367–513. *Jaimini: Mimamsasutra, with Sabara's Bhasya, Adhyayas 1-7* Based on six editions (details see below). Input by Andreas Pohlus http://gretil.sub.uni-goettingen.de/gretil/1\_sanskr/6\_sastra/3\_phil/mimamsa/msbh1-7u.htm *Mīmāṃsāślokavarttikakāśikā* Sucaritamiśra [^138] Mokṣākaragupta. “Tarkabhāṣā”. In: Tarkabhāṣā of Mokṣākara Gupta. Ed. by Embar Krishnamacharya. Gaekwad’s Oriental Series 94. Baroda: Oriental Institute, 1942, 1–39 Mokṣākaragupta. “Tarkabhāṣa”. In: Tarkabhāṣa and Vādasthāna of Mokṣākaragupta and Jitāripāda. Ed. by H.R. Rangaswami Iyengar. 2nd ed. Mysore: The Hindusthan Press, 1952, 1–71. Krasser, H. (2002). Śaṅkaranandanas Īśvarāpākaraṇasaṅkṣepa. 1: Texte. Wien: Verl. der Österr. Akad. der Wiss. Krasser, H. (2002). Śaṅkaranandanas Īśvarāpākaraṇasaṅkṣepa. 2: Annotierte Übersetzungen und Studie zur Auseinandersetzung über die Existenz Gottes. Wien: Verl. der Österr. Akad. der Wiss. Vādidevasūri. Syādvādaratnākara. In: Śrīmad Vādidevasūriviracitaḥ Pramāṇanayatattvālokālaṅkāraḥ Tadvyākhyā ca Syādvādaratnākaraḥ, ed. by Motīlāl Lādhājī. Puṇyapattana: Lakṣmaṇ Bhāurāv Kokāṭe, 1926--30
+Erich Frauwallner *Beiträge zur Apohalehre II: Dharmottara* *Wiener Zeitschrift für die Kunde des Morgenlandes* 1937 233--287 44 Gudrun Bühnemann *Der Allwissende Buddha: Ein Beweis und seine Probleme: Ratnakīrti’s Sarvajñasiddhi* 1980 Arbeitskreis für Tibetische und Buddhistische Studien Wien *Tibetan Sanskrit Works Series* 3 Shinya Moriyama *An Annotated Japanese Translation of Ratnakīrti's Citrādvaitaprakāśavāda (1)* *South Asian Classical Studies* 2011 51–92 6 Shinya Moriyama *An Annotated Japanese Translation of Ratnakīrti's Citrādvaitaprakāśavāda (2)* *South Asian Classical Studies* 2012 135–167 7
+
+Ratnākaraśānti's Prajñāpāramitopadeśa. sde dge 4079, sems tsam, hi, 133b7--162b1; Peking 5579, sems tsam, ku, 151a4-184b6 (vol.114, p.236-250); Narthang ku 153b5-187b7; Kinsha 3578, ku 196b1 (p.99-3-1).[^137]
+
+Lawrence J. McCrea Parimal G. Patil *Traditionalism and Innovation: Philosophy, Exegesis, and Intellectual History in Jñānaśrīmitra’s Apohaprakaraṇa* *Journal of Indian Philosophy* 2006 303--366 34.4
+
+Citrādvaitaprakāśavāda, in
+
+Ratnakīrtinibandhāvaliḥ (Buddhist Nyāya Works of Ratnakīrti)
+
+, pp. 129--144.
+
+Vācaspatimiśra. “Nyāyavārttikatātparyaṭīkā”. In: Nyāyavārttikatātparyaṭīkā of Vācaspatimiśra. Ed. by Anantalal Thakur. New Delhi: Indian Council of Philosophical Research, 1996.
+
+Vācaspatimiśra. “Nyāyakaṇikā”. In: Vidhiviveka of Śrī Maṇḍana Miśra With the Commentary Nyāyakaṇikā of Vācaspati Miśra. Ed. by Mahaprabhu Lal Goswami. Varanasi: Tara Printing Works, 1984.
+
+Jñānaśrīmitra. “Sākārasiddhiśāstram”. In: Jñānaśrīmitranibandhāvali. Ed. by Anantalal Thakur. 2nd ed. Tibetan Sanskrit Works Series 5. Patna: Kashi Prasad Jayaswal Research Institute, 1987, 367–513.
+
+*Jaimini: Mimamsasutra, with Sabara's Bhasya, Adhyayas 1-7* Based on six editions (details see below). Input by Andreas Pohlus http://gretil.sub.uni-goettingen.de/gretil/1\_sanskr/6\_sastra/3\_phil/mimamsa/msbh1-7u.htm
+
+*Mīmāṃsāślokavarttikakāśikā* Sucaritamiśra [^138]
+
+Mokṣākaragupta. “Tarkabhāṣā”. In: Tarkabhāṣā of Mokṣākara Gupta. Ed. by Embar Krishnamacharya. Gaekwad’s Oriental Series 94. Baroda: Oriental Institute, 1942, 1–39
+
+Mokṣākaragupta. “Tarkabhāṣa”. In: Tarkabhāṣa and Vādasthāna of Mokṣākaragupta and Jitāripāda. Ed. by H.R. Rangaswami Iyengar. 2nd ed. Mysore: The Hindusthan Press, 1952, 1–71.
+
+Krasser, H. (2002). Śaṅkaranandanas Īśvarāpākaraṇasaṅkṣepa. 1: Texte. Wien: Verl. der Österr. Akad. der Wiss.
+
+Krasser, H. (2002). Śaṅkaranandanas Īśvarāpākaraṇasaṅkṣepa. 2: Annotierte Übersetzungen und Studie zur Auseinandersetzung über die Existenz Gottes. Wien: Verl. der Österr. Akad. der Wiss.
+
+Vādidevasūri. Syādvādaratnākara. In: Śrīmad Vādidevasūriviracitaḥ Pramāṇanayatattvālokālaṅkāraḥ Tadvyākhyā ca Syādvādaratnākaraḥ, ed. by Motīlāl Lādhājī. Puṇyapattana: Lakṣmaṇ Bhāurāv Kokāṭe, 1926--30
 
 ## Critical Annotations
 
-nipuṇamanyena nipuṇaṃmanyena nipuṇammanyena pakṣasthaṃ sādhanaṃ pakṣasthaṃ sādhanaṃ [^139] bhedamātre na bhedamātre{bhede}na bhedamātre na svasvarūpopā° svasvarūpo3pā svasvarūpopā [^140] sādhyate | svarūpam iha ca dvyaṇukaṃ kāryam | upādānam sādhyate |svarūpamihacadvyaṇukaṃkāryaṃ3upādānam bhir abhipraiti | bhirapraiti | [^141] kulāladṛṣṭānte upādānā kulāladṛṣṭāntena upādānā jñānasattāmātreṇa jñānasattāmātreṇa jñānaṃ sattāmātreṇa kṛtabuddhihetutvaviśeṣaḥ kṛtabuddhihetutvaviśeṣaḥ kṛtabuddhihetutvaṃ viśeṣaḥ [^142] syād etat | ... prabodhāśrayāyattatāsiddheḥ | See 235 (). abhilāpa abhilāpa abhilāṣa abhilāpe abhilāpe abhilāṣe abhilāpaś abhilāpaś abhilāṣaś [^143] buddhimatpūrvakatve … tadviśeṣaṇatvānupapatteḥ | [^144] [^145] tathehāpi … āpatati | [^146] [^147] tena … °pratikṣepahetutvāt || [^148] [^149] tathāsya … tatheti | [^150] tathā … tatheti | [^151] trilocanas tu … iti | [^152] tena … api || [^153] bhūyodarśanena … iti || [^154] [^155] kathaṃ … veti [^156] tathā … iti || [^157] vittokas … etad [^158] yac … brūmaḥ | [^159] sidhyaty … parvatavartitvādiviśeṣo [^160] avaśyaṃ ... apaśyatām | [^161] nopalabdhā | nopalabdhā | nopalabddhā | siddhyan vā sidhyanvā siddhaṃ vā nirviśeṣasyāsambhavādviśeṣasya … tasyānupapatteḥ | nirviśeṣasyāsambhavadviśeṣasya vā tasyānupapatteḥ | [^162] [^163] cchidādyaḥ cchidādyaḥ cchidādyāḥ indriyasādhanā vraścanādīnām indriyasādha nāvraścanādīnām indriyasādhanāḥ, vraścanādīnām indriyasādhanāḥ| vraścanādīnām indriyasādhanā, vraścanādīnām na … kriyā | [^164] vraścanādīnām anindriyatvāt | [^165] bhavatu … tādṛgīśvarād [^166] vivādādhyāsitās … tatheti [^167] evaṃbhūte evaṃ bhūte yathāsmadādiḥ | tadupādānādyabhijñaś yathāsmadādiḥ | tadupādānādyabhijñaś yathāsmadādiḥ | {tadupādānādyanabhijñatvaprasaṅgāt} tadupādānādyabhijñaś tadupakaraṇādimātrajñānam | … sarvajñatāsiddhiḥ | tadupakaraṇādimātrajñānam | tanmātrajñāne na sarvajñatāsiddhiḥ tadupakaraṇādimātrajñānaṃ tanmātrajñāne ca na sarvajñatāsiddhiḥ tadupakaraṇādimātrajñāne na sarvajñatāsiddhiḥ prathamaḥ pakṣaḥ | prathamaḥ pakṣaḥ | prathamapakṣaḥ | tathā coktam ... āśrayam | [^168] bahūnāṃ … syād [^169] siddhasādhanam siddhasādhanam siddhisādhanam sad iti liṅgāviśeṣād [^170] ekatve … ityādi [^171] sakalātadrūpaparāvṛttaṃ vastumātraṃ sakalātadrūpaparāvṛttaṃ vastumātraṃ sakalātadrūpaparāvṛttavastumātraṃ cetoguṇacetoguṇatva cittacitya kāryañcakāryatvaṃ ca boddhavyaṃ{ḥ}boddhavyaḥ bālādivad ity āha | bālonmattādīnāṃbālonmattādīnāṃbālādivad ity āha | bālonmattādīnāṃbālādivad ity aha---bālonmattādayaśca kulālādiskulālādisku `[p. 20a]` lālādas jñaḥjñaḥjñāḥ pravṛtteḥpravṛtteḥpravṛttaḥ adyaadyaatha sukhādibhir nānātvavyavasthāpanamsukhādivyavasthāpanamsukhādibhir nānātvavyavasthāpanam[^172] svātantryeṇasvātantryeṇasvātantreṇa kāryakāraṇabhāvasya siddhakāryakāraṇasiddha dṛṣṭam itidṛṣṭaṃ[^173] kāryatvād vyavasthāpyatekāryatvādy upasthāpyate agamakatvātagamakatvātagamakatvāt nānityadharmatvādnanityadharmatvād[^174] āsām ādhāraḥ |āsāmadhāra janmājanmājanmājanmā bhāvo 'siddhaḥbhāvosiddhaḥ tathā natathā ca na tathāsiddhetathā siddhe deśādiniyamābhāvasakṛdutpādābhāvāhetutvaprasaṅgāḥdeśādiniyamābhāvasākṛdutpādāhetutvaprasaṅgāḥdeśādiniyamābhāvakḷptahetutyāgānyahetutvaprasaṅgāḥ[^175] tvadarśanāttvādarśanāt etadviparītoetadviviparīto vastvantaravasvantara kārāttrikārāstri yaccokta{nnaca}ṃyathoktam—na ca abhyūhitumangrahītum kṛtād anukṛtānu dṛśyātmanor ṇenādṛśyenaṇena dṛśyādṛśyena[^176] {kampasya} darśanādarśanābhyāṃdarśanābhyāṃ svābhāvikaḥsvābhāvika ārdrendhanādisambandhamārdrendhanādisambandhamārdrendhanasambandham cetasidarśane cetasi 'bhedebhede yady arthāyadyathā vandīprativandī sahṛdayenasa{ha}hṛdayenasadayena sāmagrībhāve°sāmagrībhāvesāmagryabhāve sarvaṃ pratyupalabdhisarvaṃ pratyupalabdhi°sarvaṃ pratyupalabdhi kāryatvavyākāryatvavyā°kāryavyā° 'cetanasyāpi kāraṇasya nivṛttiḥ |kāraṇa'cetanasyā{pi}kāraṇanivṛttiḥ |kāraṇamātrasyāpi nivṛttiḥ |acetanasyāpi kāraṇasya nivṛttir vyau yad dṛśyayor eva kāryakāraṇayosvyau | yadṛśyayor eva kāryakāraṇayosvyau yad dṛśyayor eva kāryakāraṇayos nyāyād upānyāyādupānyāyādyupā vyatirekavyatirekavyabhicāra tṛṇādirtṛṇādi{|}[…]rtṛṇādir te | ghaṭaghaṭate | ghaṭa sarvathā'nisarvathā'nisarvathāni sādhyasiddhirsādhyasiddhirsādhyam asiddhir hetuhetū sattvāsiddhāvsatvāsiddhĀv°sattāsiddhāv[^177] sattvāsiddhāusatvāsiddhausattāsiddhāu tatprāpaṇetatprāpaṇetatpraāpaṇe[^178] ra dura{ḥ[…]}duras ta asannikṛṣṭe 'rthe°asannikṛṣṭatve sarvajanānusarvajanānusarvajanāusarvajñānu dhāryadhāryamāṇaṃ tidvitir dvi anahaṅkārāspadaḥ anahaṅkārāspadaḥ anahaṅkārāspadaṃ svalakṣaṇaikatvenasvalakṣaṇakatvena tadagrahaṇaṃtadgrahaḥ śabdapravṛttinimittabhedeśabdapravṛttimittabhede adhyavaseyā adhyavaseya adhyavasāyā ty upadarśitam ty upadarśitaṃ ti darśitaḥ īdṛśaḥīdṛśam tayā so 'rthotayāsorthotayātmārthotayā so 'rtho bodhe ca bhramābhāvāt buddher atra kramābhāvāt [^179] [^180] upamānam api sādṛśyam asannikṛṣṭe 'rthe buddhim utpādayati. yathā gavayadarśanaṃ gosmaraṇasyeti bhāṣyam. asyāyaṃ tātparyārthaḥ -- upamānam api na parīkṣaṇīyam, evaṃ lakṣaṇakatvenāvyabhicārād iti. avayavārthas tv ekatra dṛśyamānaṃ sādṛśyaṃ pratiyogyantare dṛśyamānapratiyogisādṛśyaviśiṣṭatayāsannikṛṣṭe 'rthe yāṃ buddhim utpādayati etatsādṛśyaviśiṣṭo 'sāv iti, sopamānam iti yattadoradhyāhāraḥ. na ca vācyaṃ viṣayaviśeṣānupādānāt kathaṃ sādṛśyaviśiṣṭaviṣayā buddhir avagamyata iti, prasiddhapramāṇānuvādena hy atrāparīkṣā pratipādyate. loke ca sādṛśyaviśiṣṭaviṣayaiva vikalpādīnām asambhave 'py vikalpādīnām asambhave sambhave 'py vikalpādīnām a sambhave{sambhave} 'py [^181] vikalpas tv aspaṣṭai vikalpastvaspaṣṭai vikalpas tu spaṣṭai vikalpastvaspaṣṭai tathā … bhrāntyāvasāyād [^182] sā na syāt sārasyāt sāra syāt sā na syāt sarvair eva prakāśair sarvair eva prakāśair sarvair eva prakāśair sattvair eva prakāśair savar eva prakārair asyāḥ pūrvaiva asya pūrvaiva asya pūrvaiva asyāḥ pūrvaiva [^183] nādyajasyāparā nādyajasyāparā nākṣasyāparā saṅketāyogād vikalpikaiva saṅketāyogāt vikalpikaiva saṅketāyogāt vikalpikaiva bādhakasambhavaḥ bādhakasambhavaḥ bādhakamastavaḥ [^184] puruṣasyārthakriyārthino puruṣārthakriyārthino puruṣasyārthakriyārthino alam atinirbandhena alam atinirbandhena alamitinirbandhena yāvatprakāśāvadhijñā yāvatprakāśāvadhijñā yāvatprakāśāvadhejñā yāvatprakāśāvadhijñā [^185] prasaṅgaviparyayayoḥ bhedaḥ prasaṅgaviparyayayoḥ bhedaḥ prasaṅgayorviparyayobhedaḥ [^186] bhedasya siddheḥ bhedasya siddheḥ bhedasyāsiddheḥ iva tayor vastuto 'bhedo iva tayor vastuto 'bhedo iva na tayor vastuto bhedo parīkṣākṣamaṃ cāṇuḥ parīkṣākṣamaṃ cāṇuḥ parīkṣākṣamaś cāṇuḥ [^187] pratibandho nāsti na pratibandho nāsti na pratibandho sti sti na śabdā iti śabdāḥ iti śabdā iti svabhāvatāprasaṅgāt | svabhāvatāprasaṅgāt | svabhāvatāprasaṅgāt | karoti na tat tadā tatra karoti na tat tadā tatra karoti tat tadā na tatra asmin mate asmin mate asmanmate
+- RNAms: nipuṇaṃmanyena; thakur75: nipuṇammanyena
+
+- RNAms thakur75: pakṣasthaṃ sādhanaṃ
+
+- RNAms: bhedamātre{bhede}na; thakur75: bhedamātre na
+
+- RNAms: svasvarūpo3pā; thakur75: svasvarūpopā
+
+- RNAms: sādhyate |svarūpamihacadvyaṇukaṃkāryaṃ3upādānam
+
+- RNAms: bhirapraiti |
+
+- RNAms thakur75: kulāladṛṣṭāntena upādānā
+
+- RNAms: jñānasattāmātreṇa; thakur75: jñānaṃ sattāmātreṇa
+
+- RNAms: kṛtabuddhihetutvaviśeṣaḥ; thakur75: kṛtabuddhihetutvaṃ viśeṣaḥ
+
+- jna: See 235 ().
+
+- RNAms: abhilāpa; thakur75: abhilāṣa
+
+- RNAms: abhilāpe; thakur75: abhilāṣe
+
+- RNAms: abhilāpaś; thakur75: abhilāṣaś
+
+- RNAms: nopalabdhā |; thakur75: nopalabddhā |
+
+- RNAms: sidhyanvā; thakur75: siddhaṃ vā
+
+- RNAms: nirviśeṣasyāsambhavadviśeṣasya vā tasyānupapatteḥ |
+
+- RNAms SVR NK: cchidādyaḥ; thakur75: cchidādyāḥ
+
+- RNAms: indriyasādha nāvraścanādīnām; NK: indriyasādhanāḥ, vraścanādīnām; SVR: indriyasādhanāḥ| vraścanādīnām; thakur75: indriyasādhanā, vraścanādīnām
+
+- thakur75: evaṃ bhūte
+
+- thakur75: yathāsmadādiḥ | tadupādānādyabhijñaś; RNAms: yathāsmadādiḥ | {tadupādānādyanabhijñatvaprasaṅgāt} tadupādānādyabhijñaś
+
+- ĪSD?citedRange=34.31--32: tadupakaraṇādimātrajñānam | tanmātrajñāne na sarvajñatāsiddhiḥ; NK?citedRange=150.10--11: tadupakaraṇādimātrajñānaṃ tanmātrajñāne ca na sarvajñatāsiddhiḥ; RNAms?citedRange=19b5: tadupakaraṇādimātrajñāne na sarvajñatāsiddhiḥ
+
+- RNAms: prathamaḥ pakṣaḥ |; thakur75: prathamapakṣaḥ |
+
+- thakur75: siddhasādhanam; RNAms: siddhisādhanam
+
+- thakur75: sakalātadrūpaparāvṛttaṃ vastumātraṃ; sakalātadrūpaparāvṛttavastumātraṃ
+
+- thakur75: cetoguṇatva
+
+- buehnemann80: citta; thakur75: citya
+
+- RNAms?citedRange=18b6: kāryañca; ĪSD?citedRange=33.18: kāryatvaṃ ca
+
+- RNAms?citedRange=18b6: boddhavyaṃ{ḥ}; ĪSD?citedRange=33.18: boddhavyaḥ
+
+- RNAms?citedRange=19b5: bālonmattādīnāṃ; ĪSD?citedRange=34.32: bālādivad ity āha | bālonmattādīnāṃ; NK?citedRange=150.10--11: bālādivad ity aha---bālonmattādayaśca
+
+- thakur75: kulālādis; RNAms: ku `[p. 20a]` lālādas
+
+- RNAms: jñaḥ; thakur75: jñāḥ
+
+- RNAms: pravṛtteḥ; thakur75: pravṛttaḥ
+
+- RNAms: adya; thakur75: atha
+
+- RNAms: sukhādivyavasthāpanam; thakur75: sukhādibhir nānātvavyavasthāpanam
+
+- RNAms: svātantryeṇa; thakur75: svātantreṇa
+
+- RNAms: kāryakāraṇasiddha
+
+- RNAms: dṛṣṭaṃ
+
+- thakur75: kāryatvādy upasthāpyate
+
+- RNAms: agamakatvāt; thakur75: agamakatvāt
+
+- thakur75: nanityadharmatvād
+
+- thakur75: āsāmadhāra
+
+- RNAms: janmājanmā
+
+- RNAms: bhāvosiddhaḥ
+
+- thakur75: tathā ca na
+
+- thakur75: tathā siddhe
+
+- RNAms: deśādiniyamābhāvasākṛdutpādāhetutvaprasaṅgāḥ; thakur75: deśādiniyamābhāvakḷptahetutyāgānyahetutvaprasaṅgāḥ
+
+- thakur75: tvādarśanāt
+
+- thakur75: etadviviparīto
+
+- thakur75: vasvantara
+
+- thakur75: kārāstri
+
+- thakur75: yathoktam—na ca
+
+- RNAms: angrahītum
+
+- thakur75: kṛtānu
+
+- thakur75: ṇena dṛśyādṛśyena
+
+- thakur75: darśanābhyāṃ
+
+- thakur75: svābhāvika
+
+- NVTṬ: ārdrendhanādisambandham; thakur75 RNAms: ārdrendhanasambandham
+
+- thakur75 kāśikā: darśane cetasi
+
+- thakur75: bhede
+
+- thakur75: yadyathā
+
+- thakur75: prativandī
+
+- RNAms: sa{ha}hṛdayena; thakur75: sadayena
+
+- RNAms: °sāmagrībhāve; thakur75: sāmagryabhāve
+
+- RNAms: sarvaṃ pratyupalabdhi°; thakur75: sarvaṃ pratyupalabdhi
+
+- RNAms: kāryatvavyā°; thakur75: kāryavyā°
+
+- RNAms: kāraṇa'cetanasyā{pi}kāraṇanivṛttiḥ |; thakur75: kāraṇamātrasyāpi nivṛttiḥ |; TBh-GOS: acetanasyāpi kāraṇasya nivṛttir
+
+- RNAms: vyau | yadṛśyayor eva kāryakāraṇayos; thakur75: vyau yad dṛśyayor eva kāryakāraṇayos
+
+- RNAms: nyāyādupā; thakur75: nyāyādyupā
+
+- RNAms: vyatireka; thakur75: vyabhicāra
+
+- RNAms: tṛṇādi{|}[…]r; thakur75: tṛṇādir
+
+- RNAms: ghaṭa; thakur75: te | ghaṭa
+
+- RNAms: sarvathā'ni; RNA: sarvathāni
+
+- RNAms: sādhyasiddhir; RNAms: sādhyam asiddhir
+
+- hetū
+
+- satvāsiddhĀv°; sattāsiddhāv
+
+- satvāsiddhau; sattāsiddhāu
+
+- thakur75: tatprāpaṇe; RNAms: tatpraāpaṇe[^139]
+
+- RNAms: ra{ḥ[…]}du; thakur75: ras ta
+
+- RNAms: °asannikṛṣṭatve
+
+- RNAms_69a6: sarvajanānu; moriyama11_transl_capv_1: sarvajanāu; sarvajñānu
+
+- CAPV?citedRange=130.28: dhārya; RNAms?citedRange=70a3: dhāryamāṇaṃ
+
+- RNAms?citedRange=70b1: tidvi; CAPV?citedRange=131.16: tir dvi
+
+- RNAms: anahaṅkārāspadaḥ; CAPV?citedRange=130.28 RNAms?citedRange=72b3: anahaṅkārāspadaḥ; NVTṬ?citedRange=441.19: anahaṅkārāspadaṃ
+
+- RNAms?citedRange=72b3: svalakṣaṇaikatvena; CAPV?citedRange=135.14: svalakṣaṇakatvena
+
+- CAPV: tadagrahaṇaṃ; NK1: tadgrahaḥ
+
+- RNAms?citedRange=73a1: śabdapravṛttinimittabhede; CAPV?citedRange=136.1: śabdapravṛttimittabhede
+
+- RNAms: adhyavaseya; CAPV: adhyavasāyā
+
+- capv-np: ty upadarśitaṃ; capv-np: ti darśitaḥ
+
+- CAPV?citedRange=139.29: īdṛśam
+
+- RNAms?citedRange=75a3: tayāsortho; CAPV?citedRange=140.12: tayātmārtho; SāSiŚā?citedRange=387.11: tayā so 'rtho
+
+- CAPV?citedRange=140.28: buddher atra kramābhāvāt
+
+- NK
+
+- kāśikā: upamānam api sādṛśyam asannikṛṣṭe 'rthe buddhim utpādayati. yathā gavayadarśanaṃ gosmaraṇasyeti bhāṣyam. asyāyaṃ tātparyārthaḥ -- upamānam api na parīkṣaṇīyam, evaṃ lakṣaṇakatvenāvyabhicārād iti. avayavārthas tv ekatra dṛśyamānaṃ sādṛśyaṃ pratiyogyantare dṛśyamānapratiyogisādṛśyaviśiṣṭatayāsannikṛṣṭe 'rthe yāṃ buddhim utpādayati etatsādṛśyaviśiṣṭo 'sāv iti, sopamānam iti yattadoradhyāhāraḥ. na ca vācyaṃ viṣayaviśeṣānupādānāt kathaṃ sādṛśyaviśiṣṭaviṣayā buddhir avagamyata iti, prasiddhapramāṇānuvādena hy atrāparīkṣā pratipādyate. loke ca sādṛśyaviśiṣṭaviṣayaiva
+
+- thakur75: vikalpādīnām asambhave sambhave 'py; RNAms: vikalpādīnām a sambhave{sambhave} 'py
+
+- RNAms: vikalpastvaspaṣṭai; thakur75: vikalpas tu spaṣṭai; JNA: vikalpastvaspaṣṭai
+
+- thakur75: sārasyāt; RNAms: sāra syāt; JNA: sā na syāt
+
+- RNAms: sarvair eva prakāśair; PPU: sarvair eva prakāśair; SāSiŚā: sattvair eva prakāśair; thakur75: savar eva prakārair
+
+- thakur75: asya pūrvaiva; capv-np: asya pūrvaiva; RNAms; SāSiŚā: asyāḥ pūrvaiva
+
+- thakur75: nādyajasyāparā; RNAms; SāSiŚā: nākṣasyāparā
+
+- thakur75: saṅketāyogāt vikalpikaiva; RNAms: saṅketāyogāt vikalpikaiva
+
+- thakur75: bādhakasambhavaḥ; RNAms: bādhakamastavaḥ
+
+- thakur75: puruṣārthakriyārthino; RNAms; capv-np: puruṣasyārthakriyārthino
+
+- alam atinirbandhena; RNAms: alamitinirbandhena
+
+- thakur75: yāvatprakāśāvadhijñā; RNAms: yāvatprakāśāvadhejñā; thakur57: yāvatprakāśāvadhijñā
+
+- thakur75: prasaṅgaviparyayayoḥ bhedaḥ; RNAms: prasaṅgayorviparyayobhedaḥ
+
+- thakur75: bhedasya siddheḥ; RNAms: bhedasyāsiddheḥ
+
+- thakur75: iva tayor vastuto 'bhedo; RNAms: iva na tayor vastuto bhedo
+
+- thakur75 RNAms: parīkṣākṣamaṃ cāṇuḥ; SāSiŚā: parīkṣākṣamaś cāṇuḥ
+
+- thakur75: pratibandho nāsti na; RNAms: pratibandho sti sti na
+
+- thakur75: śabdāḥ iti; RNAms: śabdā iti
+
+- thakur75: svabhāvatāprasaṅgāt |; RNAms: svabhāvatāprasaṅgāt |
+
+- thakur75: karoti na tat tadā tatra; RNAms: karoti tat tadā na tatra
+
+- thakur75: asmin mate; capv-np: asmanmate
 
 [^1]: PV
 [^2]: (PV II 30)
@@ -2171,52 +2427,4 @@ nipuṇamanyena nipuṇaṃmanyena nipuṇammanyena pakṣasthaṃ sādhanaṃ p
 [^136]: (PVA 352,26)
 [^137]: Bibliographical information according to .
 [^138]: E-text of Trivandrum Sanskrit Series, 90, 99, 150 1926, 1929, 1943
-[^139]: Thakur's note 2 is wrong, it is clealy °kṣastha° in the ms.
-[^140]: As pointed out in fn. 4. Perhaps the intended correction was svarūpo, however.
-[^141]: Possible that something is added in the top margin. Only the bottom of two akṣāras are visible there, because the folio is overlapped by the one on top on the photo.
-[^142]: Emend to kṛtabuddhihetu-ka-tvaviśeṣaḥ?
-[^143]: Inserted in bottom margin. Very illegible.
-[^144]: 150--151.
-[^145]: Sanskrit and translation in 92--97.
-[^146]: Cf. 151.17--21
-[^147]: Sanskrit and translation in 98--100
-[^148]: Cf. 151.21--25
-[^149]: Sanskrit and translation in 98--100
-[^150]: Sanskrit and translation in 62--64
-[^151]: Sanskrit and translation in 61, n.~80
-[^152]: Sanskrit and translation in 74.
-[^153]: Mentioned in the context of NVTṬ and VyN in 171--172, n.~232.
-[^154]: Cf. .
-[^155]: Sanskrit, translation, and discussion of parallels in 71--72.
-[^156]: Translation, and parallels in 176, and n.~241.
-[^157]: Sanskrit and translation in 66--67.
-[^158]: Sanskrit and translation in 133--136.
-[^159]: Sanskrit quoted in 68, n.~94.
-[^160]: Sanskrit, translation, and relation to Īśvarāpākaraṇasaṅkṣepa specified in 195, n.~282.
-[^161]: Quoted from 324cd.
-[^162]: Cf. 151: nirviśeṣasyāsambhavāt, viśeṣasya cānyasyānupapatteḥ.
-[^163]: Cf. 408?: nirviśeṣasya tasyānupapatteḥ.
-[^164]: 151 has plural: na ca vraścanādisādhanāḥ sambhavanti rūpādiparicchittilakṣaṇāḥ kriyāḥ |. But 408.27--28: na ca paraśvadhādisādhanā rūpādiparicchittirūpā kriyā sambhavati |.
-[^165]: 408.26--27: paraśvadhādīnām anindriyatvāt |
-[^166]: Cf. .
-[^167]: Similar to: NVTT.
-[^168]: Cf. 93a: एककर्तुरसिद्धौ च सर्वज्ञत्वं किमाश्रयम् ।. p. 56, n. 1 notes that this is a \`\`marginal edition, separate hand".
-[^169]: Corresponds to 269.
-[^170]: sad iti jñānāviśeṣāt .
-[^171]: Quote of .
-[^172]: It could be that there was a correction in the ms. The upper margin has some signs here (around three akṣaras), but they are completely illegible. Also, there is a dot in the middle above di and vya, which could have been a mark to insert something here.
-[^173]: This is also parallel to the tathā part.
-[^174]: Cf. 1.2.7 for a similar thought.
-[^175]: Emended according to the options given in to .
-[^176]: Thakur says \`\`\`dṛśyā' later addition." No trace of it in , so probably his own emendation.
-[^177]: tva and tta are very similar in this script. Corroboration will need more examples.
-[^178]: The ā-marker was written above the letter.
-[^179]: Cf. 150.9--14
-[^180]: Corresponds to 157
-[^181]: Thakur 1975 136, n.~2 notes that sambhave seems to be crossed after sambhave Ms.
-[^182]: According to Shinya Moriyama 2011 85, this is from PPUD 147b2--7.
-[^183]: Jñānaśrīmitra ms reads asye pūrvaiva, as I was told in the Vikramaśīla project meeting in Taisho University, 2017-02-17.
-[^184]: Shinya Moriyama 2012 136.3 reads bādhakamastuvaḥ.
-[^185]: Perhaps better to emend to yāvatprakāśāvadheḥ jñā?
-[^186]: Thakur 1975 143 notes and emends the manuscript's reading.
-[^187]: Thakur 1975 144 accepts the reading °kṣamaṃ cā°.
+[^139]: The ā-marker was written above the letter.

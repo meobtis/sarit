@@ -12,6 +12,9 @@ from .config import CORPUS_DIR, CORPUS_REPO, CORPUS_WEB, MANIFEST_PATH, RAW_DIR,
 from .converter import TeiConverter, header_authors, header_metadata
 from .translit import capitalise, devanagari_to_iast, tool_version
 
+# Languages of Devanāgarī texts in SARIT for which no IAST version is made.
+NOT_TRANSLITERATED = {"braj", "avadhi"}
+
 ILLEGAL = re.compile(r'[/\\:*?"<>|]+')
 
 
@@ -73,7 +76,8 @@ def convert(only):
         meta = header_metadata(root)
         author = entry.get("author") or header_authors(root)
 
-        fm = {"title": entry["title"], "category": entry["category"], "sarit_id": entry["id"],
+        fm = {"title": entry["title"], "category": entry["category"], "buddhist": entry["buddhist"],
+              "language": entry["language"], "sarit_id": entry["id"],
               "source_url": f"{CORPUS_WEB}/blob/{commit}/{entry['id']}.xml", "script": script}
         if author:
             fm["author"] = author
@@ -93,6 +97,8 @@ def convert(only):
         out_dir = TEXTS_DIR / script
         out_dir.mkdir(parents=True, exist_ok=True)
         path = out_dir / f"{safe_name(entry['title'])}.md"
+        if path.exists():
+            raise click.ClickException(f"Two texts are called {entry['title']!r} ({path.name}); give one a different title in data/manifest.json")
         path.write_text(f"---\n{head}\n---\n\n# {entry['title']}\n\n{body}", encoding="utf-8")
         written.append((entry, script, path, len(conv.notes), path.stat().st_size))
         click.echo(f"  {entry['id']:32} {script:11} {path.stat().st_size // 1024:5} KB  {len(conv.notes):5} notes → {path.relative_to(TEXTS_DIR.parent)}")
@@ -117,6 +123,8 @@ def make_romanized() -> int:
     version = tool_version()
     for path in sorted((TEXTS_DIR / "devanagari").glob("*.md")):
         fm, body = read_text(path)
+        if fm.get("language") in NOT_TRANSLITERATED:
+            continue  # Braj and Awadhi are not Sanskrit: a mechanical IAST would misrepresent them
         target = out_dir / path.name
         if target.exists() and "transliterated_from" not in read_text(target)[0]:
             raise click.ClickException(f"{target} exists and is not a transliteration; refusing to overwrite it")
@@ -154,24 +162,30 @@ def transliterate():
 
 
 def write_catalog(commit: str):
-    files = sorted(TEXTS_DIR.glob("*/*.md"), key=lambda p: (read_text(p)[0]["title"].lower(), p.parent.name))
-    commit = commit or read_text(files[0])[0].get("sarit_commit", "")
-    lines = [
-        "# SARIT Buddhist texts: catalog\n",
-        f"Buddhist Sanskrit texts from [SARIT]({CORPUS_WEB}) (Search and Retrieval of Indic Texts), converted to Markdown "
-        f"from commit [`{commit[:10]}`]({CORPUS_WEB}/tree/{commit}). Every text in Devanāgarī also has an IAST version, "
-        "transliterated with Aksharamukha.\n",
-        f"**Total files:** {len(files)}\n",
-        "| Title | Author | Script | Licence | Markdown | TEI XML |",
-        "|---|---|---|---|---|---|",
-    ]
-    for path in files:
+    rows = []
+    for path in TEXTS_DIR.glob("*/*.md"):
         fm, _ = read_text(path)
+        rows.append((path, fm))
+    commit = commit or rows[0][1].get("sarit_commit", "")
+    rows.sort(key=lambda r: (not r[1].get("buddhist", True), r[1]["category"], r[1]["title"].lower(), r[0].parent.name))
+    buddhist = sum(1 for _, fm in rows if fm.get("buddhist", True) and "transliterated_from" not in fm)
+    texts = sum(1 for _, fm in rows if "transliterated_from" not in fm)
+    lines = [
+        "# SARIT texts: catalog\n",
+        f"All texts of [SARIT]({CORPUS_WEB}) (Search and Retrieval of Indic Texts), converted to Markdown from commit "
+        f"[`{commit[:10]}`]({CORPUS_WEB}/tree/{commit}). **{texts} texts**: {buddhist} Buddhist (`buddhist: true`) and "
+        f"{texts - buddhist} on other subjects (`buddhist: false`, kept so that this repository is complete). Every Sanskrit text "
+        "in Devanāgarī also has an IAST version, transliterated with Aksharamukha.\n",
+        f"**Total files:** {len(rows)}\n",
+        "| Title | Author | Category | Buddhist | Script | Licence | Markdown | TEI XML |",
+        "|---|---|---|---|---|---|---|---|",
+    ]
+    for path, fm in rows:
         rel = path.relative_to(TEXTS_DIR)
         script = fm["script"] + (" (transliterated)" if "transliterated_from" in fm else "")
         lines.append(
-            f"| {fm['title']} | {fm.get('author', '')} | {script} | {fm.get('licence', '')} | "
-            f"[{rel.stem}]({rel.as_posix().replace(' ', '%20')}) | [XML]({fm['source_url']}) |"
+            f"| {fm['title']} | {fm.get('author', '')} | {fm['category']} | {'yes' if fm.get('buddhist', True) else 'no'} | "
+            f"{script} | {fm.get('licence', '')} | [{rel.stem}]({rel.as_posix().replace(' ', '%20')}) | [XML]({fm['source_url']}) |"
         )
     (TEXTS_DIR / "CATALOG.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 

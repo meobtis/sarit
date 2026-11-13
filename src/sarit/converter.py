@@ -31,11 +31,14 @@ NB = "\x00NB\x00"
 
 # Elements that start a block (paragraph, verse, heading, …) rather than flowing inline.
 BLOCKS = {
-    "div", "p", "lg", "l", "head", "label", "list", "item", "table", "row", "epigraph", "trailer",
-    "front", "back", "body", "text", "titlePage", "titlePart", "docTitle", "docAuthor", "argument",
-    "closer", "opener", "byline", "cit", "bibl",
+    "div", "p", "ab", "lg", "l", "head", "label", "list", "item", "table", "row", "epigraph", "trailer",
+    "front", "back", "body", "text", "titlePage", "titlePart", "docTitle", "docAuthor", "docImprint", "docDate",
+    "argument", "closer", "opener", "byline", "cit", "bibl", "listBibl", "sp", "speaker", "listApp",
 }
-IGNORED = {"anchor", "milestone", "cb", "fw", "figure", "teiHeader", "gap_block"}
+IGNORED = {
+    "anchor", "milestone", "cb", "fw", "figure", "teiHeader", "gap_block",
+    "listTranspose", "transpose", "witDetail", "graphic", "figDesc",
+}
 
 
 def local(el: etree._Element) -> str:
@@ -129,6 +132,17 @@ class TeiConverter:
                 out += " "
         elif tag == "choice":
             out = self._choice(el)
+        elif tag == "app":
+            out = self._app(el)
+        elif tag == "subst":
+            out = self._subst(el)
+        elif tag in {"caesura", "space"}:
+            out = " "
+        elif tag == "c":
+            out = ""
+        elif tag == "stage":
+            inner = squash(self._children(el))
+            out = f" *({inner})* " if inner else ""
         elif tag == "del":
             out = self._wrap(el, "{", "}")
         elif tag == "gap":
@@ -175,6 +189,34 @@ class TeiConverter:
                         text += f"[^{len(self.notes)}]"
                 return text
         return self._children(el)
+
+    def _app(self, el: etree._Element) -> str:
+        """Critical apparatus: the lemma stays in the text, the readings become a footnote."""
+        lem = el.find(TEI + "lem")
+        readings = []
+        for rdg in el.findall(TEI + "rdg"):
+            text = squash(self._children(rdg))
+            wit = (rdg.get("wit") or "").replace("#", "").strip()
+            if text or wit:
+                readings.append(f"{wit}: {text}".strip(": ") if wit and text else (text or wit))
+        text = self._children(lem) if lem is not None else ""
+        if lem is not None and lem.get("wit"):
+            readings.insert(0, f"lem. {(lem.get('wit') or '').replace('#', '')}")
+        if readings:
+            self.notes.append("; ".join(readings))
+            text += f"[^{len(self.notes)}]"
+        return text
+
+    def _subst(self, el: etree._Element) -> str:
+        """A correction in the source: the added text is shown, the deleted text is a footnote."""
+        add, dele = el.find(TEI + "add"), el.find(TEI + "del")
+        text = self._children(add) if add is not None else ""
+        if dele is not None:
+            detail = squash(self._children(dele))
+            if detail:
+                self.notes.append(f"del.: {detail}")
+                text += f"[^{len(self.notes)}]"
+        return text
 
     def _wrap(self, el: etree._Element, left: str, right: str) -> str:
         inner = self._children(el)
@@ -231,6 +273,20 @@ class TeiConverter:
             text = squash(self._children(el))
             if text:
                 out.append(f"{'#' * min(max(depth + 1, 2), 6)} {text}")
+        elif tag == "speaker":
+            text = squash(self._children(el))
+            if text:
+                out.append(f"{prefix}**{text}**")
+        elif tag == "listApp":
+            for app in el.iter(TEI + "app"):
+                readings = []
+                for rdg in app.findall(TEI + "rdg"):
+                    wit = (rdg.get("wit") or "").replace("#", "").strip()
+                    text = squash(self._children(rdg))
+                    readings.append(f"{wit}: {text}" if wit and text else (text or wit))
+                if readings:
+                    label = (app.get("n") or "").strip()
+                    out.append(f"{prefix}- {label + ': ' if label else ''}{'; '.join(readings)}")
         elif tag == "label":
             text = squash(self._children(el))
             if text:
@@ -350,21 +406,23 @@ def header_metadata(root: etree._Element) -> Dict[str, object]:
     pub = root.find(f".//{TEI}publicationStmt")
     if pub is not None:
         pub_text = text_of(pub)
-        m = re.search(r"Creative Commons ([A-Za-z\- ]+?) (\d\.\d)", pub_text)
-        if m:
-            kind = {"Attribution-ShareAlike": "BY-SA", "Attribution": "BY", "Attribution-NonCommercial": "BY-NC",
-                    "Attribution-NonCommercial-ShareAlike": "BY-NC-SA"}.get(m.group(1).strip(), m.group(1).strip())
-            version = m.group(2)
-            meta["licence"] = f"CC {kind} {version}"
-            slug = kind.lower()
-            meta["licence_url"] = f"https://creativecommons.org/licenses/{slug}/{version}/"
+        licence = licence_of(pub_text)
+        if licence:
+            meta["licence"], meta["licence_url"] = licence
         c = re.search(r"Copyright (?!Notice)[^.]*?(?=Distributed|$)", pub_text)
+        if not c:  # e.g. "Copyright 2017 Dr. Dhaval Patel Distributed by …": the title "Dr." contains a full stop
+            c = re.search(r"Copyright (?!Notice).{0,100}?(?=\s+Distributed)", pub_text)
         if c:
             meta["copyright"] = c.group(0).strip().rstrip(".:")
 
     # Source edition: editor, title, place: publisher, year (edition; series).
     sd = root.find(f".//{TEI}sourceDesc")
     described = describe_edition(sd) if sd is not None else ""
+    if not described and sd is not None:
+        # No structured bibliography: use the description as it is, cut at a word boundary.
+        raw = text_of(sd)
+        if raw:
+            described = raw if len(raw) <= 300 else raw[:300].rsplit(" ", 1)[0] + " …"
     if described:
         meta["source_edition"] = described
     return meta
@@ -423,3 +481,23 @@ def describe_edition(sd: etree._Element) -> str:
     line = ". ".join(parts)
     extra = "; ".join(x for x in [edition, series_text] if x)
     return f"{line} ({extra})" if extra and line else line
+
+
+CC_KINDS = {"Attribution-ShareAlike": "BY-SA", "Attribution": "BY", "Attribution-NonCommercial": "BY-NC",
+            "Attribution-NonCommercial-ShareAlike": "BY-NC-SA", "Attribution-NoDerivatives": "BY-ND"}
+
+
+def licence_of(pub_text: str):
+    """(name, url) of the licence stated in a publicationStmt, in the long or the short form, or None."""
+    m = re.search(r"Creative Commons ([A-Za-z\- ]+?) (\d\.\d)", pub_text)
+    if m:
+        kind = CC_KINDS.get(m.group(1).strip(), m.group(1).strip())
+        version = m.group(2)
+    else:
+        m = re.search(r"\bCC[ -](BY(?:-NC)?(?:-SA|-ND)?)[ -](\d\.\d)", pub_text)
+        if not m:
+            if re.search(r"\bMIT [Ll]icen[cs]e\b", pub_text):
+                return "MIT", "https://opensource.org/license/mit"
+            return None
+        kind, version = m.group(1), m.group(2)
+    return f"CC {kind} {version}", f"https://creativecommons.org/licenses/{kind.lower()}/{version}/"

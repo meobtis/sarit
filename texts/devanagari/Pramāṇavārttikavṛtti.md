@@ -1,6 +1,8 @@
 ---
 title: Pramāṇavārttikavṛtti
 category: Buddhist Epistemology and Logic
+buddhist: true
+language: sa
 sarit_id: pramanavarttikavrtti
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanavarttikavrtti.xml
 script: devanagari

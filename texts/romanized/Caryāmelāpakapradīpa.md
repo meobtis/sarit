@@ -1,6 +1,8 @@
 ---
 title: Caryāmelāpakapradīpa
 category: Buddhist Tantra
+buddhist: true
+language: sa
 sarit_id: caryamelapakapradipa
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/caryamelapakapradipa.xml
 script: romanized
@@ -15,6 +17,7 @@ contributors:
 - 'Editing and conversion to Text Encoding Initiative (TEI) markup: Richard Mahoney, Indica et Buddhica'
 - 'Maintenance of file for SARIT.: Patrick McAllister (pma@rdorte.org)'
 funder: Indica et Buddhica Limited
+copyright: Copyright 2007-2017 Christian K. Wedemeyer
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
@@ -35,7 +38,9 @@ Conversion to TEI markup by
 
 Richard Mahoney, Indica et Buddhica
 
-SARIT: Search and Retrieval of Indic Texts 2009
+SARIT: Search and Retrieval of Indic Texts
+
+2009
 
 `[p. xxvi]`
 

@@ -1,10 +1,15 @@
 ---
 title: Jñānaśrīmitranibandhāvali
 category: Buddhist Epistemology and Logic
+buddhist: true
+language: sa
 sarit_id: jnanasrimitra-nibandhavali
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/jnanasrimitra-nibandhavali.xml
 script: devanagari
 author: Jñānaśrīmitra
+source_edition: 'Anantalal Thakur, ed. Jñānaśrīmitranibandhāvali. Buddhist Philosophical Works of Jñānaśrīmitra.
+  Tibetan Sanskrit Works Series 5. Patna: Kashi Prasad Jayaswal Research Institute, 1959 Anantalal Thakur,
+  ed. Jñānaśrīmitranibandhāvali. Buddhist Philosophical Works of Jñānaśrīmitra. 2nd ed. Tibetan …'
 contributors:
 - 'data entry by: Aurorachana, Auroville'
 - 'prepared for SARIT by: Patrick McAllister'

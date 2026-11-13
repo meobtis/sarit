@@ -1,25 +1,601 @@
 [
-  {"id": "dharmottarapradipa", "title": "Dharmottarapradīpa", "category": "Buddhist Epistemology and Logic", "note": "Durveka Miśra's subcommentary on Dharmottara's Nyāyabinduṭīkā, with the commentaries it explains (Nyāyabindu, Nyāyabinduṭīkā)."},
-  {"id": "dharmottaratippanaka", "title": "Dharmottaraṭippanaka", "category": "Buddhist Epistemology and Logic"},
-  {"id": "tarkarahasya", "title": "Tarkarahasya", "category": "Buddhist Epistemology and Logic"},
-  {"id": "tarkabhasa", "title": "Tarkabhāṣā", "category": "Buddhist Epistemology and Logic"},
-  {"id": "vadasthana", "title": "Vādasthānāni", "category": "Buddhist Epistemology and Logic"},
-  {"id": "vadanyayatika", "title": "Vādanyāyaṭīkā Vipañcitārthā", "category": "Buddhist Epistemology and Logic"},
-  {"id": "pramanavarttikavrtti", "title": "Pramāṇavārttikavṛtti", "category": "Buddhist Epistemology and Logic"},
-  {"id": "pramanavarttikaparisista-1", "title": "Pramāṇavārttika Pariśiṣṭa 1", "category": "Buddhist Epistemology and Logic"},
-  {"id": "pramanavarttikasvavrttitika", "title": "Pramāṇavārttikasvavṛttiṭīkā", "category": "Buddhist Epistemology and Logic"},
-  {"id": "pramanavarttikalankarabhasya", "title": "Pramāṇavārttikālaṅkārabhāṣya", "category": "Buddhist Epistemology and Logic"},
-  {"id": "pramanantarbhava", "title": "Pramāṇāntarbhāva", "category": "Buddhist Epistemology and Logic"},
-  {"id": "avayavinirakarana", "title": "Avayavinirākaraṇa", "category": "Buddhist Epistemology and Logic"},
-  {"id": "samanyadusana", "title": "Sāmānyadūṣaṇa", "category": "Buddhist Epistemology and Logic"},
-  {"id": "jitari-nairatmyasiddhi", "title": "Nairātmyasiddhi", "category": "Buddhist Epistemology and Logic"},
-  {"id": "jitari-sarvajnasiddhi", "title": "Sarvajñasiddhi", "category": "Buddhist Epistemology and Logic"},
-  {"id": "jitari-vedapramanyasiddhi", "title": "Vedāprāmāṇyasiddhi", "category": "Buddhist Epistemology and Logic"},
-  {"id": "jitari-jatinirakrti", "title": "Jātinirākṛti", "category": "Buddhist Epistemology and Logic"},
-  {"id": "jitari-isvaravadimatapariksa", "title": "Īśvaravādimataparīkṣā", "category": "Buddhist Epistemology and Logic", "note": "The header marks the title as reconstructed (*Īśvaravādimataparīkṣā)."},
-  {"id": "ratnakirti-nibandhavali", "title": "Ratnakīrtinibandhāvali", "category": "Buddhist Epistemology and Logic"},
-  {"id": "jnanasrimitra-nibandhavali", "title": "Jñānaśrīmitranibandhāvali", "category": "Buddhist Epistemology and Logic"},
-  {"id": "tattvasangrahapanjika", "title": "Tattvasaṅgrahapañjikā", "category": "Buddhist Philosophy"},
-  {"id": "caryamelapakapradipa", "title": "Caryāmelāpakapradīpa", "category": "Buddhist Tantra"},
-  {"id": "ratnasritika-dn", "title": "Kāvyādarśa with Ratnaśrī", "category": "Poetics", "author": "Daṇḍin; Ratnaśrījñāna", "note": "Daṇḍin's Kāvyādarśa with the commentary Ratnaśrī by the Buddhist monk Ratnaśrījñāna."}
+ {
+  "id": "dharmottarapradipa",
+  "title": "Dharmottarapradīpa",
+  "category": "Buddhist Epistemology and Logic",
+  "note": "Durveka Miśra's subcommentary on Dharmottara's Nyāyabinduṭīkā, with the commentaries it explains (Nyāyabindu, Nyāyabinduṭīkā).",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "dharmottaratippanaka",
+  "title": "Dharmottaraṭippanaka",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "tarkarahasya",
+  "title": "Tarkarahasya",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "tarkabhasa",
+  "title": "Tarkabhāṣā",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "vadasthana",
+  "title": "Vādasthānāni",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "vadanyayatika",
+  "title": "Vādanyāyaṭīkā Vipañcitārthā",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "pramanavarttikavrtti",
+  "title": "Pramāṇavārttikavṛtti",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "pramanavarttikaparisista-1",
+  "title": "Pramāṇavārttika Pariśiṣṭa 1",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "pramanavarttikasvavrttitika",
+  "title": "Pramāṇavārttikasvavṛttiṭīkā",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "pramanavarttikalankarabhasya",
+  "title": "Pramāṇavārttikālaṅkārabhāṣya",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "pramanantarbhava",
+  "title": "Pramāṇāntarbhāva",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "avayavinirakarana",
+  "title": "Avayavinirākaraṇa",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "samanyadusana",
+  "title": "Sāmānyadūṣaṇa",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "jitari-nairatmyasiddhi",
+  "title": "Nairātmyasiddhi",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "jitari-sarvajnasiddhi",
+  "title": "Sarvajñasiddhi",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "jitari-vedapramanyasiddhi",
+  "title": "Vedāprāmāṇyasiddhi",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "jitari-jatinirakrti",
+  "title": "Jātinirākṛti",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "jitari-isvaravadimatapariksa",
+  "title": "Īśvaravādimataparīkṣā",
+  "category": "Buddhist Epistemology and Logic",
+  "note": "The header marks the title as reconstructed (*Īśvaravādimataparīkṣā).",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "ratnakirti-nibandhavali",
+  "title": "Ratnakīrtinibandhāvali",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "jnanasrimitra-nibandhavali",
+  "title": "Jñānaśrīmitranibandhāvali",
+  "category": "Buddhist Epistemology and Logic",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "tattvasangrahapanjika",
+  "title": "Tattvasaṅgrahapañjikā",
+  "category": "Buddhist Philosophy",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "caryamelapakapradipa",
+  "title": "Caryāmelāpakapradīpa",
+  "category": "Buddhist Tantra",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "ratnasritika-dn",
+  "title": "Kāvyādarśa with Ratnaśrī",
+  "category": "Poetics",
+  "author": "Daṇḍin; Ratnaśrījñāna",
+  "note": "Daṇḍin's Kāvyādarśa with the commentary Ratnaśrī by the Buddhist monk Ratnaśrījñāna.",
+  "buddhist": true,
+  "language": "sa"
+ },
+ {
+  "id": "asvaghosa-buddhacarita",
+  "title": "Buddhacarita",
+  "category": "Buddhist Literature",
+  "buddhist": true,
+  "language": "sa",
+  "note": "Peter Schreiner's machine-readable version of Johnston's edition, coded for linguistic analysis: markers inside the words (`X(C … C)`, `*`, `+`) are kept as they are in SARIT."
+ },
+ {
+  "id": "nyayamanjari",
+  "title": "Nyāyamañjarī",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "nyayavarttikatatparyatika",
+  "title": "Nyāyavārttikatātparyaṭīkā",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "vatsyayana-nyayabhasya",
+  "title": "Nyāyabhāṣya",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "prasastapada-padarthadharmasangraha",
+  "title": "Padārthadharmasaṅgraha",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "kumarila-tantravarttika",
+  "title": "Tantravārttika",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "vidhiviveka-and-nyayakanika",
+  "title": "Vidhiviveka with Nyāyakaṇikā",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "nyayasudha",
+  "title": "Nyāyasudhā",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "patanjalayogasastra",
+  "title": "Pātañjalayogaśāstra",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "vacaspati-tattvavaisaradi",
+  "title": "Tattvavaiśāradī",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "yogapradipa",
+  "title": "Yogapradīpa",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "bhoja-rajamartanda",
+  "title": "Rājamārtaṇḍa",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "astavakragita",
+  "title": "Aṣṭāvakragītā",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "madhusudanasarasvati-atmabodhaprakarana",
+  "title": "Ātmabodhaprakaraṇa",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "sarvadarsanasangraha",
+  "title": "Sarvadarśanasaṃgraha",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "sa",
+  "note": "A survey of philosophical schools (doxography) that includes a chapter on Buddhist schools."
+ },
+ {
+  "id": "dvadasara_nayacakra",
+  "title": "Dvādaśāraṃ Nayacakram",
+  "category": "Jain Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "nyayakumudacandra",
+  "title": "Nyāyakumudacandra",
+  "category": "Jain Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "pramanamimamsa-and-vrtti",
+  "title": "Pramāṇamīmāṃsā with Vṛtti",
+  "category": "Jain Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "pujyapada-sarvarthasiddhi",
+  "title": "Sarvārthasiddhi",
+  "category": "Jain Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "siddhiviniscayatika",
+  "title": "Siddhiviniścayaṭīkā",
+  "category": "Jain Philosophy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "bhartrhari-vakyapadiya",
+  "title": "Vākyapadīya",
+  "category": "Grammar",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "bhattojidiksita-siddhantakaumudi",
+  "title": "Siddhāntakaumudī",
+  "category": "Grammar",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "manusmrti",
+  "title": "Manusmṛti",
+  "category": "Law and Politics",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "naradasmrti",
+  "title": "Nāradasmṛti",
+  "category": "Law and Politics",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "vijnanesvara-mitaksara",
+  "title": "Mitākṣarā",
+  "category": "Law and Politics",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "kautalyarthasastra",
+  "title": "Arthaśāstra",
+  "category": "Law and Politics",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "carakasamhita",
+  "title": "Carakasaṃhitā",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "cakrapanidatta-ayurvedadipika",
+  "title": "Carakasaṃhitā with Cakrapāṇidatta's Āyurvedadīpikā",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "susrutasamhita",
+  "title": "Suśrutasaṃhitā",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "astangahrdayasamhita",
+  "title": "Aṣṭāṅgahṛdayasaṃhitā",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "arunadatta-sarvangasundara",
+  "title": "Aṣṭāṅgahṛdayasaṃhitā with Aruṇadatta's Sarvāṅgasundarā",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "astangasangraha",
+  "title": "Aṣṭāṅgasaṅgraha",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "bhelasamhita",
+  "title": "Bhelasaṃhitā",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "ayurvedasutram",
+  "title": "Āyurvedasūtram",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "cakradatta",
+  "title": "Cakradatta",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "siddhayoga",
+  "title": "Siddhayoga",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa",
+  "note": "Vṛnda's medical work (not the Buddhist siddha literature)."
+ },
+ {
+  "id": "ugraditya-kalyanakaraka",
+  "title": "Kalyāṇakāraka",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "rasarnava",
+  "title": "Rasārṇava",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "nityanatha-rasaratnakara-rasayanakhanda",
+  "title": "Rasaratnākara, Rasāyanakhaṇḍa",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "vagbhata-rasaratnasamuccaya-comms",
+  "title": "Rasaratnasamuccaya",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "govindabhagavatpada-rasahrdayatantra",
+  "title": "Rasahṛdayatantra",
+  "category": "Medicine and Alchemy",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "bana-kadambari",
+  "title": "Kādambarī",
+  "category": "Literature",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "trivikrama-nalacampu",
+  "title": "Nalacampū",
+  "category": "Literature",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "pravarasena-setubandha",
+  "title": "Setubandha (Rāvaṇavaha)",
+  "category": "Literature",
+  "buddhist": false,
+  "language": "pra",
+  "note": "Maharashtri Prakrit."
+ },
+ {
+  "id": "sridharadasa-saduktikarnamrta",
+  "title": "Saduktikarṇāmṛta",
+  "category": "Literature",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "dasarupaka",
+  "title": "Daśarūpaka with Avaloka",
+  "category": "Poetics",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "sarasvatikanthabharana-dn",
+  "title": "Sarasvatīkaṇṭhābharaṇa",
+  "category": "Poetics",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "mahabharata-devanagari",
+  "title": "Mahābhārata",
+  "category": "Epic and Purāṇa",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "brahmapurana",
+  "title": "Brahmapurāṇa",
+  "category": "Epic and Purāṇa",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "skandapurana",
+  "title": "Skandapurāṇa",
+  "category": "Epic and Purāṇa",
+  "buddhist": false,
+  "language": "sa"
+ },
+ {
+  "id": "bandimocana",
+  "title": "Bandīmocana",
+  "category": "Regional-Language Poetry",
+  "buddhist": false,
+  "language": "avadhi",
+  "note": "Awadhi."
+ },
+ {
+  "id": "diksita-jivanacaritra",
+  "title": "Jīvanacaritra",
+  "category": "Regional-Language Poetry",
+  "buddhist": false,
+  "language": "avadhi",
+  "note": "Awadhi."
+ },
+ {
+  "id": "giridharadasa-bharatibhusana",
+  "title": "Bhāratībhūṣaṇa",
+  "category": "Regional-Language Poetry",
+  "buddhist": false,
+  "language": "avadhi",
+  "note": "Awadhi."
+ },
+ {
+  "id": "dudhadasa-ramasvamedhabhasa",
+  "title": "Rāmāśvamedha bhāṣā",
+  "category": "Regional-Language Poetry",
+  "buddhist": false,
+  "language": "braj",
+  "note": "Braj."
+ },
+ {
+  "id": "hajarilala-srisivavivahakavitavali",
+  "title": "Śrīśivavivāhakavitāvalī",
+  "category": "Regional-Language Poetry",
+  "buddhist": false,
+  "language": "braj",
+  "note": "Braj."
+ },
+ {
+  "id": "nivajakavi-sakuntala-upakhyana",
+  "title": "Śakuntalā upākhyāna",
+  "category": "Regional-Language Poetry",
+  "buddhist": false,
+  "language": "braj",
+  "note": "Braj."
+ },
+ {
+  "id": "pyarelala-ragabinoda",
+  "title": "Rāgabinoda",
+  "category": "Regional-Language Poetry",
+  "buddhist": false,
+  "language": "braj",
+  "note": "Braj."
+ },
+ {
+  "id": "trisuli-piyusalahari",
+  "title": "Pīyūṣalaharī",
+  "category": "Regional-Language Poetry",
+  "buddhist": false,
+  "language": "braj",
+  "note": "Braj."
+ },
+ {
+  "id": "tulasidasa-ramayanasatika",
+  "title": "Rāmāyaṇasaṭīka",
+  "category": "Regional-Language Poetry",
+  "buddhist": false,
+  "language": "braj",
+  "note": "Braj."
+ },
+ {
+  "id": "jnanadasa-aparoksanubhava-tika",
+  "title": "Aparokṣānubhūti with Jñānadāsa's commentary",
+  "category": "Hindu Philosophy",
+  "buddhist": false,
+  "language": "braj",
+  "note": "A Sanskrit text with a commentary in Braj."
+ }
 ]

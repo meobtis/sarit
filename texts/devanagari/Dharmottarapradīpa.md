@@ -1,6 +1,8 @@
 ---
 title: Dharmottarapradīpa
 category: Buddhist Epistemology and Logic
+buddhist: true
+language: sa
 sarit_id: dharmottarapradipa
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/dharmottarapradipa.xml
 script: devanagari
