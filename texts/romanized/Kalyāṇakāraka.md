@@ -5,36 +5,29 @@ buddhist: false
 language: sa
 sarit_id: ugraditya-kalyanakaraka-iast
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/ugraditya-kalyanakaraka.xml
-script: romanized
+script: iast
 transliterated_from: texts/devanagari/Kalyāṇakāraka.md
 transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
-  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are
-    written | and ||.
+  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 author: Ugrāditya
-source_edition: 'Śāstrī, Vardhamāna Pārśvanātha (ed.). Ugrādityācāryakṛta Kalyāṇakāraka (rāṣṭrabhāṣānuvādasahita).
-  Solāpura: Seṭha Goviṃdajī Rāvajī Dośī, 1940 (Sakhārāma Nemacaṃda Graṃthamālā)'
+source_edition: 'Śāstrī, Vardhamāna Pārśvanātha (ed.). Ugrādityācāryakṛta Kalyāṇakāraka (rāṣṭrabhāṣānuvādasahita). Solāpura: Seṭha Goviṃdajī Rāvajī Dośī, 1940 (Sakhārāma Nemacaṃda Graṃthamālā)'
 contributors:
 - 'Data entry by: Aurorachana, Auroville'
 - 'Prepared for SARIT by: Liudmila Olalde'
-funder: The transcription was made possible through funding from the European Union’s Horizon 2020 research
-  and innovation programme under grant agreement No. 639363.
+funder: The transcription was made possible through funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement No. 639363.
 copyright: Copyright 2018 SARIT and Dagmar Wujastyk
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
 ---
 
 # Kalyāṇakāraka
 
 ## kalyāṇakārakam
-
-`[p. 1]`
 
 ## ⟨atha prathamaḥ paricchedaḥ |⟩
 
@@ -46,8 +39,6 @@ tīrthādhipo jitaripurvaṣabho babhūva
 sākṣādakāraṇajagattritayaikavaṃdhuḥ || 1 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 2]`
 
 ### bhagavān ādināthase prārthanā |
 
@@ -77,8 +68,6 @@ masākimākuladhiyāmiha karmabhūmau
 śītāṃtitāpahimavṛṣṭinipīḍitānāṃ  
 kālakramātkadaśanāśanatatparāṇām || 5 ||
 
-`[p. 3]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 nānāvidhāmayabhayādatiduḥkhitānā--  
@@ -106,8 +95,6 @@ sarvajñasūcakamidaṃ kathayāṃcakāra || 8 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 4]`
-
 ### āyurvedaśāstrakā paramparāgamanakrama
 
 divyadhvaniprakaṭitaṃ paramārthajātaṃ  
@@ -130,8 +117,6 @@ prodyajjinapravacanāmṛtasāgarāntaḥ--
 prodyattaraṃganisṛtālpasuśīkaraṃ vā  
 vakṣyāmahe sakalalokahitaikadhāma  
 kalyāṇakārakamiti prathitārthayuktam || 11 ||
-
-`[p. 5]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -160,8 +145,6 @@ ghororagairupamitāḥ puruṣādhamāste || 14 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 6]`
-
 kecitpunaḥ svagṛhamānyaguṇāḥ pareṣāṃ  
 duṣyaṃtyaśeṣaviduṣāṃ na hi tatra doṣaḥ  
 pāpātmanāṃ prakṛtireva pareṣvasūyā--  
@@ -183,9 +166,7 @@ evaṃ vicārya śithilīkṛtamatsaro'haṃ
 sarvajñavaktranisṛtaṃ gaṇadevalabdhaṃ  
 paścāmmahāmuniparaṃparayāvatīrṇam || 17 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^1] `[p. 7]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^1]
 
 ### vaidyaśadvakī vyutpatti
 
@@ -214,8 +195,6 @@ nvakṣyāmahe jinapatipratipannamārgāt || 20 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 8]`
-
 ### āyurvedādhyayanayogya śiṣya |
 
 rājanyavipravaravaiśyakuleṣu kaści--  
@@ -242,8 +221,6 @@ bāhyāṃtaraṃganijasadguṇasā dhanāni
 śāstrārthināṃ satatamevamudāhṛtāni || 23 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 9]`
 
 ### vaidyaśāstrakā pradhānadhyeya |
 
@@ -272,8 +249,6 @@ kṣetre ca dharmabahule paramārthajātāḥ || 26 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 10]`
-
 teṣāṃ kriyā pratidinaṃ kriyate bhiṣagbhi--  
 rāyurvayo'gnibalasatvasudeśasātmyam  
 vikhyātasatprakṛtibheṣajadeharogān  
@@ -299,8 +274,6 @@ vaidyo bhavenmatimatāṃ mahatāṃ ca yogyaḥ || 29 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 11]`
-
 ### cikitsāpadhdati
 
 praśnairnimittavidhinā śakunāgamena  
@@ -325,8 +298,6 @@ paṃceṃdriyārthavikṛtiśca śakṛtkaphānāṃ
 toye nimajjanamathāturanāśahetuḥ || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 12]`
 
 ### riṣṭa sūcakadūtalakṣaṇa |
 
@@ -359,8 +330,6 @@ vaidyaiḥ prayāṇasamaye khalu varjanīyāḥ || 36 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 13]`
-
 mārjārasarpaśaśaśalyakakāṣṭhadhārā--  
 ṇyagnirvarāhamahiṣā nakulāḥ śugālāḥ  
 raktāḥ srajassamalinā rajakasyaṃ bhārāḥ  
@@ -386,8 +355,6 @@ evaṃ mahāśakunavarganirūpitaśrīḥ
 prāpyāturaṃ pravaralakṣaṇalakṣitāṃgam  
 dṛṣṭvā vicārya paramāyurapīha vaidyo  
 yātaṃ kiyatkiyadanāgatameva paśyet || 40 ||
-
-`[p. 14]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -424,7 +391,7 @@ yasyedṛśaṃ vapuraniṃdyasulakṣaṇāṃṅka
 tasyādhikaṃ dhanamatīva ca dīrghamāyuḥ || 46 ||
 
 ityevaṃsakalasulakṣaṇaiḥ pumāṃsyā--  
-ddīrghāyustadaparamardhamāyurardhaiḥ `[p. 15]`  
+ddīrghāyustadaparamardhamāyurardhaiḥ  
 hīnāyurviditavilakṣaṇasya sākṣā--  
 ttatsvāsthyaṃ pravaravayo vicāryate'taḥ || 47 ||
 
@@ -439,16 +406,12 @@ kuryādvaidyo vidhijñaḥ pratidinamamalāṃ pālayannātmakīrtim || 48 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 16]`
-
 iti jinaśaktranirgatasuśāstramahāṃbunidheḥ  
 sakalapadārthavistṛtataraṃgakulākulataḥ  
 ubhayabhavārthasādhanataṭadvayabhāsurato  
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 49 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 17]`
 
 ## atha dvitīyaḥ paricchedaḥ |
 
@@ -478,9 +441,7 @@ atīṃdriyaṃ prārthitamarthavedibhiḥ | tadetaduktaṃ paramārthanāmakam 
 sa1māgnidhātutvamadoṣavibhramo | malakriyātmeṃdriyasuprasannatā |  
 manaḥprasādaśca narasya sarvadā | tadevamuktaṃ vyavahārajaṃ khalu || 4 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^2] `[p. 18]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^2]
 
 ### sāmya vicāra
 
@@ -511,9 +472,7 @@ daśaprakārairdaśakaiḥ samanvitaiḥ | śatāyurevaṃ puruṣaḥ kalau yug
 ### avasthā+oṃke kārya
 
 daśeti bālyaṃ parivṛddhiruddhataṃ | yuvatvamanyacca sahaivameva yat |  
-tvaga1sthiśuktāmalavikramādhikaḥ | pradhānabuddhīdriṃya sannivartanat || 9 ||
-
-[^3] `[p. 19]`
+tvaga1sthiśuktāmalavikramādhikaḥ | pradhānabuddhīdriṃya sannivartanat || 9 ||[^3]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -537,8 +496,6 @@ athāgniratrāpi nirucyate tridhā | vikāradoṣairviṣamo'titīkṣṇatā |
 guṇopi maṃdānilapittasatkaphaiḥ | krameṇa teṣāmiha vakṣyate kriyā || 12 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 20]`
 
 ### vibamāgni ādi kī cikitsā
 
@@ -571,9 +528,7 @@ nareṣu samyak balavattareṣviha kriyā sukāryā sukhasiddhimicchatā || 16 |
 ### balotpattike aṃtaraṃga kāraṇa
 
 svakarmaṇāmaupaśamāt kṣayādapi | kṣayopaśamyādapi nityamuttamam |  
-susatvamudyatpuruṣasya jāyate | parīṣahānyo sahate susatvavān || 17 ||
-
-[^4] `[p. 21]`
+susatvamudyatpuruṣasya jāyate | parīṣahānyo sahate susatvavān || 17 ||[^4]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -610,8 +565,6 @@ janāssadā vātakṛtāmayādhikāstatastu teṣāmanilaghnamācaret || 24 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 22]`
-
 ### anūpadeśa lakṣaṇa |
 
 ya evamuktaḥ sa ca jāṃgalastataḥ punastathānūpavidhānamucyate |  
@@ -642,9 +595,7 @@ sadā janā yatra ca mārdavādhikāḥ sasaukumāryojvalapādapallavāḥ |
 atīva ca sthūlaśarīravṛttayaḥ kaphādhikā vātakṛtāmayānvitāḥ || 33 ||
 
 tataśca teṣāṃ kaphavātayoḥ kriyā sadaiva vaidyaiḥ kriyate'tra niścitaiḥ  
-itītthamānūpavidhiḥ prakīrtitaḥ tathaiva sādhāraṇalakṣaṇe kathā || 34 ||
-
-[^5] `[p. 23]`
+itītthamānūpavidhiḥ prakīrtitaḥ tathaiva sādhāraṇalakṣaṇe kathā || 34 ||[^5]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -661,8 +612,6 @@ samāgnibhāvānna ca doṣakopatā na cātra rogastata eva sarvadā || 37 ||
 
 tataśca sādhāraṇameva śobhanaṃ yataśca deśadvayalakṣaṇekṣitam |  
 janāssukhaṃ tatra vasaṃti saṃtataṃ kramātsusātmyakrama ucyate'dhunā || 38 ||
-
-`[p. 24]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -685,8 +634,6 @@ tatastu sarvaṃ na nibādhate naraṃ rdinairbhavetsaptabhireva sātmyakam || 4
 iti prayatnādvarasātmyalakṣaṇaṃ nigadya puṃsāṃ prakṛtiḥ pravakṣyate |  
 vicārya samyak saha garbhalakṣaṇam pratītajātitmaraṇādihetubhiḥ || 41 ||
 
-`[p. 25]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ṛtumatī strī keniyama |
@@ -698,7 +645,8 @@ yadartukālaṃ vanitā munivratā | visṛṣṭamālyābharaṇānulepanā |
 
 ### garbhādhānakrama |
 
-vivarjayettāṃ ca dinatrayaṃ patiḥ | tataścaturthe'hani toyagāhanaiḥ ||  
+vivarjayettāṃ ca dinatrayaṃ patiḥ | tataścaturthe'hani toyagāhanaiḥ ||
+
 śubhābhiṣiktāṃ kṛtamaṃgalojvalāṃ | satailamuṣṇāṃ kṛśarānnabhojanīm || 43 ||
 
 svayaṃ ghṛtakṣīraguḍapramelitaṃ--prabhūtavṛṣyādhikabhakṣyabhojanaḥ |  
@@ -716,8 +664,6 @@ apatyametanmriyate svagarbhato dvitīyarātrāvapi sūtakāṃtare || 46 ||
 
 tṛtīyarātrau mriyate'thavā punaḥ sagadgadoṃdho badhiro'timimminaḥ  
 svabhāvataḥ krūrataro'pi vā'bhavet tataścaturthe'hani bījamāvahet || 47 ||
-
-`[p. 26]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -745,9 +691,7 @@ daśaiva te prāṇagaṇāḥ prakīrtitāstato viyogaḥ khalu dehino vadhaḥ
 ### śarīravṛddhikeli+e ṣaṭparyāpti |
 
 tatastadāhāraśarīraviśrutassvakeṃdriyocchvāsamanovacāṃsyapi |  
-pradhānaparyāptigaṇāstu varṇito yathākramājjīvaśarīravaddhaye || 51 ||
-
-[^6] `[p. 27]`
+pradhānaparyāptigaṇāstu varṇito yathākramājjīvaśarīravaddhaye || 51 ||[^6]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -772,9 +716,7 @@ punarapicarmaṇā nakhāṃgaruhodgama eva māsataḥ |
 saśuṣiramuttamāṃgamupalabhya muhuḥ sphuraṇaṃ ca māsato |  
 navadaśamāsato nijanijavinirgamanaṃ vikṛtīstato'nyathā || 54 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^7] `[p. 28]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^7]
 
 ### garbhastha bālakakī poṣaṇavidhi |
 
@@ -802,8 +744,6 @@ niṣṭhurataravisrapūtibahumiśritaromacayātidurgamam |
 suṣiramadhomukhaṃ gudasamīpavivarti nirīkṣaṇāsahaṃ |  
 kathayitumapyayogyamadhigacchati karmavaśātsagarbhajaḥ || 58 ||
 
-`[p. 29]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śarīralakṣaṇakathana pratijñā |
@@ -821,8 +761,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 60 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 30]`
 
 ## atha tṛtīyaḥ paricchedaḥ |
 
@@ -845,9 +783,7 @@ saṃkhyākramamāttri1trinavapratītaṃ saptāpi paṃca pravadecchatāni || 2
 nābheḥ samaṃtā2diha viṃśatiśca tiryakcatastraśca dhamanya uktāḥ |  
 nityaṃ tathā ṣoḍaśa kaṃdarāṇi riktāṃ ca kūrcāni ṣaḍevamāhuḥ || 3 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^8] [^9] `[p. 31]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^8] [^9]
 
 ### māṃsarajju ādi kī gaṇanā |
 
@@ -873,9 +809,7 @@ medaḥ saśukraṃ ca samastuluṃga | pratyekamekāṃjalimānayuktam || 6 ||
 ### vasā ādikakā pramāṇa |
 
 samyaktrāyo'pyaṃjalayo vasāyāḥ | pittaṃ kaphaśca prasṛ4tiśca dehe |  
-pratyekamekaṃ ṣaḍiha pradiṣṭā | raktaṃ tathārdhāḍha5kamātrayuktam || 7 ||
-
-[^10] [^11] `[p. 32]`
+pratyekamekaṃ ṣaḍiha pradiṣṭā | raktaṃ tathārdhāḍha5kamātrayuktam || 7 ||[^10] [^11]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -908,9 +842,7 @@ mūtraṃ saretaḥ sapurīṣaraktaṃ sravatyadhastādvivaradvaye ca || 11 ||
 ### śarīrakā aśucitva pradarśana
 
 evaṃ sravadbhinnaghaṭopramāno deho navadvāragalanmalāḍhyaḥ |  
-svedaṃ vamatyutkaṭaromakūpairyūkāsalikṣāṣṭapadāśca tajjāḥ || 12 ||
-
-[^12] `[p. 33]`
+svedaṃ vamatyutkaṭaromakūpairyūkāsalikṣāṣṭapadāśca tajjāḥ || 12 ||[^12]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -942,8 +874,6 @@ sākṣātsvajātiṃ paramāṃ smaraṃti tāṃ | karmakṣayādaupaśamācca
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 34]`
-
 ### prakṛtikī utpatti
 
 nirdiśya jātismaralakṣaṇatvaṃ vakṣyāmahe satprakṛtiṃ yathākramāt |  
@@ -963,8 +893,6 @@ sākṣātkṛtadhnaḥ kṛśaniṣṭhurāṃgaḥ saṃbhinnapādo dhamanīsa
 dhairyeṇa hīno'sthirabuddhiralpaḥ svapne ca śailāgranabhovihārī || 20 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 35]`
 
 ### pittaprakṛtike manuṣyakā lakṣaṇa
 
@@ -990,12 +918,11 @@ dūrvāṃkuraśyāmalagātrayaṣṭirmartyaḥ kṛtajñaḥ pratibaddhavaira�
 śrīmān mṛdaṃgāṃbudasiṃhaghoṣaḥ snigdhaḥ sthiraḥ sanmadhurapriyaśca |  
 mādhuryavīryādhikadhairyayuktaḥ kātaḥ sahiṣṇurvyasanairvihīnaḥ || 26 ||
 
-śikṣākalāvānapi śīghrameva jñātuṃ na śaktaḥ subhagaḥ sunetraḥ ||  
+śikṣākalāvānapi śīghrameva jñātuṃ na śaktaḥ subhagaḥ sunetraḥ ||
+
 haṃsāḍhyapadmotpalaṣaṇḍavāpīsrotasvinīḥ paśyati saṃprasuptaḥ || 27 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^13] `[p. 36]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^13]
 
 ### kṣetralakṣaṇa kathana--patijñā |
 
@@ -1019,8 +946,6 @@ mādhuryasauṃdaryasugaṃdhabaṃdhi praspaṣṭapuṣṭorurasapradhānaṃ 
 
 susvādutoyaṃ susamaṃ surūpaṃ sādhāraṇaṃ sarvarasāyanāḍhyam |  
 kṣetraṃ sukṛṣṇaṃ mṛdusaprasannaṃ jñeyaṃ sadā hyauṣadhasaṃgrahāya || 32 ||
-
-`[p. 37]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -1051,8 +976,6 @@ mūrcchāmadaglānividāhatodātyādhmānaviṣṭaṃbhavimohanādīn |
 mātrādhikaṃ hyauṣadhamatra dattaṃ | kuryādajīrṇaṃ viṣamāgnitāṃ ca || 36 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 38]`
 
 ### auṣadha prayoga vidhāna |
 
@@ -1087,8 +1010,6 @@ sarvāsvavasthāsvapi sarvatheṣṭaḥ sarvātmanā madhyamadehayuktaḥ || 40
 sthūlasya kārśyaṃ karaṇīyamatra rūkṣyauṣadhairbhojanapānakādyaiḥ |  
 snigdhaistathā puṣṭikaraiḥkṛśasya pathyaissadā madhyamarakṣaṇaṃ syāt || 41 ||
 
-`[p. 39]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sādhyāsādhya vicāra
@@ -1119,8 +1040,6 @@ vairecanaṃ śāradikaṃ vidhānam | svasthasya saṃrakṣaṇamiṣṭamāry
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 40]`
-
 ### svāsthya bādhaka kāraṇoṃkā parihāra |
 
 atyamlarūkṣādhikabhojanāti--vyāyāmavātātapamaithunāni |  
@@ -1149,8 +1068,6 @@ sthitvā kaphaḥ sarvaśarīrakāryaṃ kuryātsa saṃcārimarudvaśena || 49 
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 41]`
-
 ### pittakā sthāna |
 
 pakvāśayāmāśayayostu madhye hṛdvatkvacitproktayakṛtplihāsu |  
@@ -1163,8 +1080,6 @@ pittaṃ sthitaṃ sarvaśarīrameva vyāpnoti vātātigameva nītam || 50 ||
 śoṇīkaṭīvaṃkṣaṇaguptadeśe | vāyuḥ sthitaḥ sarvaśarīrasārī |  
 doṣāṃśca dhātūn nayati svabhāvāt | duṣṭaḥ svayaṃ dūṣayatīha deham || 51 ||
 
-`[p. 42]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### prakupita doṣa sabako kopana karatā hai |
@@ -1173,8 +1088,6 @@ eko hi doṣaḥ kupitastu doṣān tāndūṣayatyātmanivāsasaṃsthān |
 teṣāṃ prakopāniha śāstramārgādvakṣāmahe vyādhisamudbhavārthān || 52 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 43]`
 
 ### doṣaprakopopaśama ke pradhānakāraṇa
 
@@ -1195,8 +1108,6 @@ harṣātivātātihimaprapātāt jṛṃbhātkṣatādvādivighātanādvā |
 rūkṣannapānairatiśītalairvā vātaḥprakopaḥ samupaiti nityam || 56 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 44]`
 
 ### pittaprakopa ke kāraṇa
 
@@ -1221,15 +1132,14 @@ atyamlapānairatiśītalā{??}ḥ śleṣmaprakopaṃ samupaiti nṝṇām || 60
 ### doṣoṃke bheda
 
 pratyekasaṃyogasamūhabhaṃgaiḥ puṃso2 daśaivātra bhavaṃti doṣāḥ |  
-raktaṃca doṣaissaha saṃvibhājyaṃ dhātustathā dūṣakadūṣyabhāvāt || 61 ||
-
-[^14] [^15] `[p. 45]`
+raktaṃca doṣaissaha saṃvibhājyaṃ dhātustathā dūṣakadūṣyabhāvāt || 61 ||[^14] [^15]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### prakupitadoṣoṃkā lakṣaṇa
 
-teṣāṃ prakopādudare satodaḥ | saṃcārakaḥ sāmlakadāhadoṣāḥ ||  
+teṣāṃ prakopādudare satodaḥ | saṃcārakaḥ sāmlakadāhadoṣāḥ ||
+
 hṛllāsatārocakatāca doṣāssasaṃkhyānato lakṣaṇamucyate'taḥ || 62 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -1248,8 +1158,6 @@ nānātiduḥkhānyanimittakāni vātaprakope khalu saṃbhavaṃti || 64 ||
 
 uṣmātiśoṣātivimohadāhadhūmāyanārocakaroṣātāpāḥ  
 dehoṣmatāsvedabahupralāpāḥ pittagrakope prabhavaṃti rogāḥ || 65 ||
-
-`[p. 46]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -1276,8 +1184,6 @@ vaidyenodyuktakarmapravaṇapaṭuguṇenādārādāturāṇām || 68 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 47]`
-
 ### aṃtimakathana |
 
 iti jinavaktranirgatasuśāstramahāṃbunidheḥ |  
@@ -1286,8 +1192,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 69 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 48]`
 
 ## atha caturthaḥ paricchedaḥ |
 
@@ -1311,9 +1215,7 @@ saṃkhyānādagururnacātilaghurapyādyaṃtahīno mahān |
 anyo'nanyataro'vyatikramagatiḥ sūkṣmo'vibhāgī punaḥ |  
 so'yaṃ syātsamayo'pyamūrtaguṇavānāvartanālakṣaṇaḥ || 2 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^16] `[p. 49]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^16]
 
 so'yaṃ syādvividho'numānaviṣayo rūpādyapeto'kriyo  
 lokākāśasamastadeśanicitopyekaika evāṇukaḥ  
@@ -1338,9 +1240,7 @@ pakṣaḥsyāddaśapacaṃcaiva divasāstau śuklakṛṣṇau samau |
 māsādvādaśa ṣaḍca te ṛtugaṇāḥ caitrādikeṣu kramāt |  
 dve caivāpyayane tayormilitayoryarṣaṃ hi saṃjñākṛtā || 5 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^17] `[p. 50]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^17]
 
 ### ṛtuvibhāga |
 
@@ -1361,8 +1261,6 @@ nityaṃ vatsaravatkramātpratidinaṃ ṣaṇṇāṃ ṛtunāṃ gatiḥ || 7 
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 51]`
-
 ### doṣoṃ kā saṃcayaprakopa |
 
 śleṣmā kupyati sadvasaṃtasamaye hemaṃtakālārjitaḥ |  
@@ -1375,18 +1273,15 @@ teṣāṃ saṃcayakopalakṣaṇavidherdoṣāṃstadā nirharet || 8 ||
 
 **viśeṣa**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 52]`
-
 ### prakupita doṣoṃse vyādhijanana krama |
 
 kruddhāste prasaraṃti raktasahitā doṣāstathaikaikaśo |  
 dvaudvau vāpyathavā trayastraya ime catvāra evātra vā |  
-anyonyāśrayamāpnuvaṃti visṛtā vyaktiprapannāḥ punaḥ ||  
+anyonyāśrayamāpnuvaṃti visṛtā vyaktiprapannāḥ punaḥ ||
+
 te vyādhiṃ janayaṃti kālavaśagāḥ ṣaṇṇāṃ yathoktaṃ balam || 9 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 53]`
 
 samyaksaṃcayamatra kopamakhilaṃ paṃcādaśotsarpaṇam |  
 cānyonyāśrayaṇaṃ nijaprakaṭitaṃ vyaktiprabhedaṃ tathā |  
@@ -1402,8 +1297,6 @@ tatrādau khalu saṃcaye praśamayeddoṣaprakope sadā |
 samyakśodhanamādarāditi mataṃ svasthasya saṃrakṣaṇam || 11 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 54]`
 
 ### vasaṃta ṛtumeṃ hita |
 
@@ -1432,8 +1325,6 @@ sarpiratailasametamamlamadhuraṃ pathyaṃ jalaṃ cocyate || 14 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 55]`
-
 ### śiśira ṛtumeṃ hita |
 
 amlakṣīrakaṣāyatiktalavaṇapraspaṣṭamuṣṇādhikaṃ |  
@@ -1459,8 +1350,6 @@ madhye yallavaṇāmlabhakṣaṇayutaṃ paścāttu śeṣātrasān |
 jñātvā sātmyabalaṃ sukhāsanatale svacche sthirastatparaḥ  
 kṣipraṃ koṣṇamatha dravottarataraṃ sarvartusādhāraṇam || 17 ||
 
-`[p. 56]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhojana samaya meṃ anupāna
@@ -1481,8 +1370,6 @@ jñātvā sadravameva bhojanavidhiṃ kuryānmanuṣyonyathā |
 bhuktaṃ śuṣkamajīrṇatāmupagataṃ bādhākaraṃ dehinām || 19 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 57]`
 
 ### śāli+ādi ke guṇa kathana
 
@@ -1511,8 +1398,6 @@ sarve vaidalakāḥ kaṣāyasahitāḥ pittāsṛji prastutāḥ ||
 uktāḥ soṣṇakulutthakāḥ kaphamarudvyādhipraṇāśāstu te |  
 gulmāṣṭhīṃlayakṛtplihāvighaṭanāḥ pittāsṛgudrekiṇaḥ || 22 ||
 
-`[p. 58]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### māba ādi ke guṇa |
@@ -1532,8 +1417,6 @@ sūpasteṣu viśeṣato hitakaraḥ proktā masūrā himāḥ |
 sarveṣāṃ prakṛtisvadeśasamayavyādhikramādyojanaṃ || 24 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 59]`
 
 ### tila ādike guṇa |
 
@@ -1562,9 +1445,7 @@ proktā dhānyaguṇāguṇāvidhiyutāśśākeṣvayaṃ prakrama--|
 steṣāṃ mūlata+eva sādhu phalaparyaṃtaṃ vidhāsyāmahe ||
 
 mūlānyatra mṛṇālamūlakalasatprakhyātanālīdalā--|  
-ścānye cālukayuktapiṇḍamadhugaṃgāha1stiśūkādayaḥ || 27 ||
-
-[^18] `[p. 60]`
+ścānye cālukayuktapiṇḍamadhugaṃgāha1stiśūkādayaḥ || 27 ||[^18]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -1587,8 +1468,6 @@ biṃduvyāptasukuṇḍalīnamalikāpyārśo'nilaghnyamlikā ||
 mṛṣṭāḥ puṣṭikarā viṣapraśamanā vātāmayebhyo hitāḥ || 29 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 61]`
 
 ### vaṃśāgra ādi aṃkuraśākaguṇa |
 
@@ -1618,8 +1497,6 @@ pittaśleṣmaharāḥ krimipraśamanāstvagdoṣanirmūlanāḥ || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 62]`
-
 ### guhyākṣī ādi patra śākaguṇa
 
 guhyākṣī sakusuṃbha śākalavaṇīrājyājigaṃdhādayo |  
@@ -1645,9 +1522,7 @@ kanyāgastyasaṇapratītavaraṇāriṣṭādipuṣpāṇyapi |
 vātaśleṣmakarāṇi pittarudhire śāṃtipradānyādarāt |  
 kukṣau ye krimayo bhavaṃti nitarāṃ tān pātayaṃti sphuṭaṃ || 35 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^19] `[p. 63]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^19]
 
 ### paṃcalavaṇagiṇa kā guṇa
 
@@ -1676,8 +1551,6 @@ lātyaṃtottamakāravellisahitā paṃcaiva valya smṛtāḥ ||
 pittaghnāḥ kaphanāśanāḥ krimiharāḥ kuṣṭhe hitā vātalāḥ  
 kāsaśvāsaviṣajvarapraśamanā rakte ca pathyāssadā || 38 ||
 
-`[p. 64]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### gṛdhrādivṛkṣaja phalaśākaguṇa |
@@ -1705,9 +1578,7 @@ kūṣmāṃḍatrapuṣorupuṣpaphalinī karkārukośātakī |
 tuṃbībiṃbalatāphalaprabhṛtayo mṛṣṭāḥ supuṣṭipradā ||
 
 śleṣmodrekakarāssuśītalaguṇā pitte'tirakte hitāḥ |  
-kiṃcidvātakarā bahirgatamalāḥ pathyātivṛṣyāstathā || 41 ||
-
-[^20] `[p. 65]`
+kiṃcidvātakarā bahirgatamalāḥ pathyātivṛṣyāstathā || 41 ||[^20]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -1734,8 +1605,6 @@ jaṃbūtoraṇatiṃdukātivakulā rājādanaṃ caṃdanam ||
 
 kṣudrāruṣkarasatparūṣakutulakyādidrumāṇāṃ phalā-  
 nyatyaṃtaṃ malasaṃgrahāṇi śiśirāṇyuktāni pitte kaphe || 44 ||
-
-`[p. 66]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -1764,8 +1633,6 @@ nyuktānyasmāddravāṇāṃ pravacanamihasaṃkṣepatassaṃvidhānaiḥ |
 atrādau toyameva prakaṭayitumataḥ prakramaḥ prāṇināṃ hi |  
 prāṇaṃ bāhyaṃ dravāṇāṃmapi paramamahākāraṇaṃ svapradhānam || 47 ||
 
-`[p. 67]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṃtyamaṃgala |
@@ -1777,8 +1644,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranimaṃ jagadekahitam || 48 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 68]`
 
 ## atha paṃcamaparicchedaḥ |
 
@@ -1803,8 +1668,6 @@ prabhavatu bhuvi sarvaṃ sarvathānyonyarūpaṃ |
 nijaguṇaracaneyaṃ gauṇamukhyaprabhedāt || 2 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 69]`
 
 ### atha jalavargaḥ |
 
@@ -1838,8 +1701,6 @@ kaṭuka khalu kaṣāyaṃ dhūmravarṇaṃ hi rūpam || 5 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 70]`
-
 ### agniguṇadhikyabhūmi evaṃ vahāṃkā jalasvarūpa |
 
 bahuvidhavaravarṇātyaṃtadhātūṣṇayuktā |  
@@ -1868,9 +1729,7 @@ laghutamamatimedhyaṃ1 peyametaddhi toyam ||
 girigahanakudeśotpannapatrādijuṣṭaṃ |  
 parihṛtamiticoktaṃ doṣajālairupetam || 8 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^21] `[p. 71]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^21]
 
 ### jalakā sparśa va rūpa doṣa |
 
@@ -1910,8 +1769,6 @@ dahanamukhavipakvaṃ taptalohābhitaptaṃ ||
 dinakarakarataptaṃ caṃdrapādairniśīthe |  
 parikalitamanekaiśśodhitaṃ gālitaṃ tat || 12 ||
 
-`[p. 72]`
-
 jalajadalalavaṃgośīrasaccaṃdanādyai--|  
 rhimakaratuṭikuṣṭhaprasphurannāgapuṣpaiḥ ||
 
@@ -1944,8 +1801,6 @@ dvyapagatamalaphenaṃ śuddhimadvā viśiṣṭaṃ ||
 śvasanakasanamedaśleṣmavātāmanāśaṃ |  
 jvaraharamapi coktam śodhanaṃ dīpanaṃ ca || 16 ||
 
-`[p. 73]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### siddhānnapānavargaḥ |
@@ -1970,9 +1825,7 @@ pavanarudhirapittonmūlanaṃ nirmalaṃca ||
 bahalagurutarākhyaṃ balyamatyaṃtapathyaṃ |  
 krimijananaviṣaghnaṃ maṇḍa1māhurmunīṃdrāḥ || 18 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^22] `[p. 74]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^22]
 
 ### mudgayūṣa guṇa |
 
@@ -2002,9 +1855,7 @@ karabhamahiṣago'vicchāgamṛgyaśvanārī--|
 paya iti bahunāmnā kṣīramaṣṭaprabhedam ||
 
 vividhatarutṛṇākhyātauṣadhotpannavīryai--|  
-rhitakaramiha sarvaprāṇināṃ sarvameva || 21 ||
-
-[^23] `[p. 75]`
+rhitakaramiha sarvaprāṇināṃ sarvameva || 21 ||[^23]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -2044,8 +1895,6 @@ kṣīraṃ hi janmaprabhṛti pradhānaṃ ||
 soṣṇaṃ hi saṃśodhanamādareṇa |  
 saṃdhānakṛttachritaśītalaṃ syāt || 26 ||
 
-`[p. 76]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### dahī ke guṇa |
@@ -2062,10 +1911,9 @@ viṣṭaṃbhi vṛṣyaṃ gurupākamiṣṭam || 27 ||
 
 takraṃ laghūṣṇāmlakaṣāyarūkṣa--|  
 magnipradaṃ śleṣmavināśanaṃ ca |  
-śuklaṃ hi pittaṃ marutaḥ prakopī ||  
-saṃśodhanaṃ mūtrapurīṣayośca || 28 ||
+śuklaṃ hi pittaṃ marutaḥ prakopī ||
 
-`[p. 77]`
+saṃśodhanaṃ mūtrapurīṣayośca || 28 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -2099,8 +1947,6 @@ bāleṣu pathyaṃ navanītamuktam || 31 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 78]`
-
 ### ghṛtaguṇa |
 
 vīryādhikaṃ śītaguṇaṃ vipāki |  
@@ -2130,8 +1976,6 @@ mulmādisaṃbhedyanilāpahāri |
 hṛdyaṃ guru prāṇabalapradaṃ ca || 34 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 79]`
 
 ### atha mūtravargaḥ |
 
@@ -2172,8 +2016,6 @@ saṃkṣepataḥ sarvamihānupānam ||
 vakṣāmyahaṃ sarvarasānupānaṃ |  
 mānyaṃ manohāri matānusāri || 38 ||
 
-`[p. 80]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sarva bhojyapadārthoṃ ke anupāna |
@@ -2203,9 +2045,7 @@ tiktānupānaṃ kaṭukeṣu samyak ||
 pathyaṃ tathaivātra kaṣāyapānaṃ |  
 kṣīraṃ hitaṃ sarvarasānupānam || 41 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^24] `[p. 81]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^24]
 
 ### anupānavidhānakā upasaṃhāra
 
@@ -2235,9 +2075,7 @@ kiṃci1dgarvitavatsthitaḥ padaśataṃ saṃkramya śayyātale ||
 vāmaṃ pārśvamatha prapīḍaya śanakaiḥ pūrvaṃ śayīta kṣaṇaṃ |  
 vyāyāmādivivarjito dravatarāsevī niṣaṇṇo bhavet || 44 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^25] `[p. 82]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^25]
 
 ### aṃtyamaṃgala |
 
@@ -2248,8 +2086,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 45 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 83]`
 
 ## atha ṣaṣṭhaḥ paricchedaḥ |
 
@@ -2284,8 +2120,6 @@ pānāhārāḥ klinnagātrāḥ kṣatārtāḥ |
 sarve varjyāḥ dantakāṣṭhaprayoge || 3 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 84]`
 
 ### tailābhyaṃga guṇa |
 
@@ -2324,8 +2158,6 @@ nidrā taṃdrāsthaulyanirnāśanaṃ ca ||
 kuryātkāṃtiṃ puṣṭimārogyamāyu--|  
 rvyāyāmo'yaṃ yauvanaṃ dehadādryam || 7 ||
 
-`[p. 85]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vyāyāmakoliye ayogyavyakti
@@ -2357,8 +2189,6 @@ kāryaṃ tatrodvartanaṃ sarvadaiva || 10 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 86]`
-
 ### viśiṣṭa udvartana guṇa
 
 phenoghdarṣācchodasaṃvāhanādyaiḥ |  
@@ -2387,8 +2217,6 @@ sadyojāte pīnase cātisāre |
 bhukte sākṣātsajvare vā manuṣye || 13 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 87]`
 
 ### tāṃbūla bhakṣaṇa guṇa
 
@@ -2424,8 +2252,6 @@ tenārogyaṃ prāpnuyānmārdavaṃ ca ||
 pādābhyaṃgātpādadāhapraśāṃtiṃ |  
 nidrāsaukhyaṃ nirmalāṃ cāpi dṛṣṭim || 17 ||
 
-`[p. 88]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### rātricaryādhikāraḥ |
@@ -2458,8 +2284,6 @@ tasyaivoktassarvakāle vyavāyaḥ ||
 vṛṣyānyogānyogarājādhikāre |  
 vakṣyāmyakṣūṇān lakṣaṇairuttaratra || 20 ||
 
-`[p. 89]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### brahmacarya ke guṇa |
@@ -2488,8 +2312,6 @@ kṣīropetaṃ bhakṣyamikṣervikāṃra |
 nidrā sevyā grāmyadharmāvasāne || 23 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 90]`
 
 ### nidrākī āvaśyakatā |
 
@@ -2522,8 +2344,6 @@ rāgadveṣātyaṃtamohairnimittaiḥ |
 naiva brūyātsvasya saṃpatsukhārthī || 26 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 91]`
 
 ### śailādyārohaṇa niṣedha
 
@@ -2565,8 +2385,6 @@ prodyatpuṣpodbhāsi vallīgṛhāṇi ||
 cakṣusparśaśrotranāsāsukhāni |  
 prātheṇaitatkāmināṃ kāmahetu || 30 ||
 
-`[p. 92]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kāmoddīpana karanebālī strī |
@@ -2599,8 +2417,6 @@ kṣīrājyābhyāṃ śarkarāmiśritābhyāṃ ||
 pakvāpūpānbhakṣayedakṣayaṃ tat |  
 vṛṣyaṃ vāṃchan kāminītṛptihetuṃ || 33 ||
 
-`[p. 93]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vṛṣya saktū |
@@ -2632,8 +2448,6 @@ pītvā sadyassaptavārānvrajedvā |
 nirvīryopi pratyahaṃ kāmataptaḥ || 36 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 94]`
 
 ### vṛṣyāmalakādi cūrṇa |
 
@@ -2673,8 +2487,6 @@ meḍhravyādherjānataḥ klaibyamuktam ||
 sādhyatklaibyaṃ yatkṣayājjātameṣu |  
 proktā yogāste'tra yojyā vidhijñaiḥ || 40 ||
 
-`[p. 95]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### rasāyanādhikāra |
@@ -2697,9 +2509,7 @@ pathyāmekāṃ naktamakṣaṃ yathāvat ||
 kalyāṇāṃgastīvracakṣuścirāyu--  
 rbhūtvājīveddharmakāmārthayuktaḥ || 42 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^26] `[p. 96]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^26]
 
 ### vṛṣya viḍaṃga va yaṣṭicūrṇa |
 
@@ -2730,8 +2540,6 @@ jitvā jīvennirjaro nirvalīkaḥ || 45 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 97]`
-
 ### viḍaṅgasāra rasāyana |
 
 sārāṇāṃ vā sadviḍaṃgodbhavānāṃ |  
@@ -2759,8 +2567,6 @@ kāṃtākāṃtaśśāṃtarogopatāpo |
 māsāsvādāddivyamāpnoti rūpaṃ || 49 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 98]`
 
 ### balārasāyana |
 
@@ -2798,8 +2604,6 @@ ssamāśataṃ jīvatiṃ satvayuktaḥ || 53 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 99]`
-
 ### brāmhyādi rasāyana |
 
 brāhmīṃ maṃḍūkaparṇīmadhikataravacāśarkarākṣīrasarpi--|  
@@ -2829,8 +2633,6 @@ krodhāyāsavyavāyātapapavanaviruddhāśanājīrṇahīnaḥ |
 śaśvatsarvajñabhakto munigaṇavṛṣabhānpūjayedauṣadārthī || 56 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 100]`
 
 ### caṃdrāmṛta rasāyana |
 
@@ -2869,8 +2671,6 @@ pratyakṣaṃ devatātmā sa bhavati manujo mānuṣāṃgo dvitīya--|
 vidyunmālāsahasradyutiyutīvalasadbhūṣaṇairbhūṣitāṃgo |  
 divyasrakcaṃdanādyairamalinavasanairanvito'tarmuhūrtāt || 62 ||
 
-`[p. 101]`
-
 pātāle cāṃtarikṣe diśi diśi vidiśi dvīpaśailābdhideśe |  
 yatrecchā tatra tatrāpratihatagatikaścādvitīyaṃ balaṃ ca ||
 
@@ -2878,8 +2678,6 @@ sparśo divyāmṛtāṃgaḥ svayamapi sakalān rogarājānvijetuṃ |
 śaktaścāyuṣyamāpnotyamalinacaritaḥ pūrvakoṭīsahasram || 63 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 102]`
 
 ### vividha rasāyana |
 
@@ -2901,8 +2699,6 @@ lakṣmīsarvasvasaukhyāspadaguṇayutasadbheṣajaiścaṃdramukhyaiḥ || 65 
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 103]`
-
 ### divyauṣadha prāpta na hone ke kāraṇa |
 
 daivādajñānato vā dhanarahitatayā bheṣajālābhato vā |  
@@ -2922,8 +2718,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 67 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 104]`
 
 ## atha saptama paricchedaḥ |
 
@@ -2958,8 +2752,6 @@ amūrtamūrtatvanijasvabhāva--|
 ssa eva jānāti sa paśyatīha || 3 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 105]`
 
 ### ātmāke kartṛtva ādi svabhāva |
 
@@ -2996,8 +2788,6 @@ karmakṣayādakṣayamokṣabhāgī || 6 ||
 evaṃ vidho jīvapadārthabhedo |  
 mataṃ bhavedyasya cikitsakasya ||
 
-`[p. 106]`
-
 so'yaṃ bhavedauṣadhasaṃvidhānaṃ |  
 sukhaikahetuṃ tanumadgaṇasya || 7 ||
 
@@ -3027,8 +2817,6 @@ mudāhṛtau hetunibaṃdhanau tau || 10 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 107]`
-
 ### rogotpatti ke hetu |
 
 sahetukāssarvavikārajātā--|  
@@ -3056,8 +2844,6 @@ nnacaiva sāṃvatsarikopariṣṭāt ||
 
 grahaprakopātprabhavaṃti rogāḥ |  
 karmodayodīraṇabhāvataste || 13 ||
-
-`[p. 108]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -3088,8 +2874,6 @@ tathā cikitsā pravibhāgakāle |
 doṣaprapāko dvividhaḥ prasiddhaḥ || 16 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 109]`
 
 ### upāya aura kālapākakā lakṣaṇa |
 
@@ -3127,8 +2911,6 @@ puṣpopahāraiḥ pariśobhamānan ||
 manoharaṃ rakṣakarakṣaṇīyam |  
 parīkṣitastrīpuruṣapraveśanan || 20 ||
 
-`[p. 110]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 nivātaniścchidramapetadoṣa--|  
@@ -3163,8 +2945,6 @@ prāgdakṣiṇāśānihitottamāṃga--|
 
 prātaḥ samutthāya yathocitātmā |  
 nityauṣadhāhāravicāradharmaḥ ||
-
-`[p. 111]`
 
 āstikyabuddhissatatāpramatta--|  
 ssarvātmanā vaidyavaco'nuvartī || 24 ||
@@ -3201,8 +2981,6 @@ ninādabhaktyā jinacaṃdrabhaktyā ||
 evaṃvidho dūrata eva pāpā--|  
 dvimucyate kiṃ khalu rogajālaiḥ || 28 ||
 
-`[p. 112]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 sarvātmanā dharmaparo narassyā--|  
@@ -3232,9 +3010,7 @@ dravyaṃ tathā kṣetramihāpi kālaṃ |
 bhāvaṃ samāśritya narassukhī syāt ||
 
 snehādibhirvā suviśeṣayuktam |  
-chedyādibhirvā nigṛhītadehaḥ || 31 ||
-
-[^27]
+chedyādibhirvā nigṛhītadehaḥ || 31 ||[^27]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -3268,8 +3044,6 @@ karmakṣayārthaṃ vidadhīta vidvān || 34 ||
 
 evaṃ kṛtā sarvaphalaprasiddhiṃ |  
 svayaṃ vidadhyādiha sā cikitsā ||
-
-`[p. 114]`
 
 samyakkṛtā sādhu kṛṣiryathārthaṃ |  
 dadāti tatpūruṣadaivayogāt || 35 ||
@@ -3306,8 +3080,6 @@ samastaśāstrārthavidapramādī || 38 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 115]`
-
 ### rogīke guṇa |
 
 athāturopyarthapatiścirāyu--|  
@@ -3343,8 +3115,6 @@ bhaveyurete paricārakākhyāḥ || 41 ||
 ete bhavaṃtyapratimāstupādā--|  
 ścikitsitasyāṃgatayā pratītāḥ ||
 
-`[p. 116]`
-
 tastadvikārānacireṇa haṃti |  
 catuṣṭayenaiva balena śatrūn || 42 ||
 
@@ -3378,8 +3148,6 @@ viśvāsayogātkaruṇātmakatvāt ||
 sarvaprakāraissatatāpramatto |  
 rakṣennaraṃ kṣīṇamatho vṛṣārtham || 45 ||
 
-`[p. 117]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### yogya vaidya
@@ -3411,8 +3179,6 @@ rājñopadiṣṭassakalaprajānām |
 kriyāṃ vidhātuṃ bhiṣagatra yogyaḥ || 48 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 118]`
 
 ### ajña vaidyase hāni |
 
@@ -3449,8 +3215,6 @@ nistriṃśadhārāśaniniṣṭurāṇi || 51 ||
 tatastuvaidyāssutithau suvāre |  
 nakṣatrayoge karaṇe muhūrte ||
 
-`[p. 119]`
-
 saṃcadratārābalasaṃyute vā |  
 dūtairnimittaiśśakunānurūpaiḥ || 52 ||
 
@@ -3480,8 +3244,6 @@ balābalaṃ vyādhibalaṃ svaśaktim |
 dasātmyasātmyakramamatra vidyāt || 55 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 120]`
 
 ### darśanaparīkṣā |
 
@@ -3513,8 +3275,6 @@ dvidhātikṛcchrātisukhena sādhyaṃ || 58 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 121]`
-
 ### anupakrama yāpya ke lakṣaṇa |
 
 kālāṃtarāsādhyatamāstu yāpyā |  
@@ -3545,8 +3305,6 @@ tataścaturvargavidhānasādhanaṃ |
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 122]`
-
 ### cikitsā ke viṣaya meṃ upekṣāṃ na kareṃ |
 
 sādhyāḥ kṛcchratarā bhavaṃtyavihitāḥ kṛcchrāśca yāpyātmakāḥ |  
@@ -3566,8 +3324,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 63 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 123]`
 
 ## athāṣṭamaḥ pariccheda |
 
@@ -3601,8 +3357,6 @@ praveśayati so'nnapānamakhilāmiṣaṃ sarvadā ||
 karoti kupitassvayaṃ śvasanakāsahikvādhikā--|  
 nanekavidhatītravegakṛtavedanāvyākulān || 3 ||
 
-`[p. 124]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### udānavāyu |
@@ -3635,8 +3389,6 @@ karoti gudavastisaṃsthitamahāsvarūpāmayān || 6 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 125]`
-
 ### vyānavāyu |
 
 sakṛtsa tanumāśritassatatameva yo vyāna i--|  
@@ -3665,8 +3417,6 @@ sapittarudhirānvitassatatadehasaṃtāpakṛ--
 dbhaviṣyati narasya vātavidhirevamatra tridhā || 9 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 126]`
 
 ### vātavyādhi ke bheda |
 
@@ -3698,8 +3448,6 @@ mukhaṃ bhavati vakramakramagatiśca vākprāṇinām || 12 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 127]`
-
 ### ardita kā asādhya lakṣaṇa va pakṣāghātakī saṃprāpti va lakṣaṇa |
 
 trivarṣakṛtayepamānaśirasaścirādbhāṣiṇo |  
@@ -3730,8 +3478,6 @@ tathaivamabhighātajān svayamihāpi cākṣepakān || 15 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 128]`
-
 ### daṇḍāpatānaka, dhanustambha, bahirāyāma, ataṃrāyāmakī saṃprāpti va lakṣaṇa |
 
 samastadhamanīgataprakupito'nilaḥ śleṣmaṇā |  
@@ -3759,9 +3505,8 @@ karoti nibhṛtākvāhumapicāṃsadeśasthitaṃ || 17 ||
 kaṭīgata ihānilaḥ khalaḥ kalāyakhaṃjatvakṛt |  
 naraṃ taralapaṃgumaṃgavikalaṃ samāpādayet ||
 
-`[p. 129]`
+tathorugata+ūruyugmamapi niścalaṃ staṃbhayet ||
 
-tathorugata+ūruyugmamapi niścalaṃ staṃbhayet ||  
 svavātakṛtakaṃṭakānapi ca pādaharṣaṃ pade || 18 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -3786,8 +3531,6 @@ karoti bhṛśaśūlamapyadhikṛto'nilaḥ kukṣigaḥ || 19 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 130]`
-
 **tūnī**--⟨The Hindi commentary was not digitized.⟩
 
 **pratitūnī**--⟨The Hindi commentary was not digitized.⟩
@@ -3809,8 +3552,6 @@ kimatra bahunā svabhedakṛtalakṣaṇairlakṣitai--|
 rgadairnigaditairgadāśaninibhaiḥ kriyaikā matā || 20 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 131]`
 
 ### vātarakta kā nidāna, saṃprāpti va lakṣaṇa |
 
@@ -3837,8 +3578,6 @@ sapittakaphamārutairabhihate ca rakte tathā |
 bhavaṃti kathitāmayā vihitapādayoḥ prāṇinām || 23 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 132]`
 
 ### kroṣṭukaśīrṣa lakṣaṇa |
 
@@ -3870,8 +3609,6 @@ mayā nigaditāstatastu vidhirucyate tadgataḥ || 26 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 133]`
-
 ### āmāśayagatavātarogacikitsā |
 
 atha prakupite'nile sati nijāmasaṃjñāśaye |  
@@ -3899,8 +3636,6 @@ sthirābhinavadhātavaḥ pratidinaṃ viśuddhāśayāḥ ||
 
 dṛḍheṃdriyaśatāyuṣaḥ sthiravayassurūpāssadā |  
 bhavaṃti bhuvi saṃtattaṃ ghṛtamidaṃ pibaṃto narāḥ || 29 ||
-
-`[p. 134]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -3932,8 +3667,6 @@ nupoṣitanarātisārabahuraktapittāturān ||
 jalodaraviṣārtamūrchitanarārbhakān garbhiṇīṃ |  
 svayaṃ prakṛtipittaraktaguṇamatra na svedayet || 32 ||
 
-`[p. 135]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vamanavidhi |
@@ -3958,8 +3691,6 @@ sahāpyamalabheṣajaiḥ pratidinaṃ jayedāmayān || 34 ||
 
 **viśeṣaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 136]`
-
 **peyāḥ**--⟨The Hindi commentary was not digitized.⟩
 
 **vilepīḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -3969,8 +3700,6 @@ sahāpyamalabheṣajaiḥ pratidinaṃ jayedāmayān || 34 ||
 **kṛtayūṣaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 **akṛtayūṣaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 137]`
 
 ### vamanaguṇa |
 
@@ -4007,8 +3736,6 @@ kaṇographalakalpitairmṛdutaraṃ tadā chardayet || 37 ||
 kaṭutrikaviḍaṃgahiṃguviḍasaiṃdhavailāgnikān |  
 suvarcalasureṃdradārukaṭurohiṇījīrakān ||
 
-`[p. 138]`
-
 vicūrṇya ghṛtamātuluṃgarasasaktatakrādikaiḥ |  
 pibankaphasamīraṇāmayagaṇānjayatyāturaḥ || 38 ||
 
@@ -4042,8 +3769,6 @@ pibedanilanāśanaṃ ghṛtavimiśritaṃ vā punaḥ ||
 mahauṣadhaharītakī lavaṇakalkamuṣṇodakai--|  
 ssatailasitapippalīkamathavā vivṛdvātanut || 41 ||
 
-`[p. 139]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### virecana phala |
@@ -4073,8 +3798,6 @@ natikrimigatodarānapi ca mūtraviṣṭambhinaḥ ||
 
 sitatrikaṭucūrṇakairahimavāriṇā vānvitai--|  
 strivṛllavaṇanāgaraimṛduviraicanairyojayet || 44 ||
-
-`[p. 140]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -4108,8 +3831,6 @@ sukhagrahaṇakāraṇādurutarārthasaṃkṣepataḥ || 47 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 141]`
-
 ### bastinetralakṣaṇa |
 
 dṛḍhātimṛducarmanirmitanirāsravacchāgala--|  
@@ -4134,9 +3855,7 @@ suvarṇavaratāratāmratarunirmitānyakṣatā--|
 nyanūnagulikāmukhānyativipakvamudgāḍhakī ||
 
 kalāyagatipātitātmasuṣirānudhārānvitā--|  
-nyamūni parikalpayeduditalakṣanetrāṇyalam || 50 ||
-
-[^28] [^29] `[p. 142]`
+nyamūni parikalpayeduditalakṣanetrāṇyalam || 50 ||[^28] [^29]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -4150,7 +3869,8 @@ rmahauṣadhamarīcamāgadhikasaiṃdhavogrānvitaiḥ || 51 ||
 
 sadevatarukuṣṭahiṃgubiḍajīrakailātrivṛ--|  
 dyavānyativiṣāsayaṣṭisitasarṣapaissarṣapaiḥ |  
-supiṣṭavarabheṣajaiḥ palacaturthabhāgāṃśakai ||  
+supiṣṭavarabheṣajaiḥ palacaturthabhāgāṃśakai ||
+
 viloḍya mathitaṃ kaduṣṇamiha secayedbastiṣu || 52 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -4164,8 +3884,6 @@ svadakṣiṇapadāṃgulāvadhṛtavāmapādasthitaṃ |
 dravopari nibaṃdhayedvihitabastivātodgamam || 53 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 143]`
 
 ### auṣadhakā utkṛṣṭapramāṇa |
 
@@ -4195,8 +3913,6 @@ kareṇa karamāharanpadabhavotkuṭīkāsanam || 56 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 144]`
-
 ### sunirūḍhalakṣaṇa |
 
 kramāddravapurīṣadoṣapariśuddhimālokya ta--|  
@@ -4216,8 +3932,6 @@ yathoktamanuvāsanaṃ vidhiyutaṃ niyujyācare--|
 dbhiṣagjaghanapādatāḍana sumaṃcakotkṣepaṇaiḥ || 58 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 145]`
 
 ### anuvāsa ke paścādvidheya vidhi |
 
@@ -4248,8 +3962,6 @@ dyathoktamanuvāsanaṃ trikacatuṣkaṣaṣṭhāṣṭamān ||
 nirūhamapi yojayettadanuvāsamadhye punaḥ || 61 ||
 
 **arthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 146]`
 
 ### bastikarma ke liye apātra.
 
@@ -4282,8 +3994,6 @@ vayasthitimarogatāmamalavarṇamapyāvahet || 64 ||
 balena gajamaśvamāśugamanena budhyā guruṃ |  
 divākaraniśākarāvapica tejasā kāṃtitaḥ ||
 
-`[p. 147]`
-
 suvarṇamiha sūkṣmadṛṣṭiguṇatoṃ'gajaṃ rūpato |  
 jayedamalinānuvāsanaśatopayogānnaraḥ || 65 ||
 
@@ -4315,8 +4025,6 @@ vāte pitte tadvayavyāpṛte vā || 68 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 148]`
-
 ### avamarṣa nasya |
 
 yadyannasyaṃ tattrivāraṃ prayojyaṃ |  
@@ -4345,8 +4053,6 @@ snātāḥsnātuṃ prārthayanbhuktavatāḥ ||
 annakṣīṇā garbhiṇī raktapittāḥ |  
 śvāsaissadyaḥ pīnasenābhibhūtāḥ || 71 ||
 
-`[p. 149]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nasyaphala
@@ -4368,8 +4074,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 73 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 150]`
 
 ## atha navama paricchedaḥ
 
@@ -4405,8 +4109,6 @@ tṛṣṇājvarabhrabhamadāsramahātisārān || 3 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 151]`
-
 ### pittaprakopa kā lakṣaṇa |
 
 āraktalocanamukhaḥ kaṭuvākpracaṇḍaḥ |  
@@ -4441,8 +4143,6 @@ ssambhāṣitaiśśaśinibhānanapaṅkajaiśca ||
 nīlotpalābhanayanairvanitāstamāśu |  
 saṃlhādayeyuratiśītakarāvamarṣaiḥ || 7 ||
 
-`[p. 152]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pittopaśamakāraka anya upāya |
@@ -4471,8 +4171,6 @@ toyaṃ suśītalataraṃ varaśarkarāḍhyaṃ ||
 
 karkolajātiphalanāgalavaṃgakalka--|  
 miśraṃ pivedadhikatāpavināśanārtham || 10 ||
-
-`[p. 153]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -4506,8 +4204,6 @@ lājākaṇāmalakacūrṇaguḍāṃbupānaiḥ || 13 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 154]`
-
 ### niṃbādi kvātha
 
 niṃbāmramaṃbudapaṭolasucaṃdanānāṃ |  
@@ -4536,8 +4232,6 @@ niśvāsatā ca manujasya bhavaṃti pūrva--|
 rūpāṇi śodhanamadhaḥ kuru raktapitte || 16 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 155]`
 
 ### raktapittakā asādhyalakṣaṇa |
 
@@ -4574,8 +4268,6 @@ sadyaḥ sukhī bhavati lohitapittayuktaḥ |
 kāsekṣukhaṃḍapuṭajātirasaṃ vigṛhya |  
 snātvārdravastrasahitaśśiśirodakena ||
 
-`[p. 156]`
-
 yaṣṭhyāhvakalkaguḍamāhiṣadugdhamiśraṃ |  
 pītvāsrapittamacireṇa pumānnihaṃti || 20 ||
 
@@ -4605,8 +4297,6 @@ sauvīravāripayasā pariṣecanaṃ vā || 22 ||
 
 nasyena nāśayati śoṇitamāśu sarvaṃ |  
 dūrvājalāmṛtapayaḥ payasā vipakvaṃ ||
-
-`[p. 157]`
 
 stanyeya dāḍimaraso niculasya vāpi |  
 ghrāṇāgataṃ ghṛtamathāpi ca pūrvamuktaṃ || 23 ||
@@ -4643,8 +4333,6 @@ matsyākṣiśākamathavā ghatameghanādam || 26 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 158]`
-
 ### kharjūrādi lepa
 
 kharjūrasarjarasadāḍimanālikera |  
@@ -4673,9 +4361,7 @@ mūrchābhibhūtamavipākavidāhayuktam ||
 taṃ varjayedbhiṣagasṛkparitaptadeham |  
 hikkānviṃta ku1pitalohitapūtigaṃdhim || 29 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^30] `[p. 159]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^30]
 
 ### atha pradarādhikāraḥ |
 
@@ -4711,8 +4397,6 @@ tānyācaretkṛtavidhiṃ ca vipākakāle || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 160]`
-
 ### visarpa kā bheda
 
 vātātkaphāttribhirapi prabhavedvisarpaḥ |  
@@ -4744,8 +4428,6 @@ saṃkhyānatassakalalakṣaṇalakṣiteṣu |
 saṃkṣepataḥ kṣapitadoṣagaṇaiḥ prayogaiḥ || 35 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 161]`
 
 ### rāsnādilepa |
 
@@ -4785,8 +4467,6 @@ biṃbyaṃbujotpalasugaṃdhisṛgālavinnā ||
 kalkairghṛtekṣurasadugdhayutāni śītai--|  
 rālepayedadhikamārutaśoṇite'smin || 39 ||
 
-`[p. 162]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mustādilepa |
@@ -4824,8 +4504,6 @@ masrānvitātibahupittavikārajātān || 42 ||
 ṭuṃṭūkapīlubṛhatīdvayapāṭalāgni--|  
 maṃthāśvagaṃdhasuṣa vīmadhukāṃbupakvam ||
 
-`[p. 163]`
-
 kṣīraṃ pibet ghṛtaguḍānvitamīṣaduṣṇaṃ |  
 sarvāsrapittapavanāmayanāśanārtham || 43 ||
 
@@ -4859,8 +4537,6 @@ godhūmaśāliyavamudgapayoghṛtāni || 46 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 164]`
-
 ### sarvaroganāśaka upāya |
 
 śālyodano ghṛtadadhīkṣuvikāradugdhaṃ |  
@@ -4888,8 +4564,6 @@ vātātkaphāttribhirapi prabhavaṃti teṣā--|
 mutkarpato bhavati tadguṇamukhyabhedāt || 49 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 165]`
 
 ### atha jvarādhikāra |
 
@@ -4928,8 +4602,6 @@ vātādvijṛṃbhaṇamarocakatā kaphācca || 52 ||
 hṛtpṛṣṭhagātraśirasāmativedanāni |  
 viṣṭaṃbharūkṣavirasatvavijaṃbhaṇāni ||
 
-`[p. 166]`
-
 ādhmānaśūlamalalocanakṛṣṇatāti--|  
 śvāsorukāsaviṣamoṣmakakaṃpanāni || 53 ||
 
@@ -4961,8 +4633,6 @@ pittajvare pratidinaṃ prabhavaṃti tāni || 56 ||
 
 nidrālutāruciratīvaśirogurutvaṃ |  
 maṃdoṣṇatātimadhurānanaromaharṣā ||
-
-`[p. 167]`
 
 srotāvarodhanamihālparugakṣipāta |  
 chardiprasekadhavalākṣimalānanatvam || 57 ||
@@ -4996,8 +4666,6 @@ bhūmau pralāpasahitaṃ satataṃ patantam || 60 ||
 yastāmyati svapiti śītalagātrayaṣṭi--|  
 raṃtarvidāhasahitaḥ smaraṇādapetaḥ ||
 
-`[p. 168]`
-
 raktekṣaṇo hṛṣitaromacayassaśūla--|  
 staṃ varjayedbhiṣagihajvaralakṣaṇajñaḥ || 61 ||
 
@@ -5022,8 +4690,6 @@ saṃśuddhadehamiti na jvarati jvaro'yaṃ |
 vyaktajvare bhavati laṃghanameva kāryam || 63 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 169]`
 
 ### laṃghana va jalapāna vidhi |
 
@@ -5057,8 +4723,6 @@ kāśekṣuyaṣṭimadhucaṃdanasārivānāṃ |
 
 bhārṅīphalatrayakaṭutrikapakvatoya--|  
 muṣṇaṃ pibetkaphakṛtajvarapācanārtham ||
-
-`[p. 170]`
 
 laghvī tanuḥ prakṛtimūtramalapravṛtti--|  
 rmaṃdajvaraśśithilakukṣirapīha pakve || 67 ||
@@ -5094,8 +4758,6 @@ tīvropavāsamalaśodhanasiddhamārgai--|
 ssaṃbhāvayedadhikasatvalānjvarārtān || 70 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 171]`
 
 ### vātajvarameṃ kvātha
 
@@ -5135,8 +4797,6 @@ chinnodbhavāṃbudapaṭolaharītakīnāṃ ||
 mūrvāmṛtāṃbudabibhītakarohiṇīnāṃ |  
 kvāthaṃ pibedrakhiladoṣakṛtajvareṣu || 74 ||
 
-`[p. 172]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### viṣamajvara cikitsā |
@@ -5163,8 +4823,6 @@ kāktaṃ pibedahimadugdhayutaṃ hitārthī || 76 ||
 
 gośṛṃgahiṃgumaricārkapalāśasarpa--|  
 nirmokanirmalamahauṣadhacāṣapatraiḥ ||
-
-`[p. 173]`
 
 kārpāsabījasitasarṣapabarhibarhai--|  
 rdhūpo grahajvarapiśācavināśahetuḥ || 77 ||
@@ -5200,8 +4858,6 @@ kaṇḍūmalaprakṛtimujjvalitodarāgniṃ |
 vīkṣyāturaṃ jvaravimuktamiti vyavasyet || 80 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 174]`
 
 ### jvarakā punarāvartana |
 
@@ -5240,8 +4896,6 @@ taṃ vyādhimāhuratisāramiti pravīṇāḥ || 83 ||
 śūlānvito malamapānarujā pragāḍhaṃ |  
 yastoyaphenasahitaṃ sarujaṃ saśaddham ||
 
-`[p. 175]`
-
 rūkṣaṃ sṛjatyatimuhurmuhuralpamalpam |  
 vātātisāra iti taṃ munayo vadaṃti || 84 ||
 
@@ -5275,8 +4929,6 @@ vicchinnamacchamatisikthamasikthakaṃ vā ||
 durgaṃdhamapsvapi nimagnamamedhyamāmaṃ |  
 pakvātisāramiti tadviparītamāhuḥ || 87 ||
 
-`[p. 176]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### atisāra kā asādhya lakṣaṇa |
@@ -5308,8 +4960,6 @@ pracchardanaṃ madanasaiṃdhavapippalīnāṃ |
 kalkānvitoṣṇajalapānata eva kuryāt || 90 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 177]`
 
 ### vamanapaścātkriyā |
 
@@ -5346,8 +4996,6 @@ pittāmamāśu śamayatyatisāraroge || 93 ||
 dārvīniśātrikaṭukāṃbudacitrakāṇāṃ |  
 pāṭhājamodamaricāmalakābhayānām ||
 
-`[p. 178]`
-
 kalkaṃ pibedaśiśireṇa jalena śuṃṭhī--|  
 mekāṃ tathā kaphakṛtāmayutātisāre || 94 ||
 
@@ -5380,8 +5028,6 @@ ambaṣṭikāsarasadāḍima tiṃdukaṃ vā |
 takre vipācya paripītamapīha sadyaḥ || 97 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 179]`
 
 ### jambvādi pāṇitaka |
 
@@ -5418,8 +5064,6 @@ gaṃgāṃ ruṇaddhi kimutālpatarātisāram || 100 ||
 gavyaṃ kṣīraṃ sukhoṣṇaṃ hitamaticirakālātisārajvaronmā--|  
 {??} ||
 
-`[p. 180]`
-
 aṣṭīlāśarkarāsṛgdaramadatanudāhabhramakṣīṇareto |  
 mūcchākrāṃteṣu pītaṃ kimuta tadanurūpauṣadhaissaprayuktam || 101 ||
 
@@ -5445,8 +5089,6 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 103 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 181]`
-
 ## atha daśamaḥ paricchedaḥ
 
 ### kapharogādhikāraḥ |
@@ -5468,7 +5110,8 @@ natvā śleṣmāmayānāmanugatamakhilaṃ saṃvidhāsye vidhānam || 1 ||
 stabdhaṃ śaityaṃ mahattvaṃ gurutarakaṭhinatvātiśītātikaḍūṃ--|  
 snehakledaprasekārucibamathuśirogauravātyaṃtanidrāḥ ||
 
-maṃdāgnitvāvipākau mukhagatalavaṇasvādutā suptatādiḥ ||  
+maṃdāgnitvāvipākau mukhagatalavaṇasvādutā suptatādiḥ ||
+
 śleṣmavyādhisvarūpāṇyavikalamadhigamyācaredauṣadhāni || 2 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -5477,8 +5120,6 @@ maṃdāgnitvāvipākau mukhagatalavaṇasvādutā suptatādiḥ ||
 
 sakṣārairuṣṇavargairlaghutaraviśadairalpamātrānnapānaiḥ |  
 kaulasthairmudgayūṣairatikaṭukakalāyāḍhakīnāṃ rasairvā ||
-
-`[p. 182]`
 
 tīvrasvedopavāsaistilajaparigatonmardanādivyavāyaiḥ |  
 śleṣmodrekapraśāṃtiṃ vrajati kaṭukatiktātirūkṣaiḥ kaṣāyaiḥ || 3 ||
@@ -5501,9 +5142,7 @@ bhārṅīhiṃgūgragaṃdhāmaricabiḍayavakṣārasauvarcalailāḥ |
 kuṣṭaṃ śuṃṭhīsapāṭhākuṭajaphalamahāniṃbabījājamodāḥ ||
 
 cavyājājīśatāhādahanagajakaṇāpippalīgraṃthisiṃdhūn |  
-cūrṇīkṛtyāmlavargairlul̤itamasakṛdāśoṣitaṃ cūrṇitaṃ tat || 5 ||
-
-[^31] `[p. 183]`
+cūrṇīkṛtyāmlavargairlul̤itamasakṛdāśoṣitaṃ cūrṇitaṃ tat || 5 ||[^31]
 
 pītbā sauvīramiśraṃ kṣapayati yakṛdaṣṭīlagulmāgnimāṃdyaṃ |  
 kāsordhvaśvāsaśūlāvamathujaṭharakukṣyāmayārśaplihādīn ||
@@ -5532,8 +5171,6 @@ cūrṇaṃ gomūtrapītaṃ samadhṛtamasakṛttraiphalaṃ mārkavaṃ vā |
 śleṣmavyādhīnaśeṣān kṣapayati bahumūtrāmayānaprameyān || 8 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 184]`
 
 ### hiṃgvādi cūrṇatraya |
 
@@ -5565,8 +5202,6 @@ rudvatyām̐lepanārthaṃ kṣapayāti kiṭapān dadrukakacchrūnaśeṣān ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 185]`
-
 ### dhātryādi lepa |
 
 dhātryakṣāhābhayākhyā trikaṭukarajanīcakramardādrikarṇī |  
@@ -5597,8 +5232,6 @@ graṃthiśvāsoruhikvājvarajaṭharamahākāsahṛdroganāśaṃ || 14 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 186]`
-
 ### tālīsādi modaka |
 
 tālīsaṃcaikabhāgaṃ dviguṇitamaricaṃ tryaṃśaśuṃṭhīcaturbhā--|  
@@ -5625,9 +5258,7 @@ yattiktaṃ yacca rūkṣaṃ yadapi ca kaṭukaṃ yatkaṣāṃyaṃ viśuṣk
 yatkṣāraṃ yacca tīkṣṇaṃ yadapi ca viśadaṃ yallaghudravyamuṣṇaṃ ||
 
 tattatsarvaṃ kaphaghnaṃ rasaguṇamasakṛtsamyagāsvādya sarvaṃ |  
-yojyaṃ bhojyeṣu doṣakramamimamavagamyāturāṇāṃ hitārtham || 17 ||
-
-[^32] `[p. 187]`
+yojyaṃ bhojyeṣu doṣakramamimamavagamyāturāṇāṃ hitārtham || 17 ||[^32]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -5659,8 +5290,6 @@ kākolībṛścikālyaṃjanakamadhukapuṣpairuśīrāmrasāraiḥ ||
 jabūraṃbhāmbudāṃbvaṃmbujavaraniculaiścaṃdanailāsamaṃgai--|  
 rnyagrodhāśvatthavṛkṣaiḥ kumudakuvalayaiḥ pittamāyāti śāṃtim || 20 ||
 
-`[p. 188]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pittaghna auṣadhiyoṃke samuccaya |
@@ -5689,9 +5318,7 @@ evaṃ doṣatrayāṇāmabhihitamakhilaṃ saṃvidhānasvarūpaṃ |
 ślokaiḥstaukairyathoktairadhikṛtamadhigamyāmayānaprameyān ||
 
 tattatsarvaṃ niyujya praśamayatu bhiṣagdoṣabhedānubheda--|  
-vyāmiśrādhikyayuktyā tadanuguṇalasadbheṣajānāṃ prayogaiḥ || 23 ||
-
-[^33] `[p. 189]`
+vyāmiśrādhikyayuktyā tadanuguṇalasadbheṣajānāṃ prayogaiḥ || 23 ||[^33]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -5707,7 +5334,8 @@ grāhijñānaikacakṣussakalavidapi momuhyate madvidhaḥkim || 24 ||
 
 ### cikitsāsūtra |
 
-doṣānvicārya guṇadoṣaviśeṣayuktyā | sadbheṣajānyapi mahāmayalakṣaṇāni ||  
+doṣānvicārya guṇadoṣaviśeṣayuktyā | sadbheṣajānyapi mahāmayalakṣaṇāni ||
+
 yogyauṣadhaiḥ pratividhāya bhiṣagvipaści--drogān jayatyakhilarogabalapramāthī || 25 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -5716,8 +5344,6 @@ yogyauṣadhaiḥ pratividhāya bhiṣagvipaści--drogān jayatyakhilarogabalapr
 
 sarvairetaiḥ proktasadbheṣajairvāpyardhairardhairvā yathālābhato vā |  
 yogyairyogaiḥ pratyanīkaiḥ prayogaiḥ rogāśśāmyaṃtyadvitīyairamoghaiḥ || 26 ||
-
-`[p. 190]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -5741,22 +5367,22 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 28 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 191]`
-
 ## athaikādaśaḥ paricchedaḥ
 
 ### mahāmayādhikāraḥ |
 
 ### maṃgalācaraṇa va pratijñā
 
-śriyāmadhīśaṃ parameśvaraṃ jinaṃ | pramāṇanikṣepanayapravādinam ||  
+śriyāmadhīśaṃ parameśvaraṃ jinaṃ | pramāṇanikṣepanayapravādinam ||
+
 praṇamya sarvāmayalakṣaiṇassaha | pravakṣyate siddhacikitsitaṃ kramāt || 1 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pratijñā
 
-na kaścidapyasti vikārasaṃbhavo | vinā samastairiha doṣakāraṇaiḥ ||  
+na kaścidapyasti vikārasaṃbhavo | vinā samastairiha doṣakāraṇaiḥ ||
+
 tathāpi nāmākṛtilakṣaṇekṣitāneśaṣarogānsacikitsitān bruve || 2 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -5770,12 +5396,11 @@ tataḥ paraṃ kṣudrurujāgaṇānatha | bravīmi śālākyaviṣauṣadhaiss
 
 ### mahāmaya saṃjñā |
 
-mahāmayā ityakhilāmayādhikāḥ | pramehakuṣṭhodaraduṣṭavātajaḥ ||  
+mahāmayā ityakhilāmayādhikāḥ | pramehakuṣṭhodaraduṣṭavātajaḥ ||
+
 samūḍhagarbhaṃ gudajāṃkurāśmarī | bhagaṃdaraṃ cāhuraśeṣavedinaḥ || 4 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 192]`
 
 ### mahāmaya varṇanakrama |
 
@@ -5788,67 +5413,72 @@ asādhyasādhyādikarogasaṃbhavapradhānasatkāraṇavāraṇādibhiḥ || 5 |
 
 ### prameha nidāna |
 
-gurudravasnigdhahimātibhojanaṃ | divātinidrālutayā śramālasaṃ ||  
+gurudravasnigdhahimātibhojanaṃ | divātinidrālutayā śramālasaṃ ||
+
 naraṃ prameho hi bhaviṣyatīritaṃ | vinirdiśedāśu viśeṣalakṣaṇaiḥ || 6 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pramehakā pūrvarūpa |
 
-svapāṇipādāṃgavidāhatā tṛṣā | śarīrasusnigdhatayāticikkaṇam ||  
+svapāṇipādāṃgavidāhatā tṛṣā | śarīrasusnigdhatayāticikkaṇam ||
+
 mukhātimādhuryamihātibhojanam | prameharūpāṇi bhavaṃti pūrvataḥ || 7 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pramehakī saṃprāpti.
 
-atha pravṛttāḥ kaphapittamārutāssamedaso bastigatāḥ prapākinaḥ ||  
+atha pravṛttāḥ kaphapittamārutāssamedaso bastigatāḥ prapākinaḥ ||
+
 prameharogān janayaṃntyathāvila--| prabhūtamūtraṃ bahuśassruvaṃti te || 8 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### prameha vividha hai |
 
-iha pramehā vividhā stridoṣajā--ssvadoṣabhedāt guṇamukhyabhāvataḥ ||  
-ta eva sarve nijadurjayā matāḥ | naṭā ivānekarasasvabhāvinaḥ || 9 ||
+iha pramehā vividhā stridoṣajā--ssvadoṣabhedāt guṇamukhyabhāvataḥ ||
 
-`[p. 193]`
+ta eva sarve nijadurjayā matāḥ | naṭā ivānekarasasvabhāvinaḥ || 9 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pramehakā lakṣaṇa |
 
-sa pūrvarūpeṣu bahūdakaṃ yadā | sravetpramehīti vinirdiśennaraṃ ||  
+sa pūrvarūpeṣu bahūdakaṃ yadā | sravetpramehīti vinirdiśennaraṃ ||
+
 pramīḍha ityeva bhavetprameddavān | madhupramehī piṭakābhiranvitaḥ || 10 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### daśavidha pramehapiṭakāḥ |
 
-śarāvikā sarṣapikā sajālinī | saputriṇī kacchapikā masūrikā ||  
+śarāvikā sarṣapikā sajālinī | saputriṇī kacchapikā masūrikā ||
+
 vidārikā vidradhikālajī matā | pramehiṇāṃ syuḥ piṭakā daśaiva tāḥ || 11 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śarāvikālakṣaṇa |
 
-samecakā kledayutātivedanā | sanimnamadhyonnatatoṣṭhasaṃyutā ||  
+samecakā kledayutātivedanā | sanimnamadhyonnatatoṣṭhasaṃyutā ||
+
 śarāvasaṃsthānavarapramāṇatā | śarāviketi pratipādyate budhaiḥ || 12 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sarṣapikā lakṣaṇa |
 
-saśīghrapākā mahatī savedanā | sasarṣapākārasamapramāṇatā ||  
+saśīghrapākā mahatī savedanā | sasarṣapākārasamapramāṇatā ||
+
 sasūkṣmakā svalpaghanā dvidhā ca sā | prabhāṣitā sarṣapikā vidagdhakaiḥ || 13 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 194]`
-
 ### jālinī lakṣaṇa |
 
-samāṃsanāḍīcayajālakāvṛtā | mahāśayātyartisatodanānvitā ||  
+samāṃsanāḍīcayajālakāvṛtā | mahāśayātyartisatodanānvitā ||
+
 susnigdhasaṃsrāvi sasūkṣmaraṃdhrakā | stabdhā sajālinyapi kīrtyate tataḥ ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -5874,30 +5504,32 @@ unnamya tīvrairdahati tvacaṃ sāṃ sphoṭairvṛtā kṛṣṇatarātirakt�
 tṛṇmohasaṃjūrtikarī sadāhā bhūyiṣṭhakaṣṭāpyalajī samuktā |  
 pṛṣṭhodarādyanyataraprasiddhādhisthānabhūtā mahatī satodā || 19 ||
 
-gāḍhātirukkledayutā sanīlā | saṃkalpiteyaṃ vinatā virājitā ||  
+gāḍhātirukkledayutā sanīlā | saṃkalpiteyaṃ vinatā virājitā ||
+
 tridoṣajāssarvaguṇāssamastā--stridoṣalakṣmāṃkitavarṇayuktā || 20 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 195]`
-
 ### piṭikā+oṃke anvartha nāma |
 
-śarāvikādyāḥ prathitārthanāmakāssavidradhiścāpi bhavetsavidradhiḥ ||  
+śarāvikādyāḥ prathitārthanāmakāssavidradhiścāpi bhavetsavidradhiḥ ||
+
 saraktavisphoṭavṛtālajī matā--pyupadravān doṣakṛtān bravīmyaham || 21 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphapremahakā upadrava |
 
-arocakājīrṇakaphaprasekatā--prapīnasālasyamathātinidrāḥ ||  
+arocakājīrṇakaphaprasekatā--prapīnasālasyamathātinidrāḥ ||
+
 samakṣikāsarpaṇamāsyapicchilaṃ | kaphaprameheṣu bhavaṃtyupadravāḥ || 22 ||
 
 **arthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### paittika pramehake upadrava |
 
-sameḍhramuṣkakṣatabastitodanaṃ | vidāhakṛcchūlapipāsikāmlikam ||  
+sameḍhramuṣkakṣatabastitodanaṃ | vidāhakṛcchūlapipāsikāmlikam ||
+
 jvarātimūrcchāmadapāṇḍurogatāḥ | sapittameheṣu bhavaṃtyupadravāḥ || 23 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -5907,38 +5539,39 @@ jvarātimūrcchāmadapāṇḍurogatāḥ | sapittameheṣu bhavaṃtyupadravā�
 sahṛdgrahaṃ laulyamanidrayā saha | prakvampaśūlātipurīṣabaṃdhanam |  
 prakāsahikkāśvasanāsthaśoṣaṇaṃ | savātameheṣu bhavaṃtyupadravāḥ || 24 ||
 
-`[p. 196]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pramehakā asādhya lakṣaṇa |
 
-vasāghṛtakṣaudranibhaṃ stravaṃti ye | madāṃdhagaṃdhebhajalapravāhavat ||  
+vasāghṛtakṣaudranibhaṃ stravaṃti ye | madāṃdhagaṃdhebhajalapravāhavat ||
+
 sṛjaṃti ye mūtramajasramāvilaṃ | samanvitā ye kathitairupadravaiḥ || 25 ||
 
-gudāṃsahṛtpṛṣṭhaśirogalodarasvamarmajābhiḥ piṭakābhiranvitāḥ ||  
+gudāṃsahṛtpṛṣṭhaśirogalodarasvamarmajābhiḥ piṭakābhiranvitāḥ ||
+
 pibaṃti ye svapnagatāstaraṃti ye nadīsamudrādiṣu toyamāyatam || 26 ||
 
-yathoktadoṣānugatairupadravai--ssamanvitā ye madhuvatkṣaraṃtyapi ||  
+yathoktadoṣānugatairupadravai--ssamanvitā ye madhuvatkṣaraṃtyapi ||
+
 viśīrṇagātrā manujāḥ pramehiṇo'cirānmriyaṃte na ca tānupācaret || 27 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pramehacikitsā |
 
-sadā tridoṣākṛtilakṣaṇekṣita--prameharūpāṇyadhigamya yatnataḥ ||  
+sadā tridoṣākṛtilakṣaṇekṣita--prameharūpāṇyadhigamya yatnataḥ ||
+
 bhiṣaktadudrekavaśādaśeṣavit kriyāṃ vidadhyādakhilapramehiṇāṃ || 28 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### karṣaṇabṛṃhaṇa cikitsā |
 
-kṛśastathā sthūla iti pramehiṇau | svajanmato'pathyanimittato'pi yau ||  
+kṛśastathā sthūla iti pramehiṇau | svajanmato'pathyanimittato'pi yau ||
+
 tayoḥ kṛśasyādhikapuṣṭivardhanaiḥ | kriyāṃ prakuryādaparasya karṣaṇaiḥ || 29 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 197]`
 
 ### pramehiyoṃke liye pathyāpathya |
 
@@ -5970,10 +5603,9 @@ kaṣāyatiktaiḥ kaṭukaissahāḍhakī--kalāyamudgairapi bhojayedbhiṣak |
 
 ### āmalakāriṣṭa |
 
-niśāṃ vicūrṇyāmalakāṃbumiśritāṃ | ghaṭe niṣikya prapidhāya saṃskṛte ||  
-sadhānyakūpe nihitaṃ yathābalaṃ nihaṃti mehān kramato niṣevitam || 34 ||
+niśāṃ vicūrṇyāmalakāṃbumiśritāṃ | ghaṭe niṣikya prapidhāya saṃskṛte ||
 
-`[p. 198]`
+sadhānyakūpe nihitaṃ yathābalaṃ nihaṃti mehān kramato niṣevitam || 34 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -6000,16 +5632,16 @@ kapitthabilvāsanadhāvanīniśā | harītakākṣāmalakārjunāṃghripaiḥ |
 
 ### khara ādike malopayoga |
 
-kharoṣṭragomāhiṣavājināṃ śakṛ--drasena saṃmiśritapiṣṭabhakṣaṇaiḥ ||  
+kharoṣṭragomāhiṣavājināṃ śakṛ--drasena saṃmiśritapiṣṭabhakṣaṇaiḥ ||
+
 tathaiva tadbhasmavigālitodaka--prapānabhojairjayati pramehavān || 38 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 199]`
-
 ### triphalā kvātha |
 
-phalatrikakvāthaghṛtaṃ śilājatu | prapāya mehānakhilānaśeṣataḥ ||  
+phalatrikakvāthaghṛtaṃ śilājatu | prapāya mehānakhilānaśeṣataḥ ||
+
 jayetpramehān sakalairupadravaiḥ | saha pratītān piṭakābhiranvitān || 39 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6040,8 +5672,6 @@ divaikavelāpragṛhatibhaikṣabhu--gjalaṃ pibedgogaṇapānamānitam || 42 |
 yathoktamārgācaraṇauṣadhādibhiḥ | kriyāvihīnasya narasya dussahāḥ |  
 adhaḥśarīre vividhā viśeṣato | bhavantyathoktāḥ piṭikāḥ pramehiṇaḥ || 43 ||
 
-`[p. 200]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pramehapiṭikā cikitsā |
@@ -6053,24 +5683,25 @@ virecanaṃ cāpi sutīkṣṇamācarenmadhupramehī khalu durviricyate || 44 ||
 
 ### vilayana pācana yoga |
 
-susarṣapaṃ mūlakabījasaṃyutaṃ | sa saiṃdhavoṣṇīmadhuśigruṇā saha ||  
+susarṣapaṃ mūlakabījasaṃyutaṃ | sa saiṃdhavoṣṇīmadhuśigruṇā saha ||
+
 kaṭutrikoṣṇākhilabheṣajānyapi | prapācanānyāmavilāyanāni ca || 45 ||
 
 ### dāraṇaśodhanaropaṇakriyā |
 
-prapīḍanālepanabaṃdhanādikān | kriyāviśeṣānabhibhūya yadbalāt ||  
+prapīḍanālepanabaṃdhanādikān | kriyāviśeṣānabhibhūya yadbalāt ||
+
 svayaṃ prapakvāḥ piṭikā bhiṣagvaro | vidārya saṃśodhanaropaṇairjayet || 46 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śodhana oṣadhiyāṃ |
 
-karaṃjakāṃjīraniśāsasārivāḥ | saniṃvapāṭhākaṭurohiṇīṃgudī ||  
+karaṃjakāṃjīraniśāsasārivāḥ | saniṃvapāṭhākaṭurohiṇīṃgudī ||
+
 sarājavṛkṣeṃdrayaveṃdravāruṇī paṭolajātīrvraṇaśodhane hitāḥ || 47 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 201]`
 
 ### ropaṇa auṣadhiyāṃ |
 
@@ -6088,7 +5719,8 @@ sasaiṃdhavāṃkolaśilānvitaiḥ kṛtā | nihaṃti vartirvraṇaduṣṭan
 
 ### sadyovraṇa cikitsā |
 
-viśodhya sadyo vraṇavaktrapūraṇaṃ | ghṛtena saṃropaṇakalkitena vā ||  
+viśodhya sadyo vraṇavaktrapūraṇaṃ | ghṛtena saṃropaṇakalkitena vā ||
+
 supiṣṭayaṣṭīmadhukānvitena vā | kṣatoṣmaṇaḥ saṃharaṇārthamiṣyate || 50 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6104,8 +5736,6 @@ svadoṣadehavraṇakālabhāvataḥ sadaiva baddhaṃ samupacāredbhiṣak || 5
 
 tato dvitīye'hani baṃdhamokṣaṇaṃ | vidhāya pūyaṃ vinivarsya pīḍanaiḥ |  
 kaṣāyadhautaṃ vraṇamauṣadhaiḥ puna--rvidhāya baṃdhaṃ vidadhīta pūrvavat || 52 ||
-
-`[p. 202]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -6125,19 +5755,19 @@ vidhīyate sādhanasādhyavedinā | vidhānamatyadbhutadoṣabhedataḥ || 54 ||
 
 ### śuddha va rūḍha vraṇalakṣaṇa |
 
-sthiro nirasrāvaparo vivedanaḥ | kapotavarṇāntayuto'timāṃsalaḥ ||  
+sthiro nirasrāvaparo vivedanaḥ | kapotavarṇāntayuto'timāṃsalaḥ ||
+
 vraṇassa rohatyatiśuddhalakṣaṇaḥ | samassavarṇo bhavati prarūḍhavān || 55 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pramehavimukta lakṣaṇa |
 
-yadā pramehī viśadātitiktakaṃ | sarūkṣasakṣārakaduṣṇamūtrakam ||  
+yadā pramehī viśadātitiktakaṃ | sarūkṣasakṣārakaduṣṇamūtrakam ||
+
 kadācidalpaṃ visṛjedanāvilaṃ | tadā bhavenmehavihīnalakṣaṇam || 56 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 203]`
 
 ### prameha piḍikā kā upasaṃhāra |
 
@@ -6168,10 +5798,9 @@ yatra kṣipatyuchritadoṣabhedāttatraiva kuṣṭhamatikaṣṭataraṃ karot
 
 ### kuṣṭhakā pūrvarūpa.
 
-prasvedanāsvedanaromaharṣā--ssuptatvakṛṣṇarudhirātigurutvaṃkaḍūḥ ||  
-pāruṣyavispaṃdanarūpakāṇi | kuṣṭhe bhaviṣyati sati prathamaṃ bhavaṃti || 60 ||
+prasvedanāsvedanaromaharṣā--ssuptatvakṛṣṇarudhirātigurutvaṃkaḍūḥ ||
 
-[^34] `[p. 204]`
+pāruṣyavispaṃdanarūpakāṇi | kuṣṭhe bhaviṣyati sati prathamaṃ bhavaṃti || 60 ||[^34]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -6182,14 +5811,16 @@ pittātkapālarṣyakajihvikāta--ccauduṃbaraṃ sphuritakākanakaṃ sadāham
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-śleṣmodbhravaṃ dadrusapuṇḍarīkaṃ | kaṇḍūyutādhikasitaṃ bahulaṃ cirottham ||  
+śleṣmodbhravaṃ dadrusapuṇḍarīkaṃ | kaṇḍūyutādhikasitaṃ bahulaṃ cirottham ||
+
 dhātupraveśādadhikādasādhyāt | kuṣṭhāni sapta kathitāni mahāṃti loke || 62 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kṣudrakuṣṭha |
 
-kṣudrāṇyaruṣkuṣṭhamihāpi sidhma | śleṣmānvita raktatayā sahasram ||  
+kṣudrāṇyaruṣkuṣṭhamihāpi sidhma | śleṣmānvita raktatayā sahasram ||
+
 pradiṣṭarūpe'dbhutakaṇḍurāṇi śvetaṃ tanutvaci bhavaṃ paruṣaṃ ca sidhma || 63 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6200,8 +5831,6 @@ pradiṣṭarūpe'dbhutakaṇḍurāṇi śvetaṃ tanutvaci bhavaṃ paruṣa�
 kaṇḍūyutāḥ sūkṣmabahuprakārāḥ snigdhāḥ kaphādadhikṛtā rakeṃśati dṛṣṭāḥ || 64 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 205]`
 
 ### kuṣṭhameṃ doṣoṃkī pradhānatā |
 
@@ -6238,13 +5867,12 @@ pāmeti kaṃḍūprabalāḥ sapūyatīvro--|
 pāṇyoḥ sphicoḥ saṃbhavati prabhūtā |  
 yā saiva kacchuriti śāstravidopadiṣṭā || 69 ||
 
-`[p. 206]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### asādhyakuṣṭha |
 
-anyatkilāsākhyamapīhakuṣṭhaṃ kuṣṭhātparaṃ trividhadoṣakṛtaṃ svarūpam ||  
+anyatkilāsākhyamapīhakuṣṭhaṃ kuṣṭhātparaṃ trividhadoṣakṛtaṃ svarūpam ||
+
 tvaksthaṃ nirāsrāvi vipāṇḍuraṃ ta--ttadvarṇamāptasahajaṃ ca na siddhimeti || 70 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6267,23 +5895,24 @@ rūpāṇyamūnyatra bhavaṃti kuṣṭhe | tvaksthe svavarṇaviparītavirūk�
 
 ### raktamāṃsagata kuṣṭha lakṣaṇa |
 
-prasvedanasvāpavirūpaśophā | raktāśrite nikhilakuṣṭhavikāranāmni ||  
-srāvānvitāḥ sphoṭagaṇāstutīvrāḥ | saṃdhiṣvatiprabalamosagatorukuṣṭhe || 73 ||
+prasvedanasvāpavirūpaśophā | raktāśrite nikhilakuṣṭhavikāranāmni ||
 
-`[p. 207]`
+srāvānvitāḥ sphoṭagaṇāstutīvrāḥ | saṃdhiṣvatiprabalamosagatorukuṣṭhe || 73 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### medasirāsnāyuta kulaṣṭhakṣaṇa |
 
-kauvyaṃ kṣatasyāpi visarpaṇatva--maṃgakṣatiṃ gamanavighnamihāvasādam ||  
+kauvyaṃ kṣatasyāpi visarpaṇatva--maṃgakṣatiṃ gamanavighnamihāvasādam ||
+
 medassirāsnāyugataṃ hi kuṣṭhaṃ | duṣṭavraṇatvamapi kaṣṭataraṃ karoti || 74 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### majjāsthigata kuṣṭhalakṣaṇa |
 
-tīkṣṇākṣirogakrimisaṃbhavapāṭanādyā | nāsāsvarakṣatirapi prabalā vikārāḥ ||  
+tīkṣṇākṣirogakrimisaṃbhavapāṭanādyā | nāsāsvarakṣatirapi prabalā vikārāḥ ||
+
 majjāsthisaṃprāptamahograkuṣṭhe te pūrvapūrvakathitāśca bhavaṃti paścāt || 75 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6297,23 +5926,24 @@ medogataṃ yāpyamatonyadiṣṭaṃ | kuṣṭhaṃ kaniṣṭhamiti satpariva
 
 ### āsādhya kuṣṭha |
 
-yatpuṇḍarīkaṃ sitapadmatulyaṃ | baṃdhūkapuṣpasadṛśaṃ kanakāvabhāsam ||  
+yatpuṇḍarīkaṃ sitapadmatulyaṃ | baṃdhūkapuṣpasadṛśaṃ kanakāvabhāsam ||
+
 biṃbopamaṃ kākaṇakaṃ sapittaṃ | tadvarjayeduditajanmata eva jātam || 77 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### asādhyakupa va riṣṭa |
 
-yatkuṣṭhiduṣṭārtavaśukrajātā--patyaṃ bhavedadhikakuṣṭhigataṃ tvasādhyam ||  
-riṣṭaṃ bhavettīvratarākṣiroga--naṣṭasvaravraṇamukho galitaprapūyam || 78 ||
+yatkuṣṭhiduṣṭārtavaśukrajātā--patyaṃ bhavedadhikakuṣṭhigataṃ tvasādhyam ||
 
-`[p. 208]`
+riṣṭaṃ bhavettīvratarākṣiroga--naṣṭasvaravraṇamukho galitaprapūyam || 78 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kuṣṭhīke li+e apathya padārtha |
 
-kuṣṭhī sadā dugdhadadhīkṣujāta--niṣpāvamāṣatilatailakulatthavargaṃ ||  
+kuṣṭhī sadā dugdhadadhīkṣujāta--niṣpāvamāṣatilatailakulatthavargaṃ ||
+
 piṣṭālasāṃdrāmlaphalāni sarvaṃ | māṃsaṃ tyajellavaṇapuṣṭikarānnapānam || 79 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6322,14 +5952,16 @@ piṣṭālasāṃdrāmlaphalāni sarvaṃ | māṃsaṃ tyajellavaṇapuṣṭi
 
 ### kuṣṭhameṃ pathyaśāka |
 
-vāsāgulūcīsapunarnavārka--puṣpāditiktakaṭukākhilaśākavargaiḥ ||  
+vāsāgulūcīsapunarnavārka--puṣpāditiktakaṭukākhilaśākavargaiḥ ||
+
 āragvadhāruṣkaraniṃbatoya--pakvaissadā khadirasārakaṣāyapaunaḥ || 80 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kuṣṭha meṃ pathya dhānya |
 
-mudgāḍhakīsūparasaprayuktam | śyāmākakaṃguvarakādivirūkṣaṇānnaṃ ||  
+mudgāḍhakīsūparasaprayuktam | śyāmākakaṃguvarakādivirūkṣaṇānnaṃ ||
+
 bhuṃjīta kuṣṭhī nṛpaniṃbavṛkṣa--toyena siddhamathavā khadirāṃbupakvam || 81 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6341,11 +5973,10 @@ tvaksthe'pi kuṣṭhe'dhikaśodhanaṃ syā--tkuṣṭhaghnasadvividhebhaṣaje
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 209]`
-
 ### rakta va māṃsagata kuṣṭha cikitsā |
 
-raktāśrite pūrvamudāhṛtāni | raktasya mokṣaṇakaṣāyaniṣevaṇaṃ ca ||  
+raktāśrite pūrvamudāhṛtāni | raktasya mokṣaṇakaṣāyaniṣevaṇaṃ ca ||
+
 māṃsasthite pūrvakṛtāni kṛtvā | paścānmahāvividhabheṣajayogasiddham || 83 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6359,7 +5990,8 @@ anyadbhiṣagbhiḥ parivarjanīyam | yatpaṃcakarmagatimapyadhigamya yāti || 
 
 ### tridoṣakuṣṭhacikitsā |
 
-doṣatrayodbhūtasamastakuṣṭha--darpāpahairvividhabheṣajasaṃvidhānaiḥ ||  
+doṣatrayodbhūtasamastakuṣṭha--darpāpahairvividhabheṣajasaṃvidhānaiḥ ||
+
 pakvaṃ ghṛtaṃ vāpi sutailayetat | pītvāturastanuviśodhanameva kāryam || 85 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6373,38 +6005,39 @@ pathyākṣadhātrīsaviḍaṃga nīlī--mūlāni bhṛṃgarajasārapunarnavā
 etāni sarvāṇi viśoṣitāni | samyaktulāsamadhṛtāni vicūrṇitāni |  
 niṃvāsanāragvadhadhāvanīnāṃ | kvāthena samyakparibhāvitāni || 88 ||
 
-brāmhīrasenāpi punaḥ punaśca | saṃbhāvitāni sakalaṃ badarapramāṇāt ||  
+brāmhīrasenāpi punaḥ punaśca | saṃbhāvitāni sakalaṃ badarapramāṇāt ||
+
 ārabhya tadyāvadihākṣamātraṃ | khādettatassuvihitākṣaparipramāṇaṃ || 89 ||
 
-kuṣṭhāni mehānakhilodarāṇi | durnāmakānkṛmibhagaṃdaraduṣṭanāḍīḥ ||  
-graṃthīn saśophānakhilāmayāna--pyetaddharessatatameva niṣevyamāṇam || 90 ||
+kuṣṭhāni mehānakhilodarāṇi | durnāmakānkṛmibhagaṃdaraduṣṭanāḍīḥ ||
 
-`[p. 210]`
+graṃthīn saśophānakhilāmayāna--pyetaddharessatatameva niṣevyamāṇam || 90 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### niṃbāsthisārādi cūrṇa |
 
-niṃbāsthisāraṃ saviḍaṃgacūrṇaṃ | bhallātakāsthirajanīdvayasaṃprayuktam ||  
+niṃbāsthisāraṃ saviḍaṃgacūrṇaṃ | bhallātakāsthirajanīdvayasaṃprayuktam ||
+
 nimbāsthitailena samanvitaṃ ta--tkṣuṇṇaṃ nihaṃti sakalāmapi kuṣṭhajātim || 91 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### punnāgabījādilepa |
 
-atyucchritānyatra hi maṇḍalāni | śastraissaphenaniśiteṣṭhikayā vighṛṣya ||  
+atyucchritānyatra hi maṇḍalāni | śastraissaphenaniśiteṣṭhikayā vighṛṣya ||
+
 punnāgabījaiḥ saha saiṃdhavārkai--ssauvarcalaiḥ kuṭajakalkayutaiḥ praliṃpet || 92 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### palāśakṣāralepa |
 
-pālāśabhasmanyudakāśrite tat | samyakparisrutamihāpi punarvipakvam ||  
+pālāśabhasmanyudakāśrite tat | samyakparisrutamihāpi punarvipakvam ||
+
 tasmin haridrāṃ gṛhadhūmakuṣṭa--| sauvarcalatrikaṭukān prativāpya liṃpet || 93 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 211]`
 
 ### lepadvaya |
 
@@ -6427,19 +6060,19 @@ anyatsavarṇasya nimittabhūta--mālepanaṃ pratividhānamihocyate'tra || 96 |
 
 ### bhallātakāsthyādalepa |
 
-bhallātakāsthyagnikabilvapeśī | bhṛṃgārkadugdhaharitālamanaśśilāśca ||  
+bhallātakāsthyagnikabilvapeśī | bhṛṃgārkadugdhaharitālamanaśśilāśca ||
+
 dvaipyaṃ tathā carma gajājinaṃ vā | dagdhvā vicūrṇya tilatailayutaḥ pralepaḥ || 97 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhallātakādilepa |
 
-bhallātakākṣāmalakābhayārka--dugdhaṃ tilāstrikaṭukaṃ krimihāpamārgaṃ ||  
+bhallātakākṣāmalakābhayārka--dugdhaṃ tilāstrikaṭukaṃ krimihāpamārgaṃ ||
+
 kāṃjīradhāmārgavatiktatuṃbī | niṃbāsthidagdhamiha tailayutaḥ pralepaḥ || 98 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 212]`
 
 ### ūrdhvādhaḥśodhana |
 
@@ -6450,28 +6083,31 @@ doṣe'vaśiṣṭe'pi punarbhavaṃti | kuṣṭhānyataḥ pratividhānaparo n
 
 ### kuṣṭha meṃ vamana virecana raktamokṣaṇakā krama |
 
-pakṣādataḥ pakṣata eva vamyāḥ | kuṣṭāturānvaravirecanameva māsāt ||  
+pakṣādataḥ pakṣata eva vamyāḥ | kuṣṭāturānvaravirecanameva māsāt ||
+
 māsācca teṣāṃ vidadhīta raktaṃ | nirmokṣayedapi ca ṣaṭsu dinepu ṣaṭsu || 100 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-samyakśiraśśuddhimapīha kuryā--| dvaidyastribhistribhirahobhirihāpramādī ||  
+samyakśiraśśuddhimapīha kuryā--| dvaidyastribhistribhirahobhirihāpramādī ||
+
 sarveṣu rogeṣvayameva mārga--statsādhyasādhanaviśeṣavidāṃ prakarṣaḥ || 101 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-kuṣṭhapramehodaraduṣṭanāḍī--sthūleṣu śophakapharogayuteṣu medaḥ--||  
+kuṣṭhapramehodaraduṣṭanāḍī--sthūleṣu śophakapharogayuteṣu medaḥ--||
+
 prāyeṣu bhaiṣajyamihātikārśya--micchatsu sādhu kathayāmi yathāprayogaiḥ || 102 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-godhūmakānreṇuyavānyavānvā | kṣuṇṇāṃstuṣāpaharaṇānatiśuddhaśuṣkān ||  
+godhūmakānreṇuyavānyavānvā | kṣuṇṇāṃstuṣāpaharaṇānatiśuddhaśuṣkān ||
+
 gomūtrakeṇāpi punaḥ punaśca | saṃbhāvitānabhinavāmalapātrabhṛṣṭān || 103 ||
 
-bhallātakāvalyujamārkavārka | mustāviḍaṃgakṛtarcūṇacaturthabhāgān ||  
-cūrṇīkṛtānakṣaparipramāṇān | saṃyojitānkaṭukatiktakaṣāyapiṣṭān || 104 ||
+bhallātakāvalyujamārkavārka | mustāviḍaṃgakṛtarcūṇacaturthabhāgān ||
 
-`[p. 213]`
+cūrṇīkṛtānakṣaparipramāṇān | saṃyojitānkaṭukatiktakaṣāyapiṣṭān || 104 ||
 
 gobhistathāśvairapi bhakṣitāṃstāṃ--stadvatkriyānatisusūkṣmataraṃ vicūrṇya |  
 sālājakarṇārjunaśiṃśapānāṃ | sālodakena sahitān prapibetsasakthūn || 105 ||
@@ -6491,21 +6127,24 @@ dhānānudaṃ bhānapiśaṣkulīkā--staṃ bhakṣayedakhilakuṣṭhamahāma
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-daṃtī trivṛccitrakadevadāru--pūtīkasattrikaṭukatriphalāsugaṃdhi ||  
+daṃtī trivṛccitrakadevadāru--pūtīkasattrikaṭukatriphalāsugaṃdhi ||
+
 pratyekamevaṃ kuḍabapramāṇaṃ | cūrṇaṃ bhavedamalatīkṣṇarajo'rdhabhāgam || 109 ||
 
-prāgājyakuṃbhaṃ punaragnidagdhaṃ | jaṃbūkapitthasurasāmrakamātuṃlaga--||  
+prāgājyakuṃbhaṃ punaragnidagdhaṃ | jaṃbūkapitthasurasāmrakamātuṃlaga--||
+
 patrairvipakvaṃ paridhautamaṃta--rgaṃdhodakairmaricamāgadhikāvicūrṇaiḥ || 110 ||
 
-saccharkarāṃbhaḥparimiśritaistai--rliptāntaraṃ kusumavāsitaṃrūpitāṃtaḥ ||  
+saccharkarāṃbhaḥparimiśritaistai--rliptāntaraṃ kusumavāsitaṃrūpitāṃtaḥ ||
+
 bāhyaṃ dṛḍhaṃ sūtrakṛtorubaddham | kṛtvoktabheṣajavicūrṇamiha kṣipettat || 111 ||
 
-`[p. 214]`
+tasminguḍasyārdhatulāṃ nidhāya | sārodakasya kuḍabāṣṭakamiśritaṃ tat ||
 
-tasminguḍasyārdhatulāṃ nidhāya | sārodakasya kuḍabāṣṭakamiśritaṃ tat ||  
 samyakpidhāyāsya ghaṭasya vaktraṃ | saṃsthāpayedadhikadhānyayavorukūpe || 112 ||
 
-evaṃ samastānamṛtaprayogān | saṃyojayetkathitamārgata eva sarvān ||  
+evaṃ samastānamṛtaprayogān | saṃyojayetkathitamārgata eva sarvān ||
+
 saṃskāra eṣo'bhihitassamastaḥ | sarvauṣadhādāraghaṭe vidheyam || 113 ||
 
 udhdṛtya tatsaptadinācca pakṣāt | māsādataḥ pracuragaṃdharasaṃ savīryaṃ |  
@@ -6513,72 +6152,78 @@ tadbhakṣayedāgnibalānurūpam | kuṣṭhapramehodaranāśahetum || 114 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-āragvadhāruṣkaramuṣkaniṃba | raṃbhārkatālatilamaṃjarikāsubhasma ||  
+āragvadhāruṣkaramuṣkaniṃba | raṃbhārkatālatilamaṃjarikāsubhasma ||
+
 droṇaṃ caturdroṇajalairvipakvaṃ | raktaṃ rasaṃ sravati śuddhapaṭābavaddham || 115 ||
 
-atra kṣipedāḍhakasapramāṇaṃ | śuddhaṃ guḍaṃ trikaṭukaṃ triphalāviḍaṃgam ||  
+atra kṣipedāḍhakasapramāṇaṃ | śuddhaṃ guḍaṃ trikaṭukaṃ triphalāviḍaṃgam ||
+
 {??} | cūrṇaṃ lavaṃgalabalībahulāpragāḍham || 116 ||
 
-`[p. 215]`
+kuṃbhe nidhāyoktabahuprakāra | dhānye sthitaṃ māsaparipramāṇam ||
 
-kuṃbhe nidhāyoktabahuprakāra | dhānye sthitaṃ māsaparipramāṇam ||  
 tadbhakṣayedakṣayarogarājān | saṃkṣepataḥ kṣapayituṃ manasābhivāṃchan || 117 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### gvadira cūrṇa |
 
-sāradrumāṇāmapi sāracūrṇaṃ | sāradrumasvarasabhāvitaśoṣitaṃ tat ||  
+sāradrumāṇāmapi sāracūrṇaṃ | sāradrumasvarasabhāvitaśoṣitaṃ tat ||
+
 sārāṃghripakvāthayutaṃ prapītaṃ | sārauṣadhaṃ bhavati sāramahāmayaghnam || 118 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### tīkṣṇa loha bhasbha.
 
-tīkṣṇasya lohasya tanūni pātrā--| ṇyālipya paṃcalavaṇāmlakṛtorukalkaiḥ ||  
+tīkṣṇasya lohasya tanūni pātrā--| ṇyālipya paṃcalavaṇāmlakṛtorukalkaiḥ ||
+
 dagdhvā puṭenaiva sugomayāgnau | nirvāpya sāratarusattriphalārasena || 119 ||
 
-evaṃ punaḥ pūrvavadeva dagdhvā | nirvāpya tadvadihaṣoḍaśavāramātram ||  
+evaṃ punaḥ pūrvavadeva dagdhvā | nirvāpya tadvadihaṣoḍaśavāramātram ||
+
 paścātpunaḥ khādirakāṣṭadagdhaṃ | śāṃtaṃ vicūrṇya paṭanisṛtamatra kṛtvā || 120 ||
 
-taccūrṇamājyānvitarśakarāktaṃ | jñātvā balaṃ satatameva niṣevyamāṇam ||  
+taccūrṇamājyānvitarśakarāktaṃ | jñātvā balaṃ satatameva niṣevyamāṇam ||
+
 kuṣṭaplihārśādikapāṇḍurogān | hatvā vayobalaśarīrasukhaṃ karoti || 121 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 216]`
-
 ### loha bhasma phala.
 
-jīrṇāmahāyaskṛtibheṣaje'smin | rogānurūpalavaṇāmlavivarjitānnam ||  
+jīrṇāmahāyaskṛtibheṣaje'smin | rogānurūpalavaṇāmlavivarjitānnam ||
+
 bhuktvā tulāmetadihopayujya | jīvedanāmayaśarīrayutaḥ śatāyuḥ || 122 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### navāyasacūrṇa |
 
-mustāviḍaṃgaṃ triphalāgnikaissa--dvyoṣaṃ vicūrṇya navabhāga samaṃ tathāyaḥ--||  
+mustāviḍaṃgaṃ triphalāgnikaissa--dvyoṣaṃ vicūrṇya navabhāga samaṃ tathāyaḥ--||
+
 cūrṇaṃ sitājyena vimiśritaṃ tat | saṃbhakṣya maṃkṣu śayayatyadhikānvikārān || 123 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-evaṃ navāyasamiti prathitāṣadhākhyaṃ | kṛtvopayujya vidhinā vividhaprakārān ||  
+evaṃ navāyasamiti prathitāṣadhākhyaṃ | kṛtvopayujya vidhinā vividhaprakārān ||
+
 pāṇḍupramehagudajāṃkuraduṣṭakuṣṭha--| nāḍīvraṇakrimirujaḥ śamayenmanuṣyaḥ || 124 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### saṃkṣepase sampūrṇakuṣṭhacikitsā kathana |
 
-kuṣṭhaghnasadvividhabheṣajakalkatoyaiḥ | pakvaṃ ghṛtaṃ tilajamapyupahaṃti nityaṃ ||  
+kuṣṭhaghnasadvividhabheṣajakalkatoyaiḥ | pakvaṃ ghṛtaṃ tilajamapyupahaṃti nityaṃ ||
+
 abhyaṃgapānapariṣekaśirovirekai--ryoyujya mānamacirātpracuraprayogaiḥ || 125 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 217]`
-
 ### khadiraprayoga |
 
-sarvātmanā khadirasārakaṣāyamekaṃ | pītvābhiṣiktatanurapyatikuṣṭhajuṣṭaḥ ||  
+sarvātmanā khadirasārakaṣāyamekaṃ | pītvābhiṣiktatanurapyatikuṣṭhajuṣṭaḥ ||
+
 nīcairnakhaistanuruhaissuviśuddhagātraḥ | sadyaḥ sukhī bhavati śāṃtamahāmayārtiḥ || 126 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6587,44 +6232,48 @@ nīcairnakhaistanuruhaissuviśuddhagātraḥ | sadyaḥ sukhī bhavati śāṃta
 
 ### udararoganidāna |
 
-nṛṇāṃ samastaiḥ pṛthageva doṣai--| ryakṛtplihābhyāmudakopayogāt ||  
+nṛṇāṃ samastaiḥ pṛthageva doṣai--| ryakṛtplihābhyāmudakopayogāt ||
+
 viṣaprayogāṃtranirodhaśalyā--| dbhavaṃti ghorāṇi mahodarāṇi || 127 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātodara lakṣaṇa |
 
-śrapathyamithyācaraṇāhṛtibhyāṃ | praduṣṭavāto'nnarasān pradūṣya ||  
+śrapathyamithyācaraṇāhṛtibhyāṃ | praduṣṭavāto'nnarasān pradūṣya ||
+
 {??}śūlamādhmānamanekatodaṃ | mahodaraṃ kṛṣṇaśirāṃ karoti || 128 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pittodara lakṣaṇa |
 
-sadāhatṛṣṇājvaraśoṣayuktam | sapīta{??}ṇmūtraśirāpratānam ||  
-mahodaraṃ śīghravisāri sākṣāt | karoti pittaṃ svanimittaduṣṭam || 129 ||
+sadāhatṛṣṇājvaraśoṣayuktam | sapīta{??}ṇmūtraśirāpratānam ||
 
-`[p. 218]`
+mahodaraṃ śīghravisāri sākṣāt | karoti pittaṃ svanimittaduṣṭam || 129 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphodara lakṣaṇa |
 
-gurusthiraṃ snigdhataraṃ suśītaṃ | mahatsitaṃ śuklaśirāvanaddham ||  
+gurusthiraṃ snigdhataraṃ suśītaṃ | mahatsitaṃ śuklaśirāvanaddham ||
+
 kramātpravṛddhaṃ jaṭharaṃ saśopham | kaphaḥ karoti svayameva duṣṭaḥ || 130 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sannipātodara nidāna |
 
-samūtraviṭśukrarajoyutānnai--| rviṣodakaiścāpi viṣaprayogaiḥ ||  
+samūtraviṭśukrarajoyutānnai--| rviṣodakaiścāpi viṣaprayogaiḥ ||
+
 saraktadoṣāḥ kupitāḥ prakuryu--| rmahodaraṃ dūṣiviṣāṃbujātam || 131 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sannipātodaralakṣaṇa |
 
-tadetadatyaṃbudadurdineṣu | viśeṣataḥ kopamupaiti nityam ||  
+tadetadatyaṃbudadurdineṣu | viśeṣataḥ kopamupaiti nityam ||
+
 tadānugo mūrcchati tṛṣṇayā ca | vidāhyate dāhaparītadehaḥ || 132 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6633,8 +6282,6 @@ tadānugo mūrcchati tṛṣṇayā ca | vidāhyate dāhaparītadehaḥ || 132 |
 
 jvarātidāhātpracurāṃbupānā--dvidāhibhirdūṣitaraktakopāt |  
 yakṛtplihābhyāmadhikaṃ pravṛddhaṃ | mahodaraṃ dakṣiṇavāmapārśve || 133 ||
-
-`[p. 219]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -6664,13 +6311,12 @@ pivejjalaṃ śītalamatyanalpaṃ | jalodaraṃ tatkurute yathārtham || 136 ||
 bahajjalāpūrṇadhṛtiprakalpaṃ | prakaṃpate kṣubhyati vistṛtaṃ tat |  
 saca{??}raḥ kṛśyati muhyatīha | pipāsurāhāraviraktabhāvaḥ || 137 ||
 
-`[p. 220]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### udararoga ke sādhāraṇa lakṣaṇa |
 
-sadāhamūrcchodarapūraṇāgni | marutpurīṣātivirodhanāni ||  
+sadāhamūrcchodarapūraṇāgni | marutpurīṣātivirodhanāni ||
+
 saśophakārśyāṃganipīḍanāni | bhavaṃti sarvāṇi mahodarāṇi || 138 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6684,63 +6330,68 @@ tadābhiṣaktāni vivarjayettat | prabaddhasaṃsrāvyudarāṇi cāpi || 139 |
 
 ### kṛcchrasādhyodara |
 
-athāvaśiṣṭāni mahodarāṇi | sukṛcchrasādhyāni bhavaṃti tāni ||  
+athāvaśiṣṭāni mahodarāṇi | sukṛcchrasādhyāni bhavaṃti tāni ||
+
 bhiṣakpratikramya yathānurūpaṃ | cikitsitaṃ tatra karoti nityam || 140 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhaiṣajaśastrasādhyodaroṃ ke pṛthakvaraṇa |
 
-tadardhamapyaṣṭamahodareṣu | varauṣadhaissādhyamathāparārdham ||  
+tadardhamapyaṣṭamahodareṣu | varauṣadhaissādhyamathāparārdham ||
+
 saśastrasādhyaṃ sakalānikālādbhavaṃti śastrauṣadhasādhanāni || 141 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 221]`
-
 ### asādhya lakṣaṇa |
 
-arocakodyatparibhagnapārśvaṃ | saśophakukṣyāmayapīḍitāṃgam ||  
+arocakodyatparibhagnapārśvaṃ | saśophakukṣyāmayapīḍitāṃgam ||
+
 viriktamapyāśu nipūraṃyatam | vivarjayettaṃ jaṭharāmayārtam || 142 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### athodara cikitsā |
 
-biḍogragaṃdhāmadhuśigruvalkaṃ | kaṣāyakalkaṃ ghṛtamatra pītvā ||  
+biḍogragaṃdhāmadhuśigruvalkaṃ | kaṣāyakalkaṃ ghṛtamatra pītvā ||
+
 virecayettilvakarsīpaṣāsau | gavāṃbunā cāpi nirūhayettam || 143 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātodara cikitsā |
 
-mahodaraṃ tailaviliptamāśu | marutkṛtaṃ kṣīradadhiprapakvaiḥ ||  
+mahodaraṃ tailaviliptamāśu | marutkṛtaṃ kṣīradadhiprapakvaiḥ ||
+
 suśigrumūlaissakaraṃjayugmai--| ssapatradānairupanāhayettam || 144 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-sadaiva saṃsvedanamapyabhīkṣṇaṃ | mahodare mārutaje vidheyam ||  
+sadaiva saṃsvedanamapyabhīkṣṇaṃ | mahodare mārutaje vidheyam ||
+
 mahauṣadhaissaiṃdhavaśigrumūlai | ssusiddhadugdhādikabhojanaṃ ca || 145 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pittodara cikitsā |
 
-sapittaduṣṭodariṇaṃ sumṛṣṭa--| viśiṣṭaśītauṣadhasādhusiddham ||  
-ghṛtaṃ prapāya trivṛtā yetheṣṭaṃ | virecayettaṃ samaśarkareṇa || 146 ||
+sapittaduṣṭodariṇaṃ sumṛṣṭa--| viśiṣṭaśītauṣadhasādhusiddham ||
 
-`[p. 222]`
+ghṛtaṃ prapāya trivṛtā yetheṣṭaṃ | virecayettaṃ samaśarkareṇa || 146 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### paittikodara meṃ nirūha basti |
 
-saśarkarā kṣīraghṛtapragāḍhai--| rvanaspatikvāthagaṇaissukhoṣṇaiḥ ||  
+saśarkarā kṣīraghṛtapragāḍhai--| rvanaspatikvāthagaṇaissukhoṣṇaiḥ ||
+
 nirūhaṇaiḥ pittakṛtodarārtaṃ | nirūhayedauṣadhasaṃprayuktaiḥ || 147 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-ghṛta praliptaṃ suviśuddhakoṣṭhaṃ | sapatrabaddhaṃ kuru pāyasena ||  
+ghṛta praliptaṃ suviśuddhakoṣṭhaṃ | sapatrabaddhaṃ kuru pāyasena ||
+
 sukhoṣṇadugdhādhikabhojanāni | vidhīyatāṃ tasya satiktaśākaiḥ || 148 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6757,68 +6408,74 @@ nirūhabhaiṣajyayutaissukhoṣṇai--| rnirūhayettairupanāhayecca || 150 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-sadaiva śobhāṃjanakārdrakāṇāṃ | rasena saṃpakvapayaḥ plavānnam ||  
+sadaiva śobhāṃjanakārdrakāṇāṃ | rasena saṃpakvapayaḥ plavānnam ||
+
 kaṣāyatiktātikaṭuprakārai--| ssuśākavargaissaha bhojayettam || 151 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 223]`
-
 ### sannipātodara cikitsā |
 
-yathoktadūṣīviṣajaṃ mahodaraṃ | tridoṣabhaiṣajyaviśeṣamārgataḥ ||  
+yathoktadūṣīviṣajaṃ mahodaraṃ | tridoṣabhaiṣajyaviśeṣamārgataḥ ||
+
 upācaredāśukaraṃjalāṃgalī--| śirīṣakalkairanulepayedbahiḥ || 152 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nidigdhikādi ghṛta |
 
-nidigdhikā niṃbakaraṃjapāṭalī | palāśanīlī kuṭajāṃghripāṃbubhiḥ ||  
+nidigdhikā niṃbakaraṃjapāṭalī | palāśanīlī kuṭajāṃghripāṃbubhiḥ ||
+
 viḍaṃgapāṭhāsnuhidugdhamiśritaiḥ | paceddhṛtaṃ tacca pibedviṣodarī || 153 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### eraṇḍataila prayoga |
 
-sasaiṃdhavaṃ nāgaracūrṇamiśritaṃ | vicitrabījodbhavatailameva vā ||  
+sasaiṃdhavaṃ nāgaracūrṇamiśritaṃ | vicitrabījodbhavatailameva vā ||
+
 lihetsamastodaranāśahetukaṃ | sukhoṣṇagokṣīratanuṃ pibedapi || 154 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### udara nāśaka yoga |
 
-tathaiva dugdhārdrakajātisadravai--| rvipakvamāśu kṣapayacchetāṃśakaiḥ ||  
+tathaiva dugdhārdrakajātisadravai--| rvipakvamāśu kṣapayacchetāṃśakaiḥ ||
+
 tathā maruṃgyā svarasena sādhitaṃ | punarnavasyāpi rasairmahodaram || 155 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### anyānya yoga |
 
-suvarcikā hiṃguyutaṃ sanāgaraṃ | sukhoṣṇadugdhaṃ śamayenmahodaraṃ ||  
-guḍaṃ dvitīyaṃ satataṃ niṣevitaṃ | harītakīnāmayutaṃ prayatnataḥ || 156 ||
+suvarcikā hiṃguyutaṃ sanāgaraṃ | sukhoṣṇadugdhaṃ śamayenmahodaraṃ ||
 
-`[p. 224]`
+guḍaṃ dvitīyaṃ satataṃ niṣevitaṃ | harītakīnāmayutaṃ prayatnataḥ || 156 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-snuhīpayobhāvitajātapippalī |--sahastramevāśu jayenmahodaram ||  
+snuhīpayobhāvitajātapippalī |--sahastramevāśu jayenmahodaram ||
+
 harītakīcūrṇacaturguṇaṃ ghṛtaṃ nihaṃti taptaṃ mathitaṃ bhuvisthitaṃ || 157 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nārāca ghṛta |
 
-mahātarukṣīracaturguṇaṃ gavāṃ | payo vipācyaṃ pratitakrasaṃdhitaṃ ||  
+mahātarukṣīracaturguṇaṃ gavāṃ | payo vipācyaṃ pratitakrasaṃdhitaṃ ||
+
 khajena maṃthā navanītamudhghṛtaṃ | punarvipakvaṃ payasā mahātaroḥ || 158 ||
 
-tadardhamāsaṃ varamāsameva vā | pibecca nārācaghṛtaṃ ghṛtottamaṃ ||  
+tadardhamāsaṃ varamāsameva vā | pibecca nārācaghṛtaṃ ghṛtottamaṃ ||
+
 mahāmayānāmidameva sādhanaṃ | virecanadravyakaṣāyasādhitam || 159 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mahānārāca ghṛ |
 
-trivṛtsadetī triphalā saśaṃkhinī | kaṣāyabhāgairnṛpavṛkṣasatphalaiḥ ||  
+trivṛtsadetī triphalā saśaṃkhinī | kaṣāyabhāgairnṛpavṛkṣasatphalaiḥ ||
+
 mahātarukṣīsyutaissacitrakai--| viḍaṃgacavyakṣaṇadā kaṭutrikaiḥ || 160 ||
 
 pacetsanārācaghṛtaṃ mahākhyaṃ | mahodarāṣṭīlakaniṣṭhakuṣṭhinām |  
@@ -6826,117 +6483,126 @@ sagulmikāpasmaraṇoddhatonmada--| pralāpināṃ śreṣṭhavidhaṃ virecana
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 225]`
-
 ### mūtravartikā |
 
-samastasaṃśodhanabheṣajaissamaiḥ | kaṭuprakārairlavaṇairgavāṃ jalaiḥ ||  
+samastasaṃśodhanabheṣajaissamaiḥ | kaṭuprakārairlavaṇairgavāṃ jalaiḥ ||
+
 mahātarukṣīrayutaissusādhitai--| rmahāmayaghnā varamūtravartikā || 162 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### dvitīya vartikā |
 
-saṃśodhanadravyayutaissusarṣapai--| ssasaiṃdhavakṣāragaṇānumiśritaiḥ ||  
+saṃśodhanadravyayutaissusarṣapai--| ssasaiṃdhavakṣāragaṇānumiśritaiḥ ||
+
 kaṭutrikai mūtraphalāmlepaṣitai--| rvidhīyate vartiriyaṃ mahodare || 163 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vartikā prayogavidhi |
 
-gude vilipte tilatailasaiṃdhavaiḥ | praliptavartiṃ ca vidhāya yatnataḥ ||  
+gude vilipte tilatailasaiṃdhavaiḥ | praliptavartiṃ ca vidhāya yatnataḥ ||
+
 jayenmahānāhamihodarāśritān | krimīnmarunmūtrapurīṣarodhanam || 164 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### dūṣyodara cikitsā |
 
-tadāśu dūṣyodariṇaṃ parityaje--dviṣāṇi vā sevitumasya dāpayet ||  
-kadācidevāśu ca roganivṛti--rbhavetkadācinmaraṇaṃ yathāsukham || 165 ||
+tadāśu dūṣyodariṇaṃ parityaje--dviṣāṇi vā sevitumasya dāpayet ||
 
-`[p. 226]`
+kadācidevāśu ca roganivṛti--rbhavetkadācinmaraṇaṃ yathāsukham || 165 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### yakṛtplīhodara cikitsā |
 
-yakṛtplihodbhūtamahodare śirāṃ | svadākṣiṇe vāmakare ca madhyame ||  
+yakṛtplihodbhūtamahodare śirāṃ | svadākṣiṇe vāmakare ca madhyame ||
+
 yathākramāttāṃ vyadhayedvimardayan | plihāṃ kareṇātidadhiprabhojinam || 166 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-sudhāṃśutīkṣṇāmbararopamaprabhāṃ | sukhoṣṇagokṣīravimiśritāṃ pibet ||  
+sudhāṃśutīkṣṇāmbararopamaprabhāṃ | sukhoṣṇagokṣīravimiśritāṃ pibet ||
+
 yakṛtplihādhmātamahodaro naraḥ | kramātsukhaṃ prāptumanā manoharam || 167 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### yakṛtplihānāśakayoga |
 
-sauvarcikāhiṃgumahauṣadhānvitā | palāśabhasmasṛtamiśritāṃ pibet ||  
+sauvarcikāhiṃgumahauṣadhānvitā | palāśabhasmasṛtamiśritāṃ pibet ||
+
 nihaṃti sakṣāragaṇairvipācitaṃ | samudrajātaṃ lavaṇaṃ plihodaram || 168 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pippalyādi cūrṇa |
 
-sapippalīsaiṃdhavacitrakānvitaṃ | yavodbhavaṃ sādhu vicūrṇitaṃ samam ||  
+sapippalīsaiṃdhavacitrakānvitaṃ | yavodbhavaṃ sādhu vicūrṇitaṃ samam ||
+
 rasena saubhāṃjanakasya miśritaṃ | lihedyakṛtplīhyudaropaśāṃtaye || 169 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ṣaṭpalasarpi |
 
-sapippalī nāgarahastipippalī | śaṭīsamudrāgniyavodbhavaiḥ śubhaiḥ ||  
+sapippalī nāgarahastipippalī | śaṭīsamudrāgniyavodbhavaiḥ śubhaiḥ ||
+
 kaṣāyakalkaiḥ palaṣaṭkasaṃmitai--| ridaṃ ghṛtaṃ prasthasamāṃśagomayam || 170 ||
 
-`[p. 227]`
+lihedidaṃ ṣaṭpalasarpiruttamaṃ | yakṛtplihādhmānamahodareṣvapi ||
 
-lihedidaṃ ṣaṭpalasarpiruttamaṃ | yakṛtplihādhmānamahodareṣvapi ||  
 sakāsagulmorddhvamarutprapīḍitā--| tyudāsamudvartanivāraṇaṃ param || 171 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### baddha va srāvyudaracikitsā |
 
-vibaddhasaṃsrāvyudare'pi vāmato | vipāṭya nābheścaturaṃgulādadhaḥ ||  
+vibaddhasaṃsrāvyudare'pi vāmato | vipāṭya nābheścaturaṃgulādadhaḥ ||
+
 tadāṃtramākṛṣya nirīkṣya rodhanaṃ | vyapohya sivyādacirādbahirvraṇam || 172 ||
 
-pravanmahāṃtraṃ rajatena kīlaye--| cchritaṃ payaḥ pātumihāsya dāpayet ||  
+pravanmahāṃtraṃ rajatena kīlaye--| cchritaṃ payaḥ pātumihāsya dāpayet ||
+
 sukhoṣṇatailaprakaṭāvagāhanaṃ | vidhāya rakṣetparipāṭitodaram || 173 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### jalodara cikitsā |
 
-jalodare tailaviliptadehinaṃ | sukhoṣṇatoyaiḥ pariṣiktamāturam ||  
+jalodare tailaviliptadehinaṃ | sukhoṣṇatoyaiḥ pariṣiktamāturam ||
+
 paṭena kakṣyātpariveṣṭitodaram | yathoktadeśaṃ vyathayedadhārayā || 174 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### udarase jala nikālane kī vidhi |
 
-nidhāya nāḍīṃ tanudhārayānvitāṃ | kramādihālpālpajalaṃ niṣecayet ||  
-na caikavāraṃ nikhilaṃ sṛjettṛṣā | tīvrātimūrcchājvaradāhasaṃbhavāt || 176 ||
+nidhāya nāḍīṃ tanudhārayānvitāṃ | kramādihālpālpajalaṃ niṣecayet ||
 
-`[p. 228]`
+na caikavāraṃ nikhilaṃ sṛjettṛṣā | tīvrātimūrcchājvaradāhasaṃbhavāt || 176 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-yathā yathā doṣajalasrutirbhavet | tathā tathā gāḍhatarātibaṃdhanam ||  
+yathā yathā doṣajalasrutirbhavet | tathā tathā gāḍhatarātibaṃdhanam ||
+
 vidhāya pakṣādathavāpi vāmataḥ | samastadoṣodakamutsṛjedbudhaḥ || 177 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### jalodarīko pathya |
 
-tataśca ṣaṇmāsamihodarārditaṃ | sukhoṣṇadugdhena sadaiva bhojayet ||  
+tataśca ṣaṇmāsamihodarārditaṃ | sukhoṣṇadugdhena sadaiva bhojayet ||
+
 kriyāsu sarvāsvatha sarvathaiva | mahodare kṣīramiha prayojayet || 178 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### dugdhakā viśeṣa guṇa |
 
-kṣīraṃ mahodarahitaṃ paritāpaśoṣa--| tṛṣṇāsrapittapavanāmayanāśahetum ||  
+kṣīraṃ mahodarahitaṃ paritāpaśoṣa--| tṛṣṇāsrapittapavanāmayanāśahetum ||
+
 vṛṣyaṃ balaprajananaṃ pariśodhanaṃ ca | saṃdhānakṛttadanurūpaguṇauṣadhāḍhyam || 179 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -6951,13 +6617,9 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 180 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 229]`
-
 ityugrādityācāryakṛta kalyāṇakārake cikitsādhikāre mahāvyādhicikitsitaṃ nāmādito ekādaśamaḥ paricchedaḥ |
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 230]`
 
 ## atha dvādaśaḥ paricchedaḥ
 
@@ -6965,44 +6627,48 @@ ityugrādityācāryakṛta kalyāṇakārake cikitsādhikāre mahāvyādhicikits
 
 ### maṃgala va pratijñā |
 
-devadevamābhivaṃdya jineṃdraṃ | bhāvitāmakhilavātacikitsāṃ ||  
+devadevamābhivaṃdya jineṃdraṃ | bhāvitāmakhilavātacikitsāṃ ||
+
 śrāvayāmi varabheṣajayuktāṃ | sāvaśeṣakathitāṃ sahariṣṭaiḥ || 1 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bātaroga kā cikitsāsūtra |
 
-yatra yatra niyatākhilarogaḥ | tatra tatra vidadhīta vidhānam ||  
+yatra yatra niyatākhilarogaḥ | tatra tatra vidadhīta vidhānam ||
+
 tailalepanavimardanayukta--| svedanopanahanairanilaghnaiḥ || 2 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### tvaksirādigatavātacikitsā |
 
-tvaksirāpihitasaṃśritavāte | raktamokṣaṇamathāsatkṛduktam ||  
+tvaksirāpihitasaṃśritavāte | raktamokṣaṇamathāsatkṛduktam ||
+
 asthisaṃdhidhamanīgatamāsve--| dyāśu baṃdhanavidhiṃ vidadhīta || 3 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### asthigata vātacikitsā |
 
-asthisaṃśritamathāvayavasthaṃ | śṛṃgamāśu jayatīha niyuktam ||  
+asthisaṃśritamathāvayavasthaṃ | śṛṃgamāśu jayatīha niyuktam ||
+
 pāṇimanthanavidāritamasthyā | vyāpayennalikayā pavanaṃ vā || 4 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 231]`
-
 ### śleṣmādiyukta va suptavāta cikitsā |
 
-śleṣmapittarudhirānvitavāyau | tatprati pravarabheṣajavargaiḥ ||  
+śleṣmapittarudhirānvitavāyau | tatprati pravarabheṣajavargaiḥ ||
+
 suptavātamasṛjaḥ parimokṣai--| ryojayedupaśamakriyayāpi || 5 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kapha pitta yukta vāta cikitsā |
 
-tāpabaṃdhanamahoṣmanijākhyaiḥ | svedanaiḥ kaphayutādbhutavātam ||  
+tāpabaṃdhanamahoṣmanijākhyaiḥ | svedanaiḥ kaphayutādbhutavātam ||
+
 svedayedrudhirapittasametaṃ | kṣīravārighṛtakāṃjikamiśraiḥ || 6 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7013,30 +6679,29 @@ svedayedrudhirapittasametaṃ | kṣīravārighṛtakāṃjikamiśraiḥ || 6 ||
 
 **(3) ūṣmasvedaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 232]`
-
 **(4) dravasvedaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātaghna+upanāha |
 
-tailatakradadhidugdhaghṛtāmlaiḥ | taṇḍulairmadhurabheṣajavargaiḥ ||  
+tailatakradadhidugdhaghṛtāmlaiḥ | taṇḍulairmadhurabheṣajavargaiḥ ||
+
 kṣāramūtralavaṇaissaha siddhaṃ | patrabaṃdhanamidaṃ pavanadhnam || 7 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sarvadehāśritavātacikitsā
 
-sarvadehamihasaṃśritavātaṃ | vātarogaśamainaravagauhaḥ ||  
+sarvadehamihasaṃśritavātaṃ | vātarogaśamainaravagauhaḥ ||
+
 pakvadhānyanicayāstaraṇādyaiḥ | svedayetkuruta vastividhānam || 8 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### stabdhādivātacikitsā |
 
-stabdhadehamiha kuṃcitagātraṃ | gāḍhabaṃdhayutamācaraṇīyam ||  
-skaṃdhajatrugalavakṣasi vātaṃ | nasyamāśuśamayedvamanaṃ ca || 9 ||
+stabdhadehamiha kuṃcitagātraṃ | gāḍhabaṃdhayutamācaraṇīyam ||
 
-`[p. 233]`
+skaṃdhajatrugalavakṣasi vātaṃ | nasyamāśuśamayedvamanaṃ ca || 9 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -7051,87 +6716,95 @@ uttamāṃgasahitāmalabastiṃ | dhārayetkṣaṇasahasramaśeṣam || 10 ||
 
 ### ativṛddhavātacikitsā |
 
-snehikairvamanalepavirekā--| bhyaṃgadhūpakabalākhilabastim ||  
+snehikairvamanalepavirekā--| bhyaṃgadhūpakabalākhilabastim ||
+
 proktanasyamakhilaṃ parikarma | prārabheta bahuvātavikāre || 11 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātaroga meṃ hita |
 
-snigdhadugdhadadhibhojanapānā--| nyamlakāni lavaṇoṣṇagṛhāṇi ||  
+snigdhadugdhadadhibhojanapānā--| nyamlakāni lavaṇoṣṇagṛhāṇi ||
+
 kuṣṭapatrabahulāguruyuktā--| lepanānyanilarogahitāni || 12 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 234]`
-
 ### vātaroga meṃ hita |
 
-sāgniyānagurusaṃvaraṇāni | bramhacaryaśayanāni mṛdūni ||  
+sāgniyānagurusaṃvaraṇāni | bramhacaryaśayanāni mṛdūni ||
+
 dhānyayūṣasahitāni khalāni | prastutānyanilarogiṣu nityam || 13 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātaroga meṃ hita |
 
-ājyatailayutabhakṣaṇabhaujyo--| ṣṇāvagāhapariṣekakarīṣaiḥ ||  
+ājyatailayutabhakṣaṇabhaujyo--| ṣṇāvagāhapariṣekakarīṣaiḥ ||
+
 svedanānyatisukhoṣṇasukhānī--| tyevamādyanilavāraṇamiṣṭam || 14 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### tilvakādi ghṛta |
 
-tilvakāmlaparipeṣitakalkaṃ | bilvamātramavagṛhya sudaṃtī ||  
+tilvakāmlaparipeṣitakalkaṃ | bilvamātramavagṛhya sudaṃtī ||
+
 kṣīrakaṃcukamiti trivṛtāravyā--| nyakṣamātraparimāṇayutāni || 15 ||
 
-āḍhakaṃ dadhiphalatrayajāta--| kvāthamāḍhakamathāpi ghṛtasya ||  
+āḍhakaṃ dadhiphalatrayajāta--| kvāthamāḍhakamathāpi ghṛtasya ||
+
 prasthayugmamakhilaṃ paripakvaṃ | vātināṃ hitavirecanasarpiḥ || 16 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṇutaila |
 
-pīlukopakaraṇāni tilānāṃ | khaṇḍakhaṇḍaśakalāni vidhāya ||  
+pīlukopakaraṇāni tilānāṃ | khaṇḍakhaṇḍaśakalāni vidhāya ||
+
 kvāthayedbahutarodakamadhye | tailamutpatitamatra gṛhītvā || 17 ||
 
-`[p. 235]`
+tacca vātaharabheṣajakalka--| kvāthadugdhadadhibhāgavipakkam ||
 
-tacca vātaharabheṣajakalka--| kvāthadugdhadadhibhāgavipakkam ||  
 vātarogamaṇutailamaśeṣaṃ | haṃti śāṃtiriva karmakalaṃkam || 18 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sahasravipāka taila |
 
-sarvavātaharavṛkṣaviśeṣai--| śśoṣitairavanimāśu vidagdhām ||  
+sarvavātaharavṛkṣaviśeṣai--| śśoṣitairavanimāśu vidagdhām ||
+
 tairvipakvavaratailaghaṭairni--| rvāpya naktamuṣitāṃ hyaparedyuḥ || 19 ||
 
 snehabhāvitasamastamṛdaṃ niḥ--| kvāthya pūrvavadihotthitatailam |  
 āmladugdhadadhivātaharakvā--| thauṣadhairīpa sasahasraguṇāṃśaiḥ || 20 ||
 
-sarvagaṃdhaparivāpavipakvaṃ | pūjayā satatameva mahatyā ||  
+sarvagaṃdhaparivāpavipakvaṃ | pūjayā satatameva mahatyā ||
+
 pūjitaṃ rajatakāṃcanakuṃbha--| sthāpitaṃ varasahasravipākam || 21 ||
 
-rājarājasadṛśoṃ'tidhanāḍhyaḥ | śrīmatāṃ samucitaṃ bhuvi sākṣāt ||  
+rājarājasadṛśoṃ'tidhanāḍhyaḥ | śrīmatāṃ samucitaṃ bhuvi sākṣāt ||
+
 tailametadupayujya manuṣyo | nāśayedakhilavātavikārān || 22 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### patralavaṇa |
 
-naktamālabṛhatīdvayapūti--kāgnikekṣurakamuṣkapunarnai--||  
+naktamālabṛhatīdvayapūti--kāgnikekṣurakamuṣkapunarnai--||
+
 raṇḍapatragaṇamatra gṛhītvā | kṣuṇṇamaṃbulavaṇena samānam || 23 ||
 
-`[p. 236]`
+tatsupātranihitaṃ prapidhāyā--raṇyagomayamahāgnividagdham ||
 
-tatsupātranihitaṃ prapidhāyā--raṇyagomayamahāgnividagdham ||  
 patranāmalavaṇaṃ pavanaghnam | graṃthigulmakaphaśophavināśam || 24 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kvātha siddhalavaṇa |
 
-naktamālapicuṃmadapaṭolā--pāṭalīnṛpatarūtriphalāgni--||  
+naktamālapicuṃmadapaṭolā--pāṭalīnṛpatarūtriphalāgni--||
+
 kvāthasiddhalavaṇaṃ snuhidugdho--nmiśritaṃ praśamayedudarādīn || 25 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7152,23 +6825,24 @@ cūrṇitairbahalapakvamidaṃ kalyāṇakākhyalavaṇaṃ pavanaghnam || 29 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 237]`
+agnimāṃdyagudajāṃkuragulma--| graṃthikīṭakaṭhinodaraśūlā--||
 
-agnimāṃdyagudajāṃkuragulma--| graṃthikīṭakaṭhinodaraśūlā--||  
 nāhakukṣiparivartaviṣūcī | sārarogaśamanaṃ lavaṇaṃ tat || 30 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sādhyāsādhya vicārapūrvaka cikitsā karanī cāhi+e |
 
-uktalakṣaṇamahānilaroge--ṣvapyasādhyamadhigamya vidhijñaḥ ||  
+uktalakṣaṇamahānilaroge--ṣvapyasādhyamadhigamya vidhijñaḥ ||
+
 sādhayedadhikasādhanavedī | vakṣyamāṇakathitauṣadhayogaiḥ || 31 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### apatānakakā asādhyalakṣaṇa |
 
-srastalocanamatiśramabiṃdu--| vyāptagātramabhijṛṃbhitamedam ||  
+srastalocanamatiśramabiṃdu--| vyāptagātramabhijṛṃbhitamedam ||
+
 maṃcakāhatabahirgatadeham | varjayettadapatānakataptam || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7180,18 +6854,18 @@ varjayedadhikavātagṛhītaṃ | pakṣaghātamarujaṃ pariśuṣkam || 33 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 238]`
-
 ### ākṣepaka+apatānakacikitsā |
 
-snehanādyupakṛtāturamokṣa--| pāpatānakanipīḍitagātram ||  
+snehanādyupakṛtāturamokṣa--| pāpatānakanipīḍitagātram ||
+
 śodhayecchirasi śodhanavargaiḥ | pāyayeddhṛtamanaṃtaramaccham || 34 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātahara taila |
 
-khyātavātaharabheṣajakalka--| kvāthakolayavatoyakuluttho--||  
+khyātavātaharabheṣajakalka--| kvāthakolayavatoyakuluttho--||
+
 tpannayūṣadadhidugdhaphalāmlai--| stailamājyasahitaṃ paripakvam || 35 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7210,55 +6884,58 @@ arkatailamapatānakapatrā--| mlādhikaṃ dadhi ca pītamabhuktvā || 37 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 239]`
-
 ### śuddha va miśravātacikitsā |
 
-śuddhavātahitametadaśeṣaṃ | miśriteṣvapi ca miśritamiṣṭam ||  
+śuddhavātahitametadaśeṣaṃ | miśriteṣvapi ca miśritamiṣṭam ||
+
 doṣabhedarasabhedavidhijño | yojayetpratividhānaviśeṣaiḥ || 38 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pakṣāghāta arditavāta cikitsā |
 
-pakṣaghātamapi sādhu viśodhyā--| sthāpanādyakhilarogacikitsā ||  
+pakṣaghātamapi sādhu viśodhyā--| sthāpanādyakhilarogacikitsā ||
+
 saṃvidhāya viditārditasaṃjñam | svedanairupacaredavapīḍaiḥ || 39 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ārditavāta ke li+e kāsādi taila |
 
-kāśadarbhakuśapāṭalabilva | kvāthabhāgayugalaikasudugdham ||  
+kāśadarbhakuśapāṭalabilva | kvāthabhāgayugalaikasudugdham ||
+
 tailamardhamakhilaṃ paripakkaṃ | sarvathārditavināśanametat || 40 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### gṛdhrasī prabhṛtivāta roga cikitsā |
 
-gṛdhrasiprabhṛtivātavikārā--| traktamokṣaṇamahānilaroga--||  
+gṛdhrasiprabhṛtivātavikārā--| traktamokṣaṇamahānilaroga--||
+
 proktasarvaparikarmavidhānaiḥ | sādhayedurutarauṣadhayogaiḥ || 41 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### koṣṭhagatavātacikitsā |
 
-koṣṭhajānapi mahānilarogān | kuṣṭapatralavaṇādighṛtairvā ||  
-vastibhirvividhabheṣajayogaiḥ | sādhayedanilarogavidhijñaḥ || 42 ||
+koṣṭhajānapi mahānilarogān | kuṣṭapatralavaṇādighṛtairvā ||
 
-`[p. 240]`
+vastibhirvividhabheṣajayogaiḥ | sādhayedanilarogavidhijñaḥ || 42 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātavyādhikā upasaṃhāra.
 
-kevalo'yamitaraissahayukto | vāta ityuditalakṣaṇamārgāt ||  
+kevalo'yamitaraissahayukto | vāta ityuditalakṣaṇamārgāt ||
+
 ākalayya sakalaṃ saviśeṣai--| rbheṣajairupacaredanurūpaiḥ || 43 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### karṇaśūla cikitsā |
 
-karṇaśūlamapi saiṃdhavahiṃgu--| cchṛṃgaverarasatailasametaiḥ ||  
+karṇaśūlamapi saiṃdhavahiṃgu--| cchṛṃgaverarasatailasametaiḥ ||
+
 pūrayecchravaṇamāśu jayettaṃ | chāgatoyalaśunārkapayobhiḥ || 44 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7267,53 +6944,56 @@ pūrayecchravaṇamāśu jayettaṃ | chāgatoyalaśunārkapayobhiḥ || 44 ||
 
 ### mūḍhagarbhakathanapratijñā |
 
-uktametadakhilāmayayogyaṃ | saccikikitsitamataḥparamanye ||  
+uktametadakhilāmayayogyaṃ | saccikikitsitamataḥparamanye ||
+
 mūḍhagarbhagatilakṣaṇariṣṭa--| prodyaduddharaṇayuktakatheyam || 45 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### garbhapāta kā kāraṇa |
 
-vāhanādhvagamanaskhalanāti--| grāmyadharmapatanādyabhighātāt ||  
-pracyutaḥ patati visṛtagarbha--| ssvāśayātphalamivāṃghripavṛṃdāt || 46 ||
+vāhanādhvagamanaskhalanāti--| grāmyadharmapatanādyabhighātāt ||
 
-`[p. 241]`
+pracyutaḥ patati visṛtagarbha--| ssvāśayātphalamivāṃghripavṛṃdāt || 46 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### garbhasnāna svarūpa |
 
-garbhaghātavipulīkṛtavāyuḥ | pārśvabastyudarayoniśirasthā--||  
+garbhaghātavipulīkṛtavāyuḥ | pārśvabastyudarayoniśirasthā--||
+
 nāhaśūlajalarodhakaro'sraṃ | srāvayatyatitarāṃ taruṇaścet || 47 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mūḍhagarbhalakṣaṇa |
 
-kaścidevamabhivṛddhimupeto'--| pānavāyuvipuṭīkṛtamārgam ||  
+kaścidevamabhivṛddhimupeto'--| pānavāyuvipuṭīkṛtamārgam ||
+
 mūḍhagarbha iti taṃ pravadaṃti | dvāramāśvalabhamānamasughnam || 48 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mūḍhagarbhakī gatike prakāra |
 
-kaścideva karapādayugābhyā--| muttamāṃgavinivṛttakarābhyām ||  
+kaścideva karapādayugābhyā--| muttamāṃgavinivṛttakarābhyām ||
+
 pṛṣṭhapārśvajaṭhareṇa ca kaścit | sphikchiroghribhirapi pratibhugnaḥ || 49 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 242]`
-
 ### mūḍhagarbha kā anya bheda |
 
-yonivāyugatapādayugābhyāṃ | prāpnuyādbahuvidhāgamabhedaiḥ ||  
+yonivāyugatapādayugābhyāṃ | prāpnuyādbahuvidhāgamabhedaiḥ ||
+
 mūḍhagarbha iti taṃ pravicāryā--| śvāharedasuharaṃ nijamātuḥ || 50 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mūḍhagarbhakā asādhya lakṣaṇa |
 
-vedanābhirativiśrutamatyā--| dhmānapīḍitamatipralapaṃtīṃ ||  
+vedanābhirativiśrutamatyā--| dhmānapīḍitamatipralapaṃtīṃ ||
+
 mūrcchayākulitamudgatadṛṣṭīṃ | varjayedadhikamūḍhajagarbhām || 51 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7327,19 +7007,20 @@ prāgvibudhya jaṭharaṃ pravipāṭhya | proddharetkaruṇayā tadapatyam || 
 
 ### mṛtagarbha lakṣaṇa |
 
-śvāsapūtiratiśūlapipāsā | pāṇḍuvaktramacalodaratātyā--||  
+śvāsapūtiratiśūlapipāsā | pāṇḍuvaktramacalodaratātyā--||
+
 dhmānamāvipariṇāśanameta--| jjāyate mṛtaśiśāvabalāyāḥ || 53 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 243]`
-
 ### mūḍhagarbha+uddharaṇavidhi |
 
-mūḍhagarbhamatikaṣṭamihāṃtrā--| dyaṃtarāktamapahartumaśakyam ||  
+mūḍhagarbhamatikaṣṭamihāṃtrā--| dyaṃtarāktamapahartumaśakyam ||
+
 tannivedya narapāya parebhyaḥ | tasya kṛcchataratāṃ pratipādya || 54 ||
 
-picchilauṣadhaghṛtapravilipta--| kḷptakuṃṭhanakhareṇa kareṇa ||  
+picchilauṣadhaghṛtapravilipta--| kḷptakuṃṭhanakhareṇa kareṇa ||
+
 proddharetsamucitaṃ kṛpayā ta--| dgarbhiṇīmapi ca garmamahiṃsan || 55 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7356,157 +7037,172 @@ mattamūlamathavā kharamaṃja--| ryāśca sādhu śirasi praṇidheyam || 57 |
 
 ### sukhaprasavārtha upāyāntara |
 
-tīrthakṛtpravaranāmapadairvā | maṃtritaṃ tilajapānamanūnam ||  
+tīrthakṛtpravaranāmapadairvā | maṃtritaṃ tilajapānamanūnam ||
+
 cāṣapatramatha yonimukhasthaṃ | kārayetsukhataraprasavārtham || 58 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 244]`
-
 ### mṛtagarbhāharaṇavidhāna |
 
-pūrvameva tadanaṃtaramāsa--| nnāgataṃ hyapahareyurapatyaṃ ||  
+pūrvameva tadanaṃtaramāsa--| nnāgataṃ hyapahareyurapatyaṃ ||
+
 mudrikānihitaśastramukhenā--| śvāharenmṛtaśiśuṃ pravidārya || 59 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sthūlagarbhāharaṇavidhāna |
 
-sthaulyadoṣaparilagnamapīha | prāharetprabalapicchilatailā--||  
+sthaulyadoṣaparilagnamapīha | prāharetprabalapicchilatailā--||
+
 liptahastaśiśuyonimukhānta--| rmārgagarbhamatiyatnaparassan || 60 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### garbhako chedanakara nikālanā |
 
-yena yena sakalāvayavena | sajyate mṛduśarīramapatyam ||  
+yena yena sakalāvayavena | sajyate mṛduśarīramapatyam ||
+
 taṃ kareṇa parimṛjya vidhijñaḥ | chedanairapaharedatiyatnāt || 61 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sarvamūḍhagarbhāpaharaṇa vidhāna |
 
-mūḍhagarbhagatiratra vicitrā | tatvavidvividhamārgavikalpaiḥ ||  
+mūḍhagarbhagatiratra vicitrā | tatvavidvividhamārgavikalpaiḥ ||
+
 nirharettadanurūpaviśeṣai--| rgarbhiṇīmupacaredapi paścāt || 62 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### prasūtā kā upacāra |
 
-yonitarpaṇaśarīrapariṣe--| kāvagāhanavilepananasye--||  
-ṣūktatailamaniladhnamaśeṣaṃ | yojayedapi balāvihitaṃ ca || 63 ||
+yonitarpaṇaśarīrapariṣe--| kāvagāhanavilepananasye--||
 
-`[p. 245]`
+ṣūktatailamaniladhnamaśeṣaṃ | yojayedapi balāvihitaṃ ca || 63 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### balātaila |
 
-kvātha eva ca valāṃdhrivipakva--| ṣpaḍguṇassadṛśadugdhavimiśraḥ ||  
+kvātha eva ca valāṃdhrivipakva--| ṣpaḍguṇassadṛśadugdhavimiśraḥ ||
+
 kolabilvabṛhatīdvayaṭuṃṭū--| kāgnimaṃthayavahastakulutthaiḥ || 64 ||
 
-viśrutaiḥ kṛtakaṣāyavibhāgaiḥ | tailabhāgasahitāstu samastāḥ ||  
+viśrutaiḥ kṛtakaṣāyavibhāgaiḥ | tailabhāgasahitāstu samastāḥ ||
+
 taccaturdaśamahāḍhakabhāgaṃ | pācayedadhikabheṣajakalkaiḥ || 65 ||
 
-aṣṭavargamadhurauṣadhayuktaiḥ | kṣīrikā madhukacaṃdanamaṃji--||  
+aṣṭavargamadhurauṣadhayuktaiḥ | kṣīrikā madhukacaṃdanamaṃji--||
+
 ṣṭhāśvagaṃdhasuradāruśatāva--| ryaṃghrikuṣṭhasaralasvagarailā || 66 ||
 
-sārivāsurasasarjjarasākhye | patraśailajajaṭāgurugaṃdho--||  
+sārivāsurasasarjjarasākhye | patraśailajajaṭāgurugaṃdho--||
+
 grākhyasaiṃdhavayutaiḥ paripiṣṭaiḥ | kalkitaissamaśṛtaissahapakvam || 67 ||
 
-sādhusiddhamavatārya sutailaṃ | rājate kanakamṛṇmayakuṃbhe ||  
+sādhusiddhamavatārya sutailaṃ | rājate kanakamṛṇmayakuṃbhe ||
+
 sannidhāya vidadhīta sadedaṃ | rājarājasadṛśāṃ mahatāṃ ca || 68 ||
 
-pānanasyapariṣekaviśeṣā--| lepabastiṣu vidhānavidhijñaiḥ ||  
+pānanasyapariṣekaviśeṣā--| lepabastiṣu vidhānavidhijñaiḥ ||
+
 yojitaṃ pavanapittakaphotthā--| nnāśayedakhilarogasamūhān || 69 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 246]`
-
 ### śatapākavalā tala |
 
-tatkaṣāyabahubhāvitaśuṣka | kṛṣṇasattilanipīḍitatailam ||  
+tatkaṣāyabahubhāvitaśuṣka | kṛṣṇasattilanipīḍitatailam ||
+
 tadbalākvathitatoyaśatāṃśaiḥ | pakkametadasakṛcchatapākam || 70 ||
 
-tadrasāyanavidhānabiśeṣai--| ssevyamāna śatapākabalākhyam ||  
+tadrasāyanavidhānabiśeṣai--| ssevyamāna śatapākabalākhyam ||
+
 dīrghamāyuranavadyaśarīraṃ | droṇameva kurate'tra narāṇām || 71 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nāgavalādi taila |
 
-tadvaduttamagajātibalāko--| raṃṭamūlaśatamūlagul̤ūcyā--||  
+tadvaduttamagajātibalāko--| raṃṭamūlaśatamūlagul̤ūcyā--||
+
 dityaparṇituragārkaviśārī--| ṇyāditailamakhilaṃ pacanīyam || 72 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### prasūtā strī ke liye sevya auṣadha |
 
-mārkaveṣvapi pibedyavajaṃ saṃ--| tkṣāramājyasahitoṣṇajalairvā ||  
+mārkaveṣvapi pibedyavajaṃ saṃ--| tkṣāramājyasahitoṣṇajalairvā ||
+
 pippalītrikaṭukadvayayuktaṃ | saiṃdhavaṃ tilajamiśritameva || 73 ||
 
-satrijātakakaṭutrayamiśraṃ | miśraśodhanapurāṇaguḍaṃ vā ||  
+satrijātakakaṭutrayamiśraṃ | miśraśodhanapurāṇaguḍaṃ vā ||
+
 bhakṣayenmaricamāgadhikāku--| stuṃbarakvathitasoṣṇajalaṃ vā || 74 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 247]`
-
 ### garbhiṇī ādike sukhakāraka upāya |
 
-garbhiṇīṃ prasavinīṃ tadapatyaṃ | proktavātaharabheṣajamārgaiḥ ||  
+garbhiṇīṃ prasavinīṃ tadapatyaṃ | proktavātaharabheṣajamārgaiḥ ||
+
 saṃvinīya sukhitāmatiyatnā--| dbālapoṣaṇamapi pravidadhyāt || 75 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bālarakṣaṇādhikāraḥ |
 
-bālakaṃ bahuvidhauṣadharakṣā--| rakṣitaṃ kṛtasumaṃgalakāryam ||  
+bālakaṃ bahuvidhauṣadharakṣā--| rakṣitaṃ kṛtasumaṃgalakāryam ||
+
 yaṃtrataṃtranutamaṃtravidhānai--| rmaṃtritaṃ paricaredupacāraiḥ || 76 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śiśusevyaghṛta |
 
-gavyameva navanītaghṛtaṃ vā | hemacūrṇasahitaṃ vacayātra ||  
+gavyameva navanītaghṛtaṃ vā | hemacūrṇasahitaṃ vacayātra ||
+
 pāyayecchiśumihāgnibalenā--| tyalpamalpamadhikaṃ ca yathāvat || 77 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### dhātrī lakṣaṇa |
 
-dugdhavatkṛśatarastanayuktāṃ | śodhitāmatihitāmiha dhātrīṃ ||  
+dugdhavatkṛśatarastanayuktāṃ | śodhitāmatihitāmiha dhātrīṃ ||
+
 gotrajāṃ kuśalinīmaṃpi kuryā--| dāyurarthamatibuddhikarārthaṃ || 78 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bālagrahaparīkṣā |
 
-bālakākṛtiśarīrasuceṣṭāṃ | saṃvilokya paripṛcchyaca dhātrīm ||  
-bhūtavaikṛtaviśeṣavikārā--| nākalayya sakalaṃ vidadhīta || 79 ||
+bālakākṛtiśarīrasuceṣṭāṃ | saṃvilokya paripṛcchyaca dhātrīm ||
 
-`[p. 248]`
+bhūtavaikṛtaviśeṣavikārā--| nākalayya sakalaṃ vidadhīta || 79 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bālagrahacikitsā |
 
-homadhūmabalimaṇḍalayaṃtrān | bhūtataṃtravihitauṣadhamārgāt ||  
+homadhūmabalimaṇḍalayaṃtrān | bhūtataṃtravihitauṣadhamārgāt ||
+
 saṃvidhāya śamayecchamanīyam | bālakagraṃhagṛhītamapatyam || 80 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bālaroga cikitsā.
 
-āmayānapi samastaśiśūnāṃ | doṣabhedakathitauṣadhayogaiḥ ||  
+āmayānapi samastaśiśūnāṃ | doṣabhedakathitauṣadhayogaiḥ ||
+
 sādhayedadhikasādhanavedī | mātrayātra mahatāmiva sarvān || 81 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bālakoṃko agnikarma ādikā niṣedha.
 
-agnikarmasavirekāviśeṣa--| kṣārakarmabhiraśeṣaśiśūnām ||  
+agnikarmasavirekāviśeṣa--| kṣārakarmabhiraśeṣaśiśūnām ||
+
 āmayānna tu cikitsayitavyā--| statra tattaduciteṣu mṛdusyāt || 82 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7515,60 +7211,64 @@ agnikarmasavirekāviśeṣa--| kṣārakarmabhiraśeṣaśiśūnām ||
 
 ### arśakathana pratijñā |
 
-mūḍhagarbhamakhilaṃ pratipādya | prodyaduddhatamahāmayasaṃba--||  
+mūḍhagarbhamakhilaṃ pratipādya | prodyaduddhatamahāmayasaṃba--||
+
 ndhyarśasāmapi nidānacikitsāṃ | sthānariṣṭasahitāṃ kathayāmi || 83 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 249]`
-
 ### arśa nidāna |
 
-vegadhāraṇacirāsanaviṣṭaṃ--| bhābhighātaviṣamādyaśanādyaiḥ ||  
+vegadhāraṇacirāsanaviṣṭaṃ--| bhābhighātaviṣamādyaśanādyaiḥ ||
+
 arśasāṃ prabhavakāraṇamuktaṃ | vātapittakapharaktasamastaiḥ || 84 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśabheda va vātārśa lakṣaṇa |
 
-ṣaḍvidhā gudagadāṃkurajātiḥ | proktamārgasahajakramabhedāt ||  
+ṣaḍvidhā gudagadāṃkurajātiḥ | proktamārgasahajakramabhedāt ||
+
 vātajāni paruṣāṇi saśūlā--| dhmānavātamalarodhakarāṇi || 85 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pittarakta kaphārśalakṣaṇa |
 
-pittaraktajanitāni mṛdūnya--| tyuṣṇamasramasakṛdvisṛjaṃti ||  
+pittaraktajanitāni mṛdūnya--| tyuṣṇamasramasakṛdvisṛjaṃti ||
+
 śleṣmajānyapi mahākaṭhinānya--| tyugrakaṇḍuratarāṇi bṛhanti || 86 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sannipātasahajārśalakṣaṇa |
 
-sarvajānyakhilalakṣaṇalakṣyā--| ṇīkṣitāni sahajānyatisūkṣmā--||  
+sarvajānyakhilalakṣaṇalakṣyā--| ṇīkṣitāni sahajānyatisūkṣmā--||
+
 ṇyuktadoṣasahitānyatikṛcchrā--| ṇyarśasāṃ samuditāni kulāni || 87 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 250]`
-
 ### arśake sthāna |
 
-tisra eva valayāstu gudoṣṭā--daṃgulāṃtaraniveśitasaṃsthāḥ ||  
+tisra eva valayāstu gudoṣṭā--daṃgulāṃtaraniveśitasaṃsthāḥ ||
+
 tatra doṣavihitātmakatā du--rnāmakānyanudinaṃ prabhavaṃti || 88 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśakā pūrvarūpa |
 
-amlikārucividāhamahoda--rāvipākakṛśatodarakaṃṣāḥ ||  
+amlikārucividāhamahoda--rāvipākakṛśatodarakaṃṣāḥ ||
+
 saṃbhavaṃti gudajāṃkurapūrvo--tpannarūpakṛtibhūrivikārāḥ || 89 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mūlarogasaṃjñā |
 
-graṃthigulmayakṛdadbhutavṛdhya--| ṣṭīlakodarabalakṣayaśūlāḥ ||  
+graṃthigulmayakṛdadbhutavṛdhya--| ṣṭīlakodarabalakṣayaśūlāḥ ||
+
 tannimittajanitā yata ete | mūlaroga iti taṃ pravadaṃti || 90 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7580,113 +7280,124 @@ pīḍitāḥ pratidinaṃ manujāste | mṛtyuvaktramacirādupayāṃti || 91 |
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 251]`
-
 ### meḍhrādi sthānoṃmeṃ arśarogakī utpatti |
 
-meḍhrayoninayanaśravaṇāsya--| ghrāṇajeṣvapi tadāśrayarogāḥ ||  
+meḍhrayoninayanaśravaṇāsya--| ghrāṇajeṣvapi tadāśrayarogāḥ ||
+
 saṃbhavaṃtyatitarāṃ tvaci jātā--| ścarmakīlanijanāmayutīste || 92 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśakā asādhya lakṣaṇa |
 
-prasṛtātirudhirādyatisāra--| śvāsaśūlapariśoṣatṛṣārtam ||  
+prasṛtātirudhirādyatisāra--| śvāsaśūlapariśoṣatṛṣārtam ||
+
 varjayedgudagadāṃkuravargo--| tpīḍitaṃ puruṣamāśu yaśo'rthī || 93 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### anya asādhya lakṣaṇa |
 
-aṃtaraṃgavalijairgudakīlai--| ssarvajairapi nipīḍitagātrāḥ ||  
+aṃtaraṃgavalijairgudakīlai--| ssarvajairapi nipīḍitagātrāḥ ||
+
 picchilāsrakaphamiśramalaṃ ye'--| jastramāśu visṛjaṃti satodam || 94 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### anya asādhya lakṣaṇa |
 
-valya eva bahulāviladurnā--| māṃkurairupahatā gudasaṃsthāḥ ||  
+valya eva bahulāviladurnā--| māṃkurairupahatā gudasaṃsthāḥ ||
+
 tānnarānakhilarogasamūhaiḥ--| kālayānpariharediha yeṣāṃ || 95 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśaroga kī cikitsā |
 
-taccikitsitamataḥ paramudya--| tpāṭayaṃtravarabheṣajaśastraiḥ ||  
-ucyate'dhikamahāguṇayuktaḥ | kṣārapākavidhirapyatiyatnāt || 96 ||
+taccikitsitamataḥ paramudya--| tpāṭayaṃtravarabheṣajaśastraiḥ ||
 
-`[p. 252]`
+ucyate'dhikamahāguṇayuktaḥ | kṣārapākavidhirapyatiyatnāt || 96 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### muṣkakādikṣāra |
 
-kṛṣṇamuṣkakataruṃ parigṛhyo--| tpāṭya śuṣkamavadahya subhasma ||  
+kṛṣṇamuṣkakataruṃ parigṛhyo--| tpāṭya śuṣkamavadahya subhasma ||
+
 droṇamiśritajalāḍhakaṣaṭkaṃ | kvāthayenmahati nirmalapātre || 97 ||
 
-yāvadacchamatiraktasutīkṣṇaṃ | tāvadutkvathitamāśuvigālyo--||  
+yāvadacchamatiraktasutīkṣṇaṃ | tāvadutkvathitamāśuvigālyo--||
+
 ddhaṭṭayan paripacedatha darvyā | yadyathā dravaghanaṃ na bhavettat || 98 ||
 
-śaṃkhanābhimavadahya sutīkṣṇaṃ | śarkarāmapi niṣicya yathāvat ||  
+śaṃkhanābhimavadahya sutīkṣṇaṃ | śarkarāmapi niṣicya yathāvat ||
+
 kṣāratoyaparipeṣitapūti--| kāgnikaṃ pratinivāpitametat || 99 ||
 
-sādhupātranihitaṃ parigṛhyā--| bhyaṃtarāṃkuramahodarakīle ||  
+sādhupātranihitaṃ parigṛhyā--| bhyaṃtarāṃkuramahodarakīle ||
+
 graṃthigulmayakṛti prapibetta | dbāhyajaṃ prati vilepanamiṣṭham || 100 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśa yaṃtra vidhāna |
 
-gostanapratimayaṃtramihadvi--| cchidramaṃgulicatuṣkasamānam ||  
+gostanapratimayaṃtramihadvi--| cchidramaṃgulicatuṣkasamānam ||
+
 aṃgulīpravarapaṃcakavṛttam | kārayedrajatakāṃcanatāmraiḥ || 101 ||
 
-yaṃtravaktramavalokanimittaṃ | syādihāṃgulimitonnamitoṣṭhaṃ ||  
-tryaṃgulāyatamihāṃgulideśaṃ | pārśvato vivaramaṃkurakārye || 102 ||
+yaṃtravaktramavalokanimittaṃ | syādihāṃgulimitonnamitoṣṭhaṃ ||
 
-`[p. 253]`
+tryaṃgulāyatamihāṃgulideśaṃ | pārśvato vivaramaṃkurakārye || 102 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśapātana vidhi |
 
-snehanādyupakṛtaṃ gudakīlaiḥ | pīḍitaṃ vālinamanyatarasyo--||  
+snehanādyupakṛtaṃ gudakīlaiḥ | pīḍitaṃ vālinamanyatarasyo--||
+
 tsaṃgasaṃnihitapūrvaśarīraṃ | bhuktavaṃtamiha saṃvṛtadeśe || 103 ||
 
-vyabhrasaumyasamaye samakāyo--| tthānaśāyitagudapratisūryam ||  
+vyabhrasaumyasamaye samakāyo--| tthānaśāyitagudapratisūryam ||
+
 śāṭakena gudasaṃdhinibaddham | saṃgṛhītamapi kṛtya suhṛdbhiḥ || 104 ||
 
-tasya pāyuni yathā sukhamājyā--| liptayaṃtramupadhāya ghṛtākte ||  
+tasya pāyuni yathā sukhamājyā--| liptayaṃtramupadhāya ghṛtākte ||
+
 yaṃtra pārśvavivarāgatamarśa--| pātakena picunātha vimṛjya || 105 ||
 
-saṃvilokya balitena gṛhītvā | kartarīnihitaśastramukhena ||  
+saṃvilokya balitena gṛhītvā | kartarīnihitaśastramukhena ||
+
 chardayedapi dahedacirārtaḥ | śoṇitaṃ sthitividhānanimittam || 106 ||
 
-kūrcakena parigṛhya vipakva--| kṣārameva parilipya yathārśaḥ ||  
+kūrcakena parigṛhya vipakva--| kṣārameva parilipya yathārśaḥ ||
+
 pātayennihitayaṃtramukhaṃ ta--| dvākṛtaṃ karatalena pidhāya || 107 ||
 
-pakvajāṃbavasamapratibhāsaṃ | mānamīṣadavasannamadārśaḥ ||  
+pakvajāṃbavasamapratibhāsaṃ | mānamīṣadavasannamadārśaḥ ||
+
 prekṣya dugdhajalamastusadhānyā--mlaissudhautamasakṛddhimaśītaiḥ || 108 ||
 
-sarpiṣā madhukacaṃdanakalkā--| lepanaiḥ praśamayedatitīvram ||  
+sarpiṣā madhukacaṃdanakalkā--| lepanaiḥ praśamayedatitīvram ||
+
 kṣāradāhamapanīya ca yaṃtram | snāpayettamapi śītalatoyaiḥ || 109 ||
 
-tannivātasukhaśītalagehe | sanniveśya ghṛtadugdhavimiśram ||  
+tannivātasukhaśītalagehe | sanniveśya ghṛtadugdhavimiśram ||
+
 śāliṣāṣṭhikayacādyucitānnaṃ | bhojayettadanurūpakaśākaiḥ || 110 ||
 
-sapta sapta divasāttatta+ekai--| kāṃkurakṣatamihācaraṇīyam ||  
+sapta sapta divasāttatta+ekai--| kāṃkurakṣatamihācaraṇīyam ||
+
 sāvaśeṣamapi tatpunarevaṃ | saṃdahetkathitamārgavidhānāt || 111 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 254]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 255]`
 
 ### bhinna 2 arśoṃkī bhinna 2 cikitsā |
 
-tatra vātakaphajāngudakīlān | sādhayedadhikatīvratarāgni--||  
+tatra vātakaphajāngudakīlān | sādhayedadhikatīvratarāgni--||
+
 kṣārapātavidhinā tata udyat--| kṣārato rudhirapittakṛtāni || 112 ||
 
 sthūlamūlakaṭhinātimahāntaṃ | chedanāgnividhinā gudakīlam |  
@@ -7696,7 +7407,8 @@ komalāṃkuracayaṃ pratilepai--| ryojayedbalavatāṃ bahuyogaiḥ || 113 ||
 
 ### arśaghva lepa |
 
-arkadugdhahīratālaharidrā--| cūrṇamiśritavilepanamiṣṭam ||  
+arkadugdhahīratālaharidrā--| cūrṇamiśritavilepanamiṣṭam ||
+
 vajravṛkṣapayasāgnikagujā--| saiṃdhavojvalaniśānvitamanyat || 114 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7706,17 +7418,17 @@ kuṣṭhacitrakasudhārucakaṃ go--mūtrapiṣṭhamaparaṃ gudajānām || 11
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-aśvamārakaviḍaṃgasudantī--citramūlaharitālasudhārka ||  
+aśvamārakaviḍaṃgasudantī--citramūlaharitālasudhārka ||
+
 kṣīrasaiṃdhavavipakvamathārśa--stailameva śamayedihalepāt || 116 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### adṛrśyārśa nāśaka cūrṇa |
 
-yānyadṛśyatararūpakadurnā--māni teṣu vidadhīta vidhijñaḥ ||  
-prātaragnikaharītakacūrṇaṃ | bhakṣaṇaṃ palaśataṃ guḍayuktam || 117 ||
+yānyadṛśyatararūpakadurnā--māni teṣu vidadhīta vidhijñaḥ ||
 
-`[p. 256]`
+prātaragnikaharītakacūrṇaṃ | bhakṣaṇaṃ palaśataṃ guḍayuktam || 117 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -7729,116 +7441,125 @@ mūtrasiddhamasakṛtprapibedvā | tatra sādhitarasaṃ kharabhūṣāt || 118 
 
 ### citrakādi cūrṇa |
 
-citrakānvitabharuṣkarabījaiḥ | kṣuṇṇasattilaguḍaṃ satataṃ tat ||  
+citrakānvitabharuṣkarabījaiḥ | kṣuṇṇasattilaguḍaṃ satataṃ tat ||
+
 bhakṣayan jayati sarvajadurnā--| mānyupadravayutānyapi martyaḥ || 119 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśanāśakatakra |
 
-ślakṣṇapiṣṭavaracitrakaliptā--| bhyantarābhinavanirmalakuṃbhe ||  
+ślakṣṇapiṣṭavaracitrakaliptā--| bhyantarābhinavanirmalakuṃbhe ||
+
 nyastatakramupayujya samastā--| nyarśasāṃ śamayatīha kulāni || 120 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sūraṇa modaka |
 
-satkramānmaricanāgaravikhyā--| tāgnikaprakaṭasūraṇakandān ||  
+satkramānmaricanāgaravikhyā--| tāgnikaprakaṭasūraṇakandān ||
+
 uttarottarakṛtadviguṇāṃśān | marditān samaguḍena vicūrṇān || 121 ||
 
-modakānviditaniṣparihārān | bhakṣayannadhikamṛṣṭasugaṃdhān ||  
-durjayānapi jayatyatigarbhā--| darśasāṃ sakalarogasamūhān || 122 ||
+modakānviditaniṣparihārān | bhakṣayannadhikamṛṣṭasugaṃdhān ||
 
-`[p. 257]`
+durjayānapi jayatyatigarbhā--| darśasāṃ sakalarogasamūhān || 122 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### takrakalpa
 
-takrameva satataṃ prapibeda--| tyamlamannarahitaṃ gudajaghnam ||  
+takrameva satataṃ prapibeda--| tyamlamannarahitaṃ gudajaghnam ||
+
 śrṛṃgaverakuṭajāgnipunarbhū--| siddhatoyaparipakvapayo vā || 123 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśanāśaka pāṇitaka |
 
-tatkaṣāyamiha pāṇitakaṃ kṛ--| tvāgnikatrikaṭujīrakadīpya--||  
+tatkaṣāyamiha pāṇitakaṃ kṛ--| tvāgnikatrikaṭujīrakadīpya--||
+
 graṃthicavyavihitaprativāpyaṃ | bhakṣayedgudagadāṃkurarogī || 124 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pāṭalādiyoga |
 
-pāṭalīkabṛhatīdvayapūti--| kāpamārgakuṭajāgnipalāśa--||  
+pāṭalīkabṛhatīdvayapūti--| kāpamārgakuṭajāgnipalāśa--||
+
 kṣārameva satataṃ prapibeddu--| rnāmarogaśamanaṃ śrṛtamaccham || 125 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśaghna kalka |
 
-kalkameva niyataṃ prapibette--| ṣāṃ kṛtaṃ dadhirasāmlakatakraiḥ ||  
-kṣāravārisadditaṃ ca tathādu--| rnāmanāmasadditāmayataptaḥ || 126 ||
+kalkameva niyataṃ prapibette--| ṣāṃ kṛtaṃ dadhirasāmlakatakraiḥ ||
 
-`[p. 258]`
+kṣāravārisadditaṃ ca tathādu--| rnāmanāmasadditāmayataptaḥ || 126 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhallātaka kalpa |
 
-sādhuveśmani viśuddhatanuṃ bha--| llātakaiḥ kvathitacārukaṣāyam ||  
+sādhuveśmani viśuddhatanuṃ bha--| llātakaiḥ kvathitacārukaṣāyam ||
+
 ājyaliptavadanoṣṭhagalaṃ tam | pāyayetpratidinaṃ kramavedī || 127 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-prātarauṣadhamidaṃ paripītaṃ | jīrṇatāmupagataṃ suvicārya ||  
+prātarauṣadhamidaṃ paripītaṃ | jīrṇatāmupagataṃ suvicārya ||
+
 sarpiṣodanamataḥ payasā saṃ--| bhojayedalavaṇāmlakamagryam || 128 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhallātakāsthirasāyana.
 
-pakkaśuṣkapariśuddhabṛhadbha--| llātakānanuvidārya caturthyai--||  
+pakkaśuṣkapariśuddhabṛhadbha--| llātakānanuvidārya caturthyai--||
+
 kaikamaṃśamabhivardhya yathāsthyai--| kaikameva parivardhayitavyam || 129 ||
 
-asthipaṃcakagaṇaiḥ pratipūrṇe | paṃcapaṃcabhirataḥ parivṛddhim ||  
+asthipaṃcakagaṇaiḥ pratipūrṇe | paṃcapaṃcabhirataḥ parivṛddhim ||
+
 yāvadasthiśatamatrasupūrṇaṃ | hāsayedapi ca paṃca ca paṃca || 130 ||
 
-yāvadekamavaśiṣṭamataḥ pū--| rvoktamārgaparivṛdhyavatauraḥ ||  
+yāvadekamavaśiṣṭamataḥ pū--| rvoktamārgaparivṛdhyavatauraḥ ||
+
 sevitairdaśasahasrasubījai--| rnirjaro bhavati nirgatarogaḥ || 131 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 259]`
-
 ### bhallātaka taila rasāyana |
 
-snehameva satataṃ prapibedā--| ruṣkarīyamakhiloktavidhānam ||  
+snehameva satataṃ prapibedā--| ruṣkarīyamakhiloktavidhānam ||
+
 māsamātramupayujya śatāyu--| rmāsa māsata itaḥ parivṛddhiḥ || 132 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśahara utkārikā |
 
-amlikāghṛtapayaḥ paripakvo--| tkārikā pratidinaṃ paribhakṣya ||  
+amlikāghṛtapayaḥ paripakvo--| tkārikā pratidinaṃ paribhakṣya ||
+
 prāpnuyādatisukhaṃ gudakīlo--| tpannaduḥkhaśamanaṃ pravidhāya || 133 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vṛddhadārukādi cūrṇa |
 
-vṛddhadārukamahauṣadhabhallā--| tāgnicūrṇamasakṛdguḍamiśram ||  
+vṛddhadārukamahauṣadhabhallā--| tāgnicūrṇamasakṛdguḍamiśram ||
+
 bhakṣayedgudagadāṃkurarogī | sarvarogaśamanaṃ sukhahetum || 134 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśa meṃ tilaprayoga |
 
-nityaṃ khādetsattilān kṛṣṇavarṇān | prātaḥ prātaḥ kauḍubārdhapramāṇam ||  
+nityaṃ khādetsattilān kṛṣṇavarṇān | prātaḥ prātaḥ kauḍubārdhapramāṇam ||
+
 śītaṃ toyaṃ saṃprapāyattuṃ jīrṇe | bhuṃjītānnaṃ duṣṭadurnāmarogī || 135 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 260]`
 
 ### aṃtima kathana |
 
@@ -7850,29 +7571,30 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 136 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 261]`
-
 ## atha trayodaśaparicchedaḥ
 
 ### atha śarkarādhikāraḥ
 
 ### maṃgalācaraṇa ca matijñā |
 
-samastasaṃpatsahitācyutaśriyaṃ | praṇamya vīraṃ kathayāmi satkriyām ||  
+samastasaṃpatsahitācyutaśriyaṃ | praṇamya vīraṃ kathayāmi satkriyām ||
+
 saśarkarāmadbhutavedanāśmarī--| bhagandaraṃ ca pratisarvayatnataḥ || 1 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bastisvarūpa |
 
-kaṭitrikālaṃbaṃnanābhivakṣaṇa--| pradeśamadhyasthitabastisaṃjñitam ||  
+kaṭitrikālaṃbaṃnanābhivakṣaṇa--| pradeśamadhyasthitabastisaṃjñitam ||
+
 alābuṃsaṃsthānamadhomukhākṛtim | kaphaḥsamūtrānugato viśatyataḥ || 2 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śarkarā saṃprāpti |
 
-nave ghaṭe svacchajalaprapūrite | yathātra paṃkaḥ svayameva jāyate ||  
+nave ghaṭe svacchajalaprapūrite | yathātra paṃkaḥ svayameva jāyate ||
+
 kaphastathā bastigatoṣmaśoṣito | marudviśīrṇaḥ sikatāṃ samāvahet || 3 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7882,13 +7604,12 @@ kaphastathā bastigatoṣmaśoṣito | marudviśīrṇaḥ sikatāṃ samāvahet
 sa eva tīvrānilaghātajarjharā | dvidhā tridhā vā bahudhā vibhedataḥ |  
 kaphaḥ kaṭīvaṃkṣaṇabastiśephasāṃ | svamūtrasaṃgādbahuvedanāvahaḥ || 4 ||
 
-`[p. 262]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śarkarāśūla |
 
-saśarkarāśūlamitīha śarkarā | karoti sākṣātkaṭiśarkaropamā ||  
+saśarkarāśūlamitīha śarkarā | karoti sākṣātkaṭiśarkaropamā ||
+
 pataṃti tāstīvratarā muhurmuhuḥ | svabhedisadbheṣajasaṃprayogataḥ || 5 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -7904,10 +7625,9 @@ kaphādipittānilaśukrasaṃbhavāḥ | krameṇa tāsāmata ucyate vidhiḥ ||
 
 ### kaphāśmarīlakṣaṇa |
 
-athāśmarīmātmasabhudbhavāṃ kaphaḥ | karoti gurvīṃ mahatīṃ prapāṇḍurām ||  
-tayā ca mūtrāgamamārgarodhato | gururbhavedbāstiriveha bhidyate || 7 ||
+athāśmarīmātmasabhudbhavāṃ kaphaḥ | karoti gurvīṃ mahatīṃ prapāṇḍurām ||
 
-`[p. 263]`
+tayā ca mūtrāgamamārgarodhato | gururbhavedbāstiriveha bhidyate || 7 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -7923,223 +7643,241 @@ sadāhadeho manujastṛṣāhataḥ | sadoṣmavātairapi tapyate muhuḥ || 9 |
 
 ### vārtikāśmarīlakṣaṇa |
 
-balāsa evādhikavātasaṃyuto | yathoktamārgādabhivṛddhimāgataḥ ||  
+balāsa evādhikavātasaṃyuto | yathoktamārgādabhivṛddhimāgataḥ ||
+
 karoti rūkṣāsitakaṇḍakācitāṃ | kadaṃbapuṣpapratimāmathāśmarīm || 10 ||
 
-tayā ca bastyānanarodhato naro | niruddhamūtro bahuvedanākulaḥ ||  
+tayā ca bastyānanarodhato naro | niruddhamūtro bahuvedanākulaḥ ||
+
 asahyaduḥkhaśśayanāsanādiṣu | pratikriyābhāvatayā sa dhāvati || 11 ||
 
-sa nābhimeḍhraṃ parimardayanmuhuḥ | gudeṃ'guliṃ nikṣipati prapīḍayā ||  
+sa nābhimeḍhraṃ parimardayanmuhuḥ | gudeṃ'guliṃ nikṣipati prapīḍayā ||
+
 svadaṃtayatraṃ pravidhāya niścalaṃ | patatyasau bhugnatanurdharātale || 12 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 264]`
-
 ### bālāśmarī |
 
-divātinidrālutayā praṇālikā--| susūkṣmataḥ snigdhamanojñabhojanāt ||  
+divātinidrālutayā praṇālikā--| susūkṣmataḥ snigdhamanojñabhojanāt ||
+
 kapholvaṇāddoṣakṛtāśmarīgaṇā | bhavaṃti bāleṣu yathoktavedanāḥ || 13 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bālakotpannāśmarīkā sukhasādhyatva |
 
-athālpasatvādatiyaṃtrayogyata--| stathālpabasterapi cālpamāsaṃtaḥ ||  
+athālpasatvādatiyaṃtrayogyata--| stathālpabasterapi cālpamāsaṃtaḥ ||
+
 sadaiva bāleṣu yadaśmarīsukhā--| dgṛhītumāhartumatīva śakyate || 14 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śukrāśmarī saṃprāpti |
 
-mahatsu śukrāśmariko bhavetsvayaṃ | vinaṣṭamārgo vihato nirodhataḥ ||  
+mahatsu śukrāśmariko bhavetsvayaṃ | vinaṣṭamārgo vihato nirodhataḥ ||
+
 praviśya muskāṃtaramāśu śophakṛt | svameva śukro niruṇaddhi sarvadā || 15 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śukrāśmarī lakṣaṇa |
 
-vilīyate tatra vimarditaḥ punaḥ | vivardhate tatkṣaṇamātrasaṃcitam ||  
+vilīyate tatra vimarditaḥ punaḥ | vivardhate tatkṣaṇamātrasaṃcitam ||
+
 kumārgago nārakavanmahātanuṃ | sa eva śukraḥ kurute'śmarī nṛṇām || 16 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 265]`
-
 ### aśmarī kā kaṭhinasādhya lakṣaṇa |
 
-athāśmarīṣvadbhutavedanāsvasṛ--| gvimiśramūtraṃ bahukṛcchrasaṃgatam ||  
+athāśmarīṣvadbhutavedanāsvasṛ--| gvimiśramūtraṃ bahukṛcchrasaṃgatam ||
+
 vraṇaiśca jātāsu tathā vidhānavi--| dvicārya tāsāṃ samupācaretkriyām || 17 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aśmarī kā asādhya lakṣaṇa |
 
-svanābhimuṣkadhvajaśophapīḍitaṃ | niruddhamūtrātirujārtamāturam ||  
+svanābhimuṣkadhvajaśophapīḍitaṃ | niruddhamūtrātirujārtamāturam ||
+
 vivarjayettatsikatāṃ saśarkarā--| mahāśmarībhiḥ pravighaṭṭitaṃ naram || 18 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-sadāśmarī vajraviṣāgnisarpavat | svamṛtyurūpo viṣamo mahāmayaḥ ||  
+sadāśmarī vajraviṣāgnisarpavat | svamṛtyurūpo viṣamo mahāmayaḥ ||
+
 sadauṣadhaiḥ komala eva sādhyate | pravṛddharūpo'tra vibhidya yatnataḥ || 19 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātāśmarī nāśakaghṛta |
 
-ihāśmarī saṃbhavakāla eva taṃ | yathoktasaṃśodhanaśodhitaṃ naraṃ ||  
+ihāśmarī saṃbhavakāla eva taṃ | yathoktasaṃśodhanaśodhitaṃ naraṃ ||
+
 prapāyayedaśyamahāṃtakāśmabhi--| śśatāvarī gokṣurapāṭalīdrumaiḥ || 20 ||
 
-trikaṃṭakośīrapalāśaśākajaiḥ | savṛkṣacakraissabalāmahābalaiḥ ||  
+trikaṃṭakośīrapalāśaśākajaiḥ | savṛkṣacakraissabalāmahābalaiḥ ||
+
 kapotavaṃkairbṛhatīdvayānvitaiḥ | yavaiḥ kulutthaiḥ katakodbhavaiḥ phalaiḥ || 21 ||
 
-`[p. 266]`
+sakolabilvairvaraṇāgnimaṃthakaiḥ | suvarcikāsaidhavahiṃgucitrakaiḥ ||
 
-sakolabilvairvaraṇāgnimaṃthakaiḥ | suvarcikāsaidhavahiṃgucitrakaiḥ ||  
 kaṣāyakalkaiḥparipācitaṃ ghṛtaṃ | bhinnatti tadvātakṛtāṃ mahāśmarīm || 22 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātāśmarīke liye annapāna |
 
-yathoktasadbheṣajasādhitodakaiḥ | kṛtā yavāgūḥ savilepya satkhalā--||  
+yathoktasadbheṣajasādhitodakaiḥ | kṛtā yavāgūḥ savilepya satkhalā--||
+
 payāṃsi saṃbhakṣaṇabhojyapānakā--| napi pradadyādanilāśmarīṣvalam || 23 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pittāśmarī nāśaka yoga |
 
-sakāśadarbhotkaṭamoraṭāśmabhi--| ttrikaṇṭakaissārivayā sacaṃdanaiḥ ||  
+sakāśadarbhotkaṭamoraṭāśmabhi--| ttrikaṇṭakaissārivayā sacaṃdanaiḥ ||
+
 śirīṣadhattūrakuraṇṭakāśamī--| varāhapāṭhākadalīvidārakaiḥ || 24 ||
 
-sapuṣpakūṣmāṇḍakapadmakotpala--| pratītaṃkorvārukatuṃ bibiṃbikā--||  
+sapuṣpakūṣmāṇḍakapadmakotpala--| pratītaṃkorvārukatuṃ bibiṃbikā--||
+
 vipakkasatrāyuṣabījasaṃyutaiḥ | trijātakaiśśatilamṛṣṭabheṣajaiḥ || 25 ||
 
-kṛtaiḥ kaṣāyaissaghṛtaissaśarkaraiḥ | payogaṇairbhakṣaṇapānabhojanaiḥ ||  
+kṛtaiḥ kaṣāyaissaghṛtaissaśarkaraiḥ | payogaṇairbhakṣaṇapānabhojanaiḥ ||
+
 prayojitaiḥ pittakṛtāśmarī sadā | vinaśyati śrīriva duṣṭamaṃtribhiḥ || 26 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 267]`
-
 ### kaphāśmarīnāśakayoga |
 
-phalatrikatryūṣaṇaśigrucitrakai--| rviḍaṃgakuṣṭhairvaraṇaistuṭitrayaiḥ ? ||  
+phalatrikatryūṣaṇaśigrucitrakai--| rviḍaṃgakuṣṭhairvaraṇaistuṭitrayaiḥ ? ||
+
 biḍotthasauvarcalasaindhavānvitaiḥ | kaṣāyakalkīkṛtacārubheṣajaiḥ || 27 ||
 
-vipakvatailājyapayonnabhakṣaṇaiḥ | kaṣāyasakṣārayutaissapānakaiḥ ||  
+vipakvatailājyapayonnabhakṣaṇaiḥ | kaṣāyasakṣārayutaissapānakaiḥ ||
+
 supiṣṭakalkaiḥ kaphajāśmarī sadā | tapoguṇaissaṃsṛtivadvinaśyati || 28 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pāṭalīkādikvātha.
 
-sapāṭalīkaiḥ kapicūtakāṃghribhiḥ | kṛtaḥ kaṣāyośmajatupravāpitaḥ ||  
+sapāṭalīkaiḥ kapicūtakāṃghribhiḥ | kṛtaḥ kaṣāyośmajatupravāpitaḥ ||
+
 saśarkaraḥ śarkarayā sahāśmarīṃ | bhinnatti sākṣātsahasā niṣevitaḥ || 29 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kapotavaṃkādi kvātha |
 
-kapotavaṃkaiḥ sahaśākajaiḥ phalaiḥ | saviṣṇukāṃtaiḥ kadalāṃbujāhvayaiḥ ||  
+kapotavaṃkaiḥ sahaśākajaiḥ phalaiḥ | saviṣṇukāṃtaiḥ kadalāṃbujāhvayaiḥ ||
+
 śrṛtaṃ payaṣṭaṃkaṇacūrṇamiśritaṃ | saśarkareṃduṃ prapibetsaśarkarī || 30 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 268]`
-
 ### ajadugdhapāna |
 
-subhṛṣṭasaṭṭaṃkaṇacūrṇamiśritaṃ | pibedanāhāraparo narassukham ||  
+subhṛṣṭasaṭṭaṃkaṇacūrṇamiśritaṃ | pibedanāhāraparo narassukham ||
+
 ajāpayassoṣṇataraṃ saśarkaraṃ | minnatti taccharkarayā sahāśmarīm || 31 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nṛtyakāṇḍādi kalka |
 
-sanṛtyakāṇḍodbhavabījapāṭalī | trikaṇṭakānāmapi kalkamūrchitam ||  
+sanṛtyakāṇḍodbhavabījapāṭalī | trikaṇṭakānāmapi kalkamūrchitam ||
+
 pibeddadhikṣīrayutaṃ saśarkaraṃ | saśarkarāśmaryatibhedakṛdbhavet || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### tilādikṣāra |
 
-tilāpamārgekṣuratālamuṣkaka | kṣitīśvarākhyāṃghripakiṃśukodbhavam ||  
+tilāpamārgekṣuratālamuṣkaka | kṣitīśvarākhyāṃghripakiṃśukodbhavam ||
+
 mubhasmaniśrāvya pibettadaśmarīṃ | śilājatudrāvilamiśritaṃ jayet || 33 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-yathoktasadbheṣajasādhitaiḥghṛtaiḥ | kaṣāyasakṣārapayo'valehanaiḥ ||  
+yathoktasadbheṣajasādhitaiḥghṛtaiḥ | kaṣāyasakṣārapayo'valehanaiḥ ||
+
 sadā jayedaśmatarāśmarīṃ bhiṣag | viśeṣato bastibhirapyathottaraiḥ || 34 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### uttarabasti vidhāna |
 
-ataḥ paraṃ cottarabastirucyate | nirastabastyāmayavṛṃdabaṃdhurā ||  
+ataḥ paraṃ cottarabastirucyate | nirastabastyāmayavṛṃdabaṃdhurā ||
+
 pratītanetrāmalabastilakṣaṇa--| dravapramāṇairapi tatkriyākramaiḥ || 35 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 269]`
-
 ### puruṣayogyanetralakṣaṇa |
 
-pramāṇato'ṣṭāṃgula netramāyataṃ | suvṛttasusnigdhasurūpasaṃyutam ||  
+pramāṇato'ṣṭāṃgula netramāyataṃ | suvṛttasusnigdhasurūpasaṃyutam ||
+
 sutāranirmāpitamūlakārṇikaṃ | sumālatīvṛntasamaṃ tu sarvathā || 36 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kanyā va strīyogya netra lakṣaṇa |
 
-tadardhabhāgaṃ sabṛhatsukarṇikaṃ | subastiyuktaṃ pramādāhitaṃ sadā ||  
+tadardhabhāgaṃ sabṛhatsukarṇikaṃ | subastiyuktaṃ pramādāhitaṃ sadā ||
+
 tathāṃgulīyugmaniviṣṭakarṇikaṃ | tadeva kanyājananetramucyate || 37 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### dravapramāṇa |
 
-dravapramāṇaṃ prasṛtaṃ vidhāya tat | kaṣāyatailājyaguṇeṣu kasyacit ||  
+dravapramāṇaṃ prasṛtaṃ vidhāya tat | kaṣāyatailājyaguṇeṣu kasyacit ||
+
 prayojyatāṃ bastimartheduliptayā--| śalākayā meḍhramukhaṃ viśodhya tam || 38 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### uttarabastise pūrvapaścādvidheyavidhi |
 
-prapīḍayettu prathamaṃ vidhānavit | niyojayeduttarabastimūrjitām ||  
-tato'parāṇhe payasā ca bhojayet | ato vidhāsye varabastisatkriyām || 39 ||
+prapīḍayettu prathamaṃ vidhānavit | niyojayeduttarabastimūrjitām ||
 
-`[p. 270]`
+tato'parāṇhe payasā ca bhojayet | ato vidhāsye varabastisatkriyām || 39 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### uttarabastyartha upaveśanavidhi |
 
-svajānudaghnonnatasusthirāsane | vyavasthitasyādṛtakukkuṭāsane ||  
+svajānudaghnonnatasusthirāsane | vyavasthitasyādṛtakukkuṭāsane ||
+
 narasya yojyaṃ vanitājanasya ca | tathaivamuttānagatordhvapāditaḥ || 40 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-nabhogate'pyuttarabastigadrave | satailanirguṇḍiraseṃduliptayā ||  
+nabhogate'pyuttarabastigadrave | satailanirguṇḍiraseṃduliptayā ||
+
 śalākayā meḍhramukhaṃ vighaṭṭaya--| nnadhaśca nābheḥ pratipīḍayeddṛḍham || 41 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### agāradhūmādivarti |
 
-agāradhūmotpalakuṣṭhapippalī | susaiṃdhavaiḥ sadbṛhatīphaladravaiḥ ||  
+agāradhūmotpalakuṣṭhapippalī | susaiṃdhavaiḥ sadbṛhatīphaladravaiḥ ||
+
 viliptavartiṃ praviveśayedbudhaḥ | sukhena sadyo dravanirgamo bhavet || 42 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### uttarabastikā upasaṃhāra |
 
-samūtrarogānatimūtrakṛcchatāṃ | saśarkarānugrarujāśmarīgaṇān ||  
+samūtrarogānatimūtrakṛcchatāṃ | saśarkarānugrarujāśmarīgaṇān ||
+
 samastabastyāśrayarogasaṃcayān | vināśayayeduttarabastiruttamaḥ || 42 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 271]`
 
 ### atha bhagaṃdararogādhikāraḥ |
 
@@ -8152,60 +7890,64 @@ svalakṣaṇaiḥ sādhyavicāraṇāyutaiḥ | sariṣṭavargairapi taccikits
 
 ### bhagaṃdara kā bheda |
 
-kramānmarutpittakaphairudīritaiḥ | samastadoṣairapi śalyaghātataḥ ||  
+kramānmarutpittakaphairudīritaiḥ | samastadoṣairapi śalyaghātataḥ ||
+
 bhavaṃti paṃcaiva bhagaṃda1rāṇi ta--| dviṣāgnimṛtyupratimāni tānyalaṃ || 45 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śatayonaka va uṣṭragalalakṣaṇa |
 
-satodabhedapracurātivedanaṃ | marutprakopācchatayonakaṃ bhavet ||  
+satodabhedapracurātivedanaṃ | marutprakopācchatayonakaṃ bhavet ||
+
 satīvradāhajvaramugrapaittikaṃ | bhagaṃdaraṃ coṣṭragalopamāṃkuram || 46 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### parisrāvi va kaṃbukāvartalakṣaṇa |
 
-kaphātparisrāvi bhagaṃdaraṃ mahat | sakaṇḍuraṃ susthiramalpadurghaṭam ||  
-udīritānekaviśeṣavedanam | sukaṃbukāvartamaśeṣadoṣajam || 47 ||
+kaphātparisrāvi bhagaṃdaraṃ mahat | sakaṇḍuraṃ susthiramalpadurghaṭam ||
 
-[^35] `[p. 272]`
+udīritānekaviśeṣavedanam | sukaṃbukāvartamaśeṣadoṣajam || 47 ||[^35]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### unmārgi bhagaṃdara lakṣaṇa |
 
-saśalyamajñānatayānnamāhṛtam | kṣiṇoti tīkṣṇaṃ gudamanyathogadaṃ ||  
+saśalyamajñānatayānnamāhṛtam | kṣiṇoti tīkṣṇaṃ gudamanyathogadaṃ ||
+
 vimārgamunmārgaviśeṣasaṃcitaṃ | bhagaṃdaraṃ tatkurute bhayaṃkaram || 48 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhagaṃdara kī vyutpatti va sādhyāsādhya vicāra |
 
-bhagānvite basti gude vidāraṇāt | bhagaṃdarāṇīti vadaṃti tadvidaḥ ||  
+bhagānvite basti gude vidāraṇāt | bhagaṃdarāṇīti vadaṃti tadvidaḥ ||
+
 svabhāvataḥ kṛcchatarāṇi teṣuta--| dvivarjayetsarvajaśalyasaṃbhavam || 49 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhagaṃdara cikitsā |
 
-bhagaṃdarodyatpiṭikāprapīḍitaṃ | mahopavāsaiḥ vamanairvirecanaiḥ ||  
+bhagaṃdarodyatpiṭikāprapīḍitaṃ | mahopavāsaiḥ vamanairvirecanaiḥ ||
+
 upācaredāśuviśeṣaśoṇita--| pramokṣasaṃsvedanalepabaṃdhainaḥ || 50 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### cikitsā upekṣāse hāni |
 
-upekṣitānyuttarakālamuddhatai--| ssamastadoṣaiḥ paripākametyataḥ ||  
-sṛjaṃti retomalamūtramāruta--| krimīnapi svavraṇavaktratassadā || 51 ||
+upekṣitānyuttarakālamuddhatai--| ssamastadoṣaiḥ paripākametyataḥ ||
 
-`[p. 273]`
+sṛjaṃti retomalamūtramāruta--| krimīnapi svavraṇavaktratassadā || 51 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhagaṃdara kā asādhya lakṣaṇa |
 
-purīṣamūtrakrimivātaretasāṃ | pravṛttimālokya bhagaṃdaravraṇe ||  
+purīṣamūtrakrimivātaretasāṃ | pravṛttimālokya bhagaṃdaravraṇe ||
+
 cikitsakastaṃ manujaṃ vivarjaye--| dupadravairapyupapannamuddhataiḥ || 52 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -8219,194 +7961,208 @@ praveśya yaṃtram pravidhāya caiṣaṇīṃ | bahirmukhāṃtarmukhatāṃ v
 
 ### bhagaṃdara yaṃtra |
 
-yathārśasāṃ yaṃtramudāhṛtaṃ purā | bhagaṃdarāṇāṃ ca tathāvidhaṃ bhavet ||  
+yathārśasāṃ yaṃtramudāhṛtaṃ purā | bhagaṃdarāṇāṃ ca tathāvidhaṃ bhavet ||
+
 ayaṃ viśeṣo'rdhaśaśāṃkasannibhaṃ | svakarṇikāyāṃ pratipādyate budhaiḥ || 54 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhagaṃdarameṃ śastrāgnikṣāraprayoga |
 
-athaiṣaṇīmārgata eva sāśayaṃ | vidārya śastreṇa dahettathāgninā ||  
-nipātayetkṣāramapi vraṇakriyāṃ | prayojayecchodhanaropaṇaupadhaiḥ || 55 ||
+athaiṣaṇīmārgata eva sāśayaṃ | vidārya śastreṇa dahettathāgninā ||
 
-`[p. 274]`
+nipātayetkṣāramapi vraṇakriyāṃ | prayojayecchodhanaropaṇaupadhaiḥ || 55 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhagaṃdara chedana krama |
 
-yadaivamanyonyagatāgatirbhavet | tadaikadā chedanamiṣṭamanyathā ||  
+yadaivamanyonyagatāgatirbhavet | tadaikadā chedanamiṣṭamanyathā ||
+
 kramakrameṇaiva pṛthakpṛthaggatiṃ | vidārayedyanna bṛhadṇaṃ bhavet || 56 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bṛhatvraṇakā doṣa va usakā niṣedha |
 
-bṛhadvraṇaṃ yacca bhavedtbhagaṃdaram | tadaiva tasminmalamūtraretasām ||  
+bṛhadvraṇaṃ yacca bhavedtbhagaṃdaram | tadaiva tasminmalamūtraretasām ||
+
 pravṛttiruktā mahatī gatistato | bhiṣagvimukhyairapi śastrakarmavit || 57 ||
 
-tato na kuryādvivṛtaṃ vraṇānvitaṃ | bhagaṃdaraṃ tatkurute gudakṣatim ||  
+tato na kuryādvivṛtaṃ vraṇānvitaṃ | bhagaṃdaraṃ tatkurute gudakṣatim ||
+
 sa śūlamādhmānamathānyabhāvatāṃ | karoti vātaḥkṣatavaktranirgataḥ || 58 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-ataḥ prayatnādatiśophabhedatāṃ | vicārya samyagvidadhīta bheṣajam ||  
-vidhīyate chedanamardhalāṃgala--| pratītagotīrthasamānanāmakam || 59 ||
+ataḥ prayatnādatiśophabhedatāṃ | vicārya samyagvidadhīta bheṣajam ||
 
-`[p. 275]`
+vidhīyate chedanamardhalāṃgala--| pratītagotīrthasamānanāmakam || 59 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-sukhoṣṇaitelana niṣecanaṃ hitaṃ | gude yadi syātkṣatevadanā nṛṇāṃ ||  
+sukhoṣṇaitelana niṣecanaṃ hitaṃ | gude yadi syātkṣatevadanā nṛṇāṃ ||
+
 tathānilaghnauṣadhapakvabhājane | sabāṣṣikepyāsanamiṣṭamādarāt || 60 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### svedana |
 
-savakranāḍīgatabāṣpatāpanaṃ | hitaṃ śayānasya gude niyojayet ||  
+savakranāḍīgatabāṣpatāpanaṃ | hitaṃ śayānasya gude niyojayet ||
+
 tathaivamabhyaktaśarīramāturaṃ | sukhodakeṣvapyagāhayedbhiṣak || 61 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhagaṃdaraghna upanāha |
 
-sutailadugdhājyavipakvapāyasaṃ | sasaiṃdhavaṃ vātaharauṣadhānvitam ||  
-sapatravastrairnihitaṃ yathāsukhaṃ | bhagaṃdarasyāhurihopanāhanam || 62 ||
+sutailadugdhājyavipakvapāyasaṃ | sasaiṃdhavaṃ vātaharauṣadhānvitam ||
 
-`[p. 276]`
+sapatravastrairnihitaṃ yathāsukhaṃ | bhagaṃdarasyāhurihopanāhanam || 62 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śalyaja bhagaṃdarācikitsā |
 
-yadetadaṃtargataśalyanāmakaṃ | bhagaṃdaraṃ tacca vidārya yatnataḥ ||  
+yadetadaṃtargataśalyanāmakaṃ | bhagaṃdaraṃ tacca vidārya yatnataḥ ||
+
 byapothya śalyaṃ pratipādya kṛcchratāṃ | nṛpāya pūrvaṃ vidadhīta tatkriyām || 63 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śodhanaropaṇa |
 
-vraṇakriyāṃ prāgvihitāṃ prayojayet | pramehatīvravraṇaśodhanaṃ bhiṣak ||  
+vraṇakriyāṃ prāgvihitāṃ prayojayet | pramehatīvravraṇaśodhanaṃ bhiṣak ||
+
 bhagaṃdarepyatra vidhirvidhīyate | viśeṣataśśodhanaropaṇādikaṃ || 64 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhagaṃdaraghna taila va ghṛta |
 
-tilaissadaṃtītrivṛdiṃdravāruṇī--| śatāvhakuṣṭaiḥ karavīralāṃgalaiḥ ||  
+tilaissadaṃtītrivṛdiṃdravāruṇī--| śatāvhakuṣṭaiḥ karavīralāṃgalaiḥ ||
+
 niśārkakāṃjīrakaraṃjacitrakaiḥ--| sahiṃgudī ? saiṃdhavacitrabījakaiḥ || 65 ||
 
-saniṃbajātīkaṭurohiṇīvacā | kaṭutrikāṃkolagirīṃdrakarṇikaiḥ ||  
+saniṃbajātīkaṭurohiṇīvacā | kaṭutrikāṃkolagirīṃdrakarṇikaiḥ ||
+
 sahāśvamāraiḥ karakarṇikāyutaiḥ | mahātarukṣīrakarūṭikānvitaiḥ || 66 ||
 
-kaṣāyakalkīkṛtacārubheṣajaiḥ | vipakvatailaṃ ghṛtameva vā dvayam ||  
+kaṣāyakalkīkṛtacārubheṣajaiḥ | vipakvatailaṃ ghṛtameva vā dvayam ||
+
 prayogayettacca bhagaṃdaravraṇe | rujāharaṃ śodhanamāśu ropaṇaṃ || 67 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 277]`
-
 ### uparokta taila ghṛtakā viśeṣa guṇa |
 
-tadeva duṣṭārbudanāḍikāṃkura--| stanakṣateṣvadbhutapūtikarṇayoḥ ||  
+tadeva duṣṭārbudanāḍikāṃkura--| stanakṣateṣvadbhutapūtikarṇayoḥ ||
+
 pramehakuṣṭhavraṇakacchudadruṣu | krimiṣvapīṣṭaṃ prathitāpacīṣvalam || 68 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### harītakyādi cūrṇa |
 
-harītakī rohiṇi saiṃdhavaṃ vacā | kaṭutrikaṃ ślakṣṇataraṃ vicūrṇitaṃ ||  
+harītakī rohiṇi saiṃdhavaṃ vacā | kaṭutrikaṃ ślakṣṇataraṃ vicūrṇitaṃ ||
+
 pibetkulatthodbhavatakrakāṃjikāṃ | draveṇa kenāpi yutaṃ bhagaṃdarī || 69 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhagaṃdara meṃ apathya |
 
-vyavāyadūrādhvagamātivāhana--| prayāṇayuddhādyabhighātahetukam ||  
+vyavāyadūrādhvagamātivāhana--| prayāṇayuddhādyabhighātahetukam ||
+
 tyajedvirūḍhopi bhagaṃdaravraṇī | māsadvayaṃ baddhapurīṣabhojanam || 70 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aśmarī ādike upasaṃhāra |
 
-iti kramāduddhatarogavallabhā--| nasādhyasādhyapravicāraṇānvitān ||  
+iti kramāduddhatarogavallabhā--| nasādhyasādhyapravicāraṇānvitān ||
+
 nigadya tallakṣaṇataccikitsitān | bravīmyataḥ kṣudrarujāgaṇānapi || 71 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 278]`
-
 ### vṛddhi upadaṃśa ādike varṇana kī pratijñā |
 
-ataḥ paraṃ vṛdhyupadaṃśaślīpada--| pratītavalmīkapadāpacīgala--||  
+ataḥ paraṃ vṛdhyupadaṃśaślīpada--| pratītavalmīkapadāpacīgala--||
+
 pralaṃbagaṇḍārbudalakṣaṇaissaha | pravakṣyate graṃthicikitsitaṃ kramāt || 72 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sapta prakārakī vṛṣaṇavṛddhi |
 
-kramācca doṣai rudhireṇa medasā | prabhūtamūtrāṃtranimittato'pi vā ||  
+kramācca doṣai rudhireṇa medasā | prabhūtamūtrāṃtranimittato'pi vā ||
+
 sanāmadheyā vṛṣaṇābhivṛddhayo | bhavaṃti puṃsāmiha saptasaṃkhyayā || 73 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vṛddhi saṃprāpti |
 
-atha pravṛttonyatamo'nilādiṣu | praduṣṭadoṣaḥ phalakośavāhinīṃ ||  
+atha pravṛttonyatamo'nilādiṣu | praduṣṭadoṣaḥ phalakośavāhinīṃ ||
+
 samāśrito'sau pavanaḥ samaṃtataḥ | karoti śophaṃ phalakośayoriva || 74 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vāta, pitta, raktaja vṛddhi lakṣaṇa |
 
-marutprapūrṇaḥ paruṣo mahānparaḥ | sakaṇṭakaḥ kṛṣṇataro'tivedanaḥ ||  
+marutprapūrṇaḥ paruṣo mahānparaḥ | sakaṇṭakaḥ kṛṣṇataro'tivedanaḥ ||
+
 sa eva śopho'nilavṛddhirucyate | jvarātidāhaiḥ saha pittaraktajā || 75 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kapha, medajavṛddhi lakṣaṇa |
 
-gurusthiro maṃdarujograkaṇḍuro | bṛhatkaro yaḥ kaphavṛddhirucyate ||  
-mahān mṛdustālaphalopamākṛtiḥ | sa tīvrakaṇḍūriha medasā bhavet || 76 ||
+gurusthiro maṃdarujograkaṇḍuro | bṛhatkaro yaḥ kaphavṛddhirucyate ||
 
-`[p. 279]`
+mahān mṛdustālaphalopamākṛtiḥ | sa tīvrakaṇḍūriha medasā bhavet || 76 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mūtrajavṛddhilakṣaṇa |
 
-sa gacchataḥ kṣubhyati vāripūritā--| dṛtiryathā mūtranirodhatastathā ||  
+sa gacchataḥ kṣubhyati vāripūritā--| dṛtiryathā mūtranirodhatastathā ||
+
 mahātikṛcchādhikavedanāyuto | mṛdurnṛṇāṃ mūtravivṛddhirucyate || 77 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṃtraja vṛddhilakṣaṇa |
 
-yadāṃtramaṃtargatavāyupīḍitaṃ | tvacaṃ samunnamya vidhūya vaṃkṣaṇam ||  
+yadāṃtramaṃtargatavāyupīḍitaṃ | tvacaṃ samunnamya vidhūya vaṃkṣaṇam ||
+
 praviśya kośaṃ kurute'tivedanām | tadāṃtravṛddhiṃ pratipādayedbhiṣak || 78 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sarva vṛddhimeṃ varjanīya kārya |
 
-tathoktavṛddhiṣvakhilāsu buddhimān | vivarjayedveganirodhavāhanam ||  
+tathoktavṛddhiṣvakhilāsu buddhimān | vivarjayedveganirodhavāhanam ||
+
 vyavāyayuddhādyabhighātahetukaṃ | tataśca tāsāṃ vidadhīta tatkriyām || 79 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātavṛddhi cikitsā |
 
-athānilotthādhikavṛddhimāturaṃ | virecayetsnigdhatamaṃ prapāyayet ||  
-sadugdhameraṇḍajatailameva vā | nirūhayedvāpyanuvāsayedbhṛśam || 80 ||
+athānilotthādhikavṛddhimāturaṃ | virecayetsnigdhatamaṃ prapāyayet ||
 
-`[p. 280]`
+sadugdhameraṇḍajatailameva vā | nirūhayedvāpyanuvāsayedbhṛśam || 80 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### svedana, lepana, baṃdhana va dahana |
 
-sadaiva saṃsvedavidhāyanauṣadha--| pralepabaṃdhairapi vṛddhibhuddhatām ||  
+sadaiva saṃsvedavidhāyanauṣadha--| pralepabaṃdhairapi vṛddhibhuddhatām ||
+
 upācaredāśu viśeṣato dṛḍhaṃ | śalākayā vāpyadharottaraṃ dahet || 81 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -8420,60 +8176,64 @@ jalāyukābhirvṛṣaṇasthaśoṇitaṃ | pramokṣayecchītatarairvilepayet 
 
 ### kaphajavṛddhi cikitsā |
 
-kaphapravṛddhistriphalākaṭutrikai--| rgavāṃ jalaiḥ kṣārayutaissupeṣitaiḥ ||  
+kaphapravṛddhistriphalākaṭutrikai--| rgavāṃ jalaiḥ kṣārayutaissupeṣitaiḥ ||
+
 pralepayettacca pivedathāturaḥ | sukhoṣṇavargairupanāhayetsadā || 83 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### medaja vṛddhicikitsā |
 
-vidārya medaḥpramavātivṛddhikāṃ | vivarjya yatnādiha sīvanīṃ bhiṣak ||  
-vyapohya medaḥ sahasāviśodhanai--| rupācaretsakramasoṣṇabaṃdhamaiḥ || 84 ||
+vidārya medaḥpramavātivṛddhikāṃ | vivarjya yatnādiha sīvanīṃ bhiṣak ||
 
-`[p. 281]`
+vyapohya medaḥ sahasāviśodhanai--| rupācaretsakramasoṣṇabaṃdhamaiḥ || 84 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mūtrajavṛddhicikitsā |
 
-samūtravṛddhiṃ dṛḍhabaṃdhabaṃdhitāṃ | vibhidya suvrīhimukhena yatnataḥ ||  
+samūtravṛddhiṃ dṛḍhabaṃdhabaṃdhitāṃ | vibhidya suvrīhimukhena yatnataḥ ||
+
 vigālayetsaṃnalikāmukhena ta--| jjalodaraproktavidhānamārgataḥ || 85 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṃtravṛddhicikitsā |
 
-athāṃtravṛddhau tadasādhyatāṃ sadā | nivedya yatnādanilaghnamācaret ||  
+athāṃtravṛddhau tadasādhyatāṃ sadā | nivedya yatnādanilaghnamācaret ||
+
 balābhidhānaṃ tilajaṃ prapāyayet | sasaiṃdhavairaṇḍajatailameva vā || 86 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṇḍavṛddhighnalepa |
 
-sukhāhakāṃjīrakaraṃjalāṃgalī--| kharāpamārgāṃghribhireva kalkitaiḥ ||  
+sukhāhakāṃjīrakaraṃjalāṃgalī--| kharāpamārgāṃghribhireva kalkitaiḥ ||
+
 pradihya patraiḥsaha baṃdhamācaret | pravṛddhavṛddhipraśamārthamācaret || 87 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṇḍavṛddhighnakalka |
 
-pibetkuverākṣiphalāṃghribhiḥ kṛtaṃ | sukalkamatyamlakatakrakāṃjikaiḥ ||  
+pibetkuverākṣiphalāṃghribhiḥ kṛtaṃ | sukalkamatyamlakatakrakāṃjikaiḥ ||
+
 suśigrumūlaṃ trikaṭuṃ sasaiṃdhavaṃ | sahājamodaiḥ saha citrakeṇa vā || 88 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 282]`
-
 ### suvarcikādicūrṇa |
 
-suvarcikāsaiṃdhavahiṃgujīrakaiḥ | karaṃjayugmaiḥ śravaṇāhvabheṣajaiḥ ||  
+suvarcikāsaiṃdhavahiṃgujīrakaiḥ | karaṃjayugmaiḥ śravaṇāhvabheṣajaiḥ ||
+
 kaṭutrikaiścūrṇakṛtaiḥ payaḥ pibet | karoti muṣkaṃ karimuṣkvasannibham || 89 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### upadaṃśaśūkaroga varṇanapratijñā |
 
-vṛṣaṇavṛddhigaṇākhilalakṣaṇaṃ | pratividhānavidhiṃ pravidhāyaca ||  
+vṛṣaṇavṛddhigaṇākhilalakṣaṇaṃ | pratividhānavidhiṃ pravidhāyaca ||
+
 taddhvajagatānupaṃdaśaviśeṣitān | niśitaśūkavikārakṛtān bruve || 90 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -8487,8 +8247,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 91 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 283]`
 
 ## atha caturdaśaparicchedaḥ |
 
@@ -8506,7 +8264,8 @@ dhvajagatamupadaṃśakhyātaśūkābhidhānam || 1 ||
 
 ### upadaṃśa cikitsā |
 
-vṛṣaṇavividhavṛddhiproktadoṣakrameṇa ||  
+vṛṣaṇavividhavṛddhiproktadoṣakrameṇa ||
+
 prakaṭataracikitsāṃ mehanotpannaśophe ||
 
 vitaratu vidhiyuktāṃ copadaṃśābhidhāne |  
@@ -8518,8 +8277,6 @@ nikhilaviṣamaśopheṣveṣa eva prayogaḥ || 2 ||
 
 sa bhavati khalu śopho dviprakāro narāṇā--|  
 mavayavaniyato'nyaḥ sarvadehodbhavaśca ||
-
-`[p. 284]`
 
 sakalatanugato vā madhyadehe'rdhadehe |  
 śvayathuratisukaṣṭaḥ kliṣṭaśuṣketarāṃgaḥ || 3 ||
@@ -8554,8 +8311,6 @@ kṣatayutamupadaṃśātyaṃtaśophaṃ yathāvat ||
 śiśiraghṛtapayobhiḥ sādhayedāśu dhīmān |  
 atihimabahubhaiṣajyairapīha praliṃpet || 6 ||
 
-`[p. 285]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 yaducitamabhighāte jātaśophe vidhānaṃ |  
@@ -8573,7 +8328,8 @@ pyupanahanaviśeṣaissādhayettatkṛtaṃ ca || 7 ||
 paruṣaviṣamapatroddhaṭṭanaṃ meḍhravṛdhyaiḥ |  
 karamathanaviśeṣādalpayoniprasaṃgāt ||
 
-adhikṛtabahuśūkākhyāmayāḥ syustatastān ||  
+adhikṛtabahuśūkākhyāmayāḥ syustatastān ||
+
 ghṛtabahupariṣekaiḥ svedanaiḥ svedayecca || 8 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -8587,8 +8343,6 @@ kupitarudhiraśāṃtyai saṃprapiṣya prayatnāt |
 viditasakaladoṣaprakrameṇārabheta || 9 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 286]`
 
 vraṇavidhimapi kuryānmedrajātavraṇeṣu |  
 prakupitarudhirasrāvaṃ jalaukāprapātaiḥ |  
@@ -8614,8 +8368,6 @@ tamapi nikhiladoṣāśeṣabhaiṣajyabaṃdha--|
 pracurarudhiramokṣādyaissadopācarecca || 12 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 287]`
 
 ### trikuṭukādi upanāha |
 
@@ -8647,8 +8399,6 @@ nyasakṛdībhīhatānyapyatra tailāni dadyāt || 15 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 288]`
-
 ### apacīlakṣaṇa |
 
 hanugalanayanāśeṣāsthiṃsadhi pradeśe--|  
@@ -8679,8 +8429,6 @@ pratidinamiha yojyaṃ śleṣmabhedapraśāṃtyai || 18 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 289]`
-
 ### nāḍīvraṇa apacī nāśaka yoga |
 
 dinakaratarumūlaiḥ pakvasatpāyaso vā |  
@@ -8709,14 +8457,13 @@ pratidinamatha samyagyojayecchodhanāni || 21 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 290]`
-
 ### arbuda lakṣaṇa |
 
 pavanarudhirapittaśleṣmamedaprakopā--|  
 dbhavati piśitapeśījālarogārbudākhyam ||
 
-atikaphabahumedovyāpṛtātmasvabhāvā--||  
+atikaphabahumedovyāpṛtātmasvabhāvā--||
+
 nna bhavati paripākastasya tatkṛcchasādhyaḥ || 22 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -8737,9 +8484,7 @@ rudhirasahitadoṣaiḥ māṃsamedassirābhi--|
 stadanuvihitaliṃgā graṃtha1yoṃ'ge bhabaṃti ||
 
 asakṛdabhihitaistai doṣabhaiṣajyabheda--|  
-prakaṭataraviśeṣaiḥ sādhayettadyathoktaiḥ || 24 ||
-
-[^36] `[p. 291]`
+prakaṭataraviśeṣaiḥ sādhayettadyathoktaiḥ || 24 ||[^36]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -8764,8 +8509,6 @@ samupajanitapāko vidradhirnaiva sādhyaḥ ||
 
 viṣamataravipakvo yaśca bhinno'nyadeśe |  
 tamapi ca parihṛtya brūhi duḥsādhyatāṃ ca || 26 ||
-
-`[p. 292]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -8797,8 +8540,6 @@ jvarabahuparitāpoṣmādhikaḥ syādvidagdhaḥ ||
 vigataviṣamaduḥkhaḥsyādvivarṇo vipakva--|  
 stamiha niśitaśastracchedanaiḥ śodhayettam || 29 ||
 
-`[p. 293]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṣṭavidha śastrakarma va yaṃtranirdeśa
@@ -8817,8 +8558,6 @@ pyavihatamuruyaṃtraṃ kaṃkavaktraṃ yathārtham || 31 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 294]`
-
 **śastra**--⟨The Hindi commentary was not digitized.⟩
 
 **yaṃtra**--⟨The Hindi commentary was not digitized.⟩
@@ -8832,8 +8571,6 @@ rudhiraparivimokṣālepabaṃdhādyaśeṣa--|
 vraṇavihitavidhānaiḥ śodhayedropayecca || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 295]`
 
 ### aṃtarvidradhināśaka yoga.
 
@@ -8867,8 +8604,6 @@ ddhitakaravarabhaiṣajyādisaṃkṣepamārgaiḥ || 35 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 296]`
-
 ### akathita rogoṃ kī parīkṣā |
 
 na bhavati khalu rogo doṣajālairvinā yat |  
@@ -8898,8 +8633,6 @@ vraṇavihitavidhānaṃ yojayedyojanīyam |
 kaphapavananihaṃtṛdravyavargaprayogaiḥ || 38 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 297]`
 
 ### alajī, yava, vivṛta lakṣaṇa.
 
@@ -8931,8 +8664,6 @@ matikaṭhinasaraktaṃ maṃḍalaṃ gardabhākhyam || 41 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 298]`
-
 ### pāṣāṇagardabha, jālakālī lakṣaṇa.
 
 hanugatavarasaṃdhau tadvadevātiśopham |  
@@ -8963,8 +8694,6 @@ mupaśamanaviśaiṣaiḥ sādhayedbālakānām || 44 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 299]`
-
 ### kakṣālakṣaṇa.
 
 karahṛdayakaṭīpārśvāṃsakakṣapradeśe |  
@@ -8994,8 +8723,6 @@ vidhivadanuśayīṃ tāmāśu śastreṇa bhitvā |
 kaphaśamanaviśeṣaiḥ śodhayedropayecca || 47 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 300]`
 
 ### vidārikā lakṣaṇa.
 
@@ -9031,8 +8758,6 @@ viracitavarapāmālakṣaṇānkacchurogān ||
 bahuvidhaguṇadoṣādrūkṣapādadvaye'smin |  
 kadaramiti tale brūyurdarīḥ tīvrarūpāḥ || 51 ||
 
-`[p. 301]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### iṃdraluptalakṣaṇa.
@@ -9059,8 +8784,6 @@ jjatumaṇirapaneyaṃ sthāpanīyo bhiṣagbhiḥ || 53 ||
 
 kupitarudhirapittādvātiroṣātiduḥkhā--|  
 ddahanatapanatāpādvā sadā kleśakopāt ||
-
-`[p. 302]`
 
 pavanakṛtaviśeṣādānane svacchamalpaṃ |  
 tvaci bhavati sukṛṣṇaṃ maṃḍalaṃ vyaṃgasaṃjñam || 54 ||
@@ -9095,8 +8818,6 @@ bahalaviralarūpāḥ saṃbhavaṃtyānane'smin ||
 matiyutamunibhissādhyāḥ kaphadhnaiḥ pralepai--|  
 ranavaratamahānasyaprayogairanekaiḥ || 57 ||
 
-`[p. 303]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vartiṃkā lakṣaṇa.
@@ -9129,8 +8850,6 @@ parihara piṭakākhyāṃ pakṣamātrāvasānām || 60 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 304]`
-
 ### stanaroga cikitsā.
 
 stanagatabahurogān doṣabhedādudīkṣya |  
@@ -9161,8 +8880,6 @@ api taducitamārgaissādhayedyuktiyuktaiḥ || 63 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 305]`
-
 ### nāḍīvraṇa nidāna va cikitsā.
 
 prapūrṇapūyaḥ śvayathuḥ samāśrayo |  
@@ -9189,8 +8906,6 @@ rogānvyapohya kurute śaśisannibhaṃ tam || 66 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 306]`
-
 ### mukha kāṃtikāraka lepa.
 
 tālaṃ manaśśilaṃyutaṃ vaṭapatrayuktaṃ |  
@@ -9211,8 +8926,6 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 91 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 307]`
-
 ## atha paṃcadaśa paricchedaḥ |
 
 ### atha śiro rogādhikāraḥ |
@@ -9226,19 +8939,19 @@ nijopamāno viditāṣṭakarmaji--| jjayatyajeyo jinavallabho'jitaḥ || 1 ||
 
 ### śirorogakathana pratijñā |
 
-praṇamya taṃ pāpavināśinaṃ jinaṃ | bravīmi rogānakhilottamāṃgagān ||  
+praṇamya taṃ pāpavināśinaṃ jinaṃ | bravīmi rogānakhilottamāṃgagān ||
+
 pratītasallakṣaṇasaccikitsitān | pradhānato vyādhivicāraṇānvitān || 2 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śirorogoṃke bheda |
 
-śirorujo vātabalāsaśoṇita--| pradhānapittairakhilairbravīmyaham ||  
+śirorujo vātabalāsaśoṇita--| pradhānapittairakhilairbravīmyaham ||
+
 sa sūryavattārdhaśirovabhedakaiḥ | saśaṃkhakenāpi bhavaṃti dehinām || 3 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 308]`
 
 ### krimija, kṣayaja śiroroga.
 
@@ -9249,23 +8962,24 @@ svadoṣadhātukṣayataḥ kṣayodbhava--| stayorhitaṃ tatkrimidoṣavardhan
 
 ### sūryāvarta, ardhāvabhedaka lakṣaṇa.
 
-kramakramādvṛddhimupaiti vedanā | dinārdhato'sau vrajatīha sūryavat ||  
+kramakramādvṛddhimupaiti vedanā | dinārdhato'sau vrajatīha sūryavat ||
+
 śiro'rdhamardhaṃ kramato rujatyalaṃ | sasūryavattordhaśiro'vabhedakaḥ || 5 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śaṃkhaka lakṣaṇa.
 
-svayaṃ marudvā kaphapittaśoṇitaiḥ | samanvito vā tu śirogato'dhikaḥ ||  
+svayaṃ marudvā kaphapittaśoṇitaiḥ | samanvito vā tu śirogato'dhikaḥ ||
+
 saśītavātādbhutadurdine rujāṃ | karoti yacchaṃkhakayorviśeṣataḥ || 6 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^37] `[p. 309]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^37]
 
 ### raktapittaja, vātakaphaja śiroroga ke viśiṣṭalakṣaṇa.
 
-divātiruk śoṇitapittavedanā | niśāsu śāṃtiṃ samupaiti sarvadā ||  
+divātiruk śoṇitapittavedanā | niśāsu śāṃtiṃ samupaiti sarvadā ||
+
 marutkaphau rātrikṛtātivedanā--| viha prasannāvahani svabhāvataḥ || 7 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9279,17 +8993,17 @@ sirāvimokṣaiḥ śiraso virecanaiḥ | pratāpabaṃdhaiḥ kabalaiḥ pralep
 
 ### krimija śirorogaghna yoga.
 
-vijālinībījavacākaṭutrikaiḥ | saśiguniṃbāsthiviḍaṃgasaiṃdhavaiḥ ||  
+vijālinībījavacākaṭutrikaiḥ | saśiguniṃbāsthiviḍaṃgasaiṃdhavaiḥ ||
+
 sakaṃgutailairiha nasyakarmataḥ | krimīn śirojānapahaṃti sarṣapaiḥ ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śirorogakā upasaṃhāra.
 
-daśaprakārān śiraso mahāmayān | vidhāya sādhyān viṣamoruśaṃkhakān ||  
-ataḥparaṃ karṇagatānaśeṣato | bravīmi saṃkṣepaviśeṣalakṣaṇaiḥ || 10 ||
+daśaprakārān śiraso mahāmayān | vidhāya sādhyān viṣamoruśaṃkhakān ||
 
-`[p. 310]`
+ataḥparaṃ karṇagatānaśeṣato | bravīmi saṃkṣepaviśeṣalakṣaṇaiḥ || 10 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -9297,67 +9011,72 @@ ataḥparaṃ karṇagatānaśeṣato | bravīmi saṃkṣepaviśeṣalakṣaṇ
 
 ### karṇaśūla karṇanādalakṣaṇa.
 
-athānilaḥ karṇagato'nyathā caran | karoti karṇādhikaśūlamuddhatam ||  
+athānilaḥ karṇagato'nyathā caran | karoti karṇādhikaśūlamuddhatam ||
+
 sa eva śadvābhivahāssirāśritaḥ | praṇādasaṃjñaḥ kurute'nyathā dhvanim || 11 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### badhiryakarṇa va kṣoda lakṣaṇa.
 
-sa eva vātaḥ kaphasaṃyuto nṛṇāṃ | karoti bādhiryamihātiduḥkhadam ||  
+sa eva vātaḥ kaphasaṃyuto nṛṇāṃ | karoti bādhiryamihātiduḥkhadam ||
+
 viśeṣataḥ śadbapathe vyavasthito | tathā titatkṣoda samudraghoṣaṇam || 12 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### karṇasrāva lakṣaṇa.
 
-jalaprapātācchiraso'bhighātataḥ | prapākatastatpiṭakādividradheḥ ||  
+jalaprapātācchiraso'bhighātataḥ | prapākatastatpiṭakādividradheḥ ||
+
 ajasramāsrāvamihāsravatyalaṃ | sa karṇasaṃsrāva iti smṛto budhaiḥ || 13 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pūtikarṇa kṛmikarṇa lakṣaṇa.
 
-sapūtipūyaḥ śranaṇātsravedyadā | sa pūtikarṇo bhabatīha dehinam ||  
-bhavaṃti yatra krimayo'tidāruṇāḥ | sa eva sākṣātkrimikarṇako bhavet || 14 ||
+sapūtipūyaḥ śranaṇātsravedyadā | sa pūtikarṇo bhabatīha dehinam ||
 
-`[p. 311]`
+bhavaṃti yatra krimayo'tidāruṇāḥ | sa eva sākṣātkrimikarṇako bhavet || 14 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### karṇakaṇḍū, karṇagūtha, karṇapratinādake lakṣaṇa.
 
-kaphena kaṇḍūḥ śravaṇeṣu jāyate | sa eva śuṣko bhavatīha gūthakaḥ ||  
+kaphena kaṇḍūḥ śravaṇeṣu jāyate | sa eva śuṣko bhavatīha gūthakaḥ ||
+
 sa gūtha eva dravatāṃ gataḥ punaḥ | pidhāya karṇaṃ pratinādamāvahet || 15 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### karṇapāka, vidradhi, śotha, arśakā lakṣaṇa.
 
-supakvabhinnādikavidradhervaśāt | sa karṇapākākhyamahāmayo bhavet ||  
+supakvabhinnādikavidradhervaśāt | sa karṇapākākhyamahāmayo bhavet ||
+
 athāpare cārbudaśophavidradhi--| pradhānadurnāmagaṇā bhavaṃtyapi || 16 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātaja karṇavyādhicikitsā.
 
-ataḥparaṃ karṇagatāmayeṣu tat | cikitsitaṃ doṣavaśādvidhīyate ||  
+ataḥparaṃ karṇagatāmayeṣu tat | cikitsitaṃ doṣavaśādvidhīyate ||
+
 athānilottheṣvaniladhnabheṣajai--| rvipakvatailairahimairniṣecayet || 17 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### karṇa svedana.
 
-niṣiktakarṇaṃ punaruṣṇatāpanaiḥ | pratāpayeddhānyagaṇeṣṭhikādibhiḥ ||  
+niṣiktakarṇaṃ punaruṣṇatāpanaiḥ | pratāpayeddhānyagaṇeṣṭhikādibhiḥ ||
+
 praṇālikāsvedanameva vā hitaṃ | sapatrabhāṇḍe'gniyute nidhāpayet || 18 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 312]`
-
 ### ghṛtapāna+ādi.
 
-pibetsa sarpiḥ payasā samanvitaṃ | sukhoṣṇamasyopari karṇarogavān ||  
+pibetsa sarpiḥ payasā samanvitaṃ | sukhoṣṇamasyopari karṇarogavān ||
+
 balākhyatailena śirovitarpaṇaṃ | sanasyakarmātra niṣecanaṃ hitaṃ || 19 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9367,49 +9086,51 @@ balākhyatailena śirovitarpaṇaṃ | sanasyakarmātra niṣecanaṃ hitaṃ ||
 sapecukāṃkolaphalārdrakādravai--| rahiṃsrayā śigruraseṃdradārubhiḥ |  
 saveṇulekhairlaśunaissarāmaṭhaiḥ | sasaiṃdhavairmūtragaṇaiḥ kaṭutrikaiḥ || 20 ||
 
-pṛthaksamastaiḥ kathitauṣadhairbudhaḥ | pacedhdṛtaṃ tailasamanvitaṃ bhiṣak ||  
+pṛthaksamastaiḥ kathitauṣadhairbudhaḥ | pacedhdṛtaṃ tailasamanvitaṃ bhiṣak ||
+
 prapūrayetkarṇamanena soṣmaṇā--| nihaṃti tatkarṇagatākhilāmayān || 21 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphādhika karṇarogacikitsā.
 
-saśigrumūlārdrakasadrasena vā | sasaiṃdhavenoṣṇatareṇa pūrayet ||  
+saśigrumūlārdrakasadrasena vā | sasaiṃdhavenoṣṇatareṇa pūrayet ||
+
 ajāṃbunā vā laśunārkasaiṃdhavaiḥ | kaphādhike karṇagatāmaye bhṛśam || 22 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kṛmikarṇa, karṇapākacikitsā.
 
-saniṃbatailairlavaṇaissupūrayan | krimipragāḍhe krimināśano vidhiḥ ||  
-vidhīyatāṃ pūraṇamebhireva vā | sukarṇapāke kṣatavadvisarpavat || 23 ||
+saniṃbatailairlavaṇaissupūrayan | krimipragāḍhe krimināśano vidhiḥ ||
 
-`[p. 313]`
+vidhīyatāṃ pūraṇamebhireva vā | sukarṇapāke kṣatavadvisarpavat || 23 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### krimināśaka yoga.
 
-trivṛddharidrānṛpavṛkṣavṛkṣakaiḥ | prapakvatoyaiḥ śravaṇapradhāvanam ||  
+trivṛddharidrānṛpavṛkṣavṛkṣakaiḥ | prapakvatoyaiḥ śravaṇapradhāvanam ||
+
 pradīpikātailamapi prayojitaṃ | kimīnnihaṃtyugratarātivedanān || 24 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### karṇagata āgaṃtumala cikitsā.
 
-balādhikaṃ yanmalajātamaṃtare | vyavasthitaṃ karṇagataṃ tadā haret ||  
+balādhikaṃ yanmalajātamaṃtare | vyavasthitaṃ karṇagataṃ tadā haret ||
+
 alābuśṛṃgānyatamena yatnato | balī sadā cūṣaṇakarmakovidaḥ || 25 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pūtikarṇa, karṇasrāva, karṇārśa, vidradhi, cikitsā.
 
-sapūtipūyāsravasaṃyute dravaṃ | prapūrayet śodhanatailamīritaṃ ||  
+sapūtipūyāsravasaṃyute dravaṃ | prapūrayet śodhanatailamīritaṃ ||
+
 athārśasāmapyatha vidradhīṣvapi | praṇītakarmāṇyasakṛtprayojayet || 26 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 314]`
 
 ### karṇarogacikitsā kā upasaṃhāra.
 
@@ -9429,7 +9150,8 @@ vidārya tannāmaviśeṣabhaiṣaja--| prayogasaṃkṣepavacevicāraṇaiḥ |
 
 ### pīnasalakṣaṇa va cikitsā.
 
-vidāhadhūmāyanaśoṣaṇadravai--| rnavetti nāsāgatagaṃdhajātakam ||  
+vidāhadhūmāyanaśoṣaṇadravai--| rnavetti nāsāgatagaṃdhajātakam ||
+
 kaphānilotthottamapīnasāmayaṃ | viśodhayedvātakaphaghnabhaiṣajaiḥ || 29 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9441,18 +9163,18 @@ sapūtināsāṃ kurute tathā galaṃ | viśodhayettacchiraso virecanaiḥ || 3
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 315]`
-
 ### nāsāpāka lakṣaṇa va cikitsā.
 
-arūṃṣi pittaṃ kupitaṃ svanāsikā--| gataṃ karotyevamato hi nāsikā ||  
+arūṃṣi pittaṃ kupitaṃ svanāsikā--| gataṃ karotyevamato hi nāsikā ||
+
 vipākarogaṃ samupācaredbhiṣak | kṣatadravaiḥ pittavisarpabheṣajaiḥ || 31 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pūyarakta lakṣaṇa va cikitsā.
 
-lalāṭadeśe krimibhakṣitakṣataiḥ | vidagdhadoṣairabhighātatopi vā ||  
+lalāṭadeśe krimibhakṣitakṣataiḥ | vidagdhadoṣairabhighātatopi vā ||
+
 sapūyaraktaṃ sravatīha nāsikā | tataśca duṣṭavraṇanāḍikāvidhiḥ || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9471,8 +9193,6 @@ sa eva sākṣātkṣavathuḥ prajāyate | tamatra tīkṣṇairavapīḍanairj
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 316]`
-
 ### āgaṃtukṣavathulakṣaṇa.
 
 sutīkṣṇacūrṇānyatijighratopi vā | nirīkṣaṇāduṣṇakarasya maṇḍalam |  
@@ -9482,37 +9202,40 @@ svanāsikāṃtastaruṇāsthighaṭṭanāt | prajāyamānaḥ kṣavathurvina�
 
 ### mahābhraṃśana lakṣaṇa va cikitsā.
 
-tato mahābhraṃśananāmarogataḥ | kaphotisāṃdro lavaṇaḥ samūrdhataḥ ||  
+tato mahābhraṃśananāmarogataḥ | kaphotisāṃdro lavaṇaḥ samūrdhataḥ ||
+
 nirīkṣya tatsaṃśirasovapīḍanai--| rviśodhanairakramamarmasaṃcitam || 36 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nāsāpratināha lakṣaṇa va cikitsā.
 
-udānavātotikaphaprakopata--| ssadaiva nāsāvivaraṃ vṛṇoti yat ||  
+udānavātotikaphaprakopata--| ssadaiva nāsāvivaraṃ vṛṇoti yat ||
+
 tamāśunāsāpratināhasaṃyutaiḥ | sudhūmanasyottarabastibhirjayet || 37 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nāsāparisrāva lakṣaṇa va cikitsā.
 
-aharniśaṃ yatkaphadoṣakopataḥ | sravatyajasraṃ salilaṃ svanāsikām ||  
+aharniśaṃ yatkaphadoṣakopataḥ | sravatyajasraṃ salilaṃ svanāsikām ||
+
 tataḥ parisrāvivikārimūrjitāṃ | jayetkaphadhnauṣadhacūrṇapīḍanaiḥ || 38 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nāsāpariśoṣa lakṣaṇa va cikitsā.
 
-kaphotiśuṣkodhikapittamārutaiḥ | viśoṣayatyātmanivāsanāsikāṃ ||  
-tatotra nāsāpariśoṣasaṃjñitaṃ | jayetsadā kṣīrasamutthasarpiṣā || 39 ||
+kaphotiśuṣkodhikapittamārutaiḥ | viśoṣayatyātmanivāsanāsikāṃ ||
 
-`[p. 317]`
+tatotra nāsāpariśoṣasaṃjñitaṃ | jayetsadā kṣīrasamutthasarpiṣā || 39 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nāsāgata roga meṃ pathya.
 
-hitaṃ sanasyaṃ ghṛtadugdhapāyasaṃ | yadetadukledakaraṃ ca bhojanam ||  
+hitaṃ sanasyaṃ ghṛtadugdhapāyasaṃ | yadetadukledakaraṃ ca bhojanam ||
+
 samastanāsāgatarogavibhramān | jayedyathoktādhikadoṣabhaiṣajaiḥ || 40 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9526,60 +9249,64 @@ kaṭūṣṇaṃsakṣāravipakvasatkhalai--| rupācaret ghrāṇamahāmayārdi
 
 ### nāsārśa ādikoṃkī cikitsā.
 
-athārbudārśodhikaśophanāmakā--| nvināśayettānapi coditauṣadhaiḥ ||  
+athārbudārśodhikaśophanāmakā--| nvināśayettānapi coditauṣadhaiḥ ||
+
 yadetadanyacca vikārajātakaṃ | vicārya sādhyādi bhiṣagviśeṣavit || 42 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nāsārogakā upasaṃhāra va mukharoga varṇana pratijñā.
 
-iti kramāttriṃśadihaikasaṃkhyayā | prakīrtitā ghrāṇagatā mahāmayāḥ ||  
+iti kramāttriṃśadihaikasaṃkhyayā | prakīrtitā ghrāṇagatā mahāmayāḥ ||
+
 ato mukhotthākhilarogasaṃcayān | bravīmyaśeṣākṛtināmalakṣaṇaiḥ || 43 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 318]`
 
 ### atha mukharogādhikāraḥ
 
 ### mukharogoṃke sthāna.
 
-mukhe vikārāyatanāni sapta tat | yathā tathoṣṭhau daśanā sajihvayā ||  
+mukhe vikārāyatanāni sapta tat | yathā tathoṣṭhau daśanā sajihvayā ||
+
 svadaṃtamūlāni galaḥ satālukaḥ | praṇītasarvāṇi ca teṣu doṣajāḥ || 44 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṣṭavidha oṣṭha roga.
 
-pṛthak samastairiha doṣasaṃcitai--| rasṛgvimiśrairabhighātatopi vā ||  
+pṛthak samastairiha doṣasaṃcitai--| rasṛgvimiśrairabhighātatopi vā ||
+
 samāṃsamedobhirihāṣṭabhedataḥ | sadoṣakopātprabhavaṃti dehināṃ || 45 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātapitta, kaphaja, oṣṭha rogoṃke lakṣaṇa.
 
-savedanau rūkṣatarātiniṣṭhurau | yadaivamoṣṭhau bhavatastu vātajau ||  
+savedanau rūkṣatarātiniṣṭhurau | yadaivamoṣṭhau bhavatastu vātajau ||
+
 sadāhapākau sphuṭitau ca pittajau gurū mahāṃtau kaphatotipicchilau || 46 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sannipāta raktamāṃsa medotpanna oṣṭharogoṃke lakṣaṇa.
 
-samastaliṃgāviha sannipātajā--| vasṛkprabhūtau sravato'tiśoṇitau ||  
+samastaliṃgāviha sannipātajā--| vasṛkprabhūtau sravato'tiśoṇitau ||
+
 sthirāvatisthūlatarau ca māṃsajau | vasāghṛtakṣaudranibhau ca medasā || 47 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 319]`
-
 ### sarva+oṣṭharoga cikitsā.
 
-dalatsvarūpāvatiśophasaṃyutā--| vihābhighātaprabhavāmarau gatau ||  
+dalatsvarūpāvatiśophasaṃyutā--| vihābhighātaprabhavāmarau gatau ||
+
 yathākramāddoṣacikitsitaṃ kuru | pralepasaṃsvedanaraktamokṣaṇaiḥ || 48 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-ihoṣṭhakopānvṛṣavṛddhimārgataḥ | prasādayedgraṃthicikitsitena vā ||  
+ihoṣṭhakopānvṛṣavṛddhimārgataḥ | prasādayedgraṃthicikitsitena vā ||
+
 niśātaśastrauṣadhadāhakarmaṇā | viśeṣataḥ kṣāranipātanena vā || 49 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9588,30 +9315,32 @@ niśātaśastrauṣadhadāhakarmaṇā | viśeṣataḥ kṣāranipātanena vā 
 
 ### aṣṭhavidha daṃtaroga varṇana pratijñā va dālanalakṣaṇa.
 
-athāṣṭasaṃkhyān daśanāśritāmayān | salakṣaṇaissādhucikitsitairbruve ||  
+athāṣṭasaṃkhyān daśanāśritāmayān | salakṣaṇaissādhucikitsitairbruve ||
+
 vidārayaṃtīva ca daṃtavedanā | sa dālano nāmagado'nilotthitaḥ || 50 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kṛmidaṃtalakṣaṇa.
 
-yadā sitacchidrayutoticaṃcalaḥ | parisravannityarujo'nimittataḥ ||  
+yadā sitacchidrayutoticaṃcalaḥ | parisravannityarujo'nimittataḥ ||
+
 sa kīṭadaṃnto munibhiḥ praphīrtita--| stamuddharedāśu viśeṣabuddhimān || 51 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 320]`
-
 ### daṃtaharṣalakṣaṇa.
 
-yadā ca daṃtā na sahaṃti saṃtataṃ | vicarvituṃ sarvamihoṣṇaśītajaṃ ||  
+yadā ca daṃtā na sahaṃti saṃtataṃ | vicarvituṃ sarvamihoṣṇaśītajaṃ ||
+
 sa daṃtaharṣo bhavatīha nāmataḥ | savātajaḥ sparśavihīnadoṣajaḥ || 52 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhaṃjanaka lakṣaṇa.
 
-mukhaṃ savakraṃ bhavatīha dehināṃ | sadaṃtabhaṃgaśca mahātiniṣṭhuraḥ ||  
+mukhaṃ savakraṃ bhavatīha dehināṃ | sadaṃtabhaṃgaśca mahātiniṣṭhuraḥ ||
+
 tridoṣajo bhaṃjanako mahāgadaḥ | sa sādhanīyastrividhauṣadhakramaiḥ || 53 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9625,12 +9354,11 @@ kapālavadyaṃ sphuṭitaṃ svayaṃ malaṃ | kapālikākhyaṃ daśanakṣay
 
 ### śyāmadaṃtaka hanumokṣa lakṣaṇa.
 
-saraktapittena vidagdhadaṃtako | bhavetsadā śyāmaviśeṣasaṃjñitaḥ ||  
+saraktapittena vidagdhadaṃtako | bhavetsadā śyāmaviśeṣasaṃjñitaḥ ||
+
 tathaiva kenāpi visaṃgate hanau | hanupramokṣo'rditalakṣaṇo gadaḥ || 55 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 321]`
 
 kriyāmimāṃ daṃtagalāmayeṣviha | prayojayeddoṣaviśeṣabheṣajaiḥ |  
 calaṃtamudyacchuṣirākhyadaṃtakaṃ | samuddharenmūlamihāgninā dahet || 56 ||
@@ -9639,37 +9367,40 @@ calaṃtamudyacchuṣirākhyadaṃtakaṃ | samuddharenmūlamihāgninā dahet ||
 
 ### daṃtaharṣa cikitsā.
 
-svadaṃtaharṣepi vidhiṃrvidhīyate | mahānilaghnādhikabheṣajānvitaḥ ||  
+svadaṃtaharṣepi vidhiṃrvidhīyate | mahānilaghnādhikabheṣajānvitaḥ ||
+
 hitaṃ ca susnigdhasukhoṣṇabhojanaṃ | ghṛtasya bhuktopari pānamiṣyate || 57 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### daṃtaśarkarā kāpālikā cikitsā.
 
-sa daṃtamūlakṣatamāvahan bhṛśaṃ | samuddhareddaṃtagatāṃ ca śarkarām ||  
+sa daṃtamūlakṣatamāvahan bhṛśaṃ | samuddhareddaṃtagatāṃ ca śarkarām ||
+
 kapālikāṃ kṛcchratarāṃ tathā haret | sukhoṣṇatailaiḥ kavalagrahaistayoḥ || 58 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### hanumokṣa-cikitsā.
 
-tato niśāyuktakaṭutrikānvitaiḥ | sasiṃdhutailaiḥ pratisārayedbhiṣak ||  
+tato niśāyuktakaṭutrikānvitaiḥ | sasiṃdhutailaiḥ pratisārayedbhiṣak ||
+
 hanupramokṣārditavadvidhīyatā--| mito'tra jihvāmayapaṃcake tathā || 59 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### jihvāgata paṃcavidharoga.
 
-tribhistu doṣairiha kaṃṭakāḥ smṛtāḥ | svavedanāviṣkṛtarūpalakṣaṇāḥ ||  
-tato haridrālavaṇaiḥ kaṭutrikai--| rvigharṣayettailayutairmarutkṛtān || 60 ||
+tribhistu doṣairiha kaṃṭakāḥ smṛtāḥ | svavedanāviṣkṛtarūpalakṣaṇāḥ ||
 
-`[p. 322]`
+tato haridrālavaṇaiḥ kaṭutrikai--| rvigharṣayettailayutairmarutkṛtān || 60 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātapittakaphajajihvāroga lakṣaṇa va cikitsā.
 
-vighṛṣya patrairapahṛtya śoṇitaṃ | saśītalairuṣṇagaṇairghṛtaplutaiḥ ||  
+vighṛṣya patrairapahṛtya śoṇitaṃ | saśītalairuṣṇagaṇairghṛtaplutaiḥ ||
+
 prasārayetpittakṛtorukaṃṭakān | kaṭutrikairmūtragaṇaiḥ kaphotthitān || 61 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9695,18 +9426,18 @@ ajasralālākarakaṇḍurānvitaṃ bruvaṃti sākṣādupajihvikāmayam || 64
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 323]`
-
 ### upajihvā cikitsā.
 
-tamatra jihvālasavatprasāraye--| cchirovirekaiḥ kavalagrahaissadā ||  
+tamatra jihvālasavatprasāraye--| cchirovirekaiḥ kavalagrahaissadā ||
+
 tathātra paṃcādaśadaṃtamūlajān | salakṣaṇān sādhucikitsitānbruve || 65 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sītoda lakṣaṇa va cikitsā.
 
-sravedakasmādiha daṃtaveṣṭataḥ | kaphāsradoṣakṣubhitātiśoṇitam ||  
+sravedakasmādiha daṃtaveṣṭataḥ | kaphāsradoṣakṣubhitātiśoṇitam ||
+
 gadotra śītā1da iti prakīrtita--| stamasramokṣaiḥ kavalairupācaret || 66 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9720,23 +9451,24 @@ kaphāsṛgutthaṃ tamupācaredbhiṣak | sadāmapakvakramato vicakṣaṇaḥ 
 
 ### daṃtaveṣṭalakṣaṇa va cikitsā.
 
-sapūtiraktaṃ sraṃvatīha veṣṭato | bhavaṃti daṃtāśca calāssamaṃtataḥ ||  
-sadaṃtaveṣṭo bhavatīha nāmataḥ | svaduṣṭaraktasravaṇaiḥ prasādhyate || 68 ||
+sapūtiraktaṃ sraṃvatīha veṣṭato | bhavaṃti daṃtāśca calāssamaṃtataḥ ||
 
-[^38] [^39] `[p. 324]`
+sadaṃtaveṣṭo bhavatīha nāmataḥ | svaduṣṭaraktasravaṇaiḥ prasādhyate || 68 ||[^38] [^39]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### suṣiralakṣaṇa va cikitsā.
 
-rujākaraśśophayutassaveṣṭajo | balāsaraktaprabhavaḥ kaphāvahaḥ ||  
+rujākaraśśophayutassaveṣṭajo | balāsaraktaprabhavaḥ kaphāvahaḥ ||
+
 bhavetsvanāmnā suṣiraṃ tamāmayaṃ | rujāṃjanairlodhraghanaiḥ prasārayet || 69 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mahāsuṣiralakṣaṇa va cikitsā.
 
-pataṃti daṃtāḥ paritaḥ svaveṣṭataḥ | viśīryate tālu ca tīvravedanā ||  
+pataṃti daṃtāḥ paritaḥ svaveṣṭataḥ | viśīryate tālu ca tīvravedanā ||
+
 bhavenmahākhyassuṣirorusarvajaḥ | sa sādhyate sarvajitauṣadhakramaiḥ || 70 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9753,124 +9485,132 @@ asṛksa niṣṭīvati duṣṭaveṣṭakaḥ | parisrayukto da1ra ityudīrita
 sadāhaveṣṭaḥ paripakvametyasau | pracālayatyudgatadaṃtasaṃtatim |  
 bhavetsa doṣo kuśanāmako gadaḥ | sapittaraktaprabhavotiduḥkhadaḥ || 72 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^40] `[p. 325]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^40]
 
 ### vaidarbha, khala vardhana khallī vardhana lakṣaṇa.
 
-vighṛṣyamāṇe'khiladaṃtaveṣṭake | mahātisaṃraṃbhakaro'bhighātajaḥ ||  
+vighṛṣyamāṇe'khiladaṃtaveṣṭake | mahātisaṃraṃbhakaro'bhighātajaḥ ||
+
 bhavetsa vaidarbhagado'dhidaṃtako | marutkṛtaḥ syātkhala1varddhano'tiruk || 73 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### adhimāṃsa lakṣaṇa va cikitsā.
 
-hanau bhavaitpaścimadaṃtamūlaja--| ssadaiva lālājanano'tivedanaḥ ||  
+hanau bhavaitpaścimadaṃtamūlaja--| ssadaiva lālājanano'tivedanaḥ ||
+
 mahādhimāṃsaśvayathuḥ kapholbaṇa--| stamāśu māṃsakṣaraṇaiḥ kṣayaṃ nayet || 74 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### daṃtanāḍī lakṣaṇa va cikitsā.
 
-tathaiva nāḍyo'pi ca daṃtamūlajāḥ | prakīrtitāḥ paṃcavikalpasaṃkhyayā ||  
+tathaiva nāḍyo'pi ca daṃtamūlajāḥ | prakīrtitāḥ paṃcavikalpasaṃkhyayā ||
+
 yathākramāddoṣaviśeṣato bhiṣak | vidārya saṃśodhanaropaṇairjayet || 75 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### daṃtamūlagata roga cikitsā.
 
-dṛḍhātiśophānvitamūlamuṣmaṇā | prataptamāśvasravimokṣaṇaiḥ sadā ||  
+dṛḍhātiśophānvitamūlamuṣmaṇā | prataptamāśvasravimokṣaṇaiḥ sadā ||
+
 kaṣāyatailājyakṛtaiḥ subheṣajaiḥ | ssukhoṣṇagaṇḍūṣaviśaṃṣaṇairjayet || 76 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^41] `[p. 326]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^41]
 
 ### upakuśa meṃ gaṇḍūṣa va nasya.
 
-sapippalīsaiṃdhavanāgarānvitaiḥ | sasarṣapaissoṣṇajalapramelitaiḥ ||  
+sapippalīsaiṃdhavanāgarānvitaiḥ | sasarṣapaissoṣṇajalapramelitaiḥ ||
+
 sadaiva gaṇḍūṣavidhirvidhīyatāṃ | ghṛtaṃ sa nasyena phalena 1 pūjitam || 77 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vaidarbhacikitsā.
 
-niśātaśastreṇa vidarbhasaṃjñitaṃ | viśodhayettaddaśanoruveṣṭakam ||  
+niśātaśastreṇa vidarbhasaṃjñitaṃ | viśodhayettaddaśanoruveṣṭakam ||
+
 nipātayetsāramanaṃtaraṃ tataḥ | kriyāssuśītāḥ sakalāḥ prayojayet || 78 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### khalavardhana cikitsā.
 
-athādhikaṃ daṃtamihoddharettato | dahecca mūlaṃ krimidaṃtavatkriyām ||  
+athādhikaṃ daṃtamihoddharettato | dahecca mūlaṃ krimidaṃtavatkriyām ||
+
 vidhāya samyagvidadhīta bheṣajaṃ | galāmayānāṃ daśasaptasaṃkhyayā || 79 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### rohiṇī lakṣaṇa.
 
-galātisaṃśodhanatatparāṃkurai--| ssadoṣaliṃgairupalakṣitāḥ pṛthak ||  
+galātisaṃśodhanatatparāṃkurai--| ssadoṣaliṃgairupalakṣitāḥ pṛthak ||
+
 pṛthaksamastairanilādibhistata--| stathāsṛjaḥ syādiha rohiṇī nṛṇām || 80 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 327]`
-
 ### rohiṇīke sādhyāsādhya vicāra.
 
-svabhāvataḥ kṛcchratarātirohiṇī | svasannipātaprabhavā kaphātmikā ||  
+svabhāvataḥ kṛcchratarātirohiṇī | svasannipātaprabhavā kaphātmikā ||
+
 vivarjayedyā bhiṣajāsṛgutthitā | sukhena sādhyātra vidhirvidhīyate || 81 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sādhyarohiṇīkī cikitsā.
 
-saraktamokṣaiḥ kavalagrahaiḥ śubhaiḥ | sadhūmapānairvamanāvilehanaiḥ ||  
+saraktamokṣaiḥ kavalagrahaiḥ śubhaiḥ | sadhūmapānairvamanāvilehanaiḥ ||
+
 śirovirekaiḥ pratisāraṇādibhi | jayetsvadoṣakramato hi rohiṇīm || 82 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaṇṭhaśālūka lakṣaṇa va cikitsā.
 
-kharaḥ sthiraḥ kaṃṭakasaṃcitaḥ kaphāt | gale bhavaḥ kolaphalāsthisannibhaḥ ||  
+kharaḥ sthiraḥ kaṃṭakasaṃcitaḥ kaphāt | gale bhavaḥ kolaphalāsthisannibhaḥ ||
+
 sakaṃṭhaśālū1ka iti prakīrtitaḥ | tamāśu śastreṇa vidārya śodhayet || 83 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vijihvikā adhijihvikā lakṣaṇa.
 
-raseṃdriyasyopari mūlasaṃbhavāṃ | gale prabaddhāṃ rasanopamāṃkurāṃ ||  
+raseṃdriyasyopari mūlasaṃbhavāṃ | gale prabaddhāṃ rasanopamāṃkurāṃ ||
+
 balāsaraktaprabhavāṃ vijihvikāṃ | vivarjayettāṃ paripākamāgatāṃ || 84 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^42] `[p. 328]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^42]
 
 ### valapalakṣaṇa.
 
-kaphaḥ karotyucchritaśophamāyataṃ | jalānnarodhādadhikaṃ bhayaṃkaram ||  
+kaphaḥ karotyucchritaśophamāyataṃ | jalānnarodhādadhikaṃ bhayaṃkaram ||
+
 vivarjayettaṃ valayaṃ galāmayaṃ | viṣāgniśastrāśanimṛtyukalpitam || 85 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mahālasalakṣaṇa.
 
-kaphānilābhyāṃ śvayathuṃ galotthitaṃ | mahālasākhyaṃ bahuvedanākulam ||  
+kaphānilābhyāṃ śvayathuṃ galotthitaṃ | mahālasākhyaṃ bahuvedanākulam ||
+
 sudustaraśvāsayutaṃ tyajedbudhaḥ | svamarmavicchedanamugravigraham || 86 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ekavṛṃdalakṣaṇa.
 
-balāsaraktaprabhavaṃ sakaṃḍuraṃ | svamanyudeśe śvayathuṃ vidāhinaṃ ||  
+balāsaraktaprabhavaṃ sakaṃḍuraṃ | svamanyudeśe śvayathuṃ vidāhinaṃ ||
+
 muduṃ guruṃ vṛttamihālpavedanam | tamekavṛṃdaṃ pravidārya sādhayet || 87 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vṛndalakṣaṇa.
 
-gale samutthaṃ śvayathuṃ vidāhinaṃ | svavṛttamatyutkaṭapittaraktajam ||  
+gale samutthaṃ śvayathuṃ vidāhinaṃ | svavṛttamatyutkaṭapittaraktajam ||
+
 samunnataṃ vṛndamatijvarānvitam | bhayaṃkaraṃ prāṇaharaṃ vivarjayet || 88 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9880,43 +9620,44 @@ samunnataṃ vṛndamatijvarānvitam | bhayaṃkaraṃ prāṇaharaṃ vivarjaye
 satodabhedapracurāṃcitāṃkurāṃ | ghanonnatāṃ vartinibhāṃ nirodhinīm |  
 tridoṣaliṃgāṃ galajāṃ vivarjayet | sadā śataghnīmiha sārthanāmikām || 89 ||
 
-`[p. 329]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śilātu gilāyu lakṣaṇa.
 
-galodbhavaṃ graṃthimihālpavedanaṃ | balāsaraktātmakamūṣmasaṃyutam ||  
+galodbhavaṃ graṃthimihālpavedanaṃ | balāsaraktātmakamūṣmasaṃyutam ||
+
 vilagnasikthopamamāśu sādheya--| dvidārya śastreṇa śilātusaṃjñikam || 90 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### galavidradhi va galaughalakṣaṇa.
 
-sa vidradhirvidradhireva sarvajo | gale nṛṇāṃ prāṇaharastathāparam ||  
+sa vidradhirvidradhireva sarvajo | gale nṛṇāṃ prāṇaharastathāparam ||
+
 kaphāsragutthaṃ śvayathuṃ nirodhato | gale galaughaṃ jvaradāhasaṃyutam || 91 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### svaraghnalakṣaṇa.
 
-balāsasaṃruddhaśirāsu māruta--| pravṛtyabhāvācchvasitaśramānvitaṃ ||  
+balāsasaṃruddhaśirāsu māruta--| pravṛtyabhāvācchvasitaśramānvitaṃ ||
+
 hatasvaraḥ śuṣkagalo vilagnava--| dbhavetsvaraghnāmayapīḍito naraḥ || 92 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### māṃsa roga māṃsatāna lakṣaṇa
 
-gale tanoti śvayathuṃ kramāt kramāt | tridoṣaliṃgocchrayavedanākulam ||  
-sa māṃsarogākhyagalāmayaṃ nṛṇāṃ | vināśakṛttīvraviṣoragopamam || 93 ||
+gale tanoti śvayathuṃ kramāt kramāt | tridoṣaliṃgocchrayavedanākulam ||
 
-`[p. 330]`
+sa māṃsarogākhyagalāmayaṃ nṛṇāṃ | vināśakṛttīvraviṣoragopamam || 93 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### galāmaya cikitsā va tālurogavarṇanapratijñā.
 
-galāmayaṃ chardananasyalepana--| pralepagaṇḍūṣaviśeṣarūpaṇaiḥ ||  
+galāmayaṃ chardananasyalepana--| pralepagaṇḍūṣaviśeṣarūpaṇaiḥ ||
+
 jayedatastālugatāmayāṃtaraṃ | bravīmi tallakṣaṇataścikitsitaiḥ || 94 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -9925,130 +9666,140 @@ jayedatastālugatāmayāṃtaraṃ | bravīmi tallakṣaṇataścikitsitaiḥ ||
 
 ### galaśuṃḍikā galaśuṃḍī lakṣaṇa.
 
-asṛkkaphābhyāmiha tālumūlajaṃ | pravṛddhadīrghāyataśophamunnatam ||  
+asṛkkaphābhyāmiha tālumūlajaṃ | pravṛddhadīrghāyataśophamunnatam ||
+
 sakāsatṛṣṇāśvasanaiḥ samanvitam | vadaṃti saṃto galaśuṃḍikāmayam || 95 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### jalaśuṃḍikā cikitsā va tuṇḍikerīlakṣaṇa va cikitsā.
 
-vibhidya śastreṇa tamāśu sādhayet | kaṭutrikaiḥ kuṣṭhakuṭannaṭānvitaiḥ ||  
+vibhidya śastreṇa tamāśu sādhayet | kaṭutrikaiḥ kuṣṭhakuṭannaṭānvitaiḥ ||
+
 sa dāhavṛttonnataśophalakṣaṇaṃ | sa tuṇḍikerīmapi khaṇḍayebdudhaḥ || 96 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### adhruṣa lakṣaṇa va cikitsā.
 
-jvarātidāhapracuro'ti raktaja--| ssaraktavarṇaḥ śvayathurmṛdustathā ||  
-taṃ tāludeśodbhavamadhruṣaṃ jayet | sa śastrakarmapratisāraṇādibhiḥ || 97 ||
+jvarātidāhapracuro'ti raktaja--| ssaraktavarṇaḥ śvayathurmṛdustathā ||
 
-`[p. 331]`
+taṃ tāludeśodbhavamadhruṣaṃ jayet | sa śastrakarmapratisāraṇādibhiḥ || 97 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kacchapalakṣaṇa va cikitsā.
 
-sa kacchapaḥ kacchapavatkaphādbhavet | satāluśopho vigatātivedanaḥ ||  
+sa kacchapaḥ kacchapavatkaphādbhavet | satāluśopho vigatātivedanaḥ ||
+
 tamāśu viśramya viśodhayetsadā | phalatrikaṭyūṣaṇaitalaiṃsadhaivaḥ || 98 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### raktārbuda lakṣaṇa va māṃsasaṃghāta lakṣaṇa.
 
-svatālumadhye rudhirārbudaṃ bhavet | pratītaraktāṃbujasaprabhaṃ mahat ||  
+svatālumadhye rudhirārbudaṃ bhavet | pratītaraktāṃbujasaprabhaṃ mahat ||
+
 tathaiva duṣṭaṃ piśitaṃ cayaṃ gataṃ | sa māṃsasaṃghātagalo vivedanaḥ || 99 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### tālupuṣṇappaṭa lakṣaṇa.
 
-aruk sthiraḥ kolaphalopamākṛti--| rbalāsamedaḥ prabhavo'lpavedanaḥ ||  
+aruk sthiraḥ kolaphalopamākṛti--| rbalāsamedaḥ prabhavo'lpavedanaḥ ||
+
 satālujaḥ puṣpaṭakastamāmayaṃ | vidārya yogaiḥ pratisārayet bhṛśam || 100 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### tālu śoṣa lakṣaṇa.
 
-vidāryate tālu viśuṣyati sphuṭaṃ | bhavenmahāśvāsayuto'tirūkṣajaḥ ||  
-satāluśoṣo ghṛtatailamiśritaiḥ | kriyāḥ prakuryādiha vātapittayoḥ || 101 ||
+vidāryate tālu viśuṣyati sphuṭaṃ | bhavenmahāśvāsayuto'tirūkṣajaḥ ||
 
-`[p. 332]`
+satāluśoṣo ghṛtatailamiśritaiḥ | kriyāḥ prakuryādiha vātapittayoḥ || 101 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### tālupāka lakṣaṇa.
 
-mahoṣmaṇā kopitapittamutkaṭaṃ | karoti tālunyatipākamadbhutam ||  
+mahoṣmaṇā kopitapittamutkaṭaṃ | karoti tālunyatipākamadbhutam ||
+
 sa tālupākaḥ paṭhito jinottamaiḥ | tamāśu pittakriyayaiva sādhayet || 102 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sarvamukhagatarogavarṇanapratijñā.
 
-nigadya tāluprabhavaṃ navāmayaṃ | mukhe'khile taṃ caturaṃ bravīmyaham ||  
+nigadya tāluprabhavaṃ navāmayaṃ | mukhe'khile taṃ caturaṃ bravīmyaham ||
+
 pṛthagvicārīti viśeṣanāmakaṃ tridoṣajaṃ sarvasaraṃ tathāparam || 103 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vicārī lakṣaṇa |
 
-vidāhapūtyānanapākasaṃyutaḥ | pratā1navānutkaṭapittakopajaḥ ||  
+vidāhapūtyānanapākasaṃyutaḥ | pratā1navānutkaṭapittakopajaḥ ||
+
 bhavedvicārī pratipādito jinai--| rmahājvarassarvagato bhayaṃkaraḥ || 104 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bātaja sarvasara mukhapāka lakṣaṇa |
 
-satodabhedapracurātivedanaiḥ | sarūkṣavisphoṭagaṇairmukhāmayaiḥ ||  
+satodabhedapracurātivedanaiḥ | sarūkṣavisphoṭagaṇairmukhāmayaiḥ ||
+
 samanvitassarvasarassavātaja--| stabhāmayaṃ vātaharauṣadhairjayet || 105 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^43] `[p. 333]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^43]
 
 ### pittaja sarvasara lakṣaṇa |
 
-sa dāhapākajvarasaṃyutairmukhaṃ | saraktavisphoṭagaṇaiścitaṃ yadā ||  
+sa dāhapākajvarasaṃyutairmukhaṃ | saraktavisphoṭagaṇaiścitaṃ yadā ||
+
 sa pittajaḥ sarvasaro'tra vaktraja--stamāśu pittaghnavarauṣadhairjayet || 106 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphaja sarvasara lakṣaṇa |
 
-kharaissuśītairatikaṇḍurairghanai--| ravedanaiḥ sphoṭagaṇaiḥ supicchilaiḥ ||  
+kharaissuśītairatikaṇḍurairghanai--| ravedanaiḥ sphoṭagaṇaiḥ supicchilaiḥ ||
+
 citaṃ mukhaṃ sarvasaro balāsajaḥ | kaphāpahaistaṃ samupācaredbhiṣak || 107 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sarva sarvasararoga cikitsā |
 
-sapittaraktānakhilānmukhāmayān | jayedvirekaiḥ rudhirapramokṣaṇaiḥ ||  
+sapittaraktānakhilānmukhāmayān | jayedvirekaiḥ rudhirapramokṣaṇaiḥ ||
+
 marutkaphotthānvamanaiḥ sudhūmakai--śśirovirekaiḥ kavailaḥ prasāraṇaiḥ || 108 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### madhūkādi dhūpana varti |
 
-madhūkarājādananiṃbaseṃgudī | palāśasairaṇḍakamajjamiśritaiḥ ||  
+madhūkarājādananiṃbaseṃgudī | palāśasairaṇḍakamajjamiśritaiḥ ||
+
 sakuṣṭhamāṃsīsuradāruguggula | pratītasarjjārdrakasā2rivādibhiḥ || 109 ||
 
-supiṣṭakalkaiḥ praviliptapaṭṭakaṃ | viveṣṭya varti varavṛttagarbhiṇīm ||  
-viśoṣitāṃ prajvalitāgradhūmikāṃ vidhāya vaktraṃ satataṃ pradhūpayet || 110 ||
+supiṣṭakalkaiḥ praviliptapaṭṭakaṃ | viveṣṭya varti varavṛttagarbhiṇīm ||
 
-[^44] `[p. 334]`
+viśoṣitāṃ prajvalitāgradhūmikāṃ vidhāya vaktraṃ satataṃ pradhūpayet || 110 ||[^44]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mukharoga nāśaka dhūpa.
 
-tathaiva daṃtī kiṇihī sahiṃgudī | sureṃdrakāṣṭhaiḥ saralaiśca dhūpayet ||  
+tathaiva daṃtī kiṇihī sahiṃgudī | sureṃdrakāṣṭhaiḥ saralaiśca dhūpayet ||
+
 sagugguludhyāmakamāṃsikāguru--| praṇītasūkṣmāmaricaistathāparaiḥ || 111 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mukharoganāśaka yogāṃtaraṃ
 
-ayaṃ hi dhūpaḥ kaphavātaroganut | ghṛtena yuktaḥ sakalān jayatyapi ||  
+ayaṃ hi dhūpaḥ kaphavātaroganut | ghṛtena yuktaḥ sakalān jayatyapi ||
+
 sadaiva jātīkusumāṃkurānvitaḥ | kaṣāyagomūtragaṇo mukhāmayān || 112 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10065,8 +9816,6 @@ payaścatuḥprasthapalaṃ ca yaṣṭikaṃ | pacedidaṃ nasyamanekarogajit |
 sahārimedāmalakābhayāsanaiḥ | kaṣāyakalkai rajanīkaṭutrikaiḥ |  
 vipakvatailaṃ payasā jayatyalaṃ | sa nasyagaṇḍūṣavidhānato gadān || 114 ||
 
-`[p. 335]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sureṃdrakāṣṭādi yoga.
@@ -10078,30 +9827,32 @@ piban samūtraṃ dharaṇāṃśasaṃmitaṃ | pṛthak pṛthakcchleṣmamukh
 
 ### sarva mukharoga cikitsā saṃgraha |
 
-kimucyate vaktragatāmayauṣadhaṃ | kaphānilaghraṃ satataṃ prayojayet ||  
+kimucyate vaktragatāmayauṣadhaṃ | kaphānilaghraṃ satataṃ prayojayet ||
+
 sa nasya gaṇḍūṣavilepasāraṇa--| pradhūpanodyatkabalāni śāstravit || 116 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mukharogīko pathyabhojana |
 
-samudgayūṣaiḥ saghṛtaissalāvaṇaiḥ khalaissayūṣaiḥ kaṭukauṣadhānvitaiḥ ||  
+samudgayūṣaiḥ saghṛtaissalāvaṇaiḥ khalaissayūṣaiḥ kaṭukauṣadhānvitaiḥ ||
+
 kaṣāyatiktādhikaśākasaṃyutai--| rihaikavāraṃ laghu bhojanaṃ bhavet || 117 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mukhagata asāghyaroga |
 
-iti prayatnātkathitā mukhāmayāḥ | ṣaḍuttarāḥ ṣaṣṭhirihātmasaṃkhyayā ||  
-tatastu teṣvoṣṭhagatā vivarjyāstridoṣamāṃsakṣatajodbhavāstrayaḥ || 118 ||
+iti prayatnātkathitā mukhāmayāḥ | ṣaḍuttarāḥ ṣaṣṭhirihātmasaṃkhyayā ||
 
-`[p. 336]`
+tatastu teṣvoṣṭhagatā vivarjyāstridoṣamāṃsakṣatajodbhavāstrayaḥ || 118 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### daṃtagata asādhyaroga |
 
-svadaṃtamūleṣvapi varjanīyau | tridoṣaliṃgau gatiśauṣirau parau ||  
+svadaṃtamūleṣvapi varjanīyau | tridoṣaliṃgau gatiśauṣirau parau ||
+
 tathaiva daṃtaprabhavāstato'pare | sadālanaśyāmalabhaṃjanairdvijāḥ || 119 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10110,96 +9861,104 @@ tathaiva daṃtaprabhavāstato'pare | sadālanaśyāmalabhaṃjanairdvijāḥ ||
 
 ### kaṃṭhagata va sarvagata asādhya roga
 
-raseṃdriye cāpyalasaṃ mahāgadaṃ | vivarjayettālugataṃ tathārbudaṃ ||  
+raseṃdriye cāpyalasaṃ mahāgadaṃ | vivarjayettālugataṃ tathārbudaṃ ||
+
 gale svaraghnaṃ valayaṃ saṃbṛdam | mahālasaṃ māṃsacayaṃ ca rohiṇīm || 120 ||
 
-galaughamapyugrataraṃ śataghnikaṃ | bhayapradaṃ sarvagataṃ vicāriṇam ||  
+galaughamapyugrataraṃ śataghnikaṃ | bhayapradaṃ sarvagataṃ vicāriṇam ||
+
 navottarānbaktragatāmayāndaśa | prayatnatastān pravicārya varjayet || 121 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### atha netrarogādhikāra.
 
-ataḥ paraṃ netragatāmayānbravī--| myaśeṣataḥ saṃbhavakāraṇāśritān ||  
+ataḥ paraṃ netragatāmayānbravī--| myaśeṣataḥ saṃbhavakāraṇāśritān ||
+
 viśeṣatallakṣaṇataścikitsitānasādhyasādhyānakhilakramānvitān || 122 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### netrakā pradhānatva.
 
-mukhyaṃ śarīrārddhamathākhilaṃ mukhaṃ | mukhe'pi netrādhikatāṃ vadaṃti tat ||  
-ttathaiva netradvayahīna mānuṣa--| svarūpamānastamasāvaguṃṭhitaḥ || 123 ||
+mukhyaṃ śarīrārddhamathākhilaṃ mukhaṃ | mukhe'pi netrādhikatāṃ vadaṃti tat ||
 
-`[p. 337]`
+ttathaiva netradvayahīna mānuṣa--| svarūpamānastamasāvaguṃṭhitaḥ || 123 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### netrarogaṃ kī saṃkhyā.
 
-tatastu tadrakṣaṇameva śobhanaṃ | yathārthanetreṃdriyabādhakāśubhāḥ ||  
+tatastu tadrakṣaṇameva śobhanaṃ | yathārthanetreṃdriyabādhakāśubhāḥ ||
+
 ṣaḍuttarāḥ saptatireva saṃkhyayā | durāmayāstān samupācaredbhiṣak || 124 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### netrarogake kāraṇa.
 
-jalapraveśādatitaptadehinaḥ | sthirāsanāt saṃ1kramaṇācca ghamartaḥ ||  
+jalapraveśādatitaptadehinaḥ | sthirāsanāt saṃ1kramaṇācca ghamartaḥ ||
+
 vyavāyanidrākṣatisūkṣmadarśanā--| drajo vidhūmaśramabāṣpa2nigrahāt || 125 ||
 
-śirotirūkṣādatirūkṣabhojanāt | purīṣamūtrānilavegadhāraṇāt ||  
+śirotirūkṣādatirūkṣabhojanāt | purīṣamūtrānilavegadhāraṇāt ||
+
 palāṃḍurājīlaśunārdrabhakṣaṇā--| dbhavaṃti netre vividhāḥ svadoṣajāḥ || 126 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### netra rogoṃke āśraya |
 
-atastu teṣāṃ trividhāstathāśrayāḥ | samaṇḍalānyatra ca saṃdhayo'pare ||  
+atastu teṣāṃ trividhāstathāśrayāḥ | samaṇḍalānyatra ca saṃdhayo'pare ||
+
 bhavaṃti netre paṭalāni tānyalaṃ | pṛthak pṛthak paṃca ṣaḍeva ṣaṭpunaḥ || 127 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^45] [^46] `[p. 338]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^45] [^46]
 
 ### paṃcamaṃḍala ṣaṭ saṃdhi.
 
-svapakṣmavartmadvayaśuklakṛṣṇasa--| dviśeṣadṛṣṭyāśrayamaṇḍalāni tat ||  
+svapakṣmavartmadvayaśuklakṛṣṇasa--| dviśeṣadṛṣṭyāśrayamaṇḍalāni tat ||
+
 dvayośca saṃdhāvapi saṃdhayastataḥ | kamīnikāpāṃgagatau tathāparau || 128 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ṣaṭ paṭala |
 
-ime ca sākṣātpaṭale svavartmani | tathaiva catvāryapi cakṣuṣaḥ puṭam ||  
+ime ca sākṣātpaṭale svavartmani | tathaiva catvāryapi cakṣuṣaḥ puṭam ||
+
 bhavecca ghoraṃ timiraṃ ca yeṣu tat | viśeṣatassarvagatāmayānbruve || 129 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### abhiṣyaṃdavarṇanapratijñā |
 
-samastanetrāmayakāraṇāśrayān | bravīmyabhiṣyaṃdaviśeṣanāmakān ||  
+samastanetrāmayakāraṇāśrayān | bravīmyabhiṣyaṃdaviśeṣanāmakān ||
+
 vicā2rya tatpūrṇamupakramaṃ ca ta--| dviśeṣadoṣaprabhāvākhilāmayān || 130 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātābhiṣyaṃda lakṣaṇa.
 
-satodabhedapracurātivedanā | viśeṣapāruṣyasaromaharṣaṇam ||  
+satodabhedapracurātivedanā | viśeṣapāruṣyasaromaharṣaṇam ||
+
 himāśrupāto'śiśirābhinaṃdanaṃ | bhavatyabhiṣyaṃda tadeva mārutam || 131 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^47] `[p. 339]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^47]
 
 ### vātābhiṣyaṃda cikitsā.
 
-purāṇasarpiḥ praviliptamakṣita--| dviśeṣavātaghnagaṇaiḥ śrṛtāṃbunā ||  
+purāṇasarpiḥ praviliptamakṣita--| dviśeṣavātaghnagaṇaiḥ śrṛtāṃbunā ||
+
 sukhoṣṇasaṃsvedanamāśu kārayet | pralepayettairahimaissasaiṃdhavaiḥ || 132 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātābhiṣyaṃda meṃ virecana ādi prayoga.
 
-tataśca susnigdhatanuṃ virecayet | sirāvimokṣairapi bastikarmaṇā ||  
+tataśca susnigdhatanuṃ virecayet | sirāvimokṣairapi bastikarmaṇā ||
+
 jayetsanasyaiḥ puṭapākatarpaṇaiḥ | sudhūmanisvedanapatrabaṃdhanaiḥ || 133 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10208,120 +9967,128 @@ jayetsanasyaiḥ puṭapākatarpaṇaiḥ | sudhūmanisvedanapatrabaṃdhanaiḥ
 
 ### pathya bhojanapāna.
 
-phalāmlasaṃbhārasusaṃskṛtaiḥ khalaiḥ | ghṛtaiḥśrṛtakṣīrayutaiśca bhojayet ||  
+phalāmlasaṃbhārasusaṃskṛtaiḥ khalaiḥ | ghṛtaiḥśrṛtakṣīrayutaiśca bhojayet ||
+
 pibetsa bhuktopari saurabhaṃ ghṛtaṃ | sukhoṣṇamalpaṃ tṛṣito jalāṃjalim || 134 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 340]`
-
 ### vātābhiṣyaṃdanāśaka aṃjana.
 
-samātuluṃgāmlakasaiṃdhavaṃ ghṛtaṃ | satailametadvanitāpayo yutam ||  
+samātuluṃgāmlakasaiṃdhavaṃ ghṛtaṃ | satailametadvanitāpayo yutam ||
+
 sanīlikaṃ ghṛ1ṣṭamidaṃ sadaṃjanaṃ | kaṭutrikairdhūpitamaṃjayetsadā || 135 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātābhiṣyaṃdacikitsopasaṃhāra.
 
-bilocanobhdūtamarutkṛtāmayān | prasādhayetproktavidhānato'khilān ||  
+bilocanobhdūtamarutkṛtāmayān | prasādhayetproktavidhānato'khilān ||
+
 yathoktavātāmayasaccikitsita--| praṇītamārgādathavāpi yatnataḥ || 136 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### paittikābhiṣyaṃda lakṣaṇa.
 
-vidāhapākaprabaloṣmatādhika--| prabāṣpadhūmāyanasoṣṇavāritā ||  
+vidāhapākaprabaloṣmatādhika--| prabāṣpadhūmāyanasoṣṇavāritā ||
+
 tṛṣā bubhukṣānanapītabhāvatā | bhavaṃtyabhiṣyaṃdagaṇe tu paittike || 137 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### paittikābhiṣyaṃdacikitsā.
 
-ghṛtaṃ prapāya prathamaṃ mṛdūkṛtaṃ | viśodhayettatra śirāṃ vimokṣayet ||  
+ghṛtaṃ prapāya prathamaṃ mṛdūkṛtaṃ | viśodhayettatra śirāṃ vimokṣayet ||
+
 tryahācca dugdhodbhava sarpiṣā śiro--virecayettarpaṇamāśu yojayet || 138 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^48] `[p. 341]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^48]
 
 ### pittābhiṣyaṃdameṃ lepa va rasakriyā.
 
-mṛṇālakalhārakapadmakotpala--| pradhānadugdhāṃghripaśrṛṃgicaṃdanaiḥ ||  
+mṛṇālakalhārakapadmakotpala--| pradhānadugdhāṃghripaśrṛṃgicaṃdanaiḥ ||
+
 payonupiṣṭaiḥ ghṛtaśarkarāyutaiḥ | pralepayettairvitaredrasakriyām || 139 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṃjana.
 
-sucūrṇitaṃ śaṃkhamiha stanāṃbunā | vighaṭṭayedāyasabhājanadvaye ||  
+sucūrṇitaṃ śaṃkhamiha stanāṃbunā | vighaṭṭayedāyasabhājanadvaye ||
+
 muhurmuhuśśarkarayā sudhūpitaṃ | sadāṃjayetpittakṛtā{??}kṣiṇi || 140 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### akṣidāha cikitsā.
 
-sayaṣṭikalkaṃ paya eva māhiṣaṃ | vigālitaṃ śītalamiṃdusaṃyutam ||  
+sayaṣṭikalkaṃ paya eva māhiṣaṃ | vigālitaṃ śītalamiṃdusaṃyutam ||
+
 niṣevayedakṣividāhabādhite | ghṛtena pauṃḍrekṣurasena vā punaḥ || 141 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pittābhiṣyadaṃ meṃ pathyabhojana.
 
-pibedyavāgūṃ payasā susādhitāṃ | ghṛtaplutāṃ śarkarayā samanvitāṃ ||  
+pibedyavāgūṃ payasā susādhitāṃ | ghṛtaplutāṃ śarkarayā samanvitāṃ ||
+
 samudgayūṣaṃ ghṛtamiśrapāyasaṃ | samudgayūṣodanameva vāśanam || 142 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 342]`
-
 ### pittābhiṣyaṃda meṃ pathyaśāka va jala.
 
-kaṣāyatiktairmadhuraissuśītalaiḥ | vipakvaśākairiha bhojayennaram ||  
+kaṣāyatiktairmadhuraissuśītalaiḥ | vipakvaśākairiha bhojayennaram ||
+
 pibejjalaṃ caṃdanagaṃdhabaṃdhuraṃ | hitaṃ mitaṃ puṣpaghanādhivāsitam || 143 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pittajasarvākṣiroga cikitsā.
 
-kiyaṃta evākṣigatāmayā nṛṇāṃ | pratītapittaprabhavā vidāhinaḥ ||  
+kiyaṃta evākṣigatāmayā nṛṇāṃ | pratītapittaprabhavā vidāhinaḥ ||
+
 tatastu tānśītalasarvakarmaṇā | prasādhayetpittacikitsitena vā || 144 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### raktajābhiṣyaṃda lakṣaṇa.
 
-salohitaṃ vaktramathākṣilohitaṃ | pratānarājīpariveṣṭitaṃ yathā ||  
+salohitaṃ vaktramathākṣilohitaṃ | pratānarājīpariveṣṭitaṃ yathā ||
+
 sapittaliṃgānyapi yatra lohitaṃ | bhavedabhiṣyaṃda iti prakīrtitaḥ || 145 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### raktajābhiṣyaṃda cikitsā |
 
-tamāśu pittakriyayā prasādhaye--| dasṛgvimokṣairapi śodhanādibhiḥ ||  
+tamāśu pittakriyayā prasādhaye--| dasṛgvimokṣairapi śodhanādibhiḥ ||
+
 sadaiva pittāsrasamudbhavāngadā--| naśeṣaśītakriyayā samācaret || 146 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphajābhiṣyaṃda lakṣaṇa.
 
-pradehaśītātigurutvaśophatā | sutīvrakaṇḍūrahimābhikāṃkṣaṇam ||  
-sapicchilāsrāvasamudbhavaḥ kaphā--| dbhavantyabhiṣyaṃdavikāranāmani || 147 ||
+pradehaśītātigurutvaśophatā | sutīvrakaṇḍūrahimābhikāṃkṣaṇam ||
 
-`[p. 343]`
+sapicchilāsrāvasamudbhavaḥ kaphā--| dbhavantyabhiṣyaṃdavikāranāmani || 147 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphajābhiṣyaṃda kī cikitsā.
 
-tamapyabhīkṣṇaṃ śiraso virecanaiḥ | sirāvimokṣairatirūkṣatāpanaiḥ ||  
+tamapyabhīkṣṇaṃ śiraso virecanaiḥ | sirāvimokṣairatirūkṣatāpanaiḥ ||
+
 phalatrikatryūṣaṇasārdrakadravaiḥ | pralepayetsoṣṇagavāṃbupeṣitaiḥ || 148 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphābhiṣyaṃdameṃ āścotana va seka.
 
-sasaiṃdhavaissoṣṇatarairmuhurmuhu--| rbhavetsadāścotanameva śobhanam ||  
+sasaiṃdhavaissoṣṇatarairmuhurmuhu--| rbhavetsadāścotanameva śobhanam ||
+
 punarnavāṃghriprabhavaiḥ sasaiṃdhavai | rasairniṣiṃcetkapharuddhalocanam || 149 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10335,37 +10102,40 @@ saśigrumūlārdrakakuṣṭasaiṃdhavaiḥ | prayojayetsatkabalānyanaṃtaram
 
 ### kaphābhiṣyaṃda meṃ puṭapāka.
 
-puṭaprapākairātitakṣṇirūkṣajaiḥ | kaṣāyasakṣāragaṇairgavāṃbubhiḥ ||  
+puṭaprapākairātitakṣṇirūkṣajaiḥ | kaṣāyasakṣāragaṇairgavāṃbubhiḥ ||
+
 niśādvayatryūṣaṇakuṣṭhasarṣapa | prapiṣṭakalkairlulitaiḥ sugālitaiḥ || 151 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 344]`
-
 ### mātuluṃgādyaṃjana.
 
-samātuluṃgāmlakasaiṃdhavānvitaṃ | niśābhayānāgarapippalītrayam ||  
+samātuluṃgāmlakasaiṃdhavānvitaṃ | niśābhayānāgarapippalītrayam ||
+
 vighaṭṭayedujjvalatāmrabhājane | harītakītelasudhūpitaṃ muhuḥ || 152 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### muruṃgyāṃjana.
 
-tathā muruṃgī surasārdrakadravai--| rmaṇicchilā māgadhikā mahauṣadham ||  
+tathā muruṃgī surasārdrakadravai--| rmaṇicchilā māgadhikā mahauṣadham ||
+
 vimardayettadvadihapradhūpitaṃ | sadāṃjanaṃ śleṣmakṛtākṣirogiṇāṃ || 153 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphaja sarvanetrarogoṃke cikitsā saṃgraha.
 
-kaphodbhavānakṣigatākhilāmayā--| nupācareduktasamastabheṣajaiḥ ||  
+kaphodbhavānakṣigatākhilāmayā--| nupācareduktasamastabheṣajaiḥ ||
+
 viśeṣataḥ komalaśigrupallava--| pradhānajātīpuṭapākasadrasaiḥ || 154 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphābhiṣyaṃda meṃ paththa bhojana.
 
-kaphātiyuktetikaṭuprayogai--| rviśuṣkaśākairahimairvirūkṣitaiḥ ||  
+kaphātiyuktetikaṭuprayogai--| rviśuṣkaśākairahimairvirūkṣitaiḥ ||
+
 tryahāttryahāt prātarupoṣitaṃ naraṃ | ghṛtānnamalpaṃ laghubhojayetsakṛt || 155 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10374,8 +10144,6 @@ tryahāttryahāt prātarupoṣitaṃ naraṃ | ghṛtānnamalpaṃ laghubhojayet
 
 pivedasau kuṣṭaharītakīghanaiḥ | śrṛtoṣṇamalpaṃ jalamakṣirogavān |  
 kaṭūṣṇasadbhaṣajasiddhameva vā | hitaṃ manohāriṇamāḍhakīrasam || 156 ||
-
-`[p. 345]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -10388,37 +10156,40 @@ svadoṣabhedairjanayaṃti durjayān | parānadhīmanthanasaṃbhidhānakān ||
 
 ### adhimaṃthakā sāmānya lakṣaṇa.
 
-bhṛśaṃ samutpāṭhya ta eva locanaṃ | muhu muhurmathyata eva sāṃpratam ||  
+bhṛśaṃ samutpāṭhya ta eva locanaṃ | muhu muhurmathyata eva sāṃpratam ||
+
 śiro'rdhamapyugratarātivedanam | bhavedadhīmanthaviśeṣalakṣaṇam || 158 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### adhimaṃthomeṃ dṛṣṭināśa kī avadhi.
 
-kaphātmako vātikaraktajau kramāt | sasaptaṣaṭpaṃcabhireva vā tribhiḥ ||  
+kaphātmako vātikaraktajau kramāt | sasaptaṣaṭpaṃcabhireva vā tribhiḥ ||
+
 kriyāvihīnāḥ kṣapayaṃti te dṛśaṃ | pratāpavān paittika eva tatkṣaṇāt || 159 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### adhiṃmathacikitsā.
 
-atastu dṛṣṭikṣayakāraṇāmayān | sato hyadhīmanthaguṇānvicārya tān ||  
-cikitsitaiśśīghramiha prasādhaye--| dbhayaṃkarān syaṃdaviśeṣabheṣajaiḥ || 160 ||
+atastu dṛṣṭikṣayakāraṇāmayān | sato hyadhīmanthaguṇānvicārya tān ||
 
-`[p. 346]`
+cikitsitaiśśīghramiha prasādhaye--| dbhayaṃkarān syaṃdaviśeṣabheṣajaiḥ || 160 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### hatādhimaṃtha lakṣaṇa.
 
-bhavedadhīmantha upekṣito'nila--| prabhūtarogo'kṣinipātayatyalaṃ ||  
+bhavedadhīmantha upekṣito'nila--| prabhūtarogo'kṣinipātayatyalaṃ ||
+
 asādhya eṣo'dhika vedanākulo | hatādhimantho bhuvi viśruto gadaḥ || 161 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śophayukta, śopharahita netrapāka lakṣaṇa.
 
-pradehakaṇḍvāsravadāhasaṃyutaḥ | prapakvabiṃbīphalasannibho mahān ||  
+pradehakaṇḍvāsravadāhasaṃyutaḥ | prapakvabiṃbīphalasannibho mahān ||
+
 saśophakaḥ syādakhilākṣipāka+i--| tyathāparaḥ śophavihīnalakṣaṇaḥ || 162 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10435,8 +10206,6 @@ karoti paryāyata eva vedanāṃ | sa paryayassyādiha vātakopataḥ || 163 ||
 yadākṣi saṃkuṃcitavartmadāruṇaṃ | nirīkṣituṃ rūkṣatarāvilātmakaṃ |  
 na caiva śaknotyanilaprakopato | viśuṣkapākaprahataṃ tadādiśet || 164 ||
 
-`[p. 347]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### anyato vāta lakṣaṇa.
@@ -10448,63 +10217,68 @@ karoti manyāsvapi tīvravedanāṃ | tamanyato vātamuśanti saṃtatam || 165 
 
 ### āmlādhyuṣita lakṣaṇa.
 
-vidāhināmlena niṣevitena ta--| dvipacyate locanameva sarvataḥ ||  
+vidāhināmlena niṣevitena ta--| dvipacyate locanameva sarvataḥ ||
+
 salohitaṃ śophayutaṃ vidāhava--| dbhavettadāmlādhyuṣitastu raktataḥ || 166 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śirotpāta lakṣaṇa.
 
-yadakṣirājyo hi bhavaṃti lohitāḥ | savedanā vāṣyathavā vivedanāḥ ||  
+yadakṣirājyo hi bhavaṃti lohitāḥ | savedanā vāṣyathavā vivedanāḥ ||
+
 muhurvisṛjyantyasṛjaḥ prakopato | bhavecchirotpāta itīrito gadaḥ || 167 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śirāpraharṣa lakṣaṇa.
 
-yadā śirotpāta upekṣito nṛṇāṃ | śirāpraharṣo bhavatīha nāmataḥ ||  
-tataḥ sravatyacchamajasramāsrabo | naro na śaknotyabhilakṣituṃ kṣaṇam || 168 ||
+yadā śirotpāta upekṣito nṛṇāṃ | śirāpraharṣo bhavatīha nāmataḥ ||
 
-`[p. 348]`
+tataḥ sravatyacchamajasramāsrabo | naro na śaknotyabhilakṣituṃ kṣaṇam || 168 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### netrarogoṃkā upasaṃhāra.
 
-iti prayatnāddaśasaptasaṃkhyayā | pratītarogānnayanākhilāśrayān ||  
+iti prayatnāddaśasaptasaṃkhyayā | pratītarogānnayanākhilāśrayān ||
+
 vicārya tatsādhanasādhyabhedavi--| dviśeṣatassyaṃdacikitsitairjayet || 169 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### saṃdhyādigata netraroga varṇana pratijñā.
 
-atotra netrāmayamāśritāmayā--| nasādhyasādhyakramataścikitsitaiḥ ||  
+atotra netrāmayamāśritāmayā--| nasādhyasādhyakramataścikitsitaiḥ ||
+
 bravīmi tallakṣaṇataḥ pṛthak pṛthak | vicārya saṃdhyādigatānsvasaṃkhyayā || 170 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### saṃdhigatanavavidha roga va parvaṇī lakṣaṇa |
 
-navaiba netrākhilasaṃdhijāmayā | yathākramāttān sacikitsitān bruve ||  
+navaiba netrākhilasaṃdhijāmayā | yathākramāttān sacikitsitān bruve ||
+
 calātimṛdvī nirujātilohitā | matātra saṃdhau piṭakā tu parvaṇī || 171 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### alajī lakṣaṇa,
 
-kaphādatisrāvayuto'tivedanaḥ | sakṛṣṇavarṇaḥ kaṭhinaśca saṃdhijaḥ ||  
-bhavedatigraṃthirihālajī gadaḥ | sa eva śophaḥ paripākamāgataḥ || 172 ||
+kaphādatisrāvayuto'tivedanaḥ | sakṛṣṇavarṇaḥ kaṭhinaśca saṃdhijaḥ ||
 
-`[p. 349]`
+bhavedatigraṃthirihālajī gadaḥ | sa eva śophaḥ paripākamāgataḥ || 172 ||
 
 ### pūyālasa, kaphopanāha lakṣaṇa.
 
-satodabhedo bahupūyasaṃsravī | bhavetsa pūyālasa ityathāparaḥ ||  
+satodabhedo bahupūyasaṃsravī | bhavetsa pūyālasa ityathāparaḥ ||
+
 svadṛṣṭisaṃdhau na vipakvavān mahā--| nudīrito graṃthirihālpavedanaḥ || 173 ||
 
 ### kaphajasrāva lakṣaṇa.
 
-kaphopanāho bhavatīha saṃjñayā | sa eva pakvo bahupūyasaṃstravāt ||  
+kaphopanāho bhavatīha saṃjñayā | sa eva pakvo bahupūyasaṃstravāt ||
+
 sapūyasaṃstrāvaviśeṣanāmakaḥ | sitaṃ viśuṣkaṃ bahulātipicchilam || 174 ||
 
 ### pittajasrāva va raktajasrāvalakṣaṇa.
@@ -10514,215 +10288,230 @@ saśoṇitaḥ śoṇitasaṃbhavo yataścaturvidhāḥ srāvagapadā udīritā�
 
 ### kṛmigraṃthi lakṣaṇa.
 
-svavartmajātāḥ krimayo'tha śuklajāḥ | prakurvate graṃthimatīva kaṇḍuram ||  
+svavartmajātāḥ krimayo'tha śuklajāḥ | prakurvate graṃthimatīva kaṇḍuram ||
+
 svasaṃdhideśe nijanāmalakṣaṇaiḥ | samastasaṃdhiprabhavāḥ prakīrtitāḥ || 176 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vartmagatarogavarṇanapratijñā.
 
-ataḥparaṃ vartmagatāmayānbruve | svadoṣabhedākṛtināmasaṃkhyayā ||  
-viśeṣatastaiḥ saha sādhyasādhana--| pradhānasiddhāṃtasamuddhatauṣadhaiḥ || 177 ||
+ataḥparaṃ vartmagatāmayānbruve | svadoṣabhedākṛtināmasaṃkhyayā ||
 
-`[p. 350]`
+viśeṣatastaiḥ saha sādhyasādhana--| pradhānasiddhāṃtasamuddhatauṣadhaiḥ || 177 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### utsaṃginī lakṣaṇa.
 
-tridoṣajeyaṃ piṭakāṃtarānanā | baṃhirgataikā varasaṃśritā ghanā ||  
+tridoṣajeyaṃ piṭakāṃtarānanā | baṃhirgataikā varasaṃśritā ghanā ||
+
 svavartmajotsaṃginikātmanāmato | bhavedvikāro bahuvedanākulaḥ || 178 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kuṃbhīkalakṣaṇa.
 
-svavartmajā syātpiṭakā vivedanā | svayaṃ ca kuṃbhīkaphalāsthisannibhā ||  
+svavartmajā syātpiṭakā vivedanā | svayaṃ ca kuṃbhīkaphalāsthisannibhā ||
+
 muhussadādhmāti punaśca bhidyate | kaphātsa kuṃbhīka itīrato gadaḥ || 179 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pothakī lakṣaṇa.
 
-sakaṇḍurastrāvagurutvavedanā bhavaṃti bahvyaḥ piṭakāḥ svavartmajāḥ ||  
+sakaṇḍurastrāvagurutvavedanā bhavaṃti bahvyaḥ piṭakāḥ svavartmajāḥ ||
+
 suraktavarṇāssamasarṣapopamā--| ssadaiva pothavaya iti prakīrtitāḥ || 180 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vartmaśarkarā lakṣaṇa.
 
-kharā mahāsthūlatarā pradūṣaṇā | svavartmakere piṭakāvṛtāparaiḥ ||  
-sasūkṣmakaṇḍūpiṭakāgaṇairbhavet | kaphānilābhyāmiha vartmaśarkarā || 181 ||
+kharā mahāsthūlatarā pradūṣaṇā | svavartmakere piṭakāvṛtāparaiḥ ||
 
-`[p. 351]`
+sasūkṣmakaṇḍūpiṭakāgaṇairbhavet | kaphānilābhyāmiha vartmaśarkarā || 181 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arśavartmakā lakṣaṇa.
 
-tathā ca urvārukabījasannibhāḥ | kharāṃkurāḥ ślakṣṇatarāḥ vivedanāḥ ||  
+tathā ca urvārukabījasannibhāḥ | kharāṃkurāḥ ślakṣṇatarāḥ vivedanāḥ ||
+
 bhavaṃti vartmanyavalokanakṣayāḥ | sadā tadarśo'dhikavartmadehinām || 182 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śuṣkārśa va aṃjananāmikālakṣaṇa.
 
-kharāṃkuro dīrghataro'tidāruṇo | viśuṣkadurnāmagadaḥ svavartmani ||  
+kharāṃkuro dīrghataro'tidāruṇo | viśuṣkadurnāmagadaḥ svavartmani ||
+
 sadāhatāmrā piṭakātikomalā | vivedanā sāṃjananāmikā bhavet || 183 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bahalavartma lakṣaṇa.
 
-kapholvaṇābhiḥ piṭakābhiraṃcitaṃ | sa1varṇayuktābhi samābhi saṃtataḥ ||  
+kapholvaṇābhiḥ piṭakābhiraṃcitaṃ | sa1varṇayuktābhi samābhi saṃtataḥ ||
+
 samaṃtataḥ syāt bahalākhyavartmatā | svayaṃ gurutvānna dadāti vīkṣitum ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vartmabaṃdha lakṣaṇa.
 
-saśophakaṇḍūyutatucchavedanā | sametavartmākṣinirīkṣaṇāvahāt ||  
+saśophakaṇḍūyutatucchavedanā | sametavartmākṣinirīkṣaṇāvahāt ||
+
 yutastadā vartmagatāvabandhako | naro na samyaksakalānnirīkṣate || 185 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^49] `[p. 352]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^49]
 
 ### kliṣṭabartma lakṣaṇa.
 
-samaṃ savarṇaṃ mṛduvedanānvitaṃ | satāmravarṇādhikameva vā sadā ||  
+samaṃ savarṇaṃ mṛduvedanānvitaṃ | satāmravarṇādhikameva vā sadā ||
+
 sravedakasmādrudhiraṃ svavartmato | bhavedidaṃ kliṣṭaviśiṣṭavartmakam || 186 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kṛṣṇakardama lakṣaṇa.
 
-upekṣaṇātkliṣṭamihātmaśoṇitaṃ | dahettataḥ kledamathāpi kṛṣṇatām ||  
+upekṣaṇātkliṣṭamihātmaśoṇitaṃ | dahettataḥ kledamathāpi kṛṣṇatām ||
+
 vrajettataḥ prāhurihākṣibhinnakāḥ | svavedakāḥ kṛṣṇayutaṃ ca kardamam || 187 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śyāmalavartma lakṣaṇa.
 
-sabāhyamaṃtaśca yadāśu vartmanaḥ | prasūnakaṃ śyāmalavarṇakānvitam ||  
+sabāhyamaṃtaśca yadāśu vartmanaḥ | prasūnakaṃ śyāmalavarṇakānvitam ||
+
 vadaṃti tacchyāmalavartmanāmakam | viśeṣataḥ śoṇitapittasaṃbhavam || 188 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### klinnavartma lakṣaṇa.
 
-yadā rujaṃ śūnamihākṣibāhyataḥ | sadaivamaṃtaḥ paripicchiladravam ||  
+yadā rujaṃ śūnamihākṣibāhyataḥ | sadaivamaṃtaḥ paripicchiladravam ||
+
 sravediha klinnaviśiṣṭavartmakam | kaphāsragutthaṃ pravadati tadvidaḥ || 189 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 353]`
-
 ### apariklinnavartmalakṣaṇa.
 
-muhurmuhurdhautamapīha vartma yat | pradihyate tatsahasaiva sāṃpratam ||  
+muhurmuhurdhautamapīha vartma yat | pradihyate tatsahasaiva sāṃpratam ||
+
 apākavatsyādapariprayojitaṃ | kaphodbhavaṃ klinnakavartmanāmakam || 190 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātahatavartma lakṣaṇa.
 
-vimuktasaṃdhipravinaṣṭaceṣṭitaṃ | nimīlyate yasya ca vartma nirbharam ||  
+vimuktasaṃdhipravinaṣṭaceṣṭitaṃ | nimīlyate yasya ca vartma nirbharam ||
+
 bhavedidaṃ vātahatākhyavartmakaṃ | vadaṃti saṃtaḥ suvicārya vātajam || 191 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arbuda lakṣaṇa.
 
-suraktakalpaṃ viṣamaṃ vilaṃbitaṃ | savartmatoṃ'tasthamavedanaṃ ghanam ||  
+suraktakalpaṃ viṣamaṃ vilaṃbitaṃ | savartmatoṃ'tasthamavedanaṃ ghanam ||
+
 bhavedidaṃ graṃthinibhaṃ tadarbudaṃ | bravaṃti doṣāgamavedino budhāḥ || 192 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nimeṣalakṣaṇa
 
-sirāṃ svasaṃdhiprabhavāṃ samāśritaḥ | sa cālayatyāśvanilaśca vartmani ||  
+sirāṃ svasaṃdhiprabhavāṃ samāśritaḥ | sa cālayatyāśvanilaśca vartmani ||
+
 nimeṣanāmāmayamāmanaṃti taṃ | prabhaṃjanotthaṃ sphurasanmuhurmuhuḥ || 193 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### raktārśakṣaṇa
 
-svavartma saṃśritya vivardhate mṛdu--| ssalohito dīrghatarāṃkuro'tiruk ||  
-sa lohitārśo bhavatīha nāmataḥ | prarohati chinnamapīha tatpunaḥ || 194 ||
+svavartma saṃśritya vivardhate mṛdu--| ssalohito dīrghatarāṃkuro'tiruk ||
 
-`[p. 354]`
+sa lohitārśo bhavatīha nāmataḥ | prarohati chinnamapīha tatpunaḥ || 194 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### lagaṇalakṣaṇa
 
-avedano graṃthirapākavānpunaḥ | sa vartmani sthūlataraḥ kaphātmakaḥ ||  
+avedano graṃthirapākavānpunaḥ | sa vartmani sthūlataraḥ kaphātmakaḥ ||
+
 svaliṃgabhedo lagaṇo'tha nāmataḥ | prakīrtito doṣaviśeṣavedibhiḥ || 195 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bisavartmalakṣaṇa
 
-susūkṣmagaṃbhīragatāṃkuro jale | yathā bisaṃ tadvadihāpi vartmani ||  
+susūkṣmagaṃbhīragatāṃkuro jale | yathā bisaṃ tadvadihāpi vartmani ||
+
 sravatyajasraṃ bisavajjalaṃ muhuḥ | sa nāmatastadbisavartma nirdiśet || 196 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pakṣmakopalakṣaṇa
 
-yadaiva pakṣmāṇyativātakopataḥ | pracālitānyakṣi viśaṃti saṃtatam ||  
+yadaiva pakṣmāṇyativātakopataḥ | pracālitānyakṣi viśaṃti saṃtatam ||
+
 tatastu saṃraṃbhavikārasaṃbhavaḥ | sa pakṣmakopo bhavatīha dāruṇaḥ || 197 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vartmarogoṃke upasaṃhāra
 
-itīha vartmāśrayarogasaṃkathā | svadoṣabhedākṛtināmalakṣaṇaiḥ ||  
-athaikaviṃśatyuditātmasaṃkhyayā | prakīrtitāḥ śuklagatāmayānbruve || 198 ||
+itīha vartmāśrayarogasaṃkathā | svadoṣabhedākṛtināmalakṣaṇaiḥ ||
 
-`[p. 355]`
+athaikaviṃśatyuditātmasaṃkhyayā | prakīrtitāḥ śuklagatāmayānbruve || 198 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vistāryarma va śuklārma ke lakṣaṇa
 
-athārma vistāri sanīlalohitaṃ | svaśuklabhāge tanuvistṛtaṃ bhavet ||  
+athārma vistāri sanīlalohitaṃ | svaśuklabhāge tanuvistṛtaṃ bhavet ||
+
 tathaiva śuklārma cirācca vardhate | sitaṃ mṛdu śvetagataṃ tathāparaṃ || 199 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### lohitārma va adhimāṃsārmalakṣaṇa
 
-yadā tu māṃsaṃ pracayaṃ prayātyalaṃ | svalohitārmābujapatrasannibham ||  
+yadā tu māṃsaṃ pracayaṃ prayātyalaṃ | svalohitārmābujapatrasannibham ||
+
 yakṛtsakāśaṃ bahalātivistṛtaṃ | sitāśrayo'sāvadhimāṃsanāmakam || 200 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### snāyu+arma va kṛśa śuktike lakṣaṇa.
 
-sthiraṃ bahusnāyukṛtārma vistṛtaṃ | sirāvṛtaṃ syātpiśitaṃ sitāśrayaṃ ||  
+sthiraṃ bahusnāyukṛtārma vistṛtaṃ | sirāvṛtaṃ syātpiśitaṃ sitāśrayaṃ ||
+
 salohitā ślakṣṇatarāśca viṃdavo | bhavaṃti śukle kṛśaśuktināmakam || 201 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### arjuna va piṣṭakalakṣaṇa.
 
-ekaḥ śaśa1sya kṣatajopamākṛti--| rvyavasthito biṃdurihārjunāmayaḥ ||  
+ekaḥ śaśa1sya kṣatajopamākṛti--| rvyavasthito biṃdurihārjunāmayaḥ ||
+
 sitonnataḥ piṣṭanibhaḥ sitāśrayaḥ | supiṣṭakākhyo vidito vivedanaḥ || 202 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^50] `[p. 356]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^50]
 
 ### śirājāla va śirājapriḍikā lakṣaṇa.
 
-mahatsaraktaṃ kaṭhinaṃ sirātataṃ | śirādijālaṃ bhavatīha śuklajam ||  
+mahatsaraktaṃ kaṭhinaṃ sirātataṃ | śirādijālaṃ bhavatīha śuklajam ||
+
 śirāvṛtā yā piṭakā śirāśritā | sitā siroktān sanarān sirodbhavān || 203 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-mṛdusvakośapratimorubiṃbikā--phalopamo vā nijaśuklabhāgajaḥ ||  
+mṛdusvakośapratimorubiṃbikā--phalopamo vā nijaśuklabhāgajaḥ ||
+
 bhavedbalāsagrathito daśaikajaḥ | ataḥ paraṃ kṛṣṇagatāmayān bruve || 204 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10738,16 +10527,16 @@ tadeva magnaṃ paritassravaddravaṃ | na sādhyametadviditaṃ tu savraṇam |
 
 ### akṣipākātyaya lakṣaṇa.
 
-yadatra doṣeṇa sitena sarvato--| 'sitaṃ tu saṃchādyata eva maṇḍalam ||  
+yadatra doṣeṇa sitena sarvato--| 'sitaṃ tu saṃchādyata eva maṇḍalam ||
+
 tamakṣipākātyayamakṣayāmayaṃ | tridoṣajaṃ doṣaviśeṣavittyajet || 206 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 357]`
-
 ### ajaka lakṣaṇa.
 
-varāṭapṛṣṭhapratimo'titodanaḥ | saraktavarṇo rudhiropamadravaḥ ||  
+varāṭapṛṣṭhapratimo'titodanaḥ | saraktavarṇo rudhiropamadravaḥ ||
+
 sa kṛṣṇadeśaṃ pravidārya varddhate | sa cā1jakākhyo'kṣibhayaṃkaro gadaḥ || 207 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10761,67 +10550,72 @@ ataḥparaṃ dṛṣṭigatāmayān bruve--| viśeṣanāmākṛtilakṣaṇek�
 
 ### dṛṣṭi lakṣaṇa.
 
-svakarmaṇāmaupaśamapradeśajāṃ | masūramātrāmatiśītasādhanīṃ ||  
+svakarmaṇāmaupaśamapradeśajāṃ | masūramātrāmatiśītasādhanīṃ ||
+
 prayatnarakṣyāmatiśīghranāśinīm | vadaṃti dṛṣṭiṃ vidiṃtākhilāgadāḥ || 209 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### dṛṣṭigatarogavarṇanapratijñā.
 
-dṛgāśrayān doṣakṛtāmayān bruve | dviṣaṭprakārā{??} {??}laprabhedanān ||  
-yathākramānnāmaviśeṣalakṣaṇa--| pradhānasādhyādivicārasatkriyām || 210 ||
+dṛgāśrayān doṣakṛtāmayān bruve | dviṣaṭprakārā{??} {??}laprabhedanān ||
 
-[^51] [^52] `[p. 358]`
+yathākramānnāmaviśeṣalakṣaṇa--| pradhānasādhyādivicārasatkriyām || 210 ||[^51] [^52]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### prathamapaṭalagataṃdoṣalakṣaṇa |
 
-yadā tu doṣāḥ prathame vyavasthitāḥ | bhavaṃti dṛṣṭyāḥ paṭale tadā naraḥ ||  
+yadā tu doṣāḥ prathame vyavasthitāḥ | bhavaṃti dṛṣṭyāḥ paṭale tadā naraḥ ||
+
 na paśyatīhākhilavastu viratṛtaṃ | viśiṣṭamaspaṣṭaraṃ svakaṣṭataḥ || 211 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### dvitīyapaṭalagatadoṣalakṣaṇa.
 
-narasya dṛṣṭiḥ parivihvalā bhavet | sadaiva sukhīsuṣiraṃ na paśyati ||  
+narasya dṛṣṭiḥ parivihvalā bhavet | sadaiva sukhīsuṣiraṃ na paśyati ||
+
 prayatnato vāpyatha doṣasaṃcaye | dvitīyamevaṃ paṭalaṃ gate sati || 212 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### tṛtīyapaṭalagatadoṣalakṣaṇa.
 
-adho na paśyatyatha cordhvamīkṣate | tṛtīyamevaṃ paṭalaṃ gate'khilān ||  
+adho na paśyatyatha cordhvamīkṣate | tṛtīyamevaṃ paṭalaṃ gate'khilān ||
+
 sa keśapāśānmaśakānsamakṣikān | sajālakān paśyati doṣasaṃcaye || 213 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### naktāṃdhya lakṣaṇa.
 
-triṣu--sthito'lpaḥ paṭaleṣu doṣo | narasya naktāṃdhyamihāvahatyalam ||  
+triṣu--sthito'lpaḥ paṭaleṣu doṣo | narasya naktāṃdhyamihāvahatyalam ||
+
 divākareṇānugṛhītalocano | divā sa paśyet kaphatucchabhāvataḥ || 214 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 359]`
-
 ### caturthapaṭalagatadoṣalakṣaṇa.
 
-yadā caturthaṃ paṭalaṃ gatassadā | ruṇaddhi dṛṣṭiṃ timirākhyadoṣataḥ ||  
+yadā caturthaṃ paṭalaṃ gatassadā | ruṇaddhi dṛṣṭiṃ timirākhyadoṣataḥ ||
+
 sa sarvataḥ syādiha liṃganāśa i--| tyathāparaḥ ṣaḍvidhalakṣaṇānvitaḥ || 215 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### liṃganāśa kā nāmāṃtara va vātajalimanāśalakṣaṇa.
 
-sa liṃganāśo bhavatīha nīlikā | viśeṣakācākhya iti prakīrtitaḥ ||  
+sa liṃganāśo bhavatīha nīlikā | viśeṣakācākhya iti prakīrtitaḥ ||
+
 samastarūpāṇyaruṇāni vātajā--dbhavaṃti rūkṣāṇyaniśaṃ sa paśyati || 216 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pittakapharaktaja liṃganāśa lakṣaṇa.
 
-śatathadeṃdrāyudhavanhibhāskara--| prakāśakhadyotagaṇānsa pittajāt ||  
+śatathadeṃdrāyudhavanhibhāskara--| prakāśakhadyotagaṇānsa pittajāt ||
+
 sitāni rūpāṇi kaphācca śoṇitā--| datīva raktāni tamāṃsi paśyati || 217 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10833,11 +10627,10 @@ sa eva kācaḥ pavanātmako'ruṇo | bhavet sthiro dṛṣṭigatāruṇaprabha
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 360]`
-
 ### pitta kaphaja varṇa.
 
-tathaiva pittādatinīlanāmakaṃ | bhavet parimlāyi ca piṃgalātmakaṃ ||  
+tathaiva pittādatinīlanāmakaṃ | bhavet parimlāyi ca piṃgalātmakaṃ ||
+
 kaphātsitaṃ syāt iha dṛṣṭimaṇḍalaṃ | vimṛdyamāne vilayaṃ prayātyalaṃ || 219 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10854,13 +10647,12 @@ vicitravarṇaṃ paritastridoṣajaṃ | prakīrtitāḥ ṣaḍvidhaliṃganā
 svadṛṣṭirogānatha ṣaḍbravīmyahaṃ | praduṣṭapittena kalaṃkitānsvayaṃ |  
 supītalaṃ pittavidagdhadṛṣṭirapyatīva pītānakhilānprapaśyati || 221 ||
 
-`[p. 361]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphavidagdhadṛṣṭi lakṣaṇa.
 
-tathaiva sa śleṣmavidagdhadṛṣṭira--| pyatīva śuklānsvayamagrataḥ sthitān ||  
+tathaiva sa śleṣmavidagdhadṛṣṭira--| pyatīva śuklānsvayamagrataḥ sthitān ||
+
 śaśāṃkaśaṃkhaspaṭikāmaladyutīn | prapaśyati sthāvarajaṃgamān bhṛśaṃ || 222 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10874,7 +10666,8 @@ prapaśyatīha prabalātidhūmavān | sa dhūmadarśīti vadaṃti taṃ budhā�
 
 ### hṛsvajāti lakṣaṇa.
 
-bhavedyadāhrasvayutā vijātiko | gado nṛṇāṃ dṛṣṭigataḥ satena te ||  
+bhavedyadāhrasvayutā vijātiko | gado nṛṇāṃ dṛṣṭigataḥ satena te ||
+
 bhṛśaṃ prapaśyaṃti puro vyavasthitān | tadonnatānhrasvanibhānsadoṣataḥ || 224 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -10885,8 +10678,6 @@ yadā bhuvi dyotitadṛṣṭirujvalā | narasya rātrau nakulasya dṛṣṭiva
 divā vicitrāṇi sa paśyati dhruvaṃ | bhavedvikāro nakulāṃdhyanāmakam || 225 ||
 
 **artha**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 362]`
 
 ### gambhīradṛṣṭilakṣaṇa.
 
@@ -10918,8 +10709,6 @@ saṃkṣepādiha nikhilakriyāviśeṣai--|
 rbhaiṣajyairapi vidhinātra sādhayettān || 229 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 363]`
 
 ### chahattara netrarogoṃ kī gaṇanā.
 
@@ -10955,8 +10744,6 @@ sādhyāḥ syuḥ pavanakṛtānyatotivātaḥ || 232 ||
 
 hrasvādiḥ punarapi jātiko'thavāri--|  
 srāvaścetyabhihitapittajāvasādhyau ||
-
-`[p. 364]`
 
 kācākhyopyadhikṛtanīlisaṃjñiko |  
 yo mlāyī parisahitaśca yāpanīyaḥ || 233 ||
@@ -10994,8 +10781,6 @@ graṃthiḥ syāt pariyutāpravartmapiṣṭaḥ ||
 raktārśo vraṇayutaśuklamīrito' |  
 sṛksrāvo'jakajātamasādhyarūparogāḥ ||
 
-`[p. 365]`
-
 yāpyassyā{??}rapi tajja1 eva kācaḥ |  
 syaṃdākhyopyadhiyutamanthanāmarogaḥ || 237 ||
 
@@ -11029,9 +10814,7 @@ vartmāvaprabalabibaṃdhakaśca, vartmā--|
 praklinnaṃ yadapi ca ? pillikākṣi sākṣāt ||
 
 yā proktā nijapiḍikā sirāsu jātā |  
-snāyvarmāpyadhiyutamāṃsakārma samyak || 241 ||
-
-[^53] `[p. 366]`
+snāyvarmāpyadhiyutamāṃsakārma samyak || 241 ||[^53]
 
 prastādiprathitamathārma pākayugmaḥ |  
 śyāvākhyaṃ bahalasukardamārśasām ||
@@ -11068,8 +10851,6 @@ ste dvādaśa prakaṭitāḥ khalu sapta yāpyāḥ || 245 ||
 paṃcādaśaiva bhiṣajā parivarjanīyāḥ |  
 bāhyau kadācidiha yāpyatarāvasādhyau ||
 
-`[p. 367]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### chedya rogoṃke nāma.
@@ -11098,8 +10879,6 @@ nyutsaṃginī kathitapothakikā vikārā |
 lekhyā bhavaṃti kathitā munibhiḥ purāṇaiḥ || 248 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 368]`
 
 ### vyaghya rogoṃke nāma.
 
@@ -11137,8 +10916,6 @@ pratyekaśopi caturaścaturaśca jātān || 252 ||
 śleṣmotthamekamapi pittakṛtau tathā dvau |  
 dvāveva bāhyajanitau ca vivavarjayettān ||
 
-`[p. 369]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### abhinnanetrābhighātacikitsā.
@@ -11166,8 +10943,6 @@ saṃtarpaṇairabhihato'pyupaśāṃtimeti || 254 ||
 
 vātādidoṣajanitānakhilākṣirogām |  
 saṃkṣepataḥ śamayituṃ suvidhiṃ vidhāsthe ||
-
-`[p. 370]`
 
 tatrādito'nilaviparyayamanyataśca |  
 vā1taṃ sa vātavidhinā samupakrameta || 255 ||
@@ -11199,9 +10974,7 @@ yatnādanena vidhinā samupakrameta || 257 ||
 ### sarvapittajanetrarogacikitsā.
 
 pittotthitānakhilaśītalasaṃvidhānaiḥ |  
-sarvāmayānupacaredupacāravedī ||
-
-[^54] `[p. 371]`
+sarvāmayānupacaredupacāravedī ||[^54]
 
 niryāsameva narakiṃśukavṛkṣajātaṃ |  
 kṣīreṇa piṣṭamiha śarkarayā vimiśram || 258 ||
@@ -11236,8 +11009,6 @@ tenaiva sādhu vidadhīta sa dhūmadarśī ||
 śleṣmāmayānapi ca rūkṣakaṭuprayogaiḥ |  
 śīghraṃ jayedadhikatīkṣṇaśirovirekaiḥ || 261 ||
 
-`[p. 372]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### balāsagrathitameṃ kṣārāṃjana.
@@ -11269,8 +11040,6 @@ kāṃsyaṃ sucūrṇamavadahya puṭena jātī--|
 kṣāreṇa kalkitamidaṃ vinihaṃti pillaṃ || 264 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 373]`
 
 ### kaṇḍūnāśaka+aṃjana.
 
@@ -11304,8 +11073,6 @@ soṣṇairjayedyadi ca tīvrarujāsutīvrān || 267 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 374]`
-
 ### śirotpātaśiroharṣakī cikitsā.
 
 sarpiḥ pibediha sirāprabhave jalūkā--|  
@@ -11334,8 +11101,6 @@ elākaṭutrikaphalatrayatoyapiṣṭai--|
 rlekhyāṃjanaṃ nayanarogavilekhanaṃ syāt || 270 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 375]`
 
 ### netrapākacikitsā.
 
@@ -11372,8 +11137,6 @@ praklinnavartmasahitākhilanetrarogān || 273 ||
 śastra prasādhya bahunetragatāmayāna--|  
 pyuṣṇāṃbuvastraśakalena ghṛtapraliptān ||
 
-`[p. 376]`
-
 saṃsveditāgniśitaśastramukhena yatnāt |  
 tānsādhayedabhihitākhilataptayogaiḥ || 274 ||
 
@@ -11404,8 +11167,6 @@ pakṣmābhivṛddhimavalokya sukhāya dhīmān |
 āmocayedakhilanālakṛtaprabaṃdhān || 277 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 377]`
 
 ### pakṣaprakopa meṃ lekhana ādikarma.
 
@@ -11439,8 +11200,6 @@ nasyaṃ kaphaghnakaṭurūkṣavarauṣadhaiśca || 281 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 378]`
-
 chāgāṃbunā katakanaktaphaladvayaṃ vā |  
 piṣṭaṃ tadiṣṭamiha dṛṣṭikarāṃjanaṃ syāt ||
 
@@ -11469,8 +11228,6 @@ rdṛṣṭiṃ tuṣṭimatīva puṣṭimadhikaṃ vaiśiṣṭyamapyāvahet |
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 379]`
-
 pakvaiścāmalakīphalairapi śatāvaryāśca mūlaiśśubhaiḥ |  
 samyakpāyasameva gavyaghṛtasaṃyuktaṃ sadā sevitaṃ ||
 
@@ -11491,14 +11248,15 @@ viśvābhiṣyaṃdakopān śamayati sahasā netrajān sarvarogān || 286 ||
 
 ### himaśītalāṃjana.
 
-karpūracaṃdanalatālavalīlavaṃga--| kakkolajātiphalakuṃkumayaṣṭicūrṇaiḥ ||  
+karpūracaṃdanalatālavalīlavaṃga--| kakkolajātiphalakuṃkumayaṣṭicūrṇaiḥ ||
+
 vartīkṛtaiḥ surabhigavyaghṛtapradīptaṃ | śītāṃjanaṃ nayanayorhimarśātalākhyam || 287 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sauvarṇādiguṭikā.
 
-sauvarṇaṃ tāmracūrṇaṃ rajatasamadhṛtaṃ mauktikaṃ vidrumaṃ vā | `[p. 380]`  
+sauvarṇaṃ tāmracūrṇaṃ rajatasamadhṛtaṃ mauktikaṃ vidrumaṃ vā |  
 dhātryākṣyākhyābhayānāmudadhikaphaniśāśaṃkhatutthāmṛtānām ||
 
 yaṣṭyāhvāpippalīnāgaravaramaricānāṃ vicūrṇaṃ samāṃśaṃ |  
@@ -11518,17 +11276,17 @@ nyastaṃ nāgaśalākayāṃjitamidaṃ saubhāgyadṛṣṭipradam || 289 ||
 
 ### prasiddha yoga.
 
-pādābhyaṃgaḥ pādapūjyārcitoyaṃ | nasyaṃ śītaṃ cāṃjanaṃ siddhasenaiḥ ||  
+pādābhyaṃgaḥ pādapūjyārcitoyaṃ | nasyaṃ śītaṃ cāṃjanaṃ siddhasenaiḥ ||
+
 akṣṇormūrdhnastarpaṇaṃ śrījaṭākhyai | rvikhyātā ye dṛṣṭisaṃhārakāle || 290 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-sūkṣmākṣarābhīkṣṇanirīkṣaṇodya--| ddīpaprabhādarśanato nivṛttiḥ ||  
+sūkṣmākṣarābhīkṣṇanirīkṣaṇodya--| ddīpaprabhādarśanato nivṛttiḥ ||
+
 śaśvadvinaśyatpravarātmadṛṣṭe--| rdṛṣṭātirakṣeti samaṃtabhadraiḥ || 291 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 381]`
 
 ### aṃtima kathana |
 
@@ -11540,20 +11298,20 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 292 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 382]`
-
 ## atha ṣoḍaśaḥ paricchedaḥ
 
 ### maṃgalācaraṇa.
 
-suṃdarāṃgamabhivaṃdya jineṃdraṃ | vaṃdyamiṃdramahitaṃ praṇipatya ||  
+suṃdarāṃgamabhivaṃdya jineṃdraṃ | vaṃdyamiṃdramahitaṃ praṇipatya ||
+
 baṃdhurānananibaṃdhanarogān | sandadhāmyakhilalakṣaṇayuktān || 1 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pratijñā.
 
-śvāsakāsavirasātipipāsā | chardyarocakakharasvarabhedo--||  
+śvāsakāsavirasātipipāsā | chardyarocakakharasvarabhedo--||
+
 dātivartanijaniṣṭurahikkā--| pīnasādyativirūpavikārān || 2 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -11567,92 +11325,98 @@ sādhyayāpyaparivarjayitavyān | yojayedadhikṛtakramavedī || 3 ||
 
 ### śvāsalakṣaṇa.
 
-śvāsa ityabhihito viparītaḥ | prāṇavāyurupari pratipannaḥ ||  
+śvāsa ityabhihito viparītaḥ | prāṇavāyurupari pratipannaḥ ||
+
 śleṣmaṇā saha nipīḍyataraṃ taṃ | śvāsa ityapi sa paṃcavidho'yam || 4 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 383]`
-
 ### kṣudratamakalakṣaṇa.
 
-kṣudrako bhavati karmaṇi jātaḥ | tannivṛttirapi tasya nivṛttau ||  
+kṣudrako bhavati karmaṇi jātaḥ | tannivṛttirapi tasya nivṛttau ||
+
 ghoṣavān sa kaphakāsasameto | durbalasya tamako'nnavirodhī || 5 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### chinna va mahāśvāsa lakṣaṇa.
 
-chinna ityudarapūraṇayuktaḥ | soṣṇabastirakhilāṃgarugugraḥ ||  
+chinna ityudarapūraṇayuktaḥ | soṣṇabastirakhilāṃgarugugraḥ ||
+
 stabdhadṛṣṭiriha śuṣkagalo'ti--| dhvānaśūlasahitastu mahān syāt || 6 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ūrdhva śvāsalakṣaṇa.
 
-marmapīḍitasamudbhavaduḥkho | bāḍhamucchvasiti naṣṭaninādaḥ ||  
+marmapīḍitasamudbhavaduḥkho | bāḍhamucchvasiti naṣṭaninādaḥ ||
+
 ūrdhvadṛṣṭirata eva mahordhva--| śvāsa ityabhihito jinanāthaiḥ || 7 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sādhyāsādhya vicāra.
 
-kṣudrakastamaka eva ca sādhyo | durbalasya tamako'pyatikṛcchraḥ ||  
+kṣudrakastamaka eva ca sādhyo | durbalasya tamako'pyatikṛcchraḥ ||
+
 varjitā munigaṇairavaśiṣṭāḥ | śvāsināmupari cārucikitsā || 8 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śvāsacikitsā.
 
-chardanaṃ pratividhāya purastāt | snehabastivigatāṃ ca viśuddhim ||  
-yojayedbalavatāmabalānām | śvāsināmupaśamauṣadhayogān || 9 ||
+chardanaṃ pratividhāya purastāt | snehabastivigatāṃ ca viśuddhim ||
 
-`[p. 384]`
+yojayedbalavatāmabalānām | śvāsināmupaśamauṣadhayogān || 9 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pippalyādi ghṛta va bhāṅūryādi cūrṇa.
 
-pippalīlavaṇavargavipakvaṃ | sarpireva śamayatyatijīrṇaṃ ||  
+pippalīlavaṇavargavipakvaṃ | sarpireva śamayatyatijīrṇaṃ ||
+
 śṛṃgaveralavaṇānvitabhārṅī--| cūrṇamapyamalatailavimiśram || 10 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhṛṃgarāja taila va triphalā yoga.
 
-bhṛṃgarājarasaviṃśatibhāgaiḥ | pakvatailamathavā prativāpam ||  
+bhṛṃgarājarasaviṃśatibhāgaiḥ | pakvatailamathavā prativāpam ||
+
 śvāsakāsamupahaṃtyatiśīghraṃ | traiphalājalamivājyasametam || 11 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### tvagādi cūrṇa.
 
-tvakkaṭutrikaphalatrayabhārṅī--| nṛtyakāṇḍakaphalāni vicūrṇya ||  
+tvakkaṭutrikaphalatrayabhārṅī--| nṛtyakāṇḍakaphalāni vicūrṇya ||
+
 śarkarājyasahitānyavalihya | śvāsamāśu jayatīddhamapiṃ prāk || 12 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### talapoṭaka yoga.
 
-pippalī1lavaṇatailaghṛtāktaṃ | mūlameva talapoṭakajātam ||  
+pippalī1lavaṇatailaghṛtāktaṃ | mūlameva talapoṭakajātam ||
+
 uttarīkṛtamidaṃ kṣapayettam | śvāsamāśvasuharaṃ kṣaṇamātrāt || 13 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^55] `[p. 385]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^55]
 
 ### atha kāsādhikāraḥ |
 
 ### kāsa lakṣaṇa.
 
-prāṇamāruta udānasameto | bhinnakāṃsyaravasaṃnnibhaghoṣaḥ ||  
+prāṇamāruta udānasameto | bhinnakāṃsyaravasaṃnnibhaghoṣaḥ ||
+
 duṣṭatāptupagataḥ kurute'taḥ | kāsarogamapi paṃcavikalpam || 14 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kāsakā bheda va lakṣaṇa.
 
-doṣajakṣatahṛtakṣayakāsā--| steṣu doṣajanitā nijalakṣāḥ ||  
+doṣajakṣatahṛtakṣayakāsā--| steṣu doṣajanitā nijalakṣāḥ ||
+
 vakṣasi pratihate'dhyayanādyaiḥ | sāṃdraraktasahitaḥ kṣatakāsaḥ || 15 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -11664,68 +11428,74 @@ sarvadoṣajanitaḥ kṣayakāso | duścikitsya iti taṃ pravadaṃti || 16 ||
 
 ### vātajakāsacikitsā.
 
-vātajaṃ praśamayatyatikāsaṃ | chardanaṃ ghṛtavirecanamāśu ||  
+vātajaṃ praśamayatyatikāsaṃ | chardanaṃ ghṛtavirecanamāśu ||
+
 snehabastirapi sādhuvipakvaṃ | ṣaṭpalaṃ prathitasarpirudāram || 17 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-saiṃdhavaṃ trikaṭuhiṃguviḍaṃgai--| ścūrṇitairghṛtatilodbhavamiśraiḥ ||  
-snehadhūmamapahaṃtyanilottham | kāsamarkapayaseva {??} || 18 ||
+saiṃdhavaṃ trikaṭuhiṃguviḍaṃgai--| ścūrṇitairghṛtatilodbhavamiśraiḥ ||
 
-`[p. 386]`
+snehadhūmamapahaṃtyanilottham | kāsamarkapayaseva {??} || 18 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātajakāsameṃ yogāṃtara.
 
-koṣṇagavyaghṛtameva pibedvā | tailameva lavaṇoṣaṇamiśram ||  
+koṣṇagavyaghṛtameva pibedvā | tailameva lavaṇoṣaṇamiśram ||
+
 ūṣaṇatrayakṛtāmlayavāgūṃ | kṣīrikāmapi payo'nilakāsī || 19 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātajakāsaghna yogāṃtara.
 
-vyāghrikāsvarasasiddhaghṛtaṃ vā | kāsamardavṛṣabhṛṃgarasairvā ||  
+vyāghrikāsvarasasiddhaghṛtaṃ vā | kāsamardavṛṣabhṛṃgarasairvā ||
+
 pakvatailamanilodbhavakāsaṃ | nāśayatyabhayayā lavaṇaṃ vā || 20 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### paittikakāsa cikitsā.
 
-puṇḍarīkakumudotpalayaṣṭī--| sārivākvathitatoyavipakvam ||  
+puṇḍarīkakumudotpalayaṣṭī--| sārivākvathitatoyavipakvam ||
+
 sarpireva sitayā śamayettaṃ | pittakāsamasakṛtparilīḍham || 21 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### paittikakāsaghna yoga.
 
-pippalīghṛtaguḍānyapi pītvā | māhiṣeṇa payasā sahitāni ||  
+pippalīghṛtaguḍānyapi pītvā | māhiṣeṇa payasā sahitāni ||
+
 piṣṭaya1ṣṭimadhurekṣurasairvā | pittakāsamapahaṃtyatiśīghraṃ || 22 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^56] `[p. 387]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^56]
 
 ### kaphajakāsa cikitsā.
 
-śleṣmakāsamabhayāghanaśuṇṭhī--| cūrṇamāśu vinihaṃti guḍena ||  
+śleṣmakāsamabhayāghanaśuṇṭhī--| cūrṇamāśu vinihaṃti guḍena ||
+
 chardanaṃ tanuśiro'tivirekāḥ | tīkṣṇadhūmakabalāḥ kaṭulehāḥ || 23 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kṣataja, kṣayajakāsacikitsā.
 
-yaḥkṣatakṣayakṛtaśca bhavettaṃ | kāsamāmalakagokṣurakharjū--||  
+yaḥkṣatakṣayakṛtaśca bhavettaṃ | kāsamāmalakagokṣurakharjū--||
+
 rapriyālamadhukotpalabhārṅī--| pippalīkṛtasamāṃśavicūrṇam || 24 ||
 
-śarkarāghṛtasametamidaṃ maṃ--| kṣvakṣamātramavabhakṣya samakṣam ||  
+śarkarāghṛtasametamidaṃ maṃ--| kṣvakṣamātramavabhakṣya samakṣam ||
+
 kṣīrabhuk kṣapayatīha samastaṃ | dīkṣito jinamate duritaṃ vā || 25 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### saktupayoga.
 
-śālimāṣayavaṣaṣṭikagodhū--| maprabhṛṣṭavarapiṣṭasametam ||  
+śālimāṣayavaṣaṣṭikagodhū--| maprabhṛṣṭavarapiṣṭasametam ||
+
 māhiṣaṃ paya ihājyaguḍābhyām | pāyayet kṣayakṛtakṣayakāse || 26 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -11734,10 +11504,9 @@ māhiṣaṃ paya ihājyaguḍābhyām | pāyayet kṣayakṛtakṣayakāse || 2
 
 ### virasanidāna va cikitsā.
 
-doṣabhedavirasaṃ ca mukhaṃ pra--| kṣālayettadanurūpakaṣāyaiḥ ||  
-daṃtakāṣṭakabalagrahagaṇḍū--| ṣauṣadhairapi śiro'tivirekaiḥ || 27 ||
+doṣabhedavirasaṃ ca mukhaṃ pra--| kṣālayettadanurūpakaṣāyaiḥ ||
 
-`[p. 388]`
+daṃtakāṣṭakabalagrahagaṇḍū--| ṣauṣadhairapi śiro'tivirekaiḥ || 27 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -11745,56 +11514,59 @@ daṃtakāṣṭakabalagrahagaṇḍū--| ṣauṣadhairapi śiro'tivirekaiḥ |
 
 ### tṛṣṇānidāna.
 
-doṣadūṣitayakṛtplihayā saṃ--| pīḍitasya galatāluviśoṣāt ||  
+doṣadūṣitayakṛtplihayā saṃ--| pīḍitasya galatāluviśoṣāt ||
+
 jāyate balavatī hṛdi tṛṣṇā | sā ca kāsa iva paṃcavikalpā || 28 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### doṣajatṛṣṇā lakṣaṇa.
 
-sarvadoṣanijalakṣaṇavedī | vedanābhirupalakṣitarūpām ||  
+sarvadoṣanijalakṣaṇavedī | vedanābhirupalakṣitarūpām ||
+
 sādhayediha tṛṣāmabhivṛddhāṃ | triprakārabahubheṣajapānaiḥ || 29 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kṣatajakṣayajatṛṣṇā lakṣaṇa.
 
-yā kṣatāt kṣatajasaṃkṣayato vā | vedanābhirathavāpi tṛṣā syāt ||  
+yā kṣatāt kṣatajasaṃkṣayato vā | vedanābhirathavāpi tṛṣā syāt ||
+
 paṃcamī hṛdi rasakṣayajātā--| naiva śāmyati divā ca niśāyām || 30 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 389]`
-
 ### tṛṣṇācikitsā.
 
-tṛṣṇakāpi na vimuṃcati kāyaṃ | vāriṇodarapuṭe paripūrṇe ||  
+tṛṣṇakāpi na vimuṃcati kāyaṃ | vāriṇodarapuṭe paripūrṇe ||
+
 chardayeddhimajalena vidhijñaḥ | pippalīmadhukakalkayutena || 31 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### tṛṣṇānivāraṇārtha upāyāṃtara.
 
-lepa1yedapi tathāmlaphalairvā | taptalohasikatādiviśuddham ||  
+lepa1yedapi tathāmlaphalairvā | taptalohasikatādiviśuddham ||
+
 pāyayenmadhuraśītalavargaiḥ | pakvatoyamathavātisugaṃdham || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātādijatṛṣṇācikitsā.
 
-vātikīmahimavāribhirudya--| tpaittikīmapi ca śītalatoyaiḥ ||  
+vātikīmahimavāribhirudya--| tpaittikīmapi ca śītalatoyaiḥ ||
+
 ślaiṣmikīṃ kaṭukatiktakaṣauya--| rvāmayanniha jayedurutṛṣṇām || 33 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### āmajatṛṣṇācikitsā.
 
-doṣabhedavihitāmavitṛṣṇāṃ | sādhayedakhilapittacikitsā--||  
+doṣabhedavihitāmavitṛṣṇāṃ | sādhayedakhilapittacikitsā--||
+
 mārgato na hi bhavaṃti yatastāḥ | pittadoṣarahitāstata eva || 34 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^57] `[p. 390]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^57]
 
 ### tṛṣṇānāśakapāna.
 
@@ -11805,17 +11577,20 @@ sadrasaṃ bṛhadudubarajātam | pāyayediha tṛṣāparitaptam || 35 ||
 
 ### utpalādi kaṣāya.
 
-utpalāṃbujakaśerukaśrṛṃgā--| ṭāṃghribhiḥ kvathitagālitatoyam ||  
+utpalāṃbujakaśerukaśrṛṃgā--| ṭāṃghribhiḥ kvathitagālitatoyam ||
+
 caṃdanāṃbughanavālakamiśraṃ | sthāpayenniśi nabhasthaladeśe || 36 ||
 
-gaṃdhatoyamatiśītalameva | drākṣayā saha sitāsahitaṃ tat ||  
+gaṃdhatoyamatiśītalameva | drākṣayā saha sitāsahitaṃ tat ||
+
 pāyayedadhikadāhatṛṣāṃrtaṃ | martyamāśu sukhinaṃ vidadhāti || 37 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sāribādi kvātha.
 
-śāribākuśakaśerukakāśo--| śīravāridamadhūkasapiṣṭaiḥ ||  
+śāribākuśakaśerukakāśo--| śīravāridamadhūkasapiṣṭaiḥ ||
+
 pakvatoyamatiśītasitāḍhyam | pītametadapahaṃtyatitṛṣṇām || 38 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -11824,88 +11599,94 @@ pakvatoyamatiśītasitāḍhyam | pītametadapahaṃtyatitṛṣṇām || 38 ||
 
 ### chardi vamana nidāna, va cikitsā.
 
-chardimapyanilapittakaphotthaṃ | sādhayedadhikṛtauṣadhabhedaiḥ ||  
-sarvadoṣajanitāmapi sarvai--| rbheṣajairbhiṣagaśeṣavidhijñaḥ || 39 ||
+chardimapyanilapittakaphotthaṃ | sādhayedadhikṛtauṣadhabhedaiḥ ||
 
-`[p. 391]`
+sarvadoṣajanitāmapi sarvai--| rbheṣajairbhiṣagaśeṣavidhijñaḥ || 39 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### āgatuṃjachardiṃcikitsā.
 
-dauhṛdotkaṭamalakrimibhabhi--| bhatsādyapathyatarabhojanajātām ||  
+dauhṛdotkaṭamalakrimibhabhi--| bhatsādyapathyatarabhojanajātām ||
+
 chardimuddhatanijākhiladoṣa | prakramairupacaredupagamya || 40 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### chardikā asādhyalakṣaṇa.
 
-sāsrapūyakaphamiśritarūpo--| padravādhikaniraṃtarasaktām ||  
+sāsrapūyakaphamiśritarūpo--| padravādhikaniraṃtarasaktām ||
+
 varjayediha bhiṣagviditārthaḥ | chardimarditatanuṃ bahumūrcchāṃ || 41 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### chardimeṃ ūrdhvādhaḥśodhana.
 
-chardiṣu prabaladoṣayutāsu | chardanaṃ hitamadhaḥpariśuddhim ||  
+chardiṣu prabaladoṣayutāsu | chardanaṃ hitamadhaḥpariśuddhim ||
+
 proktadoṣavihitauṣadhayuktam | yojayejjinamatakramavedī || 42 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 392]`
-
 ### chardirogīko pathyabhojana va vātajachardicikitsā.
 
-śuṣkasātmyalaghubhojanamiṣṭam | sāmlasaiṃdhavayutā ca yavāgūḥ ||  
+śuṣkasātmyalaghubhojanamiṣṭam | sāmlasaiṃdhavayutā ca yavāgūḥ ||
+
 kṣīratoyamahimaṃ paripītaṃ | chardimāśu śamayatyanilottham || 43 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātajachardimeṃ siddhadugdhapāna.
 
-vilvamaṃthabṛhatīdvayaṭaṃṭū--| kāṃghripakvajalasādhitadugdham ||  
+vilvamaṃthabṛhatīdvayaṭaṃṭū--| kāṃghripakvajalasādhitadugdham ||
+
 pāyayedahimamājyasametam | chardiṣu prabalavātayutāsu || 44 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pittajachardicikitsā.
 
-ājyamiśramamalāmalakānāṃ | kvāthamikṣurasadugdhasametam ||  
+ājyamiśramamalāmalakānāṃ | kvāthamikṣurasadugdhasametam ||
+
 pāyayedadhikaśītalavargaiḥ | chardiṣu prabalapittayutāsu || 45 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphajachardicikitsā.
 
-pāṭhayā saha nṛpāṃghripamustā | niṃbasiddhamahimaṃ kaṭukāḍhyam ||  
+pāṭhayā saha nṛpāṃghripamustā | niṃbasiddhamahimaṃ kaṭukāḍhyam ||
+
 pāyayetsalilamatra balāsa--| chardimetadapahaṃtyacireṇa || 46 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sannipātajachardicikitsā.
 
-sarvadoṣajanitāmapi sākṣā--| cchardima{??}tihatāmṛtavallī ||  
+sarvadoṣajanitāmapi sākṣā--| cchardima{??}tihatāmṛtavallī ||
+
 kvāthameva śamayecca bhitāḍhyaṃ | pāyayennaramaraṃ paramārtham || 47 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 393]`
-
 ### vamana meṃ saktuprayoga.
 
-śarkarābahulanāgalavaṃgai--| ssaṃskṛtaṃ magadhajānvitalājā ||  
+śarkarābahulanāgalavaṃgai--| ssaṃskṛtaṃ magadhajānvitalājā ||
+
 tarpaṇaṃ satatameva yathāva--| dbhakṣayettṛṣi hitaṃ vamaneṣu || 48 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-kolamajjasahitāmalakānā--| masthicūrṇamathavā sitamiśram ||  
+kolamajjasahitāmalakānā--| masthicūrṇamathavā sitamiśram ||
+
 bhakṣayetsakalagaṃdhasitābhiḥ | nasyamapyatihitaṃ vamaneṣu || 49 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### chardi meṃ pathyabhojana |
 
-bhakṣyabhojyabahupānakalehān | svādugaṃdhaparipākavicitrān ||  
+bhakṣyabhojyabahupānakalehān | svādugaṃdhaparipākavicitrān ||
+
 yojayediha bhiṣagvamanārte--| ṣvātureṣu vidhivadvidhiyuktān || 50 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -11919,27 +11700,28 @@ prāṇināmanalavaiguṇataḥ syāt | jāyate svaguṇalakṣaṇalakṣyā ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 394]`
-
 ### arocaka cikitsā.
 
 ### arocaka cikitsā.
 
-deśakālakulajātiviśeṣān | sātmyabhojanarasānadhigamyā--||  
+deśakālakulajātiviśeṣān | sātmyabhojanarasānadhigamyā--||
+
 rocakeṣu vidadhīta vicitrā--| nannapānabahulakṣaṇalehān || 52 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vamana ādi prayoga.
 
-chardanairapi virekanirūhai--| ragnidīpanakarauṣadhayogaiḥ ||  
+chardanairapi virekanirūhai--| ragnidīpanakarauṣadhayogaiḥ ||
+
 nasyatīkṣṇakabalagrahagaṇḍū--| ṣairarocakinamāśu niyuṃjyāt || 53 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mātulugaṃrasa prayoga.
 
-yāvaśūkamaṇimanthajapathyā--| tryūṣaṇāmalakacūrṇavimiśram ||  
+yāvaśūkamaṇimanthajapathyā--| tryūṣaṇāmalakacūrṇavimiśram ||
+
 mātuluṃgarasamatra pibettai--| daṃtakāṣṭamaruciṣvapi dadyāt || 54 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -11948,8 +11730,6 @@ mātuluṃgarasamatra pibettai--| daṃtakāṣṭamaruciṣvapi dadyāt || 54 |
 
 mūtravargarajanītriphalāmla--| kṣāratiktakaṭukoṣṇakaṣāyaiḥ |  
 kṣālayenmukhamarocakinaṃ tai--| rdaṃtakāṣṭasahitairavalehaiḥ || 55 ||
-
-`[p. 395]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -11982,8 +11762,6 @@ kaṃṭhāvarodhikaphayukkaphataḥ svaraḥ syāt || 58 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 396]`
-
 ### tridoṣaja, raktaja svarabheda lakṣaṇa.
 
 proktākhilaprakaṭadoṣakṛtastridoṣa--|  
@@ -12013,8 +11791,6 @@ doṣakramādupacaredatha vātra kāsa--|
 śvāsapraśāṃtikarabheṣajamukhyavargaiḥ || 61 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 397]`
 
 ### vātapittakaphaja svarabhedacikitsā.
 
@@ -12048,8 +11824,6 @@ sākṣādbhavetsvaravikāramapohya dhīmān || 64 ||
 medovikārakṛtadussvarabhedamatra |  
 vidvān jayetkaphavidhiṃ vidhivadvidhāya ||
 
-`[p. 398]`
-
 doṣatrayāsrajanitaṃ parihṛtya tasyā' |  
 sādhyatvamapyanuvicārya bhiṣagyateta || 65 ||
 
@@ -12076,30 +11850,32 @@ tasyopekṣā kṣiprameva kṣiṇoti || 67 ||
 
 ### udāvarta saṃprāpti.
 
-vātādīnāṃ vegasaṃdhāraṇādyaḥ | sarpeṃdrāśanyagniśastropamānaḥ ||  
+vātādīnāṃ vegasaṃdhāraṇādyaḥ | sarpeṃdrāśanyagniśastropamānaḥ ||
+
 kruddho'pānopyūrdhvamutpadya tīvro--| dānavyāptaḥ syādudāvartarogaḥ || 68 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 399]`
-
 ### apānavātarodhaja udāvarta.
 
-tasmādvego naiva saṃdhāraṇīyo | dīrghāyuṣyaṃ vāṃchatastattathaiva ||  
+tasmādvego naiva saṃdhāraṇīyo | dīrghāyuṣyaṃ vāṃchatastattathaiva ||
+
 śūlādhmānaśvāsahṛdrogahikkā | rūddho'pānastatkṣaṇādeva kuryāt || 69 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mūtrāvarodhaja udāvarta.
 
-mārgāt bhraṣṭo'pānavāyuḥ purīṣaṃ | gāḍhaṃ rudhvā vaktrato nikṣipedvā ||  
+mārgāt bhraṣṭo'pānavāyuḥ purīṣaṃ | gāḍhaṃ rudhvā vaktrato nikṣipedvā ||
+
 mūtre ruddhe mūtramalpaṃ sṛjedvā--| dhmāto bastistatra śūlā bhavaṃti || 70 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### malāvarodhaja udāvarta.
 
-śūlāṭopaḥ śvāsavarco vibaṃdho | hikkā vaktrādvā purīṣapravṛttiḥ ||  
+śūlāṭopaḥ śvāsavarco vibaṃdho | hikkā vaktrādvā purīṣapravṛttiḥ ||
+
 ajñānādruddhe purīṣe narāṇam | jāyedudyatkartikāvātra tīvrā || 71 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12111,8 +11887,6 @@ mūtrāpānadvāramuṣkātiśophaḥ | kṛcchācchukravyāptamūtrapravṛtti�
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 400]`
-
 ### vamanāvarodhaja aśrurodhaja udāvarta.
 
 chardyā vege sannirudhde tu kuṣṭhaṃ | yairevrānnaṃ doṣajālairvidagdha1m |  
@@ -12122,14 +11896,16 @@ chardyā vege sannirudhde tu kuṣṭhaṃ | yairevrānnaṃ doṣajālairvidagd
 
 ### kṣutanirodhaja udāvarta.
 
-nāsā vaktrākṣyuttamāṃgodbhavāste | rogāssyurvege niruddhe kṣutasya ||  
+nāsā vaktrākṣyuttamāṃgodbhavāste | rogāssyurvege niruddhe kṣutasya ||
+
 saptodāvarteṣu teṣu kriyā vidvātavyādheḥ saccikitsāṃ prakuryāt || 74 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śukrodāvarta va anyodāvarta kī cikitsā.
 
-śukrodāvartārtamatyaṃtarūpā | martyaṃ sparśairharṣayet kāminī prāk ||  
+śukrodāvartārtamatyaṃtarūpā | martyaṃ sparśairharṣayet kāminī prāk ||
+
 sarvodāvarteṣu yadyacca yogyaṃ | tattatkuryāttatra tatrauṣadhijñaḥ || 75 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12145,8 +11921,6 @@ hinasti yata+eva godhoṣasahitastataḥ prāṇināṃ |
 vadaṃti jinavallabhā viṣamarūpahikkāmayaṃ || 76 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 401]`
 
 ### hikkāke pāṃca bheda.
 
@@ -12178,8 +11952,6 @@ bhavediyamiha pratītanijalakṣaṇaiḥ kṣudrikā || 79 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 402]`
-
 ### mahāpralaya va gaṃbhīrikā hikkālakṣaṇa.
 
 svavegaparipīḍitātmabahumarmanirmūlikā |  
@@ -12202,37 +11974,40 @@ pyatyāturaśca bhiṣajā parivarjanīyaḥ || 81 ||
 
 ### hikkā cicitsā.
 
-hikkodgārasthāpanārthaṃ ca vegā--| nnodhduṃ dhīmān yojayedyojanīyaiḥ ||  
+hikkodgārasthāpanārthaṃ ca vegā--| nnodhduṃ dhīmān yojayedyojanīyaiḥ ||
+
 prāṇāyāmaistarjanaistāḍanairvā | martyaṃ śīghraṃ trāsayedvā jalādyaiḥ || 82 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 403]`
-
 ### hikkānāśaka yoga.
 
-śarkarāmadhukamāgadhikānāṃ | cūrṇameva śamayatyatihikkāṃ ||  
+śarkarāmadhukamāgadhikānāṃ | cūrṇameva śamayatyatihikkāṃ ||
+
 haimagairikamathājyasametaṃ | lehayenmaṇiśilāmathavāpi || 83 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### hikkānāśa yogadvaya.
 
-saiṃdhavāḍhyamāhimāmlarasaṃ vā | soṣṇadugdhamathavā dhṛtamiśram ||  
+saiṃdhavāḍhyamāhimāmlarasaṃ vā | soṣṇadugdhamathavā dhṛtamiśram ||
+
 kṣāracūrṇaparikīrṇamanalpam | prātareva sa pivediha hikkī || 84 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### hikkāghna anyānya yoga.
 
-aṃjanāmalakakolasalājā--| tarpaṇaṃ ghṛtaguḍaplutamiṣṭaṃ ||  
+aṃjanāmalakakolasalājā--| tarpaṇaṃ ghṛtaguḍaplutamiṣṭaṃ ||
+
 hikkināṃ kaṭukarohiṇiko vā | pāṭalīkusumatatphalakalkaḥ || 85 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### adhika+ūrdhvavātayukta hikkācikitsā.
 
-ūrdhvavātabahulāsvatha hikkā--| svādiśedadhikabastividhānam ||  
+ūrdhvavātabahulāsvatha hikkā--| svādiśedadhikabastividhānam ||
+
 saiṃdhavāmlasahitaṃ ca virekam | yojayedahimabhojanavargam || 86 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12243,8 +12018,6 @@ saiṃdhavāmlasahitaṃ ca virekam | yojayedahimabhojanavargam || 86 ||
 
 hikvāssamyagvidhivadabhidhāya pratiśyāyavargān |  
 vakṣye sākṣādvihitasakalaiḥ lakṣaṇairbhaiṣajādyaiḥ ||
-
-`[p. 404]`
 
 mūrdhni vyāptāḥ pavanakaphapittāsṛjaste pṛthagvā |  
 krudvā kuryurnijaguṇayutān tān pratiśyāyarogān || 87 ||
@@ -12263,10 +12036,12 @@ prāgrūpāṇi prabhavati satīha pratiśyāyaroge || 88 ||
 
 ### vātaja pratiśyāyake lakṣaṇa.
 
-nāsāsvacchasrutipihitavirūpātinaddheva kaṇṭhe ||  
+nāsāsvacchasrutipihitavirūpātinaddheva kaṇṭhe ||
+
 śoṣastālunyadharapuṭayośśaṃkhayoścātitodaḥ |
 
-nidrābhaṃgaḥ kṣavathuratikaṣṭasvarātiprabhedo ||  
+nidrābhaṃgaḥ kṣavathuratikaṣṭasvarātiprabhedo ||
+
 vātobhdūte nijaguṇagaṇaḥ syātpratiśyāyaroge || 89 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12275,8 +12050,6 @@ vātobhdūte nijaguṇagaṇaḥ syātpratiśyāyaroge || 89 ||
 
 pītassoṣṇassravati sahasā srāvaduṣṭottamāṃgād |  
 ghrāṇādhūmajvalanasadṛśo yāti niśvāsavargaḥ ||
-
-`[p. 405]`
 
 tṛṣṇādāhaprakaṭaguṇayuk satpratiśyāyamenam |  
 pittobhdūtaṃ viditanijacinhairvadedvedavedī || 90 ||
@@ -12298,7 +12071,8 @@ uṣṇaprārthī ghanatarakaphodbaṃdhaniśvāsamārgo |
 raktasrāvo bhavati satataghrāṇatastāmracakṣu--|  
 rvakṣoghātaiḥ pratidinamataḥ pīḍitassyānmanuṣyaḥ ||
 
-sarvaṃ gaṃdhaṃ svayamiha mahāpūtiniśvāsayukto ||  
+sarvaṃ gaṃdhaṃ svayamiha mahāpūtiniśvāsayukto ||
+
 naivaṃ betti prabalarudhirotthapratiśyāyarogī || 92 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12310,8 +12084,6 @@ bhūtvā bhūtvā punarapi muhuryaḥ pratiśyāyanā{??} ||
 
 pakvo vā syādatha ca sahasāpakva evātra sākṣāt |  
 soyaṃ rogo bhavati viṣamassarvajassarvaliṃgaḥ || 93 ||
-
-`[p. 406]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -12341,9 +12113,7 @@ doṣāpekṣāvihitasakalairbheṣajaissaṃprayukto |
 sarpiḥpānācchamayati navotthaṃ pratiśyāyarogaṃ ||
 
 svedābhyaṃgatrikaṭubahugaṇḍūṣaṇaiḥ śodhanādyaiḥ |  
-pakvaṃ kālādghanatarakaphaṃ srāvayennasyavargaiḥ || 96 ||
-
-[^58] `[p. 407]`
+pakvaṃ kālādghanatarakaphaṃ srāvayennasyavargaiḥ || 96 ||[^58]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -12351,7 +12121,8 @@ pakvaṃ kālādghanatarakaphaṃ srāvayennasyavargaiḥ || 96 ||
 
 vāte paṃcaprakaṭalavaṇairyuktasarpiḥ praśastaṃ |  
 pitte tiktāmalakamadhuraiḥ pakvatametacca rakte |  
-śleṣmaṇyuṣṇairatikaṭukatiktātirūkṣaiḥ kaṣāyaiḥ ||  
+śleṣmaṇyuṣṇairatikaṭukatiktātirūkṣaiḥ kaṣāyaiḥ ||
+
 peyaṃ vidvadvihitavidhinā tatpratiśyāyaśāṃtyai || 97 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12373,8 +12144,6 @@ stīkṣṇairnasyairahimapariṣekāvagāhāvalehaiḥ ||
 
 gaṇḍūṣairvā kavalabahudhūmaprayogānulepaiḥ |  
 sadyaḥ śāmyatyakhilakṛtaduṣṭapratiśyāyarogaḥ || 99 ||
-
-`[p. 408]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -12398,20 +12167,20 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 101 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 409]`
-
 ## atha saptadaśaḥ paricchedaḥ |
 
 ### maṃgalācaraṇa va pratijñā.
 
-jinapatiṃ praṇipatya jagatraya--| prabhugaṇārcitapādasaroruham ||  
+jinapatiṃ praṇipatya jagatraya--| prabhugaṇārcitapādasaroruham ||
+
 hṛdayakoṣṭhasamastaśarīrajā--| mayacikitsitamatra nirūpyate || 1 ||
 
 **arthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sarvarogoṃ kī tridoṣoṃ se utpatti.
 
-nikhiladoṣakṛtāmayalakṣaṇa--| pratividhānaviśeṣavicāraṇaṃ ||  
+nikhiladoṣakṛtāmayalakṣaṇa--| pratividhānaviśeṣavicāraṇaṃ ||
+
 kramayutāgamatatvavidāṃ punaḥ | punariha prasabhaṃ kimu varṇyate || 2 ||
 
 **arthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12430,27 +12199,28 @@ akhilarogagaṇānavabudhya tān | pratividhāya bhiṣak samupācaret || 4 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 410]`
-
 ### atha hṛdrogādhikāraḥ |
 
 ### vātaja hṛdroga cikitsā.
 
-pavanadoṣakṛtādhikavedanā--| hṛdayaroganipīḍitamāturam ||  
+pavanadoṣakṛtādhikavedanā--| hṛdayaroganipīḍitamāturam ||
+
 magadhajānvitasarṣapamiśritai--| rahimavāribhireva ca vāmayet || 5 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātaja hṛdroganāśaka yoga.
 
-lavaṇavargayavodbhavamiśritaṃ | ghṛtamataḥ prapibedhdṛdayāmayī ||  
+lavaṇavargayavodbhavamiśritaṃ | ghṛtamataḥ prapibedhdṛdayāmayī ||
+
 trikaṭuhiṃgvajamodakasaiṃdhavā--| napi phalāmlagaṇaiḥ payāsāthavā || 6 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pittaja hṛdrogacikritsā.
 
-adhikapittakṛte hṛdayāmaye | ghṛtaguḍāplutadugdhayutauṣadhaiḥ ||  
+adhikapittakṛte hṛdayāmaye | ghṛtaguḍāplutadugdhayutauṣadhaiḥ ||
+
 vamanamatra hitaṃ savirecanam | kathitapittacikitsitameva vā || 7 ||
 
 **artha**--⟨The Hindi commentary was not digitized.⟩
@@ -12464,10 +12234,9 @@ api phalāmlayutā trivṛtā bhṛśaṃ | lavaṇanāgarakaissa virecayet || 8
 
 ### hṛdroga meṃ bastiprayoga.
 
-tadanurūpaviśeṣaguṇauṣadhai--| rakhilabastividhānamapīṣyate ||  
-hṛdayarogagaṇapraśamāya tat | krimikṛtasya vidhiśca vidhīyate || 9 ||
+tadanurūpaviśeṣaguṇauṣadhai--| rakhilabastividhānamapīṣyate ||
 
-`[p. 411]`
+hṛdayarogagaṇapraśamāya tat | krimikṛtasya vidhiśca vidhīyate || 9 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -12475,44 +12244,48 @@ hṛdayarogagaṇapraśamāya tat | krimikṛtasya vidhiśca vidhīyate || 9 ||
 
 ### kṛmiroga lakṣaṇa.
 
-śirasi cāpi rujo hṛdaye bhṛśaṃ | vamathusakṣavathujvarasaṃbhavaiḥ ||  
+śirasi cāpi rujo hṛdaye bhṛśaṃ | vamathusakṣavathujvarasaṃbhavaiḥ ||
+
 krimikṛtāśca muhurmuhurāmayāḥ | pratidinaṃ prabhavaṃti tadudgame || 10 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kaphapurīṣaraktaja kṛmiyāṃ.
 
-asitaraktasitāḥ krimayassadā | kaphapurīṣakṛtā bahudhā nṛṇāṃ ||  
+asitaraktasitāḥ krimayassadā | kaphapurīṣakṛtā bahudhā nṛṇāṃ ||
+
 nakhaśiroṃgaruhakṣatadaṃtabha--| kṣakagaṇāḥ rudhiraprabhavāḥ smṛtāḥ || 11 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kṛmiroga cikitsā.
 
-krimigaṇapraśamāya cikīrṣuṇā | vividhabheṣajacārucikitsitaṃ ||  
+krimigaṇapraśamāya cikīrṣuṇā | vividhabheṣajacārucikitsitaṃ ||
+
 surasayugmavarārjaphaṇijjaka | svarasasiddhaghṛtaṃ pratipāyayet || 12 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kṛmiroga śamanārtha śuddhividhāna.
 
-kaṭukatiktakaṣāyagaṇauṣadhai--| rubhayataśca viśuddhimuśaṃtyalam ||  
+kaṭukatiktakaṣāyagaṇauṣadhai--| rubhayataśca viśuddhimuśaṃtyalam ||
+
 lavaṇatīkṣṇataraiśca nirūhaṇaṃ | krimikulapraśamārthamudāhṛtam || 13 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 412]`
-
 ### kṛmighna svarasa.
 
-api śirīṣarasaṃ kiṇihīrasaṃ | pravarakeṃbukakiṃśukasadrasam ||  
+api śirīṣarasaṃ kiṇihīrasaṃ | pravarakeṃbukakiṃśukasadrasam ||
+
 tilajamiśritameva pibennaraḥ | krimikulāni vināśayituṃ dhruvaṃ || 14 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### viḍaṃga cūrṇa.
 
-kṛtaviḍaṃgavicūrṇamanekaśaḥ | punarihāśvaśakṛdrasabhāvitam ||  
+kṛtaviḍaṃgavicūrṇamanekaśaḥ | punarihāśvaśakṛdrasabhāvitam ||
+
 tilajaśarkarayā ca vimiśritaṃ | krimikulapralayāvahakāraṇam || 15 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12526,37 +12299,40 @@ pariviloḍya ghṛtena vipācitaṃ | bhavati tatkrimināśanabhakṣaṇam || 
 
 ### kṛmināśaka taila.
 
-vituṣasāraviḍaṃgakaṣāyabhāvitatilodbhavameva virecanau--||  
+vituṣasāraviḍaṃgakaṣāyabhāvitatilodbhavameva virecanau--||
+
 ṣadhagaṇaiḥ paripakvamidaṃ piban | krimikulakṣayamāśu karotyasau || 17 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### surasādi yoga.
 
-surasabaṃdhurakaṃdalakaṃdakaiḥ | parivipakvasutakramayamlikām ||  
+surasabaṃdhurakaṃdalakaṃdakaiḥ | parivipakvasutakramayamlikām ||
+
 aśiśirāṃ saghṛtāṃ tridinaṃ pibe--| dudarasarpavināśanakārikām || 18 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 413]`
-
 ### kṛmighna yoga.
 
-trapuṣaghṛṣṭamihāṣṭadināṃtaram | dadhirasena pibetkrimināśanam ||  
+trapuṣaghṛṣṭamihāṣṭadināṃtaram | dadhirasena pibetkrimināśanam ||
+
 atha kulattharasaṃ satilodbhavaṃ | trikaṭuhiṃguviḍaṃgavimiśritam || 19 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pippalīmūla kalka.
 
-surasajātirasena ca peśitaṃ | pravarapippalimūlamajāṃbunā ||  
+surasajātirasena ca peśitaṃ | pravarapippalimūlamajāṃbunā ||
+
 pratidinaṃ prapibetparisarpavān | kaṭukatiktagaṇairaśanaṃ hitam || 20 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### raktaja kṛmiroga cikitsā.
 
-kaphapurīṣakṛtānakhilān jaye--| dbahuvidhaiḥ prakaṭīkṛtabheṣajaiḥ ||  
+kaphapurīṣakṛtānakhilān jaye--| dbahuvidhaiḥ prakaṭīkṛtabheṣajaiḥ ||
+
 rudhirasaṃjanitānkrimisaṃcayān | kathitakuṣṭhacikitsitamārgataḥ || 21 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12572,35 +12348,35 @@ sakalaśākayutāśanapānakān | pariharetkrimibhiḥ paripīḍitaḥ || 22 ||
 
 ### āma, vidagdha, viṣṭabdhājīrṇa lakṣaṇa.
 
-punarajīrṇavikalpamapīṣyate | madhuramannamihāmamathāmlatām ||  
-upagataṃ tu vidagdhamatīva rug | malanirodhanamanyadudīritam || 23 ||
+punarajīrṇavikalpamapīṣyate | madhuramannamihāmamathāmlatām ||
 
-`[p. 414]`
+upagataṃ tu vidagdhamatīva rug | malanirodhanamanyadudīritam || 23 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ajīrṇa se alasaka vilambikā viśūcikā kī utpatti.
 
-alasakaṃ ca vilaṃvikayā saha | pravaratīvrarujā tu viṣūcikā ||  
+alasakaṃ ca vilaṃvikayā saha | pravaratīvrarujā tu viṣūcikā ||
+
 bhavati gauriva yo'tti niraṃtaraṃ | bahutarānnamarjārṇamato'sya tat || 24 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### alasaka lakṣaṇa.
 
-udarapūraṇatātinirutsaho | vamathutṛḍmarududdhamakūjanam ||  
+udarapūraṇatātinirutsaho | vamathutṛḍmarududdhamakūjanam ||
+
 malanirodhanatīvrarujāruci--| stvalasakasya viśeṣitalakṣaṇam || 25 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vilambikā lakṣaṇa.
 
-kaphamarutprabalātinirodhato | hyupagataṃ ca niruddhamihāśanaṃ ||  
+kaphamarutprabalātinirodhato | hyupagataṃ ca niruddhamihāśanaṃ ||
+
 iha bhavedatigāḍhavilaṃbikā | manujajanmavināśanakārikā || 26 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 415]`
 
 ### viṣūcikā lakṣaṇa.
 
@@ -12611,21 +12387,24 @@ calanajṛṃbhaṇadāhavivarṇakairhṛdayavedanayā tu viṣūcikā || 27 ||
 
 ### ajīrṇa cikitsā.
 
-vamanatāpanavartiyutāgnidīpanakarauṣadhapānavidhānataḥ ||  
+vamanatāpanavartiyutāgnidīpanakarauṣadhapānavidhānataḥ ||
+
 praśamayedgatamannamajīrṇatāmanaśanāhimavāryupayogataḥ || 28 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ajīrṇa meṃ laṃghana.
 
-anaśanaṃ tviha kāryamajīrṇaji--| ttuṣita eva pibedahimodakam ||  
+anaśanaṃ tviha kāryamajīrṇaji--| ttuṣita eva pibedahimodakam ||
+
 aśanabheṣajadoṣagaṇānsvayaṃ | na sahate jaṭharāgnirabhāvataḥ || 29 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ajīrṇa nāśaka yoga.
 
-satatameva pibellavaṇodakaṃ | guḍayutānapi sarṣapakānapi ||  
+satatameva pibellavaṇodakaṃ | guḍayutānapi sarṣapakānapi ||
+
 trikaṭusaiṃdhavahiṃguvicūrṇami--| śritaphalāmlamihoṣṇamajīrṇavān || 30 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12635,13 +12414,12 @@ trikaṭusaiṃdhavahiṃguvicūrṇami--| śritaphalāmlamihoṣṇamajīrṇav
 magadhajāmahimāṃbuyutāṃ pṛthak | {??}ranāgarakalkamathābhayā--  
 lavaṇacūrṇamiti tritayaṃ pive--| dudaravanhivivarddhana kāraṇam || 31 ||
 
-`[p. 416]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kulattha kvātha.
 
-kvathitamuṣkakabhasmavigālito | dakavipakvakulattharasaṃ sadā ||  
+kvathitamuṣkakabhasmavigālito | dakavipakvakulattharasaṃ sadā ||
+
 lavaṇitaṃ trikaṭūtkaṭamāturaḥ satatamagnikara prapibennaraḥ || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12655,17 +12433,17 @@ mbubhiraśeṣamidaṃ mṛditaṃ pibet praśamayaṃstṛṣayātiviṣūcikā
 
 ### trikaṭukādyaṃjana.
 
-trikaṭukatriphalārajanīdvayotpalakaraṃjasubījagaṇaṃ śubham ||  
+trikaṭukatriphalārajanīdvayotpalakaraṃjasubījagaṇaṃ śubham ||
+
 phalarasena viśoṣyakṛtāṃjanaṃ praśamayatyadhikograviṣūcikām || 34 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-alasako'pyatikṛchra itīritaḥ | pariharedavilaṃbivilaṃbikāṃ ||  
+alasako'pyatikṛchra itīritaḥ | pariharedavilaṃbivilaṃbikāṃ ||
+
 api viṣūcikayā paripīḍitā--| niha jayedatisāracikitsitaiḥ || 35 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 417]`
 
 ### viśūcikāmeṃ dahana va anya cikitsā.
 
@@ -12698,9 +12476,7 @@ svajalavegavighātavidūṣitaściravirūkṣavaśādapi bastija--|
 sṛjati mūtramasau sarujaṃ cirānnaravarolpamatolpamativyathaḥ |  
 pavanakuṇḍalikākhyamahāmayo bhavati ghorataro'nilakopataḥ || 40 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^59] `[p. 418]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^59]
 
 ### mūtrāṣṭhīlikā lakṣaṇa.
 
@@ -12730,8 +12506,6 @@ udarapūraṇamuddhatavedanaṃ | prakaṭamūtrakṛtaṃ jaṭharaṃ sadā ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 419]`
-
 ### mūtrotsaṃga lakṣaṇa.
 
 api manoharamehanamadhyame | pravarabastimukheti viṣajyate |  
@@ -12760,8 +12534,6 @@ api puraḥ puratassaha retasā vahati mūtramidaṃ ca tadākhyayā || 48 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 420]`
-
 ### uṣṇavāta lakṣaṇa.
 
 śramayutoṣṇanirūkṣaniṣevayā | kupitapittayuto marududdhataḥ |  
@@ -12785,7 +12557,8 @@ kumudaśaṃsvaśaśāṃkasamaprabhaṃ kaphakṛtassabhavedupasādakṛt || 51
 
 ### mūtraroga nidānakā upasaṃhāra.
 
-iti yathākramato guṇasaṃkhyāyā, nigaditāḥ sajalodbhavadurgadāḥ ||  
+iti yathākramato guṇasaṃkhyāyā, nigaditāḥ sajalodbhavadurgadāḥ ||
+
 atha tadauṣadhamārgamataḥ paraṃ, parahitārthaparaṃ racayāmyaham || 52 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -12795,31 +12568,31 @@ atha tadauṣadhamārgamataḥ paraṃ, parahitārthaparaṃ racayāmyaham || 52
 vidhivadatra vidhāya virecanaṃ, prakaṭitottaravastirapīṣyate |  
 adhikamaithunato rudhiraṃ sravet, yadi tato vidhimasya ca bṛṃhaṇam || 53 ||
 
-`[p. 421]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kapikacchvādi cūrṇa.
 
-kapiphalekṣurabījakapippalī--| madhukacūrṇamihālulitaṃ śanaiḥ ||  
+kapiphalekṣurabījakapippalī--| madhukacūrṇamihālulitaṃ śanaiḥ ||
+
 ghṛtasitaiḥ pravilihya pibanpaya--| stadanu mūtragadānakhilān jayet || 54 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mūtrāmayaghna ghṛta.
 
-kapibalātibalā madhukekṣura | prakaṭagokṣurabhūriśatāvarī--||  
+kapibalātibalā madhukekṣura | prakaṭagokṣurabhūriśatāvarī--||
+
 prabhumṛṇālakaśerukasotpalāṃ--| bujaphalāṃśumatīṃ saha vinnayā || 55 ||
 
-samadhṛtāni vicūrṇya vibhāvito--| dakacatuṣkamidaṃ payasā catu--||  
+samadhṛtāni vicūrṇya vibhāvito--| dakacatuṣkamidaṃ payasā catu--||
+
 rguṇayutena tulā guḍasādhitaṃ | ghṛtavarāḍhakamutkaṭagaṃdhavat || 56 ||
 
-ghṛtamidaṃ satataṃ pibatāṃ nṛṇāṃ | adhikavṛṣyabalāyurarogatā ||  
+ghṛtamidaṃ satataṃ pibatāṃ nṛṇāṃ | adhikavṛṣyabalāyurarogatā ||
+
 bhavati garbhavatī vanitā prajā | pratidinaṃ payasaiva subhojanaṃ || 57 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 422]`
 
 ### atha mūtrakṛchrādhikāraḥ |
 
@@ -12837,15 +12610,15 @@ prabalaśarkarayāpyadhikāśmarīgaṇanipīḍitamūtramihāṣṭadhā || 59 
 
 ### aṣṭavidha mūtra kṛcchroṃkve pṛthak lakṣaṇa.
 
-tadanu doṣaguṇairiha mehana | pravaraśalyajakaṃ pavanāmayaiḥ ||  
+tadanu doṣaguṇairiha mehana | pravaraśalyajakaṃ pavanāmayaiḥ ||
+
 adhikaśūlayutodarapūraṇaiḥ | malanirodhajamaśmarikoditā || 60 ||
 
-kathitaśarkarayāpyuditakramāt | hṛdayapīḍanavepathuśūladu--||  
+kathitaśarkarayāpyuditakramāt | hṛdayapīḍanavepathuśūladu--||
+
 rbalataragninipātavimohanaiḥ | sṛjati mūtramihāhatamārutāt || 61 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 423]`
 
 ### mūtrakṛcchracikitsā.
 
@@ -12870,43 +12643,45 @@ madhukakuṃkumakalkamihāṃbunā | guḍayutema viloḍya niśāsthitaṃ |
 
 ### dāḍimadi cūrṇa.
 
-sarasadāḍimabījasujīranāgarakaṇaṃ lavaṇena sucūrṇitaṃ ||  
-pratidinaṃ varakāṃjikayā pibe--| dadhikamūtravikārarujāvaham || 65 ||
+sarasadāḍimabījasujīranāgarakaṇaṃ lavaṇena sucūrṇitaṃ ||
 
-`[p. 424]`
+pratidinaṃ varakāṃjikayā pibe--| dadhikamūtravikārarujāvaham || 65 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kapotakādi yoga.
 
-api kapotakamūlayutatrikaṃṭakasugṛdhranakhāṃghrigaṇaiḥ śritam ||  
+api kapotakamūlayutatrikaṃṭakasugṛdhranakhāṃghrigaṇaiḥ śritam ||
+
 kuḍubayugmapayoṃbucaturguṇaṃ pratipibetsapayaḥ paripeṣitam || 66 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### turagādisvarasa.
 
-turagagadarbhagora1ṭajaṃ rasaṃ kuḍubamātramiha prapibennaraḥ ||  
+turagagadarbhagora1ṭajaṃ rasaṃ kuḍubamātramiha prapibennaraḥ ||
+
 lavaṇavargayutāṃ triphalāṃ sadā | himajalena ca mūtrakṛtāmayam || 67 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### madhukādi yoga.
 
-atha pibenmadhukaṃ ca tathā niśā--| mamaradārunidigdhikayā saha ||  
+atha pibenmadhukaṃ ca tathā niśā--| mamaradārunidigdhikayā saha ||
+
 truṭighanāmalakāni jalāmayī | pṛthagihāmlapayo'kṣatadhāvanaiḥ || 68 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-svarasamāmalakodbhavameva vā | kuḍubasammitamikṣurasānvitam ||  
+svarasamāmalakodbhavameva vā | kuḍubasammitamikṣurasānvitam ||
+
 truṭiśilājatumāgādhikādhikaṃ guḍajalaṃ prapibetsa jalāmayī || 69 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-satruṭirāmaṭhacūrṇayutaṃ payo | ghṛtaguḍānvitamatra pibennaraḥ ||  
-vividhamūtravighātakṛtāmayā--| nadhikaśukramayānapi nāśayet || 70 ||
+satruṭirāmaṭhacūrṇayutaṃ payo | ghṛtaguḍānvitamatra pibennaraḥ ||
 
-`[p. 425]`
+vividhamūtravighātakṛtāmayā--| nadhikaśukramayānapi nāśayet || 70 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -12936,8 +12711,6 @@ praśamayodiha doṣaviśeṣataḥ pratividhāya bhiṣagvividhauṣadhaiḥ ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 426]`
-
 **viśeṣa**--⟨The Hindi commentary was not digitized.⟩
 
 ### vātaja yoniroga.
@@ -12945,8 +12718,6 @@ praśamayodiha doṣaviśeṣataḥ pratividhāya bhiṣagvividhauṣadhaiḥ ||
 ### pittajayoni roga |
 
 ### kaphaja yoniroga |
-
-`[p. 427]`
 
 ### sannipātaja yoniroga |
 
@@ -12956,8 +12727,6 @@ akhiladoṣakṛtānparihṛtya tān pṛthagudīritadoṣayutāmayān |
 upacaredghṛpānavirecanairvidhikṛtottarabastibhirapyalam || 75 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 428]`
 
 ### vātalāyonicikitsā.
 
@@ -12985,9 +12754,7 @@ adhikadāhayutāsvapi yoniṣu prathitaśītavidhānamihācaret || 78 ||
 nṛpatarutriphalādhikadhātakīkusumacūrṇavarairavacūrṇya dhā--  
 vanamapīha kaṣāyakaṣāyitaiḥ kuru kaphotthitapicchilayoniṣu || 79 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^60] [^61] `[p. 429]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^60] [^61]
 
 ### kaphajayoniroga cikitsā.
 
@@ -13017,8 +12784,6 @@ nikhiladhāvanadhūpanapūraṇaiḥ mṛduvilepanatarpaṇabaṃdhanaiḥ || 83
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 430]`
-
 ### atha gulmaṃrogādhikāraḥ |
 
 ### gulma nidāna.
@@ -13039,8 +12804,6 @@ api nirūhagaṇairanuvāsanaiḥ praśamayedrudhirepi ca pittavat || 85 ||
 
 akhilabhojanabhakṣaṇapānakā--| nyanilarogiṣu yāni hitāni ca |  
 adhikagulmiṣu tāpanabaṃdhanā--| nyanudinaṃ vidadhīta vidhānavit || 86 ||
-
-`[p. 431]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13072,8 +12835,6 @@ janagaṇān madhurāṇi phalānyalaṃ pariharediha gulmavikāravān || 90 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 432]`
-
 ### atha pāṃḍurogādhikāraḥ
 
 ### pāṃḍuroga nidāna.
@@ -13085,7 +12846,8 @@ viditapāṃṇḍuguṇapravibhāvitān api vibhinnaguṇānguṇamukhyataḥ |
 
 ### vātaja pāṃḍuroga lakṣaṇa.
 
-asitamūtrasirānanalocanaṃ | malanakhānyasitāni ca yasya vai ||  
+asitamūtrasirānanalocanaṃ | malanakhānyasitāni ca yasya vai ||
+
 marudupadravapīḍitamāturaṃ | marududīritapāṇḍugadaṃ vadet || 92 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -13099,26 +12861,28 @@ sakalavarṇaguṇatritayotthitaṃ prativadedatha kāmala1kṣaṇam || 93 ||
 
 ### kāmalānidāna.
 
-praśamitajvaradāhanaro'cirādadhikamamlamapathyamihācaret ||  
-kupitapittamatosya ca kāmalā madhikaśophayutāṃ kurute sitāṃ || 94 ||
+praśamitajvaradāhanaro'cirādadhikamamlamapathyamihācaret ||
 
-[^62] `[p. 433]`
+kupitapittamatosya ca kāmalā madhikaśophayutāṃ kurute sitāṃ || 94 ||[^62]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pāṃḍuroga cikitsā.
 
-abhihitakramapāṇḍugadāturo | viditaśuddhatanurghṛtaśarkarā--||  
+abhihitakramapāṇḍugadāturo | viditaśuddhatanurghṛtaśarkarā--||
+
 vilulitatri1phalāmathavā niśā--| dvayamayastrikaṭuṃ satataṃ lihet || 95 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pāṃṇḍurogaghna yoga.
 
-api viḍaṃgayutatriphalāṃbudān | trikaṭucitrakadhātryajamodakān ||  
+api viḍaṃgayutatriphalāṃbudān | trikaṭucitrakadhātryajamodakān ||
+
 ati vicūrṇya guḍān saghṛtāplutān | nikhilasāraṃtarūdakasādhitān || 96 ||
 
-iti vipakvamidaṃ bahalaṃ lihan | jayati pāṇḍugadānatha kāmalām ||  
+iti vipakvamidaṃ bahalaṃ lihan | jayati pāṇḍugadānatha kāmalām ||
+
 api ca śarkarayā trikaṭuṃ tathā | guḍayutaṃ ca gavāṃ paya eva vā || 97 ||
 
 ### kāmalākī cikitsā.
@@ -13127,8 +12891,6 @@ yadiha śophacikitsitamīritaṃ tadapi kāmālināṃ satataṃ hitam |
 guḍaharītakamūtrasubhasmanisṛtajalaṃ yavaśāligaṇaudanam || 98 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 434]`
 
 ### pāṇḍuroga kā upasaṃhāra.
 
@@ -13155,10 +12917,9 @@ sarveṣveṣu prabalatarapittaṃ sadopakrameta || 100 ||
 doṣavyāptasmṛtipathayutasyāśu mohastamorū--  
 peṇa prāpnotyaniśamiha bhūmau patatyeva tasmāt |
 
-mūrcchāmāhuḥ kṣatajaviṣamadyaissadā ṣaḍvidhāstāḥ ||  
-ṣadsvapyevaṃ bhiṣagiha mahān pikṣaśāṃtiṃ prakuryāt || 101 ||
+mūrcchāmāhuḥ kṣatajaviṣamadyaissadā ṣaḍvidhāstāḥ ||
 
-`[p. 435]`
+ṣadsvapyevaṃ bhiṣagiha mahān pikṣaśāṃtiṃ prakuryāt || 101 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13181,8 +12942,6 @@ unmādamāśu janayaṃtyakhilāḥ pṛthak ca ||
 ste mānasāḥ kathitadoṣaguṇā bhavaṃti || 103 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 436]`
 
 ### vātika unmādake lakṣaṇa.
 
@@ -13214,8 +12973,6 @@ rātrāvatiprabalamugdhamatirmanuṣyaḥ |
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 437]`
-
 ### sannipātaja, śokaja unmādalakṣaṇa.
 
 syātsannipātajanitastrividhaiḥ tridoṣa--|  
@@ -13245,8 +13002,6 @@ sutrāsayedvividhanāgatṛṇāgnitoyai--|
 ścāṃrairgajairapi suśikṣitasarvakāryaiḥ || 109 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 438]`
 
 ### unmādanāśaka anyabidhi.
 
@@ -13282,8 +13037,6 @@ balikakaragātrodhdṛttākṣaḥ svayaṃ bahu kūjati ||
 maraṇaguṇayuktāpasmāro'yamaṃtakasannibha--|  
 stata iha naro mṛtbā mṛtvātra jīvati kṛcchrataḥ || 113 ||
 
-`[p. 439]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### apasmāra kī utpatti meṃ bhrama.
@@ -13303,8 +13056,6 @@ punaraticirātkālātkecitsvabhāvata eva te ||
 
 sakalaguṇasāmagtyā yukto'pi bījagaṇo yathā |  
 prabhavati bhuvi pratyātmānaṃ cirācirabhedataḥ || 115 ||
-
-`[p. 440]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13331,8 +13082,6 @@ praśamanavidhiyuktātyaṃtatīvrauṣadhaiśca || 117 ||
 purāṇaghṛtamasya nasyanayanāṃjanālepanai--|  
 rvidheyamadhikonmadādibahumānasavyādhiṣu ||
 
-`[p. 441]`
-
 niraṃtaramihātitīvrakaṭubheṣajaiścūrṇitai--|  
 ssadā kṣavathumatra sūtravidhinā samutpādayet || 118 ||
 
@@ -13358,11 +13107,7 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 120 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 442]`
-
 ityugrādityācāryaviracita kalyāṇakārake cikitsādhikāre kṣudrarogacikitsitaṃ nāmāditaḥ saptadaśaḥ paricchedaḥ |
-
-`[p. 443]`
 
 ## + athāṣṭadaśaḥ paricchedaḥ
 
@@ -13386,9 +13131,7 @@ prabalaviṣamaśoṣavyādhitatvaṃ bravīmi ||
 nijaguṇaracitaistairdoṣabhedānubhedaiḥ |  
 prathamatarasurūpairātmarūpaissuriṣṭaiḥ || 2 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^63] `[p. 444]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^63]
 
 ### śoṣarāja kī sārthakatā.
 
@@ -13418,8 +13161,6 @@ pṛthagatha kathito'sau śoṣarogaḥ svadoṣaiḥ ||
 sakalaguṇanidhānādekarūpakriyāyā--|  
 ssa bhavati saviśeṣassaṃnipātātmako'yam || 5 ||
 
-`[p. 445]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### rājayakṣmākāraṇa.
@@ -13446,8 +13187,6 @@ nijaguṇagaṇayuktā vyādhayopyatra tadvat || 7 ||
 
 bahubahalakaphātiśvāsaviśvāṃgasādaḥ |  
 vamanagalaviśoṣātyagnimāṃdyonmadāśca |
-
-`[p. 446]`
 
 dhavalanayanatā nidrāti tatpīnasatvaṃ |  
 bhavati hi khalu śoṣe pūrvarūpāṇi tāni || 8 ||
@@ -13477,8 +13216,6 @@ pariharatu yaśo'rthī paṃcaṣaḍbhiḥ svarūpaiḥ || 11 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 447]`
-
 ### rājayakṣmakā asādhyalakṣaṇa.
 
 bahutaramaśanaṃ yaḥ kṣīyamāṇo'tibhuṃkte |  
@@ -13503,8 +13240,6 @@ madhuraguṇaviśeṣāśeṣaśālīnyavānvā |
 bahuvidhakṛtabhakṣālakṣyagodhūmasiddhān |  
 ghṛtaguḍabahudugdhairbhojayenmudgayūṣaiḥ |  
 phalagaṇayutamṛṣṭairiṣṭhaśākaissupuṣṭaiḥ || 14 ||
-
-`[p. 448]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13536,8 +13271,6 @@ yavatilaguḍamāṣaiḥ śālipiṣṭairapūpān ||
 dahanaturaga{??}māṣavajrīlatāgo--|  
 kṣurayutaśatamūlairbhakṣayetpakvabhakṣān || 17 ||
 
-`[p. 449]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### kṣayanāśaka ghṛta.
@@ -13566,8 +13299,6 @@ natibahuviṣamogropadravagraṃthibaṃdhān || 20 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 450]`
-
 ### mahākṣayarogāṃtaka.
 
 trikaṭukatruṭiniṃbāragvadhagraṃthibhallā--|  
@@ -13594,9 +13325,7 @@ praśamayati ca yakṣmāṇaṃ tathā pāṇḍurogān ||
 bhavati na parihārostyetadevopayujya |  
 pratidinamatha martyaḥ tīrthakṛdvā vayasthaḥ || 24 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^64] `[p. 451]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^64]
 
 ### bhallātakādighṛta.
 
@@ -13627,8 +13356,6 @@ dyuriha surabhidadhnā tena bhuṃjīta śoṣī || 27 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 452]`
-
 ### kṣayarogīko annapāna.
 
 tadati laghuvipākī dravyamagnipradaṃ ya--|  
@@ -13656,9 +13383,7 @@ bhavaṃti raktāsitapītapāṇḍurā bahuprakārākṛtayo masūrikāḥ || 3
 svadoṣabhedātsikatā sasarṣapā masūrasaṃsthānayutā masūrikāḥ |  
 samastadhānyākhilavaidalopamāḥ2 sakālapītāḥ phalasannibhāstathā || 31 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^65] [^66] `[p. 453]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^65] [^66]
 
 ### visphoṭa lakṣaṇa.
 
@@ -13683,8 +13408,6 @@ pralāpamūrcchābhramavaktraśoṣaṇaṃ svacittasammohanaśūlajṛmbhaṇam
 saśophakaṇḍūgurugātratā bhṛśaṃ viṣāturasyeva bhavaṃti saṃtatam || 35 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 454]`
 
 ### masūrikā asādhyalakṣaṇa.
 
@@ -13713,8 +13436,6 @@ sapītaraktāsitavarṇanirṇayā jvarātitṛṣṇāparitāpatāpitāḥ |
 suśīghrapākābahupittasaṃbhavā bhavaṃti mṛdvyo bahulā masūrikāḥ || 39 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 455]`
 
 ### kaphajaraktajasannipātajamasūrikālakṣaṇa.
 
@@ -13745,8 +13466,6 @@ saniṃbayaṣṭhīmadhukāmbubhirvaraṃ trivṛttathodyatsitayā virecayet ||
 samudgayūṣairapi ṣaṣṭhikodanaṃ satiktaśākairmadhuraiśca bhojayet |  
 suśītaladravyavipakvaśītalāṃ pibedyavāgūmathavā ghṛtaplutām || 44 ||
 
-`[p. 456]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### tṛṣṇācikitsā va śayanavidhāna.
@@ -13773,9 +13492,7 @@ pralepayedūṣmanivāraṇāya tadrujāpraśāṃtyai madhuraistathāparaiḥ |
 ### śaivalādi lepa va masūrikācikitsā.
 
 saśaivalośīrakaśerukāśasatkuśāṃghribhissekṣurasaiśca lepayet |  
-masūrikāstairviṣajāśca yā yathāviṣaghnabhaiṣajyagaṇaurviśeṣakṛt || 48 ||
-
-[^67] `[p. 457]`
+masūrikāstairviṣajāśca yā yathāviṣaghnabhaiṣajyagaṇaurviśeṣakṛt || 48 ||[^67]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13802,8 +13519,6 @@ vipākakāle laghu cāmlabhojanaṃ niyujya samyakparipākamāgatāṃ |
 vibhidya tīkṣṇairiha kaṃṭakaiśśubhaiḥ sucakratailena niṣecayedbhiṣak || 52 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 458]`
 
 ### vraṇāvasthāpanna masūrikā cikitsā.
 
@@ -13838,8 +13553,6 @@ jalairabhikṣālya tilaissupeśitai bṛhattadūṣmapraśamāya śāstravit ||
 masūramudgapravarāḍhakīgaṇairghṛtānvitairyūṣakhalaiḥ phalāmlakaiḥ |  
 sa ekavāraṃ laghubhojanakramakrameṇa saṃbhojanameva bhojayet || 57 ||
 
-`[p. 459]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 vraṇakriyāṃ sādhu niyujya sādhayedupadravānapyanurūpasādhanaiḥ |  
@@ -13863,8 +13576,6 @@ drumairlatābhiśca suśītasaurabhaissadā vilimpet saghṛtaissaśarkaraiḥ |
 
 kapitthaśālyakṣatabālakāṃbubhiḥ kalāyakāleyakamallikādalaiḥ |  
 payonighṛṣṭaistilacaṃdanairapi pralepayedgavyaghṛtānumiśritaiḥ || 61 ||
-
-`[p. 460]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13892,8 +13603,6 @@ gurūnnamaskṛtya jineśvarādikān prasādhayenmaṃtritamaṃtrasādhanaiḥ 
 bhūtataṃtraviṣataṃtramaṃtravidyojayet tadanurūpabheṣajaiḥ |  
 bhūtapīḍitanarānviṣāturān veṣalakṣaṇaviśeṣato bhiṣak || 65 ||
 
-`[p. 461]`
-
 ### bhūtādi devatāyeṃ manuṣyoṃko kaṣṭa dene kā kāraṇa.
 
 vyaṃtarā bhuvi vasaṃti saṃtataṃ pīḍayaṃtyapi narānsamāyayā |  
@@ -13915,8 +13624,6 @@ māṃsabhakṣamadhumadyapāyinaḥ tānviśaṃti kupitā mahāgrahāḥ || 68
 
 bālakāniha bahuprakāratastarjitānapi ca tāḍitānmuhuḥ |  
 trāsitānaśuciśūnyagehasaṃvardhitānabhibhavaṃti te grahāḥ || 69 ||
-
-`[p. 462]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13943,8 +13650,6 @@ kinnarārditaśiśuṃ viśārado raktamālyacarukairupācaret || 72 ||
 
 vātasegaśamanauṣadhaissugaṃdhaissusiddhatilajairjalaistathā--|  
 bhyaṃgadhāvanamiha praśasyate kinnaragrahagrahīta putrake || 73 ||
-
-`[p. 463]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13974,8 +13679,6 @@ bhūdharaśravaṇasomavallikā bilvacaṃdanayuteṃdravallikā |
 vedanābhirihamūrchitaśśiśuḥ cetayatyapi muhuḥ karāṃvribhiḥ |  
 nṛtyatīva visṛjatyalaṃ malaṃ mūtramapyativinamya jṛṃbhayan || 77 ||
 
-`[p. 464]`
-
 phenamudvamati bhīṣaṇohyapasmārakiṃpuraṣanāmako grahaḥ |  
 taṃ śirīṣasurasaissabilvakaiḥ snāpayediha vipakvavāribhiḥ || 78 ||
 
@@ -14001,8 +13704,6 @@ snāpayedatha catuṣpathe śiśuṃ dāpayediha vaṭāṃghripe baliṃ |
 markaṭīmapi sakukkuṭīmanaṃ tāṃ ca biṃvalatayā sa dhārayet || 81 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 465]`
 
 ### garuḍagrahagṛhīta lakṣaṇa.
 
@@ -14031,8 +13732,6 @@ pāṇḍurogamatilohitānanaṃ pītamūtramalamutkaṭajvaram |
 śyāmadehamathavānyarogiṇaṃ ghrāṇakarṇamasakṛtpramāthinam || 85 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 466]`
 
 ### revatīgrahaghna snāna, abhyaṃga, ghṛta.
 
@@ -14063,8 +13762,6 @@ lurbhavatyadhikakākagaṃdhavān pūtanāgrahagṛhītaputrakaḥ || 89 ||
 svastha eva divase svāpityasau naiva rātriṣu tamiddhabhūtajit--  
 pāribhadravaraṇārkanīlikāsphotapakvasalilairniṣecayet || 90 ||
 
-`[p. 467]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pūtanāgrahaghna taila va dhūpa.
@@ -14093,8 +13790,6 @@ keśaromanakhamānupāsthibhiḥ dhūpayedapi śiśuṃ dvisaṃdhyayoḥ || 93 
 citrabījasitasarṣapeṃṅgudīṃ dhārayedapi ca kākavallikāṃ |  
 sthāpayedbalimihotkurūṭamadhye sadā kṛśaramarcitaṃ śiśoḥ || 94 ||
 
-`[p. 468]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### anupūtanā yakṣa grahagṛhīta lakṣaṇa.
@@ -14122,8 +13817,6 @@ keśakukkuṭapurīṣacarmasarpatvaco ghṛtayutāḥ sudhūpayet |
 dhārayedapi sakukkuṭīmanatāṃ ca biṃbalatayā śiśuṃ sadā || 98 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 469]`
 
 ### balidāna.
 
@@ -14158,8 +13851,6 @@ māhiṣeṇa payasā vipakvasarpiḥ śiśuṃ pratidinaṃ prapāyayet || 102 
 niṃbapatraphaṇicarmasarjaniryāsabhallaśaśaviṭsavājigaṃ--|  
 dhaissudhūpya śiśumatra biṃvaguṃjāsakākalatayā sa dhārayet || 103 ||
 
-`[p. 470]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śītapūtanāghna bali snānakā sthāna.
@@ -14187,8 +13878,6 @@ sanniṣicya pavanaghnabheṣajaiḥ pakvatailamanulepayecchiśum || 106 ||
 
 aṣṭamṛṣṭagaṇayaṣṭikātugākṣīradugdhaparipakvasadghṛtam |  
 pāyayedapi vacassakuṣṭasarjaiḥ śiśuṃ satatameva dhūpayet || 107 ||
-
-`[p. 471]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14220,8 +13909,6 @@ vātarogaharabheṣajaissumṛṣtaiśca dugdhasahitaiḥ ghṛtaṃ pacet || 11
 
 dhārayedapi śiśuṃ harītakīgaurasarṣapavacā jaṭānvitā |  
 mālyabhakṣyatilataṇḍulaiśśubhairarcayediha śiśuṃ vanaspatau || 112 ||
-
-`[p. 472]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14255,8 +13942,6 @@ pīḍayaṃti na ca tān grahopasargāmayāgniviṣaśastrasaṃbhramāḥ || 1
 mānuṣaissaha vasaṃti saṃtataṃ vyaṃtaroragagaṇā vikurvaṇaiḥ |  
 te bhavaṃti nijalakṣaṇekṣitā aṣṭabhedadaśabhedabheditāḥ || 116 ||
 
-`[p. 473]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### grahapīḍāke yogya manuṣya.
@@ -14284,8 +13969,6 @@ bhāsvarānimiṣalocano naro na svapityapi ca devapīḍitaḥ || 119 ||
 
 niṃdatīha gurudevatāḥ svayaṃ vakradṛṣṭirabhayo'bhimānavān |  
 svedanātiparuṣo na tṛptimānīdṛgeṣa puruṣo'surārditaḥ || 120 ||
-
-`[p. 474]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14315,13 +13998,12 @@ pāyasekṣuguḍamāṃsalolupo duṣṭabhūtapitṛpīḍito naraḥ || 123 |
 māṃsamadyarudhirapriyo'tiśūro'tiniṣṭhuraṃtaraḥ svalajjayā |  
 varjito'tibalavānniśācaraḥ śopharugbhavati rākṣaso naraḥ || 124 ||
 
-`[p. 475]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### piśācapīḍita kā lakṣaṇa.
 
-dhūsaro'tiparuṣaḥ kharasvaraḥ śaucahīnacaritaḥ pralāpavān ||  
+dhūsaro'tiparuṣaḥ kharasvaraḥ śaucahīnacaritaḥ pralāpavān ||
+
 bhinnaśūnyagṛhavāsalolupaḥ syātpiśācaparivārito naraḥ || 125 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -14347,8 +14029,6 @@ rjñātvā satyadayādamādikaguṇaḥ sarvajñabhaktassvayam ||
 sādhyānsādhayatu svamaṃtrabalavadbhaiṣajyayogairbhiṣak |  
 knūrāḥ kaṣṭatarā grahā nigaditāḥ kṛcchrāstu bālagrahāḥ || 128 ||
 
-`[p. 476]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śarīra meṃ grahoṃke prabhutva.
@@ -14373,8 +14053,6 @@ bhiṣagadhikasumaṃtrairmāṃtritātmā svamaṃtraiḥ ||
 api bahuvidhabhūpāśeṣaratnānulepa--|  
 sṛtamalabalidhūpaiḥ sādhayettān grahākhyān || 131 ||
 
-`[p. 477]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### grahāmayaghna ghṛtataila.
@@ -14397,9 +14075,7 @@ daṃṣṭrāviṣāṇaśakṛtāṃ samabhāgayuktaiḥ ||
 aṣṭaprakāravaramūtrasupiṣṭakalkaiḥ  
 kvāthairvipakvaghṛtatailamiha prayojyam || 134 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^68] `[p. 478]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^68]
 
 ### grahāmayaghna ghṛta, snāna dhūpa, lepa.
 
@@ -14429,11 +14105,7 @@ sakalapadārthavistṛtataraṃgakulākulataḥ ||
 ubhayabhavārthasādhanataṭadvayabhāsurato |  
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 137 ||
 
-`[p. 479]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 480]`
 
 ## atha ekonaviṃśaḥ paricchedaḥ
 
@@ -14459,8 +14131,6 @@ vidhivadamuṃ vidhāya parirakṣitumātmatanum || 2 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 481]`
-
 ### vaidyako pāsa rakhanekā phala.
 
 sa ca kurute svarājyamādhikaṃ sukhabhāksuciraṃ |  
@@ -14475,7 +14145,8 @@ vividhaviṣopasargamapahṛtya mahātmatayā || 3 ||
 
 bhiṣagapi buddhimān viśadatadviṣalakṣaṇavit |  
 sukṛtamahānasādiṣu parīkṣitasarvajanaḥ |  
-satatamihāpramādacaritaḥ svayamanyamano--||  
+satatamihāpramādacaritaḥ svayamanyamano--||
+
 vacanakṛteṃgitaiḥ samabhivīkṣya caredacirāt || 4 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -14490,8 +14161,6 @@ na lapati cottaraṃ virasavarṇavihīnamukham || 5 ||
 
 iti viparītaceṣṭitagaṇairaparaiśca bhiṣa--|  
 gbiṣadamapohya sānnamakhilaṃ viṣajuṣṭamapi ||
-
-`[p. 482]`
 
 jinamukhanirgatāgamavicāraparābhihitai--|  
 ravitathalakṣaṇaiḥ samavabudhya yateta ciram || 6 ||
@@ -14513,10 +14182,9 @@ pyakhilaviṣaprabhedaviṣavegavidhiṃ ca tataḥ || 7 ||
 balikṛtabhojanena saha makṣikasaṃhatibhi--|  
 rmaraṇamiha prayāṃti bahuvāyasapaddhatayaḥ ||
 
-hutabhuji tabhdṛśaṃ naṭanaṭāyati dattamaraṃ ||  
-śikhigalanīlavarṇamatidussahadhūmayutaṃ || 8 ||
+hutabhuji tabhdṛśaṃ naṭanaṭāyati dattamaraṃ ||
 
-`[p. 483]`
+śikhigalanīlavarṇamatidussahadhūmayutaṃ || 8 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14539,8 +14207,6 @@ udaragataṃ karoti viṣamiṃdriyasaṃbhramatāṃ |
 dravagatalakṣaṇāni kathayāmi yathāgamataḥ || 10 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 484]`
 
 ### dravapadārthagataviṣalakṣaṇa.
 
@@ -14570,8 +14236,6 @@ dvitayamathānyedava vikṛtaṃ na ca paśyati vā ||
 aśanaviśeṣaśākabahusūpagaṇo'tra viṣā--|  
 dvirasavikīrṇaparyuṣitavacca bhavedacirāt || 13 ||
 
-`[p. 485]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### daṃtakāṣṭha, avalekha, mukhavāsa va lepagataviṣalakṣaṇa.
@@ -14599,8 +14263,6 @@ rvivaramukheṣu saṃbhavaṃti mālyabiṣeṇa nṛṇām || 15 ||
 mukuṭaśirobalekhanagaṇeṣvapi mālyamiva |  
 praviditalakṣaṇaiḥ samupalakṣayitavyamiha ||
 
-`[p. 486]`
-
 avadaraṇātiśophabahupādagurutvarujā |  
 viṣayutapādukādyapakṛtāśca bhaveyuḥ || 16 ||
 
@@ -14624,9 +14286,7 @@ rviṣavahulāṃjanena bhavati prabalāṃdhyamapi ||
 viṣanihataprabhāṇi na vibhāṃtyakhilābharaṇā--|  
 nyatividahantyarūṃṣyapi bhavaṃti tadāśrayataḥ || 18 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^69] `[p. 487]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^69]
 
 viṣamabhivīkṣya tatkṣaṇavirāgavilocanatā |  
 bhavati cakoranā1mavihagaśca tathā mriyate ||
@@ -14650,9 +14310,7 @@ kṣitipatirātmadakṣiṇakare paribaṃdhya viṣaṃ |
 kṣapayati mūṣikā2jaruhāmapi cānna3gataṃ ||
 
 hṛdayamihābhirakṣitumanāssapibatprathamaṃ |  
-ghṛtaguḍamiśritātihimaśiṃbarasaṃ satatam || 21 ||
-
-[^70] [^71] [^72] `[p. 488]`
+ghṛtaguḍamiśritātihimaśiṃbarasaṃ satatam || 21 ||[^70] [^71] [^72]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14675,8 +14333,6 @@ suviditavastuvistaramihālpavacovibhavaiḥ |
 katipayasatpathairnigaditaṃ pravadāmi vidām || 23 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 489]`
 
 ### trividhapadārtha va poṣakalakṣaṇa.
 
@@ -14712,8 +14368,6 @@ paruṣatarāmayaikanilayaṃ naralāghavakṛt ||
 parihṛtamuttamairakhiladharmadhanaiḥ puruṣai--|  
 rubhayabhavārthaghātakamanarthanimittamiti || 27 ||
 
-`[p. 490]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### viṣa kā tīna bheda.
@@ -14736,8 +14390,6 @@ radhikasudhātubhirbahuvidhoktasukaṃdagaṇaiḥ || 29 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 491]`
-
 ### mūlapatraphalapuṣpaviṣavarṇana.
 
 atha kṛtakārakāśvavaramārakaguṃjalatā--|  
@@ -14756,9 +14408,7 @@ rdinakaratilvakasnuhigaṇo'dhikadugdhaviṣaṃ ||
 jalaharitālagaṃdhakaśilādyurudhātuviṣaṃ |  
 pṛthagatha vakṣyate tadanu kaṃdaviṣaṃ viṣamam || 31 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^73] `[p. 492]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^73]
 
 ### mūlādiviṣajanya lakṣaṇa.
 
@@ -14790,8 +14440,6 @@ puruṣamakāla eva sahasā kṣapayaṃti bhṛśaṃ || 34 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 493]`
-
 ### trayodaśavidhakaṃdajaviṣa va kālakūṭalakṣaṇa.
 
 kaṃdajāni viṣamāṇi viṣāṇi jñāpayāmi nijalakṣaṇabhedaiḥ |  
@@ -14817,10 +14465,9 @@ kardamena nayanadvayapīta sātisāraparitāpanamuktam || 39 ||
 
 ### sarṣapa vatsanābha viṣajanya lakṣaṇa.
 
-sarṣapeṇa bahuvātavikārādhmānaśūlapiṭakāḥ prabhavaḥ syāt ||  
-pītanetramalamūtrakaraṃ tadvatsanābhamatiniścalakaṃṭham || 40 ||
+sarṣapeṇa bahuvātavikārādhmānaśūlapiṭakāḥ prabhavaḥ syāt ||
 
-`[p. 494]`
+pītanetramalamūtrakaraṃ tadvatsanābhamatiniścalakaṃṭham || 40 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14850,8 +14497,6 @@ kena tadvadatiduḥkhatanurvairāṭakena hṛtavihaladṛṣṭiḥ || 44 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 495]`
-
 ### kaṃdajaviṣakī viśeṣatā.
 
 proktalakṣaṇaviṣāṇyatitīvrāṇyugravīryasahitānyahitāni |  
@@ -14878,8 +14523,6 @@ tadvikārṣiguṇato'dhikadhātūn kṣobhathantyapi viśedviśadatvāt || 48 |
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 496]`
-
 laṃghanādiha nivartayituṃ tannaiva śakyamatipākiguṇatvāt |  
 kleśayatyapi na śodhitametadviśvamāśu śamayedviṣamugram || 49 ||
 
@@ -14901,8 +14544,6 @@ kārśyamanyadathaśoṣamihānyadvṛddhimanyadadhikoddhatanidrā--|
 dhmānamanyadapi tatkurute śuklakṣayaṃ bahuvidhogravikārān || 52 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 497]`
 
 ### sthāvaraviṣa ke saptavega.
 
@@ -14931,8 +14572,6 @@ te tṛtīyaviṣavegaviśeṣāt saṃbhavaṃtyakhilakaṃdaviṣeṣu || 55 |
 
 sāṃtrakūjanamathodaraśūlā hikkayā ca śiraso'tigurutvam |  
 taccaturthaviṣavegavikārāḥ prāṇināmativiṣaprabhavāste || 56 ||
-
-`[p. 498]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14963,8 +14602,6 @@ pāyayedhdṛtayutāgadameva śodhayedubhayato dvitaye ca || 59 ||
 
 nasyamaṃjanamathāgadapānaṃ tattṛtīyaviṣavegaviśeṣe |  
 sarvamuktamagadaṃ ghṛtahīnaṃ yojayetkathitavegacaturthe || 60 ||
-
-`[p. 499]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14997,8 +14634,6 @@ kuṣṭhacaṃdanahareṇuharidrādevadārubṛhatīdvayamaṃji--|
 pakvasarpirakhilograviṣāri taṃ niṣevya jayatīha viṣāṇi |  
 pānanasyanayanāṃjanalepānyojayayedaghṛtavareṇa narāṇām || 65 ||
 
-`[p. 500]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### dūṣīviṣāri+agada.
@@ -15023,9 +14658,7 @@ dṛṣṭiniśvasitatīkṣṇasudaṃṣṭrālālamūtramalaśukranakhāni ||
 vātapittagudabhāganijāsthisparśadaṃśamu1khaśūkaśavāni |  
 ṣoḍaśaprakaṭitāni viṣāṇi prāṇināmasuharāṇyaśubhāni || 69 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^74] `[p. 501]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^74]
 
 ### dṛṣṭiniśvāsadaṃṣṭraviṣa.
 
@@ -15052,8 +14685,6 @@ mūṣakā bahuvidhā viṣaśukrā vṛścikāśca viṣalālamalogrāḥ || 72
 
 ye vicitratanabo bahupādāḥ sparśadaṃśapavanātmagudogrāḥ |  
 daṃśataḥ kuṇabhavargajalūkā mārayaṃti mukhatīvraviṣeṇa || 73 ||
-
-`[p. 502]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -15086,8 +14717,6 @@ bhogino'tha bahumaṇḍalino rājīvirājitaśarīrayutāśca || 77 ||
 tatra ye vyatikaraprabhavāste vaikaraṃjanijanāmaviśeṣāḥ |  
 nirviṣāḥ śukaśaśipratimābhāstoyatatsamayajājagarādyāḥ || 78 ||
 
-`[p. 503]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sarpaviṣacikitsā.
@@ -15105,9 +14734,7 @@ saccikitsitamiha pravidhāsye sādhyasādhyavidhinā pratibaddham || 80 ||
 putrarakṣaṇaparā madamattā grāsalobhavaśataḥ padaghātāt |  
 sparśato'pi bha1yato'pi ca sarpāste daśaṃti bahudhādhiṃkaroṣāt || 81 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^75] `[p. 504]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^75]
 
 ### trividhadaṃśa va svārpitalakṣaṇa.
 
@@ -15132,8 +14759,6 @@ svastha eva manujopyahidaṣṭaḥ svacchaśoṇitayutakṣatayuktaḥ |
 yatkṣataṃ śvayathunā parihīnaṃ nirviṣaṃ bhavati tadvihitākhyam || 85 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 505]`
 
 ### sarpāṃgābhihatalakṣaṇa.
 
@@ -15162,8 +14787,6 @@ citritā iva sucitravirājīrājitā nijaruce sphuritābhā |
 vāruṇāḥ kaphakṛtā vararājīmaṃta ityabhihitāḥ bhuvi sarpāḥ || 89 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 506]`
 
 ### sarpajaviṣoṃse doṣoṃ kā prakopa.
 
@@ -15199,8 +14822,6 @@ srotaḥ vidhāya kapha eva ca paṃcame'smin vege karoti kupitaḥ svayamugrahi
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 507]`
-
 ### maṃḍalīsarpaviṣajanya saptavegoṃ ke lakṣaṇa.
 
 tadvacca maṇḍaliviṣe'pi viṣapraduṣṭaṃ raktaṃ bhavetprathamavegata eva pītam |  
@@ -15222,8 +14843,6 @@ lālāsṛtiṃ subahulāmapi tattṛtīye || 98 ||
 manyāsthiratvaśirasotirujāṃ caturthe |  
 vāksaṃgamāśu kurute'dhikapaṃcame'smin ||
 
-`[p. 508]`
-
 vege viṣaṃ galanipātamapīha ṣaṣṭe |  
 prāṇakṣayaṃ bahukaphādapi saptame tat || 99 ||
 
@@ -15243,8 +14862,6 @@ rāśveva nāśayati viśvajanaṃ viṣaṃ tat |
 tasmāhravīmyagadataṃtramathātmaśaktyā || 101 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 509]`
 
 ### sarpadaṣṭacisitsā.
 
@@ -15266,8 +14883,6 @@ daṃśādūrdhvādhassamastāḥ śirāstā vidvānastrādbaṃdhanādraktamok�
 kuryātsarvaṃgāśritogre viṣe'smin tadvaddhīmān paṃcapaṃcāṃgasaṃsthāḥ || 104 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 510]`
 
 ### raktamokṣaṇa kā phala.
 
@@ -15297,8 +14912,6 @@ sarpirmiśraṃ pāyayitvāgadaṃ taṃ śīghraṃ samyagvāmayettadvitīye ||
 tadvadvāvyastattṛtīye tu vege śeṣeṣvanyatpūrvavatsarvameva |  
 rājīmadbhirdaṣṭavege'pi pūrve samyakśastreṇātigāḍhaṃ vidārya || 110 ||
 
-`[p. 511]`
-
 sāṃtardīpālābunā tatra duṣṭaṃ raktaṃ saṃśodhyaṃ bhavennirviṣārtham |  
 chardiṃ kṛtvā tadvitīye'gadaṃ vā tatsiddhaṃ vā pāyayetsadyavāgūm || 111 ||
 
@@ -15321,8 +14934,6 @@ taṃ dṛṣṭvā vidyādviṣaṃ tatra dattaṃ kṛṣṇaṃ māṃsaṃ �
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 512]`
-
 ### viṣasaṃyuktavraṇacikitsā.
 
 utklinnaṃ tatpūtimāṃsaṃ vyapohya raktaṃ saṃsrāvyaṃ jalūkāprapātaiḥ |  
@@ -15342,8 +14953,6 @@ bhārṅgīvyoṣaviḍaṃgahiṃgulavaṇaiḥsarvaṃ samaṃ cūrṇitam ||
 rhanyātsarvaviṣāṇi sarparipuvatyeṣo'gadaḥprastutaḥ || 117 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 513]`
 
 ### sarvaviṣāri agada.
 
@@ -15375,8 +14984,6 @@ nyācūrṇyājapayoghṛtāṃbusahitānyetadgaraṃ nirāhet || 120 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 514]`
-
 ### saṃjīvana agada.
 
 maṃjiṣṭhāmadhuśigruśigrurajanīlākṣāśilāleṃgudī |  
@@ -15406,9 +15013,7 @@ vakṣyaṃte'pi sugaṃdhikāyavaphaladrākṣālavaṃgatvacaḥ |
 śyāmāsomarasādavākuravakā bilvāmlikā dāḍimāḥ || 123 ||
 
 śvetāśmaṃtakatālapatramadhukaṃ satkuṃḍalīcaṃdanaṃ |  
-kuṃdeṃdīvarasiṃdhuvārakakapittheṃdrāhvapurṣpīyutāṃ ||
-
-[^76] `[p. 515]`
+kuṃdeṃdīvarasiṃdhuvārakakapittheṃdrāhvapurṣpīyutāṃ ||[^76]
 
 sarvakṣīraghṛtaplutāḥ samasitāḥ sarvātmanā yojitāḥ |  
 kṣipraṃ te śamayaṃti maṇḍalaviṣaṃ karmeva dharmā daśa || 124 ||
@@ -15429,8 +15034,6 @@ dṛṣṭvāsyaṃ tāraṇānyapyanudina ? macirasparśanātstaṃbhavṛkṣ�
 
 sarpāṇāmaṃgasaṃsthaṃ viṣamadhikurute śīghramāgamya daṃṣṭrā--|  
 greṣu vyāptasthitaṃ syāt sujanamiva sukhasparśataḥśukravadvā ||
-
-`[p. 516]`
 
 teṣāṃ daṃṣṭrā yatastābaḍiśavaddativakrāstataste bhujaṃgāḥ |  
 muṃcatyudhdṛtya tābhyo viṣamativiṣamaṃ viśvadoṣaprakopam || 126 ||
@@ -15457,8 +15060,6 @@ rdaṣṭasyāsādhyatāṃ tāṃ pṛthagatha kathayāmyarjitāptopadeśāt ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 517]`
-
 ### sarpadaṣṭake asādhyalakṣaṇa.
 
 valmīkeṣūgradevāyatanapitṛvanakṣīravṛkṣeṣu saṃdhyā--|  
@@ -15480,12 +15081,11 @@ vāksaṃgo'tisthiratvaṃ hanugatamapi tān varjayetsarpadaṣṭān || 130 ||
 rājyo naivāhateṣu prakaṭataralatābhiḥ kṣatenaiva raktaṃ |  
 śītāṃbhobhirniṣikte na bhavati satataṃ romaharṣo narasya ||
 
-vartirvaktrādajasraṃ prasarati kaphajā raktamūrdhvaṃ tathādhaḥ ||  
+vartirvaktrādajasraṃ prasarati kaphajā raktamūrdhvaṃ tathādhaḥ ||
+
 suptirmuktaṃ vidārya praviditavidhinā varjayet sarpadaṣṭān || 131 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 518]`
 
 asmādūrdhvaṃ dvipādapravalataracatuḥpādaṣaṭpādapāda--|  
 vyākīrṇāpādakīṭaprabhavabahuviṣadhvaṃsanāyauṣadhāni ||
@@ -15511,8 +15111,6 @@ tānevādarśadīpātapajalagatabiṃbānprapaśyaṃti ye ca ||
 śadvasparśāvalokādadhikatarajalatrāsato nitrasaṃti |  
 praspaṣṭādaṣṭadehānapi pariharatāṃ dṛṣṭariṣṭānviśiṣṭān || 134 ||
 
-`[p. 519]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mūṣikāviṣalakṣaṇa.
@@ -15532,8 +15130,6 @@ samyagvāmyā virecyā api bahunijadoṣakramātkuṣṭhanīlī ||
 
 vyāghrīśvetāpunarbhūstrikaṭukabṛhatīsiṃdhuvārārkacūrṇaṃ |  
 peyaṃ syāttaiḥśirīṣāṃbudaravakiṇihī kiṃśukakṣāratoyaiḥ || 136 ||
-
-`[p. 520]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -15556,8 +15152,6 @@ teṣāṃ doṣānurūpairupaśamanavidhiḥ procyate'sādhyasādhya |
 vyādhīnpratyauṣadhādyairakhilaviṣaharairadvitīyairamoghaiḥ || 138 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 521]`
 
 ### kīṭadaṣṭalakṣaṇa.
 
@@ -15593,8 +15187,6 @@ gojīsarjorubhūrjāsanatarutilakaplakṣasomāṃghrikāṇāṃ |
 uṣṇīkāraṃjakāruṣkaravarasaralodyatpalāśadvayānām |  
 naktāhānāṃ ca bhasmākhilamiha vipacet ṣaḍguṇairmūtrabhāgaiḥ || 142 ||
 
-`[p. 522]`
-
 tanmūtrāśuddhaśuklāmbaraparigalitaṃ kṣārakalpena paktvā |  
 tasmin dadyādimāni trikaṭukarajanīkuṣṭhamaṃjiṣṭhakogrā--||
 
@@ -15612,8 +15204,6 @@ tatsākṣātsthāvaraṃ jaṃgamaviṣamadhikaṃ kṛtrimaṃ cāpi sarvaṃ 
 hanyānnasyāṃjanālepanabahuvidhapānaprayogaiḥ prayuktam || 144 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 523]`
 
 ### viṣarahitakā lakṣaṇa va upacāra.
 
@@ -15645,8 +15235,6 @@ svahiviṣamiva sādhyassyānmahāmaṃtrataṃtraiḥ || 147 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 524]`
-
 ### aṃtima kathana.
 
 iti jinavaktranirgatasuśāstramahāṃbunidheḥ |  
@@ -15656,8 +15244,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 148 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 525]`
 
 ## atha viṃśaḥ paricchedaḥ
 
@@ -15685,8 +15271,6 @@ soṣṇasuśītabhūtavaśataśca viśeṣitadoṣasaṃbhavāḥ || 2 ||
 
 ṣaḍvidhakāraṇānyanilapittakaphāsṛgaśeṣatobhighā--|  
 takramato'bhighātarahitāni paṃca sulakṣaṇānyapi ||
-
-`[p. 526]`
 
 tvakcchiro'sthisaṃdhidhamanījaṭharādikarmanirmala--|  
 snāyuyutāṣṭabhedanijavāsagaṇāḥ kathitā rujāmiha || 3 ||
@@ -15721,8 +15305,6 @@ kṣāramahauṣadhairakhilarogagaṇapraśamāya bhāṣitaṃ || 7 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 527]`
-
 ### snehanādikarmakṛtamartyoṃko pathyāpathya.
 
 snehanatāpanoktavamanātivirecanasānuvāsanā--|  
@@ -15730,8 +15312,6 @@ sthāpanaraktamokṣaṇaśiraḥpariśuddhikṛtāṃ nṛṇāmayo--||
 
 gdhāmyatiroṣamaithunacirāsanacaṃkramaṇasthitiprayā |  
 soccavacaḥsaśokagurubhojanabhakṣaṇavāhanānyapi || 8 ||
-
-`[p. 528]`
 
 ātapaśītatoyabahuvātaniṣevaṇataddivātini--|  
 drādyakhilānyasātmyavahudoṣakarāṇyapahṛtyamā ||
@@ -15759,8 +15339,6 @@ yavāgūṃ savilepyadūṣavaradhūpyakhalānakṛtānkṛtānapi ||
 svalpaghṛtaṃ ghṛtādhikasubhojanamityathākhilaṃ |  
 niyojayettridviyutaikabhedagaṇanādivaseṣvanalatrikakramāt || 11 ||
 
-`[p. 529]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bhojana ke bāraha bheda.
@@ -15784,8 +15362,6 @@ snehayutaiḥ kaphaḥprabalatuṃdilamehimahātimedaso |
 rūkṣatarairniraṃtaramaraṃ puruṣānaśanaiḥ samācaret || 13 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 530]`
 
 ### drava, śuṣkaṃ, ekakāla, dvikāla bhojana.
 
@@ -15815,8 +15391,6 @@ dānapi riṣṭamarmasahitānupasaṃharaṇairbravīmyaham || 16 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 531]`
-
 ### daśa+auṣadhakāla.
 
 saṃśamanāgnidīpanarasāyanabṛṃhaṇalekhanoktasāṃ--|  
@@ -15839,8 +15413,6 @@ svamadhyagānvināśayati dattamidaṃ bhiṣajādhijānatā || 18 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 532]`
-
 ### aṃtarabhaktasabhaktalakṣaṇa.
 
 aṃtarabhaktamauṣadhamathāgnikaraṃ paripīyate tathā |  
@@ -15860,8 +15432,6 @@ mudgaviśeṣabheṣajamihāśanataḥ prathamāvasānayoḥ ||
 dgāriṣu bheṣajānyasakṛdatra muhurnuhurityudīritaṃ || 20 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 533]`
 
 ### grāsagrāsāṃtara lakṣaṇa.
 
@@ -15893,8 +15463,6 @@ ripramukhaiḥ kaṣāyaparipākavidhirvihitaḥpurātanaiḥ || 23 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 534]`
-
 ### snehapākavidhi.
 
 dravyāccaturguṇāṃbhasi vipakvakaṣāyaviśeṣa--|  
@@ -15923,8 +15491,6 @@ snehaviviktakalkabahupicchilato bhavatīha cikkaṇaṃ ||
 kalkamihāṃgulidvaya vimardanataḥ sahasaiva vartulī--|  
 bhūtamavekṣya taṃ kharasucikkaṇamāhuratotidagdhatā || 26 ||
 
-`[p. 535]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sneha ādikoṃ ke sevana kā pramāṇa.
@@ -15949,11 +15515,7 @@ tānadhigamya doṣarasabhedavidūrjitapūrvamadhyapa--|
 
 **rasabhedoṃ kā khulāsā isa prakāra haiṃ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 536]`
-
 ⟨The Hindi commentary was not digitized.⟩
-
-`[p. 537]`
 
 ### ayogātiyogasuyogalakṣaṇa.
 
@@ -15979,8 +15541,6 @@ tatvavidāṃ nṛṇāmamalamuktivadhūnihitābhikāṃkṣiṇām || 30 ||
 
 meghasamunnatairadhikavṛṣṭiriveṣṭaviśiṣṭariṣṭasa--|  
 ndarśanato nṛṇāṃ maraṇamapyacirādbhavatīti tānyaśe--||
-
-`[p. 538]`
 
 ṣāgamapāragasvamanasaiva vicārya niścitaṃ vadet |  
 svapnavikāraceṣṭitaviruddhavilakṣaṇato vicakṣaṇaḥ || 31 ||
@@ -16009,8 +15569,6 @@ rgairatiraktakṛṣṇavasanāvṛtaliṃgibhiraṃganābhira--||
 tyaṃtavirūpiṇībhiravagṛhya naro yadi nīyate'tra |  
 kārpāsatilotthakalkakhalalohacayānapi yaḥ prapaśyati || 34 ||
 
-`[p. 539]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### viśiṣṭa rogoṃ meṃ viśiṣṭasvapna va niṣphalasvapna.
@@ -16032,8 +15590,6 @@ svapnanidarśanādaralalāmasukhābhyudayaikahetusu--|
 svapnagaṇānbravīmyurutarāmayasaṃhatibhedavedinam || 36 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 540]`
 
 ### śubhasvapna.
 
@@ -16061,8 +15617,6 @@ vikṛtiṃ śruṇoti vikṛtiṃ parijighrati gaṃdhamanyataḥ ||
 sarvarasānapi svayamapetaraso virasānbravīti yaḥ |  
 sparśamaraṃ na vetti vilapatyabalastamapi tyajedbhiṣak || 39 ||
 
-`[p. 541]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ānanasaṃbhṛtaśvayathuraṃghrigataḥ puruṣaṃ--|  
@@ -16089,8 +15643,6 @@ spṛṣṭalalāṭakūṭaghaṭitochritabhūriśiraḥ ||
 yaśca malaṃ bṛhatsṛjati bhuktivihīnatanu--|  
 ryaḥpralapanātpatatyapi sacetana eva naraḥ || 42 ||
 
-`[p. 542]`
-
 yaśca samastalokamapi dhūmahimāṃbuvṛtaṃ |  
 yaśca dharātalaṃ likhati tadvivarākulitaṃ ||
 
@@ -16101,11 +15653,13 @@ yaśca na paśyati praviditapratibiṃvamaraṃ |
 yaśca niṣeṭhayate kanakamākṣikapaddhatibhiḥ ||
 
 yaśca divākaraṃ niśiśaśidyutivanhyanilaṃ |  
-yaśca śarīriṇaṃ samupalakṣayati prakaṭam || 44 ||  
+yaśca śarīriṇaṃ samupalakṣayati prakaṭam || 44 ||
+
 yasya lalāṭapaṭṭamupayaṃti ca yūkagaṇā |  
 yasya śirasyakāraṇavikīrṇarajonicayaḥ ||
 
-yasya nimagnameva hanuvilaṃbabṛhadvṛṣaṇaṃ ||  
+yasya nimagnameva hanuvilaṃbabṛhadvṛṣaṇaṃ ||
+
 yasya vinaṣṭahīnavikṛtasvaratā ca bhavet || 45 ||
 
 yasya sitaṃ tadapyasitavacchuṣiraṃ ghanava--|  
@@ -16121,8 +15675,6 @@ vyādhiviśeṣavidbhiṣagaśeṣabhiṣakpravaraḥ |
 sādhyatamāmayānsatatameva sa sādhayatu || 47 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 543]`
 
 ### riṣṭalakṣaṇakā upasaṃhāra aura marmavarṇana pratijñā.
 
@@ -16145,8 +15697,6 @@ tanmadhyāṃbulyāmānupūrvyaṃ talasya |
 prāhurmadhye duḥkhamṛtyuṃ hṛdākhyam || 49 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 544]`
 
 ### kūrcakūrca śiragunpha marma.
 
@@ -16178,8 +15728,6 @@ raktasrāvātsaktthniśophakṣayaśca || 52 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 545]`
-
 ### rohitākṣa marma.
 
 ūrvyostūrdhvaṃ vaṃkṣaṇasyāpyadhastādūrormūle rohitākṣe'pi tadvat |  
@@ -16207,8 +15755,6 @@ khyāni syuḥ kathitā upadravagaṇāścātrāpi sarve catu--|
 atha pravakṣāmyudarorasasthitānaśeṣamarmāṇi viśeṣalakṣaṇaiḥ |  
 gude ca vastau baranābhimaṇḍale kṣate ca sadyo maraṇaṃ bhavennṛṇām || 56 ||
 
-`[p. 546]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### hṛdaya, stanamūla, stanarohitamarmalakṣaṇa.
@@ -16229,16 +15775,15 @@ tayośca mṛtyū rudhire'tipūyatāṃ gate punarvātavahe tathāpare || 59 ||
 pradhānanāḍyārubhayatra vakṣaso matestvapastaṃbhaviśeṣamarmaṇī |  
 tataśca mṛtyurbhavatīha dehināṃ svavātapūrṇodarakāsanisvanaiḥ || 60 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^77] `[p. 547]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^77]
 
 ### kaṭīkataruṇa.
 
 proktā dvādaśamarmalakṣaṇaguṇāḥ kukṣau tathā vakṣasi |  
 prāyaḥ pṛṣṭhagatānyapi pratipadaṃ vakṣāmi marmāṇyaham |
 
-baṃśasyobhayataḥ kaṭīkataruṇe pṛṣṭhasya mūle prati ||  
+baṃśasyobhayataḥ kaṭīkataruṇe pṛṣṭhasya mūle prati ||
+
 śroṇyasthyāśritamarmaṇīha kurutaḥ śrukrakṣayaḥ klībatām || 61 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -16264,8 +15809,6 @@ vasrāpūrṇamahodareṇa maraṇaṃ prāpnoti martyaḥ kṣate || 63 ||
 vaṃśasyobhayabhāgatastanayugasyāmūlatopyārjavaṃ |  
 pṛṣṭhe'smin bṛhatīdvayabhihitamarmaṇyatra raktasrute ||
 
-`[p. 548]`
-
 mṛtyuḥ pṛṣṭatalopari trikagate marmaṇyathāsāṭake ?  
 syātāṃ tatphalake kṣate'pi karayoḥ svāpātiśoṣo nṛṇām || 64 ||
 
@@ -16276,7 +15819,8 @@ syātāṃ tatphalake kṣate'pi karayoḥ svāpātiśoṣo nṛṇām || 64 ||
 grīvāṃsadvayamadhyabhāganiyatau syātāṃ krakanyāṃsakau |  
 tatra stabdhaśiroṃsabāhunijapṛṣṭe syānnaro vakṣite ||
 
-tānyetāni caturdaśa pratipadaṃ pṛṣṭhe ca marmāṇyanu--||  
+tānyetāni caturdaśa pratipadaṃ pṛṣṭhe ca marmāṇyanu--||
+
 vyākhyātānyata ūrdhvajatṛ vihitāśeṣāṇi vakṣyāmahe || 65 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -16290,8 +15834,6 @@ vaisvaṃrya vā virasa rasanābhāvato mṛtyuranyā |
 ścāṣṭau grīvāśirāmātṛkā mṛtyurūpāḥ || 66 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 549]`
 
 ### kṛkāṭikā vidhura marmalakṣaṇa.
 
@@ -16327,8 +15869,6 @@ bhdrūmadhye tattadiva viditaṃ syāt sthapanyekamarma ||
 paṃcānye ca praviditamahāsaṃdhayaścottamāṃge |  
 sīmaṃtākhyo maraṇamapi duścittanāśonmadaiśca || 70 ||
 
-`[p. 550]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śrṛṃgāṭaka adhimarmalakṣaṇa.
@@ -16347,8 +15887,6 @@ saptādhikatriṃśadihottamāṃge marmāṇi kaṃṭhaprabhṛtīṣvaśeṣ�
 ṇyuktāni paṃca prakarāṇyathāsthisnāyūru saṃdhyugraśirāssvamāṃsaiḥ || 72 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 551]`
 
 kaṭīkataruṇānvitāṃsaphalake tathā śaṃkhakā |  
 nitaṃbasahitāni tānyamalināsthimarmāṇyalaṃ ||
@@ -16378,8 +15916,6 @@ samucitamācarettadapi paṃcavidhaṃ phalamatra marmaṇām || 77 ||
 prodyatkaṃṭhaśirāgudohṛdayabastyuktorunābhyāṃ sadā |  
 sadyaḥ prāṇaharāṇi tānyadhipatiḥ śaṃkhau ca śrṛṃgāṭakaiḥ ||
 
-`[p. 552]`
-
 vakṣo marmataleṃdrabastisahitaṃ kṣiprāṇi sīmaṃtakaiḥ |  
 pārśve saṃdhiyugaṃ bṛhatyapi tathā ghnaṃtyeva kālāṃtarāt || 78 ||
 
@@ -16408,8 +15944,6 @@ daṣṭāveva rujākarāṇi satataṃ marmāṇi saṃkhyānataḥ || 81 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 553]`
-
 pakṣānmarmābhighātakṣatayutamanujā vedanābhirbhriyaṃte |  
 sadvaidyaproktayuktācaraṇavividhabhaiṣajyavargaiḥ kadācit ||
 
@@ -16428,8 +15962,6 @@ tadbrūyādbhiṣagatra mohamapanīyāptopadiṣṭāgamāt || 83 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 554]`
-
 ### ugrādityācārya kā guruparicaya.
 
 śrīnaṃdyācāryādaśeṣāgamajñādjñātvā doṣān doṣajānugrarogān |  
@@ -16445,9 +15977,7 @@ svāmiproktaṃ viṣogragrahaśamanavidhiḥ siddhasenaiḥ prasiddhaiḥ ||
 kāye yā sā cikitsā daśarathagurubhirmeghanādaiḥ śiśūnāṃ |  
 vaidyaṃ vṛṣyaṃ ca divyāmṛtamapi kathitaṃ siṃha2nādairmunīṃdraiḥ || 85 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^78] `[p. 555]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^78]
 
 ### aṣṭāṃga ke prātipādaka svāmī samaṃtabhadra.
 
@@ -16476,8 +16006,6 @@ tyaharniśamanusmarāmyakhilakarmanirmūlanam || 88 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 556]`
-
 ### muniyoṃ ko āyurveda śāstra kī āvaśyakatā.
 
 ārogyaśāstramadhigamya munirvipaścit |  
@@ -16499,8 +16027,6 @@ ityugrādityācāryavaryapraṇītaṃ śāstraṃ śastraṃ karmaṇāṃ marm
 jñātvā martyaissarvakarmapravīṇaiḥ labhyaṃtaike dharmakāmārthamokṣāḥ || 91 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 557]`
 
 ### śubhakāmanā.
 
@@ -16532,11 +16058,7 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 94 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 558]`
-
 ityugrādityācāryaviracite kalyāṇakārake cikitsādhikāre śāstrasaṃgrahataṃtrayuktiriti nāma viṃśaḥ paricchedaḥ |
-
-`[p. 559]`
 
 ## athaikaviṃśaḥ paricchedaḥ
 
@@ -16562,8 +16084,6 @@ pāraṃ satpuruṣaḥ prayātyaramato vakṣyāmi saṃkṣepataḥ || 2 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 560]`
-
 ### śāstra kī paraṃparā.
 
 sthānaṃ rāmagirirgirīṃdrasadṛśaḥ sarvārthasiddhipradaṃ |  
@@ -16577,7 +16097,8 @@ sāmagrīguṇatā hi siddhimadhunā śāstraṃ svayaṃ nānyathā || 3 ||
 śāstre'sminpadaśāstravastuviṣayā ye te gṛhītaṃ tata--|  
 steṣāṃ teṣu viśeṣato'rthakathanaṃ śrotavyamevānyathā ||
 
-śāstrasyātimahatvamarthavaśataḥ śroturmanomohanaṃ ||  
+śāstrasyātimahatvamarthavaśataḥ śroturmanomohanaṃ ||
+
 vyākhyātuṃ ca bhavedaśeṣavacanasyādarthataḥ saṃkaraḥ || 4 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -16587,8 +16108,6 @@ vaidyaṃ nāma cikitsitaṃ na tu punaḥ vidyodbhavārthāṃtaram ||
 
 vyākhyānādavagamyate'rthakathanaṃ saṃdehavadvastu tat |  
 sāmānyeṣu viśeṣitassthitamataḥ padmaṃ yathā paṃkajam || 5 ||
-
-`[p. 561]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -16611,8 +16130,6 @@ yogāyogaguṇātiyogaviṣamavyāpāranaipuṇyavai--|
 kalyādatra bhavaṃti saṃtatamahāsaṃtāpakṛdvyāpadaḥ || 7 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 562]`
 
 ### pratijñā.
 
@@ -16639,9 +16156,7 @@ dattastatkṣaṇanāttataḥ kṣaraṇataḥ kṣāro'yamityādṛtaḥ || 9 |
 ### kṣāra kā bheda.
 
 kṣāroyaṃ pravisāraṇātmaviṣayaḥ pānīya ityeva vā |  
-kṣārasya dvividho vipākavaśataḥ svalpadravo'tidravaḥ ||
-
-[^79] `[p. 563]`
+kṣārasya dvividho vipākavaśataḥ svalpadravo'tidravaḥ ||[^79]
 
 kṣārasyāpi vinaṣṭavīryasamaye kṣārodakairapyati--|  
 kṣāradravyagaṇaiśca taddahanataḥ śaktiḥ samāpyāyayet || 10 ||
@@ -16672,8 +16187,6 @@ krāṃtopyuddhatasāśmarīpadagaṇaśvāsātiśoṣaḥ pumān ||
 marmasnāyusirātikomalanakhāsthyakṣyālpamāṃsapraṃdaḥ |  
 tastrotasvapi marmarogasahiteṣvāhāravidveṣiṣu || 13 ||
 
-`[p. 564]`
-
 sīvanyāmudareṣu saṃdhiṣu gale nābhau tathā mehane |  
 hṛcchūle ca vivarjayenniśitasakṣāraṃ mahākṣāravit ||
 
@@ -16702,8 +16215,6 @@ svāṃtastīvraviṣakrimiṣvapi tathā śvāseṣu kāseṣvapi ||
 prodyadbhāsiṣu cāpyajīrṇiṣu mataḥ kṣāroyamasmādapi |  
 kṣārādagniratīva tīkṣṇaguṇabattaddagdhanirmūlanāt || 17 ||
 
-`[p. 565]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### athāgnikarmavarṇana.
@@ -16719,8 +16230,6 @@ naivāgniḥ pratisevyate dahanasatkarmopayogyānapi |
 dravyāṇyasthisamastalohaśarakāṃḍasnehapiṇḍādayaḥ || 18 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 566]`
 
 ### agnikarmavarjyakāla va unakā bheda.
 
@@ -16750,8 +16259,6 @@ geṣvapyārdradukūlasaṃvṛtamathāhyāromakūpādbhṛśam ||
 vāthāvugratare vraṇeṣu kaṭhinaprodbhūtamāṃseṣu ca |  
 graṃthāvarbudacarmakīlatilakālākhyāpaceṣvapyalaṃ || 21 ||
 
-`[p. 567]`
-
 nāḍyacchinnasirāsu saṃdhiṣu tathā chinneṣu raktapravṛ--|  
 ttau satyāṃ dahanakriyā prakaṭitā naṣṭāṣṭakarmāribhiḥ |  
 samyagdagdhamavekṣya sādhunipuṇaḥ kuryādghṛtābhyaṃjanaṃ |  
@@ -16775,9 +16282,7 @@ spṛṣṭaṃ caiva samaṃ ca dagdhamathavā durdagdhamatyaṃtada--|
 gdhaṃ cettatra caturvidhaṃ hyabhihitaṃ teṣāṃ yathānukramāt ||
 
 vakṣye lakṣaṇamapyanūnavarabhaiṣajvakriyāṃ cātura |  
-syāhārādividhānamapyanumataṃ mānyairjineṃdraissadā || 24 ||
-
-[^80] `[p. 568]`
+syāhārādividhānamapyanumataṃ mānyairjineṃdraissadā || 24 ||[^80]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -16803,9 +16308,7 @@ snigdhaṃ rūkṣamapi prapadya dahanaśśīghraṃ dahatyadbhutaṃ |
 tatraivādhikavedanāvividhavisphoṭādayaḥ syussadā ||
 
 jñātvā spṛṣṭamihāgninā tu sahasā tenaiva saṃtāpanaṃ |  
-soṣṇairuṣṇaguṇauṣadhairiha muhuḥ samyakpradehaḥ śubhaḥ || 27 ||
-
-[^81] `[p. 569]`
+soṣṇairuṣṇaguṇauṣadhairiha muhuḥ samyakpradehaḥ śubhaḥ || 27 ||[^81]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -16833,8 +16336,6 @@ patrairvā parisaṃvṛtānapi bhiṣakkuryātsuśītādṛtim || 29 ||
 
 jñātvā śītalasaṃvidhānamadhikaṃ kṛtvātidagdhe bhiṣa |  
 gmāṃsānyapyavalaṃvitānapaharetsnāyvādikānyapyalam ||
-
-`[p. 570]`
 
 duṣṭāduṣṭamapohyamevamakhilaṃ kṣīreṇa vā kṣālayet |  
 patrairvā vṛṇuyādvraṇaṃ vanaruhaiḥ kuryādavraṇoktakriyām || 30 ||
@@ -16866,8 +16367,6 @@ proktaṃ cāgnividhānametadakhilaṃ vakṣyāmi śastrakriyāṃ |
 tatrādāvanuśastrabhedamakhilaṃ vakṣyāmi saṃkṣepataḥ |  
 kṣārāgnisphaṭikorasāranakhakācatvagjalūkādibhiḥ ||
 
-`[p. 571]`
-
 teṣvapyauṣadhabhīrurājavanitāvālātivṛddhādikān |  
 dravyaprāyaguṇā mahāsukhakarī proktā jalūkākriyā || 33 ||
 
@@ -16889,9 +16388,7 @@ tāsāmeva ja2laukasāṃ jalamalaṃ ? syādāyurityeva vā |
 proktā tatra jalā3yukā iti tathā samyagjalūkā api ||
 
 śadvajñaistu pṛṣodarādividhinā taddvādaśaivātra ṣaṭ--|  
-kaṣṭā duṣṭaviṣāḥ svadehaviviṣāstallakṣaṇaṃ lakṣyatām || 35 ||
-
-[^82] [^83] `[p. 572]`
+kaṣṭā duṣṭaviṣāḥ svadehaviviṣāstallakṣaṇaṃ lakṣyatām || 35 ||[^82] [^83]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -16916,8 +16413,6 @@ varjyā tīvraviṣāpareṣadasitā pītā ca bhāsā tathā |
 puṣpaiścitravidhairvicitritavapuḥ kaṣṭā hi sāmudrikā || 37 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 573]`
 
 ### gocaṃdanālakṣaṇa va saviṣajūlūkādaṣṭalakṣaṇa.
 
@@ -16946,8 +16441,6 @@ prodduṣṭograviṣadhnamanyadakhilaṃ nasyapralepādiṣu || 39 ||
 ityevaṃ saviṣā mayā nigaditā samyagjalūkāstataḥ |  
 saṃkṣepādaviṣāśca ṣaṭsvapi tathā vakṣyāmi tallakṣaṇaiḥ ||
 
-`[p. 574]`
-
 lākṣāsadrasapiṣṭahiṃgulaviliptevātmapārśvodaraiḥ |  
 vaktre yā kapilā svayaṃ ca kapilā nāmnā tu mudgopa1mā || 40 ||
 
@@ -16971,9 +16464,7 @@ saiva syādiha puṇḍarīkavadanā nāmnā svarūpeṇa ca ||
 yā aṣṭādaśabhistathāṃgulibhirityevāyatā saṃmitā |  
 śyāmā sāvariketi viśrutaguṇā sā syāttiraścāmiha || 42 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^84] `[p. 575]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^84]
 
 ### jaukoṃke rahane kā sthāna.
 
@@ -17000,8 +16491,6 @@ nityaṃ saptadināṃtare yaṭamatassaṃkāmayan saṃtatam || 44 ||
 yassyādasravimokṣasādhyavividhavyādhyāturastaṃ miṣak |  
 saṃvīkṣyopaniveśya śītasamaye śītadravāhāriṇaḥ ||
 
-`[p. 576]`
-
 tasyāṃgaṃ parirūkṣya yatra ca rujā mṛdgomayaiścūrṇitaiḥ |  
 piṣṭairvātihimāṃbudhau tamasakṛt paścājjalūkā api || 45 ||
 
@@ -17022,8 +16511,6 @@ pītvā tāṃ patitāṃ ca śoṇitamataḥ saṃkuḍikenā?śusaṃ--|
 liptaṃ saiṃdhavatailalepitamukhīmāpīḍayedvāmayet || 47 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 577]`
 
 ### śuddharaktāharaṇa meṃ pratikriyā.
 
@@ -17053,8 +16540,6 @@ sarjjairarjunabhūrjapādapadavatvagbhiśca cūrṇīkṛtai--|
 rācūrṇya vraṇamāśu baṃdhanabalaissaṃstaṃbhayecchoṇitaṃ || 50 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 578]`
 
 ### ayogyajalāyukālakṣaṇa.
 
@@ -17086,8 +16571,6 @@ māṃse vrīhimukhena vedhanamato visrāvaṇe patrikā--|
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 579]`
-
 ### śalyāharaṇavidhi.
 
 āhāryeṣu vicārya yaṃtritanarasyāhārayecchalyamā--|  
@@ -17118,8 +16601,6 @@ jñātvā yogyamapīha bhojanamapi prāgbhojayedāturam || 56 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 580]`
-
 ### arśavidāraṇa.
 
 tatrābhuktavatāṃ mukhāmayagaṇairmūḍhorugarbhodare'--|  
@@ -17143,9 +16624,7 @@ alpaṃ yatramapohya baṃdhanabalātsaṃstaṃbhayecchoṇitam || 58 ||
 ### adhika raktasrāvase hāni.
 
 doṣairduṣṭamapīha śoṇitamalaṃ naivātisaṃśodhaye--|  
-ccheṣaṃ saṃśamanaiḥ jayedatitarāṃ raktaṃ sirānirgatam ||
-
-[^85] `[p. 581]`
+ccheṣaṃ saṃśamanaiḥ jayedatitarāṃ raktaṃ sirānirgatam ||[^85]
 
 kuryādvātarujaṃ kṣayaśvasanasatkāsādyahikkādikān |  
 pāṇḍūnmādaśirobhitāpamacirānmṛtyuṃ samāpādayet || 59 ||
@@ -17171,8 +16650,6 @@ duṣṭaṃ satkra mavedinātvapahṛtaṃ kuryātpraśāṃtiṃ rujā--|
 mārogyaṃ laghutāṃ tanośca manasaḥ saumyaṃ dṛḍhātmeṃdriyam || 61 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 582]`
 
 ### vātādise duṣṭa va śuddhaśoṇitakā lakṣaṇa.
 
@@ -17200,8 +16677,6 @@ nābhukte bhuktamaṃtaṃ dravataramaśanaṃ svalpamatyaṃtaśītaṃ |
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 583]`
-
 ### śirāvyadha ke ayogya vyākti.
 
 varjyāste'sṛkpramokṣaiḥ śvasanakasanaśoṣajvarādhvaśramārtāḥ |  
@@ -17222,11 +16697,7 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 66 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 584]`
-
 ityugrādityācāryaviracite kalyāṇakārake uttarataṃtrādhikāre karmacikitsitaṃ nāma prathama ādita ekaviṃśo'dhyāyaḥ |
-
-`[p. 585]`
 
 ## atha dvāviṃśaḥ paricchedaḥ
 
@@ -17250,8 +16721,6 @@ ghṛtasya pānaṃ puruṣasya sarvadā rasāyanaṃ sādhuniyojitaṃ bhavet |
 tadeva doṣāvahakāraṇaṃ nṛṇāmayogato vāpyathavātiyogataḥ || 3 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 586]`
 
 ### ghṛtake ajīrṇajanyaroga va usakī cikitsā.
 
@@ -17281,96 +16750,101 @@ tripaṃcasaptāhamiha prayatnataḥ tatastu sātmyaṃ prabhavonniṣevitam || 
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 587]`
-
 ### vātādidoṣoṃ meṃ ghṛta pānavidhi.
 
-pivedghṛtaṃ śarkarayā ca paittike sasaiṃdhavaṃ soṣṇajalaṃ ca vātike ||  
+pivedghṛtaṃ śarkarayā ca paittike sasaiṃdhavaṃ soṣṇajalaṃ ca vātike ||
+
 kaṭutrikakṣārayutaṃ kaphātmike krameṇa roge prabhavaṃti tadvidaḥ || 8 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### acchapāna ke yogya rogī va guṇa.
 
-naro yadi kleśaparo balādhikaḥ sthirassvayaṃ snehaparo'tiśītale ||  
+naro yadi kleśaparo balādhikaḥ sthirassvayaṃ snehaparo'tiśītale ||
+
 pivedṛtau kevalameva tadghṛtaṃ sadācchapānaṃ hi hitaṃ hitaiṣiṇām || 9 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ghṛtapāna kī mātrā.
 
-kiyatpramāṇaṃ parimāṇameti tadghṛṃta tu pītaṃ divasasya madhyataḥ ||  
+kiyatpramāṇaṃ parimāṇameti tadghṛṃta tu pītaṃ divasasya madhyataḥ ||
+
 madaklamaglānividāhamūrcchanātyarocakābhāvata eva śobhanam || 10 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sabhaktaghṛtapāna.
 
-mṛduṃ śiśuṃ sthūlamatīvadurbalaṃ pipāsumājyadviṣamatyarocakam ||  
+mṛduṃ śiśuṃ sthūlamatīvadurbalaṃ pipāsumājyadviṣamatyarocakam ||
+
 sudāhadehaṃ suvidhānatādṛśaṃ sabhaktamevātra ghṛtaṃ prapāyayet || 11 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 588]`
-
 ### sadyasnehanaprayoga.
 
-sapippalīsaiṃdhavamastukānvitaṃ ghṛtaṃ pibedraukṣyanivāraṇaṃ param ||  
+sapippalīsaiṃdhavamastukānvitaṃ ghṛtaṃ pibedraukṣyanivāraṇaṃ param ||
+
 saśarkarājyaṃ payasaiva vā sukham payo yavāgūmathavālpataṇḍulām || 12 ||
 
-sitāsitājyaiḥ pariduhya dohanaṃ prapāya raukṣyātparimucyate naraḥ ||  
+sitāsitājyaiḥ pariduhya dohanaṃ prapāya raukṣyātparimucyate naraḥ ||
+
 kulatthakolāmlapayodadhidravaiḥ vipakvamapyāśu ghṛtaṃ ghṛtottamam || 13 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### snehanayogyarogī.
 
-nṛ1peṣu vṛddheṣvabalābaleṣu ca prabhūtatāpāgniṣu cālpadoṣiṣu ||  
+nṛ1peṣu vṛddheṣvabalābaleṣu ca prabhūtatāpāgniṣu cālpadoṣiṣu ||
+
 bhiṣagvidadhyādiha saṃprakīrtitān kṣaṇādapi snehanayogasattamān || 14 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### rūkṣamanuṣyakā lakṣaṇa.
 
-purīṣamatyaṃtanirūkṣitaṃ ghanaṃ nireti kṛcchrānna ca bhuktamapyalam ||  
+purīṣamatyaṃtanirūkṣitaṃ ghanaṃ nireti kṛcchrānna ca bhuktamapyalam ||
+
 vipākamāyāti vidahyate hyuro vivarṇagātre'nilapūritodaraḥ || 15 ||
 
-sudurbalassyādatidurbalāgnimānvirūkṣitāṃgo bhavatīha mānavaḥ ||  
+sudurbalassyādatidurbalāgnimānvirūkṣitāṃgo bhavatīha mānavaḥ ||
+
 tataḥ paraṃ snigdhatanossulakṣaṇam bravīmi saṃkṣepata eva taṇchruṇu || 16 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^86] `[p. 589]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^86]
 
 ### samyagsnigdha ke lakṣaṇa.
 
-avaśyasasnehamalapravartanaṃ ghṛtetividveṣa ihāṃgasādanam ||  
+avaśyasasnehamalapravartanaṃ ghṛtetividveṣa ihāṃgasādanam ||
+
 bhavecca sunigdhaviśeṣalakṣaṇam tathādhikasnehanalakṣaṇaṃ bruve || 17 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### atisnigdha ke lakṣaṇa.
 
-gude vidāho'timalapravṛttirapyarocakairhyānanataḥ kaphodgamaḥ ||  
+gude vidāho'timalapravṛttirapyarocakairhyānanataḥ kaphodgamaḥ ||
+
 pravāhikātyaṃgavidāhamohanaṃ bhavedatisnigdhanarasya lakṣaṇam || 18 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### atisnigdhakī cikitsā.
 
-sanāgaraṃ soṣṇajalaṃ pibedasau samudgayūṣaudanamāśu dāpayet ||  
+sanāgaraṃ soṣṇajalaṃ pibedasau samudgayūṣaudanamāśu dāpayet ||
+
 sahājamodāgnikasaiṃdhavānvitāmalāṃ yavāgūmathavā prayojayet || 19 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ghṛtasnehapāna meṃ pathya.
 
-ghṛtaṃ manohāri rasāyanaṃ nṛṇāmiti prayatnādiha tatpibaṃti ye ||  
+ghṛtaṃ manohāri rasāyanaṃ nṛṇāmiti prayatnādiha tatpibaṃti ye ||
+
 sadaiva teṣāmahimodakaṃ hitam hitā yavāgūrahimālpataṇḍulā || 20 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 590]`
 
 ### svedavidhivarṇanapratijñā.
 
@@ -17395,8 +16869,6 @@ tāpoṣmabaṃdhanamahādravabhedatastu svedaścaturvidha iti pratiprādito'sau
 vastrāgnipāṇitalatāpanameva tāpaḥ soṣṇeṣṭakopalakudhānyagaṇaistathoṣmā || 23 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 591]`
 
 ### baṃdhana, drava, svedalakṣaṇa.
 
@@ -17424,8 +16896,6 @@ svedairdravatvamupagamya yathākrameṇa svasthā bhavaṃtyudaragāssvanivāsan
 svedairihāgnirabhivṛddhimupaiti nityaṃ svedaḥ kaphānilamahāmayanāśahetuḥ |  
 prasvevadamāśu janayatyatirūkṣadehe śītārthitāmapi ca sādhuniyojito'sau ||
 
-`[p. 592]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### sveda ke atiyoga kā lakṣaṇa.
@@ -17437,30 +16907,32 @@ kṣipraṃ samāvahati tīvrataraḥ prayuktaḥ tatrātiśītalavidhiṃ vidad
 
 ### svedakā guṇa.
 
-pā1nātipātamadadāhaparītadehaṃ śītāṃbubiṃdubhirajasramihārditāṃgam ||  
+pā1nātipātamadadāhaparītadehaṃ śītāṃbubiṃdubhirajasramihārditāṃgam ||
+
 uṣṇāṃbunā snapitamujvalitodarāgnim saṃbhojayedagurumagnikaraṃ dravānnam || 29 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### bamanavirecanavidhivarṇanapratijñā.
 
-svedakriyāmabhividhāya yathākrameṇa saṃśodhanodbhavamahāmayasaccikitsā ||  
+svedakriyāmabhividhāya yathākrameṇa saṃśodhanodbhavamahāmayasaccikitsā ||
+
 samyagvidhānavidhinātra vidhāsyate tatsaṃbaṃdhibheṣajanibaṃdhanasiddhayogaiḥ ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^87] `[p. 593]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^87]
 
 ### doṣoṃ ke bṛṃhaṇa ādi cikitsā.
 
-kṣīṇāstu doṣāḥ paribṛṃhaṇīyāḥ samyakpraśamyāścalitāśca sarve ||  
+kṣīṇāstu doṣāḥ paribṛṃhaṇīyāḥ samyakpraśamyāścalitāśca sarve ||
+
 svasthāḥ surakṣyāḥ satataṃ pravṛddhāḥ sadyo viśodhyā iti siddhasenaiḥ || 31 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### saṃśodhana meṃ vamana va virecana kī pradhānatā.
 
-saṃśodhane tadvamanaṃ virekaḥ samyakprasiddhāviti sādhusiddhaiḥ ||  
+saṃśodhane tadvamanaṃ virekaḥ samyakprasiddhāviti sādhusiddhaiḥ ||
+
 siddhāṃtamārgabhihitau tayostadvakṣyāmahe yadvamanaṃ viśeṣāt || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -17476,8 +16948,6 @@ saṃbhojayedāturamāśu dhīmān saṃbhojanīyānapi saṃpravakṣye || 33 |
 
 ye tūtkaṭodyadbahudoṣaduṣṭāstīkṣṇāgnayaḥ satvabalapradhānāḥ |  
 ye te mahāvyādhigṛhītadehāḥ saṃmojanīyā bhuvanapravīṇaiḥ || 34 ||
-
-`[p. 594]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -17500,9 +16970,7 @@ saṃyuktayogānvamane prayukto vairecanānatra manoharaistu || 36 ||
 bālātivṛddhauṣadhabhīrunārī daurbalyayuktānapi sadravaistaiḥ |  
 kṣīrādibhirbheṣajamaṃgalāḍhaym tānpāyayitvā paritā2payettān || 37 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^88] `[p. 595]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^88]
 
 ### vamana vidhi.
 
@@ -17533,8 +17001,6 @@ tanmūle'pahṛte kaphe jalajasaṃghātā yathā hyaṃbhasi ||
 yāte setuvibhedanena niyataṃ tadyogavidvāmaye--|  
 dvāmyaprāptiniṣedhaśāstramakhilaṃ jñātvā bhiṣagbhepajaiḥ || 41 ||
 
-`[p. 596]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vamana ke bāda virecanavidhāna.
@@ -17557,8 +17023,6 @@ siddhoṣṇodakapānamapyanugataṃ dadyānmaladrāvakam || 43 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 597]`
-
 ### virecaka auṣadhadānavidhi.
 
 anyedyussuvicārya jīrṇamaśanaṃ sūrye ca nirlohite |  
@@ -17574,7 +17038,8 @@ picenātimarutkaphena nikhilairdoṣaiḥ samairmadhyamaḥ || 44 ||
 mṛdvī syādiha sanmṛdāvatitarāṃ krūre ca tīṣṇā matā |  
 madhyākhye'pi tathaiva sādhunipuṇairmadhyā tu mātrā kṛtā ||
 
-aprāptaṃ balato malaṃgamayutaṃ necchetsapittauṣadham ||  
+aprāptaṃ balato malaṃgamayutaṃ necchetsapittauṣadham ||
+
 prāptaṃ vāpi na vārayedatitarāṃ vegaṃ vighātāvaham || 45 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -17586,8 +17051,6 @@ yāteṣveṣu tato'nilānugamane samyagvirikto bhavet ||
 
 soyaṃ śuddhatanuḥ śramaklamayuto laghvī tanuṃ codvahan |  
 saṃtuṣṭo'tipipāsuragnibalavān kṣīṇo yavāgūṃ pibet || 46 ||
-
-`[p. 598]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -17606,12 +17069,11 @@ steṣāṃ doṣaguṇānniṣedhavidhinā budhvā vidadhyādbudhaḥ || 47 ||
 yassaṃśodhanabheṣajaṃ tadadhikaṃ taikṣṇoṣṇasaukṣmyātmakaṃ |  
 sākṣātsāratamaṃ vikāśiguṇayukścordhvaṃ hyadhaśśodhaya--||
 
-tyūrdhvaṃ yātyavipakvameva vamanaṃ samyagguṇodrekataḥ ||  
+tyūrdhvaṃ yātyavipakvameva vamanaṃ samyagguṇodrekataḥ ||
+
 pītaṃ tacca vipacyamānamasakṛdyāyādadhobhāgitam || 48 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 599]`
 
 ### virecana ke prakarṇi viṣaya.
 
@@ -17637,8 +17099,6 @@ te cāśu kṣapayaṃti doṣanicayānniśeṣato'nirhṛtāḥ || 50 ||
 
 yaḥsnigdho'tipibedvirecanaghṛtaṃ sthānacyutāṃḥsaṃcalāḥ |  
 doṣāḥsnehavaśātpunarniyamitāḥ svasthā bhavaṃti sthirāḥ ||
-
-`[p. 600]`
 
 tasmātsnigdhataraṃ virūkṣya nitarāṃ susnehataḥ śodhaye--|  
 dudhdūtasvanibaṃdhanācchithilitāḥ sarve'pi saukhyāvahāḥ || 51 ||
@@ -17666,8 +17126,6 @@ stajjīrṇauṣadhato'lpadoṣaharaṇaṃ vātātiśūlodbhavaḥ || 53 ||
 jīvādānamaṃyogamityatitarāṃ yogaḥ parisrāva i--|  
 tyanyā yā parivartikā hṛdayasaṃcāro vibaṃdhastathā ||
 
-`[p. 601]`
-
 yaccādhmānamatipravāhaṇamiti vyāpacca tāsāṃ yathā--|  
 saṃkhyaṃ lakṣaṇataccikitsitamato vakṣyāmi saṃkṣepataḥ || 54 ||
 
@@ -17687,8 +17145,6 @@ taṃ vāṃtaṃ pariśodhayedatitarāṃ tīkṣṇairvirekauṣadhaiḥ || 55
 
 yasyātyaṃtabubhukṣitasya mṛdukoṣṭhasyātitīkṣṇānala--|  
 syātyaṃte bamanauṣadhaṃ sthitimatopetaṃ hyadho gacchati ||
-
-`[p. 602]`
 
 tatrāniṣṭaphalaprasiddhamadhikaṃ doṣolvaṇaṃ taṃ punaḥ |  
 susnehogratarauṣadhairatitarāṃ bhūyastathā vāmayet || 56 ||
@@ -17715,8 +17171,6 @@ hṛllāsaṃ kurute tato'himajalairugrānvitairvāmayet || 58 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 603]`
-
 ### sāvaśeṣa+auṣadha, va jīrṇa+auṣadha kā lakṣaṇa va usakī cikitsā.
 
 yatsyādauṣadhaśeṣamapyatitarāṃ tatpācanaiḥ pācaye--|  
@@ -17742,8 +17196,6 @@ strīvyāpararatasya śītalamaraṃ dattaṃ marutkopanaṃ |
 kuryāttatkurute'tiśūlamathavā vibhrāṃtamūrcchādikam || 61 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 604]`
 
 ### ayoga kā lakṣaṇa va usakī cikitsā.
 
@@ -17774,9 +17226,7 @@ jñātvālpaṃ gatadoṣamāturabalaṃ śeṣaṃ tathānhastadā |
 mātrāṃ tatra yathākramādavitathāṃ dadyātpunaḥśodhane ||
 
 evaṃ cenna ca gacchati pratidinaṃ saṃskṛtya dehakriyā--|  
-māsthāpyāpyanuvāsya vāpyatihitaṃ kuryādvirekakriyām || 66 ||
-
-[^89] `[p. 605]`
+māsthāpyāpyanuvāsya vāpyatihitaṃ kuryādvirekakriyām || 66 ||[^89]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -17789,8 +17239,6 @@ ye cātyaṃtavirūkṣitāssattataviṣṭaṃbhāstathāpyāmayāḥ |
 duśśodhyāstu bhaveyureta iti tān susnehya saṃśodhayet || 67 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 606]`
 
 ### atiyogakā lakṣaṇa va usakī cikitsā.
 
@@ -17830,8 +17278,6 @@ karṇe veṇuninādamāśumadhuraṃ saṃśrāvayetsaṃśrutim ||
 vairekātividhau sacaṃdrakamatisvacchaṃ jalaṃ saṃsrave--|  
 tmāṃsān dhautajalopamaṃ tadanu tat paścācca sacchoṇitaṃ || 73 ||
 
-`[p. 607]`
-
 paścāttadgudasarpaṇāṃgacalanapracchardanopadravā--|  
 steṣāṃ cābhihitakramātpratividhiṃ kuryādbhiṣagbheṣajaiḥ ||
 
@@ -17848,8 +17294,6 @@ svāpabhdakṣayatīha śoṇitamidaṃ cānyatra pittānvitaṃ || 75 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 608]`
-
 **jīvaśoṇita lakṣaṇa**--⟨The Hindi commentary was not digitized.⟩
 
 ### jīvādāna, ādhmāna, parikartikā lakṣaṇa va unakī cikitsā.
@@ -17859,8 +17303,6 @@ jīvādānamasṛkpravṛttiriti taṃ jñātvātiśītakriyāṃ |
 
 yaccājīrṇavaśānmarutprabalato raukṣyaṃ ca pītauṣadhaṃ |  
 taccādhmāpayatīha vātamalamtrātyaṃtasaṃrodhakṛt || 76 ||
-
-`[p. 609]`
 
 yasminbastigude'titodamapi taṃ snehyātisaṃsvedayan |  
 nānā hyauṣadhavartimagnikarasadbastiṃ ca saṃyojayet ||
@@ -17884,8 +17326,6 @@ dattaṃ doṣaharāya nālamata+evotkliśya doṣāstataḥ ||
 daurbalyārucigātrasādanamahāviṣṭhaṃbhamāpādya saṃ--|  
 strāvaḥpittakaphau ca saṃtatamaraṃ saṃsrāvayennīrujaḥ || 79 ||
 
-`[p. 610]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### parisrāvavyāpatticikitsā.
@@ -17907,8 +17347,6 @@ tasyāṃtassuvidāhaśūlabahulaśvetātiraktāsitā |
 śleṣmā gacchati sā prakārasahitā sākṣādbhavedvāhikā || 81 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 611]`
 
 ### pravāhikā, hṛdayopasaraṇa, va vibaṃdha kī cikitsā.
 
@@ -17938,8 +17376,6 @@ staṃ chardyā sanirūhayedapi tathā taṃ cānusaṃvāsayet || 85 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 612]`
-
 ### kucha vyāpattiyoṃkā nāmāṃtara.
 
 virecane yā parikartiruktā galākṣatiḥ sā vamane pradiṣṭā |  
@@ -17949,8 +17385,6 @@ pravāhikādhaḥ svayameva cordhvaṃ bhavettathodgāra itīha śuṣkaḥ |
 iti kramātpaṃcadaśa praṇītāḥ sahauṣadhairvyāpada eva sākṣāt || 87 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 613]`
 
 ### bastike guṇa aura doṣa.
 
@@ -17980,8 +17414,6 @@ bhinnatti tadvaṃkṣaṇamāśu tāpitaṃ, nirūhayedapyanuvāsayettataḥ ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 614]`
-
 ### avasannavyāpaccikitsā.
 
 ihāvasanne tvadhikaṃ hyadhomukhaṃ | patadravaṃ cāśu dahatyathāśayam |  
@@ -17991,18 +17423,18 @@ payaḥ payovṛkṣakaṣāyaṣṭikai--| rniṃrūhayedapyanuvāsayedghṛtam
 
 ### netradoṣajavyāpatti va usakī cikitsā.
 
-tathaiva tiryakpraṇidhānadoṣato | dravaṃ na gacchedṛjusaṃprayojayet ||  
+tathaiva tiryakpraṇidhānadoṣato | dravaṃ na gacchedṛjusaṃprayojayet ||
+
 atīva ca sthūlamihātikarkaśaṃ | rujākaraṃ syādabhighātakṛttataḥ || 93 ||
 
-subhinnanetre'pyanusaṃnnakarṇike | dravaṃ sravettacca vivarjayedbhiṣak ||  
+subhinnanetre'pyanusaṃnnakarṇike | dravaṃ sravettacca vivarjayedbhiṣak ||
+
 praveśanādyatpratidīrghikā satī | gude kṣate srāvayatīha śoṇitam || 94 ||
 
 atipravṛtte'sṛji śoṇitādhikā--| pravṛttinirvṛttividhirvidhīyate |  
 susūkṣmaduścidrayutena pīḍitaṃ | dravaṃ na gacchedapi tadvivarjayet || 95 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 615]`
 
 atīva dairghyepyatidīrghadoṣata--| stathālpake cālpanipīḍitopamaḥ |  
 ataḥ paraṃ bastivikāralakṣaṇaṃ | pravakṣyate tatparivarjayedapi || 96 ||
@@ -18031,8 +17463,6 @@ yathoktasadbheṣajasiddhasādhanai--| rupācaredāśu suśāṃtaye sadā || 10
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 616]`
-
 ### auṣadhadoṣajavyāpatti aura usakī cikitsā.
 
 prayojitasnehagaṇo'lpamātrikā | bhavedakiṃcitkara eva saṃtatam |  
@@ -18053,8 +17483,6 @@ athocchrite cāpi śirasyataṣṭivaḥ? karoti basti ghṛtatailapūritam |
 pītaśca sasnehamihātimehaya--tyataśca tatrottarabastirauṣadham || 105 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 617]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18084,8 +17512,6 @@ ihottare cottarasaṃkathākathetyatha bravīmyuktamanuktamapyalam || 108 ||
 suśītalo vālpatarauṣadhopi vā tathālpamātrāpi karotyayogatām |  
 tathā nabho gacchati bastiruddhataṃ bhavatyathādhmānamatīvavedanā || 109 ||
 
-`[p. 618]`
-
 sutīkṣṇabastiṃ vitaredyathocitaṃ virecanaṃ cātra vidhīyate buddhaiḥ |  
 ajīrṇakāle'tyaśane malādhike prabhūtabastirhimaśītalopi vā || 110 ||
 
@@ -18110,25 +17536,26 @@ rnirūhayedapyanuvāsayedataḥ || 113 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 619]`
-
 ### pārisrāvakā lakṣaṇa.
 
-tathātitīkṣṇāmlapaṭuprayogato | bhavetparisrāvamahāmayo nṛṇām ||  
+tathātitīkṣṇāmlapaṭuprayogato | bhavetparisrāvamahāmayo nṛṇām ||
+
 sa cāpi daurbalyamihāṃgasādanaṃ | vidhāya saṃsrāvayatīha paittikam || 114 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pravāhikā lakṣaṇa.
 
-sutīkṣṇabasteranuvāsatopi vā | pravāhikā syādatiyogamāpadaḥ ||  
+sutīkṣṇabasteranuvāsatopi vā | pravāhikā syādatiyogamāpadaḥ ||
+
 pravāhamāṇasya vidāhaśūlavat | saraktakṛṣṇātikaphāgamo bhavet || 115 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### ina donoṃkī cikitsā.
 
-tatastu sarpirmadhurauṣadhadravai--| rnirūhayedapyanuvāsayettataḥ ||  
+tatastu sarpirmadhurauṣadhadravai--| rnirūhayedapyanuvāsayettataḥ ||
+
 supicchilaiḥ śītalabheṣajānvitaiḥ | ghṛtaiḥ sutailaiḥ payasaiva bhojayet || 116 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -18139,8 +17566,6 @@ samārute tīkṣṇatarātipīḍitaḥ | karoti bastirhṛdayopasarpaṇam |
 tadeva mūrcchonmadadāhagauravaprasekanānāvidhavedanāvaham || 117 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 620]`
 
 ### hṛdayopasaraṇa cikitsā.
 
@@ -18161,11 +17586,10 @@ tamatra yaṣṭīmadhukaiḥ payoghṛtaiḥ vidhāya bastiṃ śamayedyathāsu
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 621]`
-
 ### jīvādāna va usa kī cikitsā.
 
-ihātiyoge'pyatijīvaśoṇitaṃ | pravartate yatkhalu jīvapūrvakam ||  
+ihātiyoge'pyatijīvaśoṇitaṃ | pravartate yatkhalu jīvapūrvakam ||
+
 tadevamādānamudāhṛtaṃ jinai--| rvirecanākteṃ sacikitsitaṃ bhavet || 122 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -18188,8 +17612,6 @@ snehākhyaṃ kathitasamastabastikāryaṃ |
 taṃ kuryātpuruṣavayo balānurūpam || 124 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 622]`
 
 ### anuvāsanabastikī mātrā va khālīpeṭa meṃ vastikā niṣedha.
 
@@ -18217,11 +17639,10 @@ snehoyaṃ dvividhānato niyuktaḥ || 127 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 623]`
-
 ### bhojana vidhi.
 
-āhārakramamavalokya rogamattā | kṣīreṇāpyadhikakhalaissuyogavargaiḥ ||  
+āhārakramamavalokya rogamattā | kṣīreṇāpyadhikakhalaissuyogavargaiḥ ||
+
 pādonaṃ viditayathocitānnatastaṃ | saṃbhojyāturamanuvāsayedyathāvat || 128 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -18245,10 +17666,9 @@ paścāttaṃ tadanu nirūhayedyathāvat || 130 ||
 
 ### rātriṃdina basti kā prayoga.
 
-taṃ cāti prabalamalairaśuddhadehaṃ | jñātveha prakaṭamarutprapīḍitāṃgam ||  
-rātrāvapyahani sadānuvāsayedya--| ddoṣāṇāṃ praśamanameva sarvatheṣṭam || 131 ||
+taṃ cāti prabalamalairaśuddhadehaṃ | jñātveha prakaṭamarutprapīḍitāṃgam ||
 
-`[p. 624]`
+rātrāvapyahani sadānuvāsayedya--| ddoṣāṇāṃ praśamanameva sarvatheṣṭam || 131 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18280,8 +17700,6 @@ taṃ brūyānmalagamane yathā kathaṃcit || 135 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 625]`
-
 ### bastike guṇa.
 
 evaṃ dattaḥ subastiḥ prathamataramiha snehayedvaṃkṣaṇe ta--|  
@@ -18302,8 +17720,6 @@ ddadyāddattaṃ nirūhaṃ tadanu navadaśāṣṭau tathā snehavastiḥ || 13
 
 evaṃ susnehabastitriśatamapi caturviśatiṃ copayuktān |  
 martyo'martyasvarūpo bhavati nijaguṇaistu dvitīyo'dvitīyaḥ ||
-
-`[p. 626]`
 
 kāmassākṣādapūrvaḥ sakalatanubhṛtāṃ hṛnmanonetrahārī |  
 jīveddivyātmadehaḥ prabalabalayuto vatsarāṇāṃ sahasram || 138 ||
@@ -18330,8 +17746,6 @@ pittenāsyaṃ kaṭuḥ syāttadapi ca buhupittajvaraḥ pītabhāvaḥ ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 627]`
-
 ### annābhibhūtasneha ke upadrava.
 
 saṃpūrṇāhārayukte suvihitahitakṛt snehabastiprayukto |  
@@ -18357,8 +17771,6 @@ sthāpyugraṃ cānuvāsaṃ vitaratu vidhivattatsukhārthaṃ hitārtham || 142
 vegenotpīḍitāsāvadhikataramiha sneha utpadyatordhvaṃ |  
 vyāptaṃ śvāsorukāsārucivamaṃthuśirogauravātyaṃtanidrāḥ ||
 
-`[p. 628]`
-
 saṃpādya snehagaṃdhaṃ mukhamakhilatanośceṃdriyāṇāṃ pralepaṃ |  
 kuryādāryo'tipīḍākramamiha vidhināsthāpayettaṃ viditvā || 143 ||
 
@@ -18383,8 +17795,6 @@ kṛtvā duḥkhapradaḥ syāditi bhiṣagadhikāsthāpanaṃ tatra kuryā--|
 dāryo vīryoruvīryauṣadhavṛtamakhilākāryakāryaikavedī || 145 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 629]`
 
 ### snehakā śīghra ānā aura na ānā.
 
@@ -18413,8 +17823,6 @@ nhe yathoktavidhinātra nirūhaṃ yojayedadhikṛtakramavedī || 149 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 630]`
-
 ### sunirūḍhalakṣaṇa.
 
 yasya ca dravapurīṣasupittaśleṣmavāyugatiratra sudṛṣṭā |  
@@ -18434,9 +17842,7 @@ snehavastiṣu nirūhagaṇeṣvapyetadeva hi sulakṣaṇamuktam || 151 ||
 tatra vātaharabheṣajakalkakvāthatailaghṛtasaiṃdhavayuktāḥ |  
 sāmlikāḥ prakupitānilakāye bastayassukhakarāstu sukhoṣṇāḥ || 152 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^90] `[p. 631]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^90]
 
 ### pittaghnanirūhavasti.
 
@@ -18465,8 +17871,6 @@ kṣāramūtrasahitāḥ triphalākkāthotkaṭāḥ kaṭukabheṣajamiśrāḥ
 ūṣakādilavaṇairapi yuktā bastayastanuvilekhanakāḥ syuḥ || 156 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 632]`
 
 ### bṛṃhaṇa basti
 
@@ -18501,8 +17905,6 @@ pakvatoyaghṛtadugdhasukarlkaibastayo vihitapicchilasaṃjñāḥ || 160 ||
 satpriyagughanavārisamaṃgāpiṣṭakākṛtakaṣāyasukalkaiḥ |  
 chāgadugdhayutabastigaṇāssāṃgrāhikāssatatameva niruktāḥ || 161 ||
 
-`[p. 633]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### vaṃdhyātvanāśaka basti.
@@ -18530,8 +17932,6 @@ yatra cecchati tadaiva vidheyam gauḍatailikamidaṃ phalavacca || 164 ||
 
 gauḍatailikamitīha guḍaṃ tailaṃ samaṃ bhavati yatra nirūhe |  
 citrabījatarumūlakaṣāyaiḥ saṃyuto viṣamadoṣaharassyāt || 165 ||
-
-`[p. 634]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18561,9 +17961,7 @@ jīrṇasadguḍatilodbhavamiśraḥ siddhabastiriti siddhaphalo'yam || 168 ||
 iti purāṇaguḍaissatilodbhavaissamadhṛtaiḥ kathitadravasaṃyutaiḥ |  
 suvihitaṃ kuru bastimanekadā vividhadoṣaharaṃ vividhauṣadhaiḥ || 169 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^91] `[p. 635]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^91]
 
 kathitabastigaṇāniha bastiṣu pravarayānagaṇeṣvapi keṣucit |  
 kuruta niṣparihāratayā narā | naravareṣu niraṃtaramādarāt || 170 ||
@@ -18581,8 +17979,6 @@ sakalapadārthavistṛtataraṃgakulākulataḥ ||
 ubhayabhavārthasādhanataṭadvayabhāsurato |  
 nisṛtamidaṃ hi śīkāranibhaṃ jagadekahitam || 172 ||
 
-`[p. 636]`
-
 ## atha trayoviṃśaḥ paricchedaḥ
 
 ### maṃgalācaraṇa va pratijñā.
@@ -18594,7 +17990,8 @@ tallakṣaṇapratividhānaviśeṣamānācchukrārtavaṃ prakaṭadoṣanibarh
 
 ### netrabasti kā svarūpa.
 
-yanmālatīkusumavṛṃtanidarśanena proktaṃ sunetramatha bastirapi praṇītaḥ ||  
+yanmālatīkusumavṛṃtanidarśanena proktaṃ sunetramatha bastirapi praṇītaḥ ||
+
 saṃkṣepataḥ puruṣayoṣidaśeṣadoṣaśukrārtavapratividhānavidhiṃ pravakṣye || 2 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -18613,8 +18010,6 @@ mākṛṣya mehanamapīha samaṃ ca tasya ||
 netraṃ praveśya śanakairghṛtaliptamudya--|  
 dbastiṃ prapīḍaya sukhaṃ kramato viditvā || 4 ||
 
-`[p. 637]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### uttarabastike dravakā pramāṇa.
@@ -18631,8 +18026,6 @@ danya dravaṃ prasṛtatadviguṇapramāṇam || 5 ||
 
 evaṃ pramāṇavihitadravasaṃpraveśaṃ jñātvā śanairapaharedatha netranālīm |  
 pratyāgataṃ ca sunirīkṣya tathāparāṇhe taṃbhojayetpayasi yūṣagaṇairihānnam || 6 ||
-
-`[p. 638]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18664,8 +18057,6 @@ kṣīṇaṃ kṣayādatha bhavedbahumaithunācca || 9 ||
 teṣu tridoṣajanitāḥ khalu bījarogāḥ |  
 sādhyāstathā kuṇapapūyasamastakṛcchrāḥ ||
 
-`[p. 639]`
-
 sākṣādasādhyatara eva purīṣagaṃdhaḥ |  
 snehādibhistrividhadoṣakṛtāssusādhyāḥ || 10 ||
 
@@ -18691,8 +18082,6 @@ viḍgandhini trikaṭukatriphalāgnimaṃthābhojāṃbudapravarasiddhaghṛta�
 retaḥ kṣaye kathitavṛṣyamahāprayogaiḥ saṃvarddhayedrasarasāyanasaṃvidhānaiḥ || 13 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 640]`
 
 ### śukra va ārtava vikāra kī cikitsā.
 
@@ -18723,8 +18112,6 @@ kṣaudropamaṃ tilajasannibhameva śukraṃ śuddhaṃ bhavatyadhikamagryasupu
 śuddhārtavaṃ maṇiśilādravahaṃsapādipaṃṅkopamaṃ śaśaśarīrajaraktavacca |  
 lākṣārasapratimamujvalakuṃkumābhaṃ prakṣālitaṃ na ca virajyata tatsuvījam ||
 
-`[p. 641]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### strī puruṣa va napuṃsaka kī utpatti.
@@ -18744,9 +18131,7 @@ snātaścaturthadivasaprabhṛti prayatnādyāyānnaraḥ svaka1thiteṣu hi put
 ### ṛtukāla va sadyogṛhītagarbhalakṣaṇa.
 
 dṛṣṭārtavaṃ daśadinaṃ pravadaṃti tadjñāḥ sākṣādadṛṣṭamapi ṣoḍaśarātramāhuḥ |  
-sadyo gṛhītavaragarbhasulakṣaṇatvaṃ glāniśramaklamatṛṣodarasaṃcalassyāt || 21 ||
-
-[^92] `[p. 642]`
+sadyo gṛhītavaragarbhasulakṣaṇatvaṃ glāniśramaklamatṛṣodarasaṃcalassyāt || 21 ||[^92]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18766,8 +18151,6 @@ mātrāṃ pibetpratidinaṃ tanutāpaśāṃtyai māse'ṣṭame pratividhānam
 āsthāpayedatha balāvihitena tailenājyānvitena dadhidugdhavimiśritena |  
 tailena cāṣṭamadhurauṣadhasādhitenapakvaṃdattaṃ hitaṃ bhavati cāpyanubāsanaṃ tu || 25 ||
 
-`[p. 643]`
-
 tenaiva bastimatha cottarabastimudyattailena saṃprati kuru pramadāhitāya |  
 niśśeṣadoṣaśamanaṃ navame'pi māse'pyevaṃ kṛte vidhivadatra sukhaṃ prasūte || 26 ||
 
@@ -18786,9 +18169,7 @@ yatnācchanaiḥ kramata eva tataśca gāḍhaṃ sākṣādapāyamapahṛtya su
 ### janmottara vidhi.
 
 jātasya cāṃbukasusaiṃdhavasarpiṣā tāṃ saṃśodhya nā1bhiniyatāmapi śuddhitāṃgāṃ |  
-aṣṭāṃgulīmṛdutarāyatasūtrabaddhāṃ chitvā gale niyamitāṃ kuru tailaliptāṃ || 29 ||
-
-[^93] `[p. 644]`
+aṣṭāṃgulīmṛdutarāyatasūtrabaddhāṃ chitvā gale niyamitāṃ kuru tailaliptāṃ || 29 ||[^93]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18812,8 +18193,6 @@ evaṃ kṛtā sukhavatī sukhasaṃprasūtā syātsūtiketi pariṇeti tataḥ 
 abhyaṃgayonibahutarpaṇapānakādīn māsaṃ kuru prabalavātanivāraṇārtham || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 645]`
 
 ### mārkalamakkalaśūla aura usakī cikitsā.
 
@@ -18842,9 +18221,7 @@ dhūmo bhavedatitarāmiha paṃcabhedaḥ snehaprayogavamanātivirekakā1saiḥ 
 ### snehanadhūmalakṣaṇa.
 
 aṣṭāṃgulāyataśaraṃ pariveṣṭya va2streṇālepayedamalaguggulasarjanāmnā |  
-snehānvitena bahurūkṣataraḥ śarīre sa snehiko bhavati dhūma iti prayuktaḥ || 36 ||
-
-[^94] [^95] `[p. 646]`
+snehānvitena bahurūkṣataraḥ śarīre sa snehiko bhavati dhūma iti prayuktaḥ || 36 ||[^94] [^95]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18869,8 +18246,6 @@ prāyogikaṃ tamiva nāsikayā virekamanyaṃ tathā mukhata eva haredyathāvat
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 647]`
-
 ### dhūma nirgamana vidhi.
 
 yo nāsikāpuṭagṛhītamahātidhūmastaṃ chardayenmukhata eva mukhādgṛhītaṃ |  
@@ -18894,8 +18269,6 @@ snātena cānnamapi bhuktavatātisuptvā buddhena maithunagatena malaṃ visṛj
 kṣutvātha vāṃtamanujena ca daṃtaśuddhau prāyogikaḥ pratidinaṃ manujairniyojyaḥ || 43 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 648]`
 
 aṣṭāsu cāpyavasareṣu hi doṣakopaḥ sākṣādbhavediti ca tanpraśamaikahaituḥ |  
 dhūmo niṣevya iti jainamate nirukto vākyaśca tena viṣadāharujāpraśāṃtiḥ || 44 ||
@@ -18928,8 +18301,6 @@ sākṣādayoga iti rogasamṛddhikṛtsyāt ||
 yogyauṣadhairatividhānamihātiyogaḥ |  
 sarvauṣadhaprakaṭakarmasu saṃviciṃtyaḥ || 47 ||
 
-`[p. 649]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### dhūma ke atiyogajanya upadrava.
@@ -18952,8 +18323,6 @@ dhūmaṃ vidhāya vidhivanmukhaśodhanārthaṃ gaṇḍūṣayogakabalagraha�
 gaṇḍūṣamityabhihitaṃ dravadhāraṇaṃ tacchuṣkauṣadhairapi bhavetkavalagrahākhyaḥ || 50 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 650]`
 
 ### gaṃḍūṣa dhāraṇavidhi.
 
@@ -18981,8 +18350,6 @@ anyaṃ na vāryamadhikaṃ galaśoṣahetustṛṣṇādyupadravanimittamiti pr
 dhāryā bhavaṃti nijadoṣaviśeṣabhedāt kṣārāmlatailaghṛtamūtrakaṣāyavargāḥ || 54 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 651]`
 
 ### gaṃḍūṣa ke drava kā pramāṇa aura kavalavidhi.
 
@@ -19015,8 +18382,6 @@ vātābhighātaśirasi svaradaṃtakeśaśmaśrupraśātakharadāruṇake vidhey
 karṇāmayeṣu timire svarabhedavaktraśoṣe'pyakālapalite vayabodhane'pi |  
 pittānilaprabhavavaktragatāmayeṣu susnehanākhyamadhikaṃ hitakṛnnarāṇām || 59 ||
 
-`[p. 652]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### virecananasya kā upayoga va kāla.
@@ -19035,8 +18400,6 @@ snehasya cāṣṭagaṇanā vihitāni dadyāt pratyakaśo'tra vihitā prathamā
 anyā tato dviguṇitā dviguṇakrameṇa mātratrayaṃ trividhacārupuṭeṣu dadyāt || 62 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 653]`
 
 ### pratimarśanasya.
 
@@ -19057,8 +18420,6 @@ kuryādrujāmapaharatyadhikāṃ divātisuptotthitena ca kṛtaṃ pratimarśana
 nidrāvaśeṣamatha tacchiraso gurutvaṃ saṃhṛtya doṣamapi taṃ sukhinaṃ karoti || 66 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 654]`
 
 paṃthaśramākulanareṇa niyojitastu paṃthaśramaṃ vyapatha ityakhilāṃgaduḥkham |  
 nityaṃ sumūtritavatāpyabhiṣecito'yaṃ sadyaḥ prasādayati nīradamaṃgasaṃstham || 67 ||
@@ -19089,8 +18450,6 @@ rogā svakarṇanayanānananāsikotthā naśyustathordhvagalajatrugatāśca sarv
 evaṃ mayā nigaditaṃ pratimarśanaṃ taṃ vakṣyāmyataḥ paramaraṃ śiraso virekam |  
 nāsāgataṃ vadati nasyamiti prasiddham rūkṣauṣadhairapi tathaiva śirovirekam || 71 ||
 
-`[p. 655]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### śirovirecana drava kī mātrā.
@@ -19108,9 +18467,7 @@ utkledaśodhanasusaṃśamaneṣu yojyaḥ ||
 doṣocchrayeṇa vidadhīta bhiṣa2k ca mātrāṃ |  
 mātrā bhavediha yataḥ khalu doṣaśuddhiḥ || 73 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^96] `[p. 656]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^96]
 
 ### śirovirecana ke samyagyoga kā lakṣaṇa.
 
@@ -19136,8 +18493,6 @@ yogatrayaṃ vidhivadatra yathaiva dhūme |
 proktaṃ tathaiva rasanasya vidhau ca sarvaṃ |  
 dhūmātiyogadurupadravasaccikitsāṃ |  
 nasyātiyogaviṣaye'pi ca tāṃ prakuryāt || 76 ||
-
-`[p. 657]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -19166,8 +18521,6 @@ vātādyaiḥ rudhireṇa cāpi nikhilairāgaṃtukenāpadā || 78 ||
 tebhyo doṣaviśeṣalakṣaṇaguṇādoṣodbhavā śophakāḥ |  
 pittobhdūtavadatra raktajanitaḥ śophātikṛṣṇastathā ||
 
-`[p. 658]`
-
 raktātpittasamudbhavopamaguṇopyāgaṃtujo lohita--|  
 steṣāmāmavidagdhapakvavilasat sallakṣaṇaṃ vakṣyate || 79 ||
 
@@ -19186,9 +18539,7 @@ maṃdoṣmālpataro'tiśī1tanitarāmāmākhyaśophassmṛtaḥ || 80 ||
 ### vidagdhaśotha lakṣaṇa.
 
 yaścānekavidho'tirugbahutaroṣmātyākulaḥ satvaro |  
-yaśca syādadhiko vivarṇavikaṭaḥ prādhmātabastissamaḥ ||
-
-[^97] `[p. 659]`
+yaśca syādadhiko vivarṇavikaṭaḥ prādhmātabastissamaḥ ||[^97]
 
 sthāne caṃkramaṇāsane ca śayane duḥkhaprado vṛścikā--|  
 viddhasyeva bhavettṛṣātyarucikṛcchrābho vidagdhaḥ smṛtaḥ || 81 ||
@@ -19214,8 +18565,6 @@ vaidyo yatra punaśca śītalatarastvaksāmyavarṇānvitaḥ |
 śophastatra vinīya mohamakhilaṃ hitvāśu saṃśaudhayet || 83 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 660]`
 
 ### śothopaśamanavidhi.
 
@@ -19245,8 +18594,6 @@ tyajñānādatipakvamāmamiti yaścopekṣate lakṣaṇaiḥ ||
 tau cājñānapurassarau pariharedvidvānmahāpātakau |  
 yo jānāti vidagdhapakvavidhivatso'yaṃ bhiṣagvallabhaḥ || 86 ||
 
-`[p. 661]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 evaṃ karmacatuṣṭayapratividhiṃ samyagvidhāyādhunā |  
@@ -19273,8 +18620,6 @@ vinyasyāmalalohakāṃtakṛtasadvṛttaṃ tu saṃdhārayet || 89 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 662]`
-
 ### keśakṛṣṇīkaraṇapara lepa.
 
 mṛdvasthīni phalāni cūtatarusaṃbhūtāni saṃgṛhya saṃ |  
@@ -19293,9 +18638,7 @@ evaṃ ca triphalāṃbhasā triguṇitenāloḍya saṃsthāpitam ||
 prātastajjalanasyapānavidhinā saṃmardya saṃlepanaiḥ |  
 keśāḥ kāśasamā bhramadbhramarasaṃkāśā bhaveyuḥ kṣaṇāt || 91 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^98] `[p. 663]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^98]
 
 ### keśakṛṣṇīkaraṇa taila.
 
@@ -19327,9 +18670,7 @@ lohe pātravare ghane sunihitaṃ dhānyorukūpasthitam |
 ṣaṇmāsaṃ hyathavā trimāsamapi tanmāsadvayaṃ māsakam ||
 
 ekaṃ tacca samudhdṛtaṃ samucitaissatpūjanaiḥ pūjitaṃ |  
-limpetsāṃpratametadaṃjananibhān keśān prakuryātsitān || 95 ||
-
-[^99] [^100] `[p. 664]`
+limpetsāṃpratametadaṃjananibhān keśān prakuryātsitān || 95 ||[^99] [^100]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -19355,8 +18696,6 @@ vaktre vinyasya yatnādadhikataramaraṃ raṃjayettatkapālam || 98 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 665]`
-
 nīlībhṛṃgarasaṃ phalatrayarasaṃ pratyekamekaṃ tathā |  
 tailaṃ prasthamitaṃ pragṛhya nikhilaṃ saṃloḍya saṃsthāpitam ||
 
@@ -19375,9 +18714,7 @@ dhautāṃstattriphalodakena sahasā saṃmṛkṣayedauṣadham ||
 va2ktre nyasya sukāṃtavṛttamasakṛtsaṃcārayetsaṃtataṃ |  
 sākṣādaṃjanapuṃjamecakanibhaḥ saṃjāyate mūrdhajaḥ || 101 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^101] `[p. 666]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^101]
 
 ### mahā akṣa taila
 
@@ -19407,8 +18744,6 @@ bhyaḥsaṃpattisukhāvahaṃ śubhakaraṃ tatkarturarthāgamam || 105 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 667]`
-
 ### vayastambhaka nasya.
 
 śirīṣakoraṇṭakabhṛṃganīlīrasaiḥ puṭaṃ tristriranukrameṇa |  
@@ -19429,8 +18764,6 @@ dadyādyauvanakāraṇānkaruṇayā vakṣāmyato'rthāvaham || 908 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 668]`
-
 ### aṃtima kathana.
 
 iti jinavaktranirgatasuśāstramahābunidheḥ |  
@@ -19440,8 +18773,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranibhe jagadekahitam || 109 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 669]`
 
 ## atha caturviṃśaḥ paricchedaḥ
 
@@ -19473,8 +18804,6 @@ kramakramaviśeṣato'rthanivahamāvahatyapyalam ||
 rasasya parimūrcchanaṃ maraṇamudhdṛtodbaṃdhanaṃ |  
 tridheti vidhirucyate trividhameva vai tatphalam || 3 ||
 
-`[p. 670]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### trividha saṃskāra ke bhinna 2 phala
@@ -19504,8 +18833,6 @@ vipakvapayasā guḍena sahitena nityaṃ naraḥ ||
 
 kanatkanakaghṛṣṭamiṣṭavanitāpayo nasyama--|  
 pyanaṃtaramathāṃganākaravinardanaṃ yojayet || 6 ||
-
-`[p. 671]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -19537,8 +18864,6 @@ raseṃdraparibaṃdhanaṃ pratividhātumatrotsahe || 9 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 672]`
-
 ### rasaśālānirmāṇavidhi.
 
 atha prathamamuttarāyaṇadine tu pakṣe śucau |  
@@ -19564,8 +18889,6 @@ pradhānatamasiddhabhaktikṛtapūrvadīkṣāmimāṃ |
 navagrahayutāṃ pragṛhya rasasiddhaye buddhimān || 12 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 673]`
 
 raseṃdramatha śodhayetsurucireṣṭakeṇānvitaṃ |  
 stanodbhavarasena samyagavamardya khalvopale ||
@@ -19597,9 +18920,7 @@ rambhāpalāśakamalodbhavapatravargai--|
 rbaddhaṃ caturguṇitajīrakayā ca dolāṃ ||
 
 saṃsvedayedvipulabhājanakāṃjikāyāṃ |  
-rātrau tathā pratidinaṃ vidadhīta vidvān || 17 ||
-
-[^102] `[p. 674]`
+rātrau tathā pratidinaṃ vidadhīta vidvān || 17 ||[^102]
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -19613,8 +18934,6 @@ yogipradhānaparamāgamataḥ pragṛhya || 18 ||
 
 tāmraṃ subījasadṛśaṃ parigṛhya tāmraṃ |  
 patrīkṛtaṃ dviguṇamākṣikakalkaliptaṃ ||
-
-`[p. 675]`
 
 abhyaṃtare sthirasubījavaraṃ prakṛtya |  
 bāhye kuru prabalagaṃdhakakalkalepam || 19 ||
@@ -19641,7 +18960,7 @@ saṃpeṣayellavaṇaṭaṅkaṇakoṣaṇena ||
 sārdhaṃ punarnavarasena nibaṃdhaveṇī--|  
 nādyānnidhāya vipacedvarakāṃjikāyām || 22 ||
 
-nāle pracodya sakaladravatāṃ gatāṃ ta--|[^103][^104][^105] `[p. 676]`  
+nāle pracodya sakaladravatāṃ gatāṃ ta--| [^103] [^104] [^105]  
 dvijñāya khalvadṛṣadī praṇidhāya dhīmān ||
 
 sauvarṇacūrṇasahitāṃ parimardya samya--|  
@@ -19665,9 +18984,7 @@ etatkanatkanakacūrṇayutaṃ sutīkṣṇaṃ |
 mākṣīkacūrṇamapi ṣaḍguṇamatra dadyāt ||
 
 bhāsvadraseṃdravarabhojanamalpamalpaṃ |  
-garbhadru3tikramata eva sujīrṇayecca || 26 ||
-
-[^106] [^107] `[p. 677]`
+garbhadru3tikramata eva sujīrṇayecca || 26 ||[^106] [^107]
 
 madhye suvarṇavaramākṣikadhātucūrṇaṃ |  
 dadyātsamaṃ rasavarasya suvarṇameva ||
@@ -19687,9 +19004,7 @@ codhdṛtya pūjitamaśeṣasupūjanāgraiḥ ||
 saṃśuddhatāmravaratāradalaṃ praliṃpe--|  
 nmegherunādarasamarditasadraseṃdram || 29 ||
 
-**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-[^108] `[p. 678]`
+**bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩[^108]
 
 ### rasa prayogaphala
 
@@ -19729,8 +19044,6 @@ prakaṭasāraṇayā paribṛṃhitaiḥ ||
 vihitaṃsāraṇatailayutaiḥ rasaiḥ |  
 kṣipa samaṃ kanakadravatāṃ gatam || 35 ||
 
-`[p. 679]`
-
 api ca sāritasadgulikāṃ puraḥ |  
 kramata eva caturguṇasāratā ||
 
@@ -19751,8 +19064,6 @@ kramavijīrṇaraso hyanusāritaḥ || 38 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 680]`
-
 ### sāraṇāphala.
 
 prathamasāraṇayā śataraṃjikā daśaśataṃ pratisāraṇayā rasaḥ |  
@@ -19760,12 +19071,14 @@ prathamasāraṇayā śataraṃjikā daśaśataṃ pratisāraṇayā rasaḥ |
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-maṇibhirapyatiraṃjitasadrasaḥ | spṛśati bhedati vedhakaraḥ paraḥ ||  
+maṇibhirapyatiraṃjitasadrasaḥ | spṛśati bhedati vedhakaraḥ paraḥ ||
+
 tadadhikaṃ parikarmavidhānamāśvakhilamatra yathākramato bruve || 40 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-stanarasena viṣāṇamurāgrajaṃ | parivimardya sukalkavilepanaiḥ ||  
+stanarasena viṣāṇamurāgrajaṃ | parivimardya sukalkavilepanaiḥ ||
+
 kaṭhinavajramapi sphuṭati sphuṭaṃ | sphuṭavipākavaśānmaṇayo'tha kim || 41 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
@@ -19779,8 +19092,6 @@ garbhadrāvaṇayaikatāmupagataḥ saṃraṃjanādraṃjakaḥ |
 samyaksāraṇayā prayogavaśato vyāpnoti saṃkrāmati || 42 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 681]`
 
 ### siddharasa māhātmya.
 
@@ -19811,8 +19122,6 @@ tāsāṃ sadrasakalkamiśritapayastaissaṃpratāpātsvayaṃ |
 saṃtaḥ patradalapralepavaśato vyāpnoti biṃveṣvapi || 45 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 682]`
 
 ### pārada prayojana.
 
@@ -19848,8 +19157,6 @@ syādekaṃ palanujvalatkanakabaddhaṃ tasya nasyāvaham || 49 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 683]`
-
 ### siddhaghṛtāmṛta.
 
 atha ghṛtapalamekaṃ dve rasasyādaye dve |  
@@ -19874,8 +19181,6 @@ dīpenāśviha jīrṇayediti mayā dīpakriyā vakṣyate || 51 ||
 
 dīpāṃstāvadalaktakāni paṭalānyāhṛtya raktojvalān |  
 vagairgandhakasadviṣaistanarasenāmardanairlepayet ||
-
-`[p. 684]`
 
 tatrāsthāpya rasaṃ gṛhītakanakaṃ badhvā ca sūkṣmāṃvaro--|  
 tkhaṇḍaiḥ puṭṭālikāṃ karaṃjatilajairādīpayeddīpikām || 52 ||
@@ -19906,8 +19211,6 @@ vyākhyātā satkriyeyaṃ sakalatanurujāśāṃtaye śāṃtacittaiḥ ||
 ugrādityairmunīṃdrairanavaratamahādānaśīlaissuśīlaiḥ |  
 kṛtvā yuktyātra datvā punarapi ca dhanaṃ dātukāmairakāmaiḥ || 55 ||
 
-`[p. 685]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṃtima kathana.
@@ -19919,8 +19222,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 56 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 686]`
 
 ## atha paṃcaviṃśatitamaḥ paricchedaḥ
 
@@ -19952,8 +19253,6 @@ sitayā sitayātyupadravānabhayā hyātmavatā niṣevitā || 4 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 687]`
-
 ### harītakyāmalaka bheda.
 
 abhayānalamityudīritaṃ vimalaṃ hyāmalakaṃ phalottamaṃ |  
@@ -19982,8 +19281,6 @@ triphalāyasamākṣikamāgadhikā saviḍaṃgasubhṛṃgarajaśca samam !
 triguṇaṃ ca bhavedapi vāluvakaṃ payasedamṛtaṃ piva kuṣṭhaharam || 9 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 688]`
 
 triphalāṃ piba gavyaghṛtena yutāṃ triphalāṃ sitayā sahitāmathavā |  
 triphalāṃ lalitātibalālulitāṃ triphalāṃ kvathitāṃ tu śilājatunā || 10 ||
@@ -20016,8 +19313,6 @@ triphalayā ca vipakkamidaṃ pivan harati kuṣṭhagaṇānatiniṣṭhurān |
 
 yadi śilājatunāpi śilodakaṃ piba sadaiva śilodbhavavalkalaiḥ |  
 api ca niṃbakuniṃbasuvṛkṣakairnikhilakuṣṭhavināśakaraṃ param || 14 ||
-
-`[p. 689]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -20054,8 +19349,6 @@ triphalayā saha śarkarayā ghṛtairmagadhajānvitacāruviḍaṃgajaiḥ || 1
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 690]`
-
 ### śilājatukalpa.
 
 iti yathopalabalkalakalkasaṃvihitakalpamanalpamudāhṛtam |  
@@ -20083,8 +19376,6 @@ giriniryāso raseṃdraḥ kanakakṛdakhilavyādhihṛdbheṣajaṃ ca || 22 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 691]`
-
 ### kṛṣṇa śilājatukalpa.
 
 ūṣāpyeṣā viśeṣā jatuvadihabhavetpaṃcavarṇā suvarṇā |  
@@ -20104,8 +19395,6 @@ bhuktvātrāpyaśanaṃ ghṛtena payasā śākāmlapatrādisaṃ--|
 varjyā nirjitaśatrurūrjitaguṇo vīryādhikassyānnaraḥ || 24 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 692]`
 
 ### pāṣāṇabheda kalpa.
 
@@ -20139,8 +19428,6 @@ snānābhyaṃgavilepanādikṛtasaṃskāre bhavetsarvadā || 28 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 693]`
-
 ### bhallātapāṣāṇakalpa ke viśeṣa guṇa.
 
 tadroṇaṃ kathitauṣadhaṃ sucaritaśśuddhātmadehassvayaṃ |  
@@ -20158,8 +19445,6 @@ rdagdhaṃ gomayavanhinā tribhiriha prākchuddhitaḥ sarvadā ||
 
 kṣīrājyekṣuvikāramiśritamalaṃ pītvātra sadbheṣajai--|  
 rjīrṇe cārurasāyanāhṛtiyutaḥ sākṣādbhaveddevavat || 30 ||
-
-`[p. 694]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -20182,8 +19467,6 @@ martyaidrassurasannibho balayutassākṣādanaṃgopamo |
 jīvedvarṣasahasrabaṃdhuraṃtaro bhūtvātigaḥ sarvadā || 32 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 695]`
 
 ### vajrakalpa.
 
@@ -20210,8 +19493,6 @@ jīvedvarṣasahasramaṃbaracaraiḥ bhūtvātigarvaḥ sadā |
 prodyadyauvanadarpadarpitabalaḥ sadvajrakāyo naraḥ || 35 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 696]`
 
 ### mṛttikākalpa.
 
@@ -20241,8 +19522,6 @@ bhakṣyān proktavidhānataḥ pratidinaṃ saṃbhakṣya maṃkṣvakṣaya�
 vīryaṃ prājyavalaṃ vilāsavilasat sadyauvanaṃ prāpya tat |  
 ṣaścādāyuravāpyati triśatamabdānāṃ niruddhāmayaḥ || 38 ||
 
-`[p. 697]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### nāgyādikalpa.
@@ -20268,9 +19547,7 @@ prodyavdyādhivināśanairasadṛśairdṛṣṭaissasamyakphalaiḥ || 40 ||
 ### kṣārakalpavidhāna.
 
 kṣārairikṣurakekṣutālitilajāpāmārganirguṃḍikā |  
-raṃbhārkāmbujacitracitrakatilakhyātorumṛṣṭodbhavaiḥ ||
-
-[^109] `[p. 698]`
+raṃbhārkāmbujacitracitrakatilakhyātorumṛṣṭodbhavaiḥ ||[^109]
 
 pakvairbhasmacaturguṇāṃbhasi tataḥ pādāvaśeṣīkṛtaiḥ |  
 tatpādāmalasadguḍaiḥ paripacennātidravaṃ phāṇitam || 41 ||
@@ -20297,8 +19574,6 @@ paṃ susvādu samastaroganivahapradhvaṃsisaukhyāspadaṃ ||
 evaṃ citrakasadrasāyanavaraṃ pītvā narassaṃtataṃ |  
 yakṣmāṇaṃ kṣapayedanūnabalamatyarśāṃsi sarvāngadān || 44 ||
 
-`[p. 699]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### triphalādikāpa.
@@ -20321,8 +19596,6 @@ prāpnoti prakaṭabalaṃ pratāpamāyurvīryaṃ cāpratihatatāṃ nirāmayat
 pratyakṣaprakaṭaphalaprasiddhayogān siddhāṃtodhdṛtanijabuddhibhiḥ praṇītān |  
 budhvaivaṃ vidhivadiha prayujya yatnāddurvāryākhilaripavo bhavaṃti martyāḥ || 47 ||
 
-`[p. 700]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 iti taddhitaṃ rasarasāyanakaṃ paramauṣadhānyalaṃ |  
@@ -20340,8 +19613,6 @@ idamauṣadhācaraṇamatra sukṛtījanayogyamanyathā |
 dharmasukhanilayadehagaṇaḥ pralayaṃ prayāti bahudoṣadūṣitaḥ || 49 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 701]`
 
 ityevaṃ vividhauṣadhānyalaṃ |  
 satvamato manujā niṣevya saṃ--||
@@ -20372,8 +19643,6 @@ kalyāṇakārakamiti prathitaṃ dharāyām || 52 ||
 ityetaduttaramanuttaramuttamajñaiḥ vistīrṇavastuyutamastasamastadoṣaṃ |  
 prāgbhāṣitaṃ jinavarairadhunā munīṃdrogrādityapaṇḍitamahāgurubhiḥ praṇītam || 53 ||
 
-`[p. 702]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 sarvārdhādhikamāgadhīyavilasadbhāṣāviśeṣojjvalāt |  
@@ -20398,8 +19667,6 @@ rvṛttaissaṃcaritairihādhikamahāvṛttairjineṃdroditaiḥ ||
 proktaṃ śāstramidaṃ pramāṇanayanikṣepairvicāryārthava--|  
 jjīyāttadravicaṃdratārakamalaṃ saukhyāspadaṃ prāṇinām || 56 ||
 
-`[p. 703]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṃtima kathana.
@@ -20411,8 +19678,6 @@ ubhayabhavārthasādhanataṭadvayabhāsurato |
 nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 57 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 704]`
 
 ### atha pariśiṣṭariṣṭādhyāyaḥ
 
@@ -20440,8 +19705,6 @@ vimohitānāṃ maraṇaṃ mahadbhayaṃ bravīmi cettadyataḥ kasya no bhavet
 atha prayatnādiha riṣṭalakṣaṇaṃ subhāvitānāṃ pravade mahātmanāṃ |  
 kaṭaṃkaṭībhūtavayodhikeṣvapi pratītamṛtyorbhayameva sarvadā || 4 ||
 
-`[p. 705]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### mṛtyuṃ ko vyakta karane kā niṣedha.
@@ -20464,8 +19727,6 @@ yadeva sarvaṃ viparītalakṣaṇaṃ svapūrvaśītaprakṛtisvabhāvataḥ |
 tadeva riṣṭaṃ pratipāditaṃ jinairataḥparaṃ spaṣṭataraṃ pravakṣyate || 7 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 706]`
 
 ### dvivārṣikamaraṇalakṣaṇa.
 
@@ -20500,8 +19761,6 @@ suvarṇatārācchavisupta eva vā prabuddha evaṃ daśamānsa jīvati || 11 ||
 suvarṇavṛkṣaṃ suralokamāgataṃ mṛtānpiśācānatha bāṃbare pure |  
 pradṛśya jīvennavamāsamadbhutān pralaṃbamā nānadhikānnatānnarān || 12 ||
 
-`[p. 707]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### aṣṭamāsikamaraṇalakṣaṇa.
@@ -20529,8 +19788,6 @@ ulūkakākoddhatagṛdhdrakauśikāviśiṣṭakaṃgograsupiṃgalādayaḥ |
 
 sa pāṃśutoyena supāṃśunāpyaraṃ śirasyasākṣādavamṛdyate svayaṃ |  
 sadhūmanīddāramihābhivīkṣyate naro vinaśyatyatha paṃcamāsataḥ || 16 ||
-
-`[p. 708]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -20560,8 +19817,6 @@ vicārya māsadvayajīvitaḥsvayaṃ parityajedātmaparigrahaṃ budhaḥ || 19
 yadālakādarśanacaṃdrabhāskarapradīptatejassunaro na paśyati |  
 samakṣamātraṃ pratibiṃbamanyathā vilokayedvā sa ca māsamātrataḥ || 20 ||
 
-`[p. 709]`
-
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
 ### pākṣikamaraṇacinha.
@@ -20589,8 +19844,6 @@ yadā kapole balakeṃdragopakassa eva jīvediha saptarātrikaṃ || 23 ||
 
 tudaṃ śarīre pratipīḍayatyapyanūnamarmāṇi ca māruto yadā |  
 tathogradurvṛścikaviddhavannarassadaiva duḥkhī tridinaṃ sa jīvati || 24 ||
-
-`[p. 710]`
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
@@ -20621,8 +19874,6 @@ jīvediti naro matvā tyajedātmaparigraham || 29 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 711]`
-
 ### navānhikādimaraṇacinha.
 
 bhrūyugmaṃ navavāsaraṃ śravaṇayoḥ ghoṣaṃ ca saptānhikaṃ |  
@@ -20642,8 +19893,6 @@ sākṣādbhūrimalapravṛttirapi tattīvrajvaraḥ śvāsasaṃ--|
 rodhaśca prabhavennarasya sahasā mṛtyūrusallakṣaṇam || 31 ||
 
 **bhāvārthaḥ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 712]`
 
 ### riṣṭaprakaṭa hone para mumukṣu+ātmākā kartavya.
 
@@ -20667,9 +19916,7 @@ mamāpi bhūyāditi muktihetūn samādhimicchanmanujeṣu mānyaḥ || 36 ||
 ### riṣṭarvaṇanakā upasaṃhāra.
 
 ugrādityamunīṃdravākprakaṭitaṃ svastheṣu riṣṭaṃ vidi--|  
-tvā tatsanmunayo manasyanudinaṃ saṃdhārya dhairyādikān ||
-
-[^110] `[p. 713]`
+tvā tatsanmunayo manasyanudinaṃ saṃdhārya dhairyādikān ||[^110]
 
 saṃsārasya nirūpitānapi jarājanmorumṛtyukramān |  
 dehasyādhruvatāṃ viciṃtya tapasā jyeṣṭhā bhaveyussadā ||
@@ -20692,7 +19939,7 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 38 ||
 [^6]: --ina prāṇoke rahanepara jīva jindā kahalātā hai |
 [^7]: --viśita viśālatāca balikṛtakāśca hi paṃcamāsataḥ iti pāṭhātaraṃ |
 [^8]: yahāṃ tīnasau haḍḍī, aura tīna sau saṃdhi batalāyī gayī haiṃ | lekina jitanī haḍḍī haiṃ utanī hī saṃdhi kaise ho sakatī haiṃ ? kyoṃki do haḍḍiyoṃ ke juḍane para eka saṃdhi hotī hai | isaliye asthi saṃkhyā se, saṃdhiyoṃkī saṃkhyā kama honā svābhāvika hai | suśruta meṃ bhī 300 asthi 210 saṃdhi batalāyī ga+ī haiṃ | yadyapi hameṃ prāpta tīna pratiyoṃme bhī **tri tri navapratītaṃ** yahī pāṭha milatā hai | to bhī yaha pāṭha aśuddha mālūma hotā hai | yaha lipikāroṃkā doṣa mālūma hotā hai |
-[^9]: --suśrutasaṃhitā meṃ **nābhiprabhavāṇāṃ dhamanīnamūrdhvagā daśa daśa cādhogāminyaścata- sraḥstiryaggāḥ** isa prakāra cavvīsa dhamaniyoṃkā varṇana haiṃ | isaliye **samaṃtāt** śabda kā artha cāroṃ tarapha, aisā honepara bhī yahāṃ ūpara aura nīce itanā hī grahaṇa karanā cāhiye | isī āśaya ko ācārya pravarane svayaṃ, **tiryakcatastraśca dhamanya uktāḥ** yaha likhakara vyakta kiyā hai | anyathā **samaṃtāt** se tiryak bhī grahaṇa ho jātā hai |
+[^9]: --suśrutasaṃhitā meṃ **nābhiprabhavāṇāṃ dhamanīnamūrdhvagā daśa daśa cādhogāminyaścatasraḥstiryaggāḥ** isa prakāra cavvīsa dhamaniyoṃkā varṇana haiṃ | isaliye **samaṃtāt** śabda kā artha cāroṃ tarapha, aisā honepara bhī yahāṃ ūpara aura nīce itanā hī grahaṇa karanā cāhiye | isī āśaya ko ācārya pravarane svayaṃ, **tiryakcatastraśca dhamanya uktāḥ** yaha likhakara vyakta kiyā hai | anyathā **samaṃtāt** se tiryak bhī grahaṇa ho jātā hai |
 [^10]: --prasṛti--8 tole.
 [^11]: āḍhaka--256 tole.
 [^12]: --prastha--64 tole.
@@ -20701,7 +19948,7 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 38 ||
 [^15]: --paṃcādaśaivātra, iti pāṭhāṃtaraṃ |
 [^16]: --isa śloka meṃ paramārtha kālakā varṇana hai |
 [^17]: --eka pudgala paramāṇu eka ākāśa pradeśa se dūsare pradeśako maṃdagati se gamana karane ke liye jitanā samaya letā hai utane kālako eka samaya kahate haiṃ |
-[^18]: madhugaṃgā aneka koṣoṃ meṃ dekhane para bhī isakā ullekha nahīṃ milatā | ataḥ isa ke sthānameṃ madhukaṃ- da aisā hoveṃ to ṭhīka mālūma hotā hai, aisā karane para, ālukā bheda yaha artha hotā haiṃ |
+[^18]: madhugaṃgā aneka koṣoṃ meṃ dekhane para bhī isakā ullekha nahīṃ milatā | ataḥ isa ke sthānameṃ madhukaṃda aisā hoveṃ to ṭhīka mālūma hotā hai, aisā karane para, ālukā bheda yaha artha hotā haiṃ |
 [^19]: vagvāṣāṭamadhusravāṭitaralīkāvaṃsatī saṇṇiguḍā | iti pāṭhātaṃraṃ ||
 [^20]: punnāgavṛkṣe rohiṣa tṛṇe.
 [^21]: buddhiprabodhanam |
@@ -20709,12 +19956,12 @@ nisṛtamidaṃ hi śīkaranibhaṃ jagadekahitam || 38 ||
 [^23]: dvidala mūṃga maṭara ādi dhānyoṃ ko aṭhāraha guṇa jala ḍālakara siddha kiyāṃ gayā dāla ko yūṣa kahate haiṃ | kahā bhī hai--snigdhaṃ padārtho yūṣa smṛto vaidalānāmaṣṭādaśaguṇe'mbhasi |
 [^24]: --kaṭusyātkaṭutiktayoḥ |
 [^25]: --bhukte rājavat āsīta |
-[^26]: yadyapi isa ślokameṃ āṃvalā, aura baheḍe kī saṃkhyā nideśaṃ ṭhīka taurase nahīṃ kī ga+ī hai | tathāpi anya aneka vaidyaka graṃthoṃmeṃ prāyaḥ isī prakārakā ullekha milatā hai ki jahāṃpara triphalākā sādhā- raṇa kathana ho vahāṃ uparokta prakārase grahaṇa kiyā jātā hai | isī ādhārase ūpara spaṣṭatayā saṃkhyā ni- deśa kī ga+ī hai | dūsarī bāta yaha hai ki ślokameṃ baheḍā sevana karanekā samaya nahīṃ batalāyā hai | haraḍake sātha hī khārve to mātrā baḍhatī hai, āṃvale kī mātrā kamatī hotī hai | isa kāraṇase hama yaha samaśate hai ki eka haraḍa, do baheḍā, tīna āṃvalā isa kramase lekara tīnoṃko eka sātha cūrṇa karake yogya mātrāmeṃ śāma subaha sevana karanā cāhiye | yahī ācāryakā abhiprāya hogā |
+[^26]: yadyapi isa ślokameṃ āṃvalā, aura baheḍe kī saṃkhyā nideśaṃ ṭhīka taurase nahīṃ kī ga+ī hai | tathāpi anya aneka vaidyaka graṃthoṃmeṃ prāyaḥ isī prakārakā ullekha milatā hai ki jahāṃpara triphalākā sādhāraṇa kathana ho vahāṃ uparokta prakārase grahaṇa kiyā jātā hai | isī ādhārase ūpara spaṣṭatayā saṃkhyā nideśa kī ga+ī hai | dūsarī bāta yaha hai ki ślokameṃ baheḍā sevana karanekā samaya nahīṃ batalāyā hai | haraḍake sātha hī khārve to mātrā baḍhatī hai, āṃvale kī mātrā kamatī hotī hai | isa kāraṇase hama yaha samaśate hai ki eka haraḍa, do baheḍā, tīna āṃvalā isa kramase lekara tīnoṃko eka sātha cūrṇa karake yogya mātrāmeṃ śāma subaha sevana karanā cāhiye | yahī ācāryakā abhiprāya hogā |
 [^27]: isa ślokake do mūlapratiyoṃ ko ṭaṭolanepara mī do hī caraṇa upalabdha hu
 [^28]: dvividha naya--dravyārthika paryāyārthika, dravyakī vivakṣā karanevālā naya dravyārthika va paryāyakī vivakṣā karanevālā paryāyārthika kahalātā hai |
-[^29]: ratnatraya--samyagdarśana, samyagjñāna, samyakcā- ritra, tatvoṃpara yathārtha viśvāsa *(Good Conduct)* rakhanā samyagvarśana tatvoṃke yathārtha śāna *(Good Knowledge)* samyagjñāna, va heyopādeya rūpase tatvome viveka jāgṛti hokara ācaraṇa karanā *(Good Character)* samyakcāritra kahalātā hai |
+[^29]: ratnatraya--samyagdarśana, samyagjñāna, samyakcāritra, tatvoṃpara yathārtha viśvāsa *(Good Conduct)* rakhanā samyagvarśana tatvoṃke yathārtha śāna *(Good Knowledge)* samyagjñāna, va heyopādeya rūpase tatvome viveka jāgṛti hokara ācaraṇa karanā *(Good Character)* samyakcāritra kahalātā hai |
 [^30]: kupitaṃ ke sthāna meṃ kuthita hoveṃ to adhike acchā mālūma hotā haiṃ |
-[^31]: amlavargaḥ--amlavetasajambīraluṅgāmlalavaṇāmlakāḥ nagaraṃgaṃ tiṃtiḍīca kiṃcā- phalasanimbukaṃ | cāgerī dāḍimaṃ caiva karamardaṃ tathaiva ca | eṣa cāmlagaṇaḥ prokto vetasāmlasamāyutaḥ || rasedrasārasaṃgraha | amlaveta, jambārīniṃbū bijaurā niṃbū, canekā khāra nāraṃgī tiṃtiḍīka, imalī ke phala niṃbū, cāṃgerī, cukkā khaṭṭā anāra aura kamarakha ina ko amlavarga kahā hai |
+[^31]: amlavargaḥ--amlavetasajambīraluṅgāmlalavaṇāmlakāḥ nagaraṃgaṃ tiṃtiḍīca kiṃcāphalasanimbukaṃ | cāgerī dāḍimaṃ caiva karamardaṃ tathaiva ca | eṣa cāmlagaṇaḥ prokto vetasāmlasamāyutaḥ || rasedrasārasaṃgraha | amlaveta, jambārīniṃbū bijaurā niṃbū, canekā khāra nāraṃgī tiṃtiḍīka, imalī ke phala niṃbū, cāṃgerī, cukkā khaṭṭā anāra aura kamarakha ina ko amlavarga kahā hai |
 [^32]: tugamavi bahulāṃ iti pāṭhāṃtaraṃ | isake anusāra dālacīnī kī jagaha vaṃśalocaṃna grahaṇa karanā cāhiye | lekina vaṃśalocana bodhaka tugā śabda hai | tuga nahīṃ hai | tugaśabda se anya kisī auṣadhakā bodha nahīṃ hotā hai | tathā tālīsādi cūrṇameṃ vaṃśalocana ātā hai | vaha kapha nāśaka bhī haiṃ | isaliye isa ko grahaṇa kara sakate haiṃ |
 [^33]: ise vyavahārameṃ sītopalādi cūrṇake nāmase kahate haiṃ |
 [^34]: nyātmakai iti pāṭhāṃtaraṃ |

@@ -5,34 +5,27 @@ buddhist: true
 language: sa
 sarit_id: avayavinirakarana-iast
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/avayavinirakarana.xml
-script: romanized
+script: iast
 transliterated_from: texts/devanagari/Avayavinirākaraṇa.md
 transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
-  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are
-    written | and ||.
+  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 author: Aśoka
-source_edition: 'Anantalal Thakur (ed.). Aśokanibandhau Avayavinirākaraṇaṃ Samānyadūṣaṇaṃ ca. Patna: Kashi
-  Prasad Jayaswal Research Institute, 1974'
+source_edition: 'Anantalal Thakur (ed.). Aśokanibandhau Avayavinirākaraṇaṃ Samānyadūṣaṇaṃ ca. Patna: Kashi Prasad Jayaswal Research Institute, 1974'
 contributors:
 - 'data entry by: Aurorachana, Auroville'
 - 'prepared for SARIT by: Liudmila Olalde'
-funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology"
-  (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017'
+funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology" (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017'
 copyright: Copyright 2016-2018 SARIT
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
 ---
 
 # Avayavinirākaraṇa
-
-`[p. 1]`
 
 ## || avayavinirākaraṇam ||
 
@@ -51,8 +44,6 @@ yadyevaṃ kastarhi bhavato'vayavī ? eko'nekāvayavasamaveto'rtha iti cet ? sa 
 
 nanu ca pratibhāsamānaścedartho nāvayavirūpo dharmī, kiṃ tarhi rūpamasyāviśiṣṭaṃ prasiddhaṃ[^5] bhaviṣyatīti ? ucyate | pratibhāsamānaḥ sthūlo nīlākāraḥ pratyakṣasiddhaṃ rūpam avayavitvānabhyupagame'pyavaśiṣyate | na caivaṃ mantavyam | na paramāṇusaṃcayavādināṃ sthūlākāraḥ kaścidartho'sti, yaḥ prasiddho dharmī syāditi | avayavyanabhyupagame'pi hi niravayavānekātmakaḥ sthūlo'rtho'bhyupagamyamānaḥ kena niṣiddhaḥ ?
 
-`[p. 2]`
-
 syānmatam, niravayavāḥ paramāṇavaḥ kathaṃ pratyakṣe sthūlenākāreṇāvabhāseran, sthūlasūkṣmayorvirodhāditi ? tadapi na yuktam, paramāṇava eva hi pararūpadeśaparihāreṇotpannāḥ parasparasahitā avabhāsamānā deśavitānavanto bhāsante | vitatadeśatvaṃ ca sthūlatvam |
 
 yat tūktam, sthūlasūkṣmayorvirodha iti, tat kiṃ pararūpadeśaparihāravatī niravayavānāmutpattiḥ, parasparasahitānāmekavijnm̐ānāvabhāsitvaṃ [^6]vāviruddhamiti vaktumadhyavasitam |
@@ -62,8 +53,6 @@ idaṃ cedaviruddham[^7], sthūlākāraḥ kiṃ viruddhaḥ ? ataeva niravayave
 yastvāha niravayaveṣu bahuṣu pratibhāsamāneṣvavaśyamantareṇāpi pratibhāsitavyam | antarānavabhāse parasparaviviktā eva nāvabhāsitāḥ syuḥ | viviktānavabhāse cāṇumātrakaṃ piṇḍo bhavet | na cāntaramavabhāsamānamutpaśyāmaḥ | tadayaṃ nirantara eka eva sthūlo na[^8] niravayavānekātmako bhavitumarhati, api tvekaḥ sthūlātmaka eveti | so'pyevaṃ vācyaḥ | kiṃ vijātīyaparamāṇvantaramantaram, āhosvit śūnyākāśayogaḥ ? tatra śūnyākāśayogastāvadavastutayā nendriyapratyakṣagocaraḥ, arthasāmarthyabhāvini tatrārthasyaiva pratibhāsopapatteḥ | vijātīyaṃ tvindriyāntaragrāhyaṃ kathamindriyāntarajnm̐āne avabhāseta, aviṣayatvāt ? tatra kenāntareṇāvabhāsitavyamiti na vidmaḥ |
 
 yat punarucyate, antarālānavabhāse viviktā nāvabhāseranniti, tatrāpi kimeṣāmantaraṃ vivekaḥ pararūpaśūnyatā veti cintyam | nirūpayantastu pararūpaśūnyatāmeva vivekaṃ vastūnāṃ paśyāmaḥ | pararūpaśūnyāśceme bhāsamānāḥ kathaṃ viviktā nāvabhāseranniti ?
-
-`[p. 3]`
 
 nanu ca na pratyekaṃ paramāṇūnāṃ sthūlākāraḥ, tataḥ samuditānāmeṣṭavyaḥ | yathā ca nīlaparamāṇūnāṃ pratyekamasaṃbhavan pītākāro bahuṣvapi na dṛśyate, tathā pratyekamasaṃbhavan sthūlākāraḥ kathaṃ bahuṣu syāditi ?
 
@@ -75,7 +64,7 @@ syādetat | pāṇyādāvekasminnavayave kampamāne nāvayavinaḥ kamparūpamab
 
 yadā hi ātmanaḥ pāṇikampanecchā bhavati, tataḥ prayatnaḥ, tadā prayatnavadātmapāṇisaṃyogāt pāṇau kriyā | yadā tu śarīrakampanārthaḥ prayatnaviśeṣa ātmano jāyate, tadā tatprayatnavadātmaśarīrasaṃyogāt śarīre karmeti nimittabhedaḥ | ato [^11]bhinnanimittayorekasmin jāte kathaṃ nimittāntarapratibaddhajanmā tadabhāve tadaparo'pi tathaiva jāyeta ? rathatadāruḍhakarmaṇostu satyapi nimittabhede nimittayaugapadyāt sahabhāvaḥ |
 
-tathā hi nodanaṃ rathakarmaṇī'samavāyikāraṇam, tadāruḍhakarmaṇastu nodyasaṃyogaḥ | tayośca sahabhāvāt karmaṇī api yaugapadyena jāyete | tadetat `[p. 4]` sakalamālocya bhadantadharmottareṇa idamuktam--na cātrāvayavaḥ kriyāvān | avayaveṣu hi kriyāvastu vibhāgo jāyate, kriyāyā vibhāgārambhaṃ prati nirapekṣakāraṇatvāt | tena ca saṃyoge'samavāyikāraṇe [^12]nivartite nivartetāvayavidravyamiti |
+tathā hi nodanaṃ rathakarmaṇī'samavāyikāraṇam, tadāruḍhakarmaṇastu nodyasaṃyogaḥ | tayośca sahabhāvāt karmaṇī api yaugapadyena jāyete | tadetat sakalamālocya bhadantadharmottareṇa idamuktam--na cātrāvayavaḥ kriyāvān | avayaveṣu hi kriyāvastu vibhāgo jāyate, kriyāyā vibhāgārambhaṃ prati nirapekṣakāraṇatvāt | tena ca saṃyoge'samavāyikāraṇe [^12]nivartite nivartetāvayavidravyamiti |
 
 idamāhuratra kaṇādaśiṣyāḥ--nodanādabhighātād[^13] vā jāyamānaḥ kriyāviśeṣo dravyārambhakasaṃyogapratidvandvivibhāgārambhako dṛṣṭaḥ | anyat tu vibhāgamātramārabhate, na tu yathoktaviśeṣam | anyasmin padmasaṃkocavikāśādike karmaṇi avayavasaṃyoganivṛtteradarśanāt | tadvat prayatnajanyasyāpi karmaṇo nāsti saṃyoganivartanasāmarthyam | tato nāsti dravyanivṛttiriti |
 
@@ -86,8 +75,6 @@ na cāvayavisaṃyogavibhāgābhyāmavayavasaṃyogavibhāgau vācyau, kāryasa�
 na ca viparyayaḥ, siddhāntahāniprasaṅgāt | tenāvayavāvayavināṃ pṛthagdeśatvāt ādhāryādhārabhāvahānau samavāyo'pi na vyavatiṣṭheta | tasmād avayavini kriyāvati avayavāḥ kriyāvantaḥ ityakāmakairapi vaiśeṣikaiḥ idamabhyupeyam | yathā cāvayavikriyāyāmavayavāḥ kriyāvantaḥ, tathā avayaveṣvapi kriyāvatsu tadavayavaiḥ kriyāvadbhirbhāvyamiti | anayā diśā dvyaṇuke kriyāvati tadārambhakau paramāṇū kriyāvantau mantavyau |
 
 ataścalāvayavasaṃbandhinaścalāḥ paramāṇavaḥ | niṣkriyāvayavasaṃbandhinastu niṣkriyāḥ | paramāṇukriyāyāṃ tadārabdhamapi dvyaṇukadravyaṃ kriyāvat prasajyeta, sarvāvayavakriyāyāḥ kāryakriyāvinābhūtatvāt |
-
-`[p. 5]`
 
 ekasya paramāṇoḥ kriyā na parasyeti cet ? sakriyaniṣkriyau tarhi paramāṇū parasparaṃ vibhajyamānāvujjhitadravyārambhakasaṃyogau syātām | tataśca dravyanāśaḥ | evaṃ ca dvyaṇukadravyasya kriyāvattve tryaṇuke'pi kriyā syādityanena krameṇa paridṛśyamāno'calaścalaḥ syādavayavaḥ | tasmāt niṣkriyāvayavasaṃbandhino niṣkriyāḥ paramāṇavaḥ calāvayavasaṃbandhibhyaścalebhyo vibhajyamānā dravyārambhakasaṃyogavināśavantaḥ syuḥ | niravayavo hi paramāṇuryamaṇumātranabhodeśamākramya paramāṇvantareṇa saṃyujyate, tato vibhajyamānaḥ kathamanujjhitaparamāṇvantarapratyāsattikaḥ syāt ? sāvayavo hi bhāva ekenāvayavena vastvantarasaṃyukta evāvayavāntaraiścalaiḥ pūrvākrāntān nabhodeśān virahathya deśāntaramākrāmet | niravayaveṣu tvatyantamastamiteyaṃ katheti yuktaṃ dravyanāśaprasaṅgam utpaśyāmaḥ |
 
@@ -101,7 +88,7 @@ idamatrāha kaścit | bhūyo'vayavendriyasannikarṣasahāyo'vayavīndriyasannik
 
 so'pyevaṃ praṣṭavyaḥ | kiṃ sthūlo nāmāvayavino'nyaḥ ? sa e⟨va⟩ vānekavyāpī sthūlaḥ ? tatra yadyavayavyeva sthūlaḥ, tadā tadgrahaṇe kathaṃ na sthūlagrahaṇamiti cintyam |
 
-atha sthūlatvākhyaḥ parimāṇaviśeṣo guṇaḥ, [^15]sa ca dravyādanya eveti cet ? evaṃ tarhi parimāṇarahitametad[^16] dravyamupalabhyate | na tvasyānyenānyena `[p. 6]` parimāṇena yogaḥ | na cāsyānekaparimāṇakalpanāpi sādhvī, yugapat sarveṣāmanupalabdheḥ | na ca [^17]dṛśyasya darśananivṛttiryuktā |
+atha sthūlatvākhyaḥ parimāṇaviśeṣo guṇaḥ, [^15]sa ca dravyādanya eveti cet ? evaṃ tarhi parimāṇarahitametad[^16] dravyamupalabhyate | na tvasyānyenānyena parimāṇena yogaḥ | na cāsyānekaparimāṇakalpanāpi sādhvī, yugapat sarveṣāmanupalabdheḥ | na ca [^17]dṛśyasya darśananivṛttiryuktā |
 
 avayavasyaiva tat parimāṇamupalabhyata iti cet ? yadyevaṃ sa eva tarhi avayavaḥ svena parimāṇena saṃbaddhaḥ pratyakṣo'stvāvaraṇakāle nāvayavī |
 
@@ -113,7 +100,7 @@ astu tarhi sthūlo'vayava eva pratyakṣaḥ | [^18]evamāvaraṇakāle ivānāv
 
 idamapi na samyak | abhimukhāvasthitasya hi parvatāderarvācīnāvayavadarśane na tathā sthūlapratipattiḥ, yathā arvākparamadhyavartināṃ darśane | tato na yāvat niravaśeṣāvayavadarśanam, tāvat kathaṃ sthūlatamārthapratipattiḥ syāt ? na cāvayavā arvākparamadhyavartino yugapad dṛśyante | tat kathamavayavī sthūlo dṛśyeta ?
 
-krameṇa diśāmavayavānāṃ pratyakṣīkaraṇe pratyakṣaḥ sthūlo'vayavīti cet ? anyadā tu kaḥ pratyakṣa iti vimṛṣyam | avayava iti cet ? avayavā [^19] `[p. 7]` api paramadhyavartino na yugapad dṛśyanta iti kathaṃ so'pi pratyakṣaḥ syāt ? tadevaṃ nāvayavī nāvayavāḥ pratyakṣā iti na kinm̐cid dṛśyeteti | tat siddhamāvṛtānāvṛtarūpaḥ sthūlo'rtha iti |
+krameṇa diśāmavayavānāṃ pratyakṣīkaraṇe pratyakṣaḥ sthūlo'vayavīti cet ? anyadā tu kaḥ pratyakṣa iti vimṛṣyam | avayava iti cet ? avayavā [^19] api paramadhyavartino na yugapad dṛśyanta iti kathaṃ so'pi pratyakṣaḥ syāt ? tadevaṃ nāvayavī nāvayavāḥ pratyakṣā iti na kinm̐cid dṛśyeteti | tat siddhamāvṛtānāvṛtarūpaḥ sthūlo'rtha iti |
 
 tathā rāgārāgābhyāṃ virodhaḥ saṃbhāvanīyaḥ | tathā hyekasmin [^20]rakte sthūlo'rtho raktārakte rūpe yugapat pratipadyamāno viruddharūpadvayayogamātmanaḥ prakāśayati | nanu avayava eva rakto'vayavī tvaraktaikarūpa eveti | yadyevaṃ rakte'vayave'raktarūpo'vayavī dṛśyeta | na caivam | atha vā rāgadravyasaṃyogo hi raktatvam | avayavasya ca rāgadravyeṇa saṃyoge'vayavino'pi tena bhāvyam, avaśyaṃ hi kāraṇasaṃyoginā kāryamapi saṃyujyata iti samayāt |
 
@@ -123,7 +110,7 @@ anyastu saṃyogasyāvyāpyavṛttyā samādhatte | sa hyāha, śabda ivāvyāpy
 
 ekatra saṃyogasya bhāvābhāvāvyāpinī[^21] vṛttiriti cet ? syādetat | yathā viruddhāvapi rūparasāvekamāśrayete, tathā saṃyogasyāpyekatra bhāvābhāvau yugapat syātām |
 
-aho mohavijṛmbhitam | abhāvo hi bhāvanivṛttirūpaḥ, nāsya bhāvanivṛttiṃ hitvā rūpāntaramīkṣyate | yaśca yannivṛttirūpaḥ sa kathaṃ tasmin satyeva bhavati, bhāve vā tannivṛttirūpatāṃ jahyāt ? tathā hi analaṃ paśyannapi salilārthī tatra pravarteta | jalaviviktasyānalasya darśanāt, jalābhāvasiddheḥ `[p. 8]` apravṛttiriti cet ? bhavatu anupalambhāt jalābhāvasiddhiḥ, tathāpi jalasattāṃ saṃbhāvayan jalārthī pravarteta |
+aho mohavijṛmbhitam | abhāvo hi bhāvanivṛttirūpaḥ, nāsya bhāvanivṛttiṃ hitvā rūpāntaramīkṣyate | yaśca yannivṛttirūpaḥ sa kathaṃ tasmin satyeva bhavati, bhāve vā tannivṛttirūpatāṃ jahyāt ? tathā hi analaṃ paśyannapi salilārthī tatra pravarteta | jalaviviktasyānalasya darśanāt, jalābhāvasiddheḥ apravṛttiriti cet ? bhavatu anupalambhāt jalābhāvasiddhiḥ, tathāpi jalasattāṃ saṃbhāvayan jalārthī pravarteta |
 
 nanu tatra yadi jalaṃ syāt, upalabhyeta | kimataḥ ? ato'nupalambhād abhāvo jalasyeti | yadyapyabhyupagataiva jalābhāvasiddhiḥ, tathāpi tadarthinastadbhāvaśaṅkayā pravṛttiḥ syāt | yugapadekatra saṃyogasya bhāvābhāvau dṛśyete | tenaivaṃ kalpayāmo na svecchayā |
 
@@ -134,8 +121,6 @@ atha vā sthūlo'rthastadataddeśaḥ[^23] pratīyate | [^24]tadataddeśayośca 
 syādetat | kathaṃ tadataddeśayoḥ parasparābhāvāvyabhicāraḥ ? ucyate, iha tāvadekasmin deśe paricchidyamāne tādrūpyapracyutirasya vyavacchidyate, tadavyavacchede tatparicchedābhāvaprasakteḥ | pracyutivacca pracyutimadapi deśāntaraṃ vyavacchidyate | yadi hi paricchidyamāno deśāntarasvabhāvo bhavet, tadā tadrūpa evopalabdho bhavet | deśāntararūpaṃ tu virahayya svena rūpeṇa prakāśamāno deśo deśāntarāsaṃsṛṣṭa ityavasīyate | yathā ca deśasya deśāntarāsaṃsargaḥ, tathā tenādhārabhūtena deśena yad vyāptaṃ rūpaṃ tadapi deśāntarasaṃsargādavacchinnaṃ[^25] bhavati | kathaṃ hi tena deśena vyāptaṃ rūpaṃ tadabhāvavati deśāntare varteta, yathā ekena deśena vyāpto ghaṭo na deśāntare vartate ?
 
 deśāntare'nupalambhādapravṛttiriti cet ? viprakṛṣṭe deśāntare kathamasyābhāvaḥ pratipattavyaḥ ? tasmādidamakāmakenāpi vācyam, yaduta ekadeśavyāptaṃ rūpaṃ na deśāntare vartata iti, tasya tena vyāpanaprasaṅgāt |
-
-`[p. 9]`
 
 tadabhāvati deśāntare vartamāno'pi tena deśena vyāpyeta | na ca vyāptirasya śakyāvasātum, bhāgāntarāsaṃbhavāt |
 
@@ -148,8 +133,6 @@ yastvāha--yathaikaṃ cakṣurvijnm̐ānaṃ bhinneṣu cakṣurādiṣu vartat
 syādetat | yathā deśabhedanimitto virodhaḥ, tathā kāraṇabhedanimitto'pi syāt | ko hi vastuto viśeṣaḥ kāraṇabhedād deśabhedasyeti ?
 
 uktamiha | parasparābhāvāvyabhicāranimitto vastūnāmasti virodhaḥ | sa deśabhede[^31] saṃnidhīyate, na kāraṇabhede | deśabhedavatī hi rūpe'nyonyaparihāreṇopalabhyamāne parasparābhāvāvyabhicāriṇī bhavato na kāraṇabhedavatī |
-
-`[p. 10]`
 
 tadevaṃ kamparāgāvaraṇabhāvābhāvakṛte deśabhedanibandhane ca caturthe viruddhadharmasaṃsarge'vayaviviṣaye vyavasthāpite pakṣadharmatvaṃ siddhaṃ hetoḥ | adhunā vyāptirevāsya svasādhyena samarthanīyā |
 

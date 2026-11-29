@@ -14,8 +14,11 @@ from importlib import metadata
 from typing import List
 
 # Devanāgarī, Devanāgarī Extended, Vedic Extensions and the joiners, without the dandas (U+0964, U+0965).
-RUN = re.compile(r"[ऀ-ॣ०-ॿ᳐-᳹꣠-ꣿ‌‍]+")
+RUN = re.compile(r"[ऀ-ॣ०-ॿ᳐-᳹꣠-ꣿ\u200c\u200d]+")
 CHUNK = 20000  # runs per call to Aksharamukha
+DEPENDENT = re.compile("[\u093E-\u094D\u0962\u0963]")
+CONSONANT_END = re.compile("[\u0915-\u0939\u0958-\u095F]\u093C?$")
+BETWEEN = re.compile(r"(?:[⟨⟩{}*\\()\[\]]|\[\^\d+\])+")  # editorial brackets, emphasis, footnote marks
 
 
 def _process(text: str) -> str:
@@ -46,7 +49,13 @@ def devanagari_to_iast(text: str) -> str:
     # degree sign that SARIT's own Latin-script texts use ("naimitta°").
     text = text.replace("।", "|").replace("॥", "||").replace("॰", "°")
     text = NUKTA_RE.sub(lambda m: NUKTA.get(m.group(0), ""), text)
-    runs: List[str] = RUN.findall(text)
+    found = list(RUN.finditer(text))
+    runs: List[str] = [m.group(0) for m in found]
+    # A vowel sign or virāma that markup separates from its consonant ("क⟨ा⟩") is transliterated with a
+    # carrier consonant, and the consonant before it loses its inherent "a": k⟨ā⟩, not ka⟨a⟩.
+    split = [i for i, run in enumerate(runs) if DEPENDENT.match(run)]
+    for i in split:
+        runs[i] = "क" + runs[i]
     out: List[str] = []
     for i in range(0, len(runs), CHUNK):
         part = runs[i : i + CHUNK]
@@ -55,6 +64,12 @@ def devanagari_to_iast(text: str) -> str:
         if len(result) != len(part):
             raise RuntimeError("Aksharamukha changed the number of lines; cannot map the runs back")
         out.extend(result)
+    for i in split:
+        out[i] = out[i][1:]
+        if i and CONSONANT_END.search(found[i - 1].group(0)) and out[i - 1].endswith("a"):
+            between = text[found[i - 1].end() : found[i].start()]
+            if BETWEEN.fullmatch(between):
+                out[i - 1] = out[i - 1][:-1]
     it = iter(out)
     return RUN.sub(lambda _m: next(it), text)
 

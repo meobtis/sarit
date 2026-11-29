@@ -5,951 +5,958 @@ buddhist: false
 language: sa
 sarit_id: ayurvedasutram
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/ayurvedasutram.xml
-script: romanized
+script: iast
 author: Anonymous
-source_edition: 'Rudrapatnam Shamasastry (1868–1944) (ed.). Āyurvedasūtram Yogānandanāthakṛtabhāṣyasametam
-  = The Ayurvedasutram ; with the commentary of Yoganandanatha. Mysore: University of Mysore, 1922'
+source_edition: 'Rudrapatnam Shamasastry (1868–1944) (ed.). Āyurvedasūtram Yogānandanāthakṛtabhāṣyasametam = The Ayurvedasutram ; with the commentary of Yoganandanatha. Mysore: University of Mysore, 1922'
 contributors:
 - 'Creation of machine-readable version.: Zoe Slatoff'
 - 'Editing and conversion to TEI-conformant markup.: Dominik Wujastyk'
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
 ---
 
 # Āyurvedasūtram
 
-## *The Ayurvedasūtram, chapters 1-5 \[a machine-readable transcription by Zoe Slatoff\]*
+## *The Ayurvedasūtram, chapters 1-5 [a machine-readable transcription by Zoe Slatoff]*
 
 ## Chapter 1
 
-- athāto dhātusthadoṣagatyavikārahetubhūtārthavārdhakadravyāṇyadyāt
+athāto dhātusthadoṣagatyavikārahetubhūtārthavārdhakadravyāṇyadyāt || 1.1 ||
 
-- cirāyuricchāpravṛttirāyurvedārthapuruṣārthopapādikā
+cirāyuricchāpravṛttirāyurvedārthapuruṣārthopapādikā || 1.2 ||
 
-- taddhetubhūtārthaṃ rakṣet
+taddhetubhūtārthaṃ rakṣet || 1.3 ||
 
-- nendriyātilālanātipīḍanau
+nendriyātilālanātipīḍanau || 1.4 ||
 
-- doṣavṛddhikṣayopapādakau
+doṣavṛddhikṣayopapādakau || 1.5 ||
 
-- lakṣaṇānyapi tathā
+lakṣaṇānyapi tathā || 1.6 ||
 
-- yogyaistacca nivartayet
+yogyaistacca nivartayet || 1.7 ||
 
-- anāmapālanaṃ kuryāt
+anāmapālanaṃ kuryāt || 1.8 ||
 
-- āmaṃ hi sarvarogāṇām
+āmaṃ hi sarvarogāṇām || 1.9 ||
 
-- ādibhūtamāha brahmā
+ādibhūtamāha brahmā || 1.10 ||
 
-- tannivṛttiranāmayam
+tannivṛttiranāmayam || 1.11 ||
 
-- anāmayī ātmānaṃ sammanyate
+anāmayī ātmānaṃ sammanyate || 1.12 ||
 
-- ahampratyayaḥ karmakartā
+ahampratyayaḥ karmakartā || 1.13 ||
 
-- sthānavānahaṃkārī
+sthānavānahaṃkārī || 1.14 ||
 
-- yāvadarogī abhimanyate
+yāvadarogī abhimanyate || 1.15 ||
 
-- sa eva bhuṅkte
+sa eva bhuṅkte || 1.16 ||
 
-- ajo hyadhiṣṭhātā
+ajo hyadhiṣṭhātā || 1.17 ||
 
-- bhuṅkte viṣayabhogān
+bhuṅkte viṣayabhogān || 1.18 ||
 
-- anyaḥ karma bhuṅkta
+anyaḥ karma bhuṅkta || 1.19 ||
 
-- yaḥ kartā karmabhogī
+yaḥ kartā karmabhogī || 1.20 ||
 
-- kartā śarīrī
+kartā śarīrī || 1.21 ||
 
-- aśarīrī nānnamatti
+aśarīrī nānnamatti || 1.22 ||
 
-- na kevalaṃ śarīraṃ bhogayogyamātmano yogāt
+na kevalaṃ śarīraṃ bhogayogyamātmano yogāt || 1.23 ||
 
-- ajau hyadhiṣṭhitau
+ajau hyadhiṣṭhitau || 1.24 ||
 
-- anyo ‘nnamatti
+anyo ‘nnamatti || 1.25 ||
 
-- anattyevamanyaḥ
+anattyevamanyaḥ || 1.26 ||
 
-- sati śarīre bhogāya
+sati śarīre bhogāya || 1.27 ||
 
-- aṣṭāṅgī śarīrī
+aṣṭāṅgī śarīrī || 1.28 ||
 
-- yāvatkṛtividhdheḥ kāyaḥ
+yāvatkṛtividhdheḥ kāyaḥ || 1.29 ||
 
-- āmajāmayakāryahetukacittakṣobhabhayanigrahavigraho grahaḥ
+āmajāmayakāryahetukacittakṣobhabhayanigrahavigraho grahaḥ || 1.30 ||
 
-- āmajāmayakāryahetukānyahetukāmayanivartakā apūrvāṅgahetukāḥ
+āmajāmayakāryahetukānyahetukāmayanivartakā apūrvāṅgahetukāḥ || 1.31 ||
 
-- doṣasañcārābhāvajāsthikarṇanāsādisandhijarujaśśastreṇaike nivartakāḥ
+doṣasañcārābhāvajāsthikarṇanāsādisandhijarujaśśastreṇaike nivartakāḥ || 1.32 ||
 
-- prakāśamānaprathamaprayāṇādhigatanissṛtāmṛtapratiprayāṇāhṛtayogavibhāgadhātupoṣakasurasādanādarogavānajaraḥ
+prakāśamānaprathamaprayāṇādhigatanissṛtāmṛtapratiprayāṇāhṛtayogavibhāgadhātupoṣakasurasādanādarogavānajaraḥ || 1.33 ||
 
-- ya evaṃ veda
+ya evaṃ veda || 1.35 ||
 
-- sa cirāyurbhavati
+sa cirāyurbhavati || 1.36 ||
 
-- tadeva bheṣajam
+tadeva bheṣajam || 1.37 ||
 
-- saiva cikitsā
+saiva cikitsā || 1.38 ||
 
-- tāvad dravyāvalokanaṃ kuryāt
+tāvad dravyāvalokanaṃ kuryāt || 1.39 ||
 
-- rasāḥ svādvamlalavaṇatiktoṣaṇakaṣāyakāḥ tatparitrāṇakāh
+rasāḥ svādvamlalavaṇatiktoṣaṇakaṣāyakāḥ tatparitrāṇakāh || 1.40 ||
 
-- svādvamlakaṭukāḥ pāyā rasāḥ
+svādvamlakaṭukāḥ pāyā rasāḥ || 1.41 ||
 
-- yathā samadoṣā yathāgnipravartakāḥ
+yathā samadoṣā yathāgnipravartakāḥ || 1.42 ||
 
-- siddhāṣṣaṭapāke trayaḥ
+siddhāṣṣaṭapāke trayaḥ || 1.43 ||
 
-- tiktassvādu pāke
+tiktassvādu pāke || 1.44 ||
 
-- kaṣāyo ‘mlarasaḥ
+kaṣāyo ‘mlarasaḥ || 1.45 ||
 
-- ūṣaṇaṃ lavaṇaḥ pāke
+ūṣaṇaṃ lavaṇaḥ pāke || 1.46 ||
 
-- vyutkramarasā vikārakārakāḥ
+vyutkramarasā vikārakārakāḥ || 1.47 ||
 
-- pācakapittaṃ pacatyāhāram
+pācakapittaṃ pacatyāhāram || 1.48 ||
 
-- doṣadhātumaloṣmajaṃ tathā
+doṣadhātumaloṣmajaṃ tathā || 1.49 ||
 
-- grahaṇīkalāyustejāṃsi dadhāti
+grahaṇīkalāyustejāṃsi dadhāti || 1.50 ||
 
-- bhaktādanenāmāśayātirodhanāt kalābalā bhavati
+bhaktādanenāmāśayātirodhanāt kalābalā bhavati || 1.51 ||
 
-- āmāśayātipūrṇāt kalābalādāmāśayasthitapavanagatitirodhānādanilaprakopo hi bhavati
+āmāśayātipūrṇāt kalābalādāmāśayasthitapavanagatitirodhānādanilaprakopo hi bhavati || 1.52 ||
 
-- yādṛśā doṣāstādṛśānilaprakopajātānalāstādṛśā jvarāḥ
+yādṛśā doṣāstādṛśānilaprakopajātānalāstādṛśā jvarāḥ || 1.53 ||
 
-- akṣikarṇanāsāśirorugvidāhajihvāsyaśoṣakukṣyo jvalayan jvalati
+akṣikarṇanāsāśirorugvidāhajihvāsyaśoṣakukṣyo jvalayan jvalati || 1.54 ||
 
-- aṅgapīḍanamalamārgātirodhanātipīḍanadhātumārgavigamanānilādanalasthalacalanādinānilajvaraḥ
+aṅgapīḍanamalamārgātirodhanātipīḍanadhātumārgavigamanānilādanalasthalacalanādinānilajvaraḥ || 1.55 ||
 
-- pavanapittahetukarasavirasajātājīrṇajanyāmarasāsṛgdhātucarādyadoṣa ubhayalakṣaṇayuktarogaḥ pavanapittaprakopajvaraḥ
+pavanapittahetukarasavirasajātājīrṇajanyāmarasāsṛgdhātucarādyadoṣa ubhayalakṣaṇayuktarogaḥ pavanapittaprakopajvaraḥ || 1.56 ||
 
-- pavanakaphavikārahetukarasavirasajātājīrṇajanyāmayamāṃsamedodhātucara ubhayalakṣaṇasahitaḥ pavanakaphavikārajātajvaraḥ
+pavanakaphavikārahetukarasavirasajātājīrṇajanyāmayamāṃsamedodhātucara ubhayalakṣaṇasahitaḥ pavanakaphavikārajātajvaraḥ || 1.57 ||
 
-- kaphapittavikārahetukarasavirasajātājīrṇajanyāmayāsthimajjādhātucarādyadoṣaś cobhayalakṣaṇayukto rogaḥ kaphapittavikārajātajvaraḥ
+kaphapittavikārahetukarasavirasajātājīrṇajanyāmayāsthimajjādhātucarādyadoṣaś cobhayalakṣaṇayukto rogaḥ kaphapittavikārajātajvaraḥ || 1.58 ||
 
-- manaḥkāmabhayabhūtābhighātakālahetūtpannajvarasyāntarvidāhaśvāsakhāsamadabhramamūrcchacchardyatisāraśokakrodhabhayaguṇāstannivartakanivartakā āgantukajvarāḥ
+manaḥkāmabhayabhūtābhighātakālahetūtpannajvarasyāntarvidāhaśvāsakhāsamadabhramamūrcchacchardyatisāraśokakrodhabhayaguṇāstannivartakanivartakā āgantukajvarāḥ || 1.59 ||
 
-- pavanādyaprakopādagnibalaṃ poṣayankriyākramaḥ
+pavanādyaprakopādagnibalaṃ poṣayankriyākramaḥ || 1.60 ||
 
-- pathyāddoṣe kṣīṇe ‘gnibale jāte kṣuttṛṅruciśśaktiḥ balakālavibhāgajño vamanavirekācchvāsakhāsahṛdrogaviṣamajvarātisārebhyo ‘bhayātsukhībhavet
+pathyāddoṣe kṣīṇe ‘gnibale jāte kṣuttṛṅruciśśaktiḥ balakālavibhāgajño vamanavirekācchvāsakhāsahṛdrogaviṣamajvarātisārebhyo ‘bhayātsukhībhavet || 1.61 ||
 
-- āmāśayasthitaṃ sarvadhātubalakārakam
+āmāśayasthitaṃ sarvadhātubalakārakam || 1.62 ||
 
-- samānānilena tatsthān kalā jvalayan pacati
+samānānilena tatsthān kalā jvalayan pacati || 1.63 ||
 
-- duṣṭagrahaṇī rogasya kārikā
+duṣṭagrahaṇī rogasya kārikā || 1.64 ||
 
-- dravadravyairvibhajankālādannaṃ prāṇānilena koṣṭhaṃ gataṃ samānānilena tatsthā kalā jvalayantī pacati
+dravadravyairvibhajankālādannaṃ prāṇānilena koṣṭhaṃ gataṃ samānānilena tatsthā kalā jvalayantī pacati || 1.65 ||
 
-- rikte vāyūḥ prakupyate
+rikte vāyūḥ prakupyate || 1.66 ||
 
-- analo ‘lpo bhavati
+analo ‘lpo bhavati || 1.67 ||
 
-- madhurībhūtābhyavahṛtānnaṃ pavanaprakopahārakam
+madhurībhūtābhyavahṛtānnaṃ pavanaprakopahārakam || 1.68 ||
 
-- hṛdgatakaphaplutānnamamlībhūtaṃ pittaprakopanāśakam
+hṛdgatakaphaplutānnamamlībhūtaṃ pittaprakopanāśakam || 1.69 ||
 
-- hṛccyutāhāramanalaśoṣitamāmāśayasthaṃ kaphaṃ harati
+hṛccyutāhāramanalaśoṣitamāmāśayasthaṃ kaphaṃ harati || 1.71 ||
 
-- svādvamlakaṭukāḥ pākyā rasā yathā samadoṣā yathāyathaṃ yogaphaladāyakāḥ
+svādvamlakaṭukāḥ pākyā rasā yathā samadoṣā yathāyathaṃ yogaphaladāyakāḥ || 1.72 ||
 
-- ye rasāstaddhetubhūtāstadudbhūtajātānalāstadudbhūtadhātupoṣakāḥ
+ye rasāstaddhetubhūtāstadudbhūtajātānalāstadudbhūtadhātupoṣakāḥ || 1.73 ||
 
-- rasādraktam
+rasādraktam || 1.74 ||
 
-- pañcabhūtātmakaṃ śarīram
+pañcabhūtātmakaṃ śarīram || 1.75 ||
 
-- śrotrāntassthitaśabdaguṇakabodhakasirābhyāṃ śrūyate
+śrotrāntassthitaśabdaguṇakabodhakasirābhyāṃ śrūyate || 1.76 ||
 
-- śabdaguṇaka ākāśaḥ
+śabdaguṇaka ākāśaḥ || 1.77 ||
 
-- rasāsṛgdhātujanyā tvak śvāsocchvāsāvahā
+rasāsṛgdhātujanyā tvak śvāsocchvāsāvahā || 1.78 ||
 
-- saptadhātutvagāvṛtānilo viyajjātaḥ
+saptadhātutvagāvṛtānilo viyajjātaḥ || 1.79 ||
 
-- ṣaṭpañcāśatsirāvṛtākṣigatānalaḥ pañcarūpopapannamāhāraṃ pacan anilajātānalassvagatārthaṃ paśyati
+ṣaṭpañcāśatsirāvṛtākṣigatānalaḥ pañcarūpopapannamāhāraṃ pacan anilajātānalassvagatārthaṃ paśyati || 1.80 ||
 
-- lālārūpo rasādibhedānvibhajan jihvayā rasaṃ gṛhṇāti
+lālārūpo rasādibhedānvibhajan jihvayā rasaṃ gṛhṇāti || 1.81 ||
 
-- jihvāsaṃsthitadvisirādhārasarvarasābhijñā
+jihvāsaṃsthitadvisirādhārasarvarasābhijñā || 1.82 ||
 
-- caturviṃśatisirā nāsikāgragatodbhavā pṛthivī caturviṃśatitatvabodhikā
+caturviṃśatisirā nāsikāgragatodbhavā pṛthivī caturviṃśatitatvabodhikā || 1.83 ||
 
-- yatsirāvṛtaṃ śarīram | annādbhūtāni jāyante, jātānyannena vardhante, adyate ‘tti ca bhūtāni, tasmādannaṃ taducyate
+yatsirāvṛtaṃ śarīram | annādbhūtāni jāyante, jātānyannena vardhante, adyate ‘tti ca bhūtāni, tasmādannaṃ taducyate || 1.84 ||
 
-- nāsikādhikyavikārabhūtāḥ nāsāgre pratīyante
+nāsikādhikyavikārabhūtāḥ nāsāgre pratīyante || 1.85 ||
 
-- mātṛjaṃ raktamāṃsamedaḥ, pitṛjaṃ majjāsthiretaḥ, satvarajastamoguṇātmakaṃ śarīram
+mātṛjaṃ raktamāṃsamedaḥ, pitṛjaṃ majjāsthiretaḥ, satvarajastamoguṇātmakaṃ śarīram || 1.86 ||
 
-- āyurārogyatejobalaśuddhādi vapussatvaguṇotpādakam
+āyurārogyatejobalaśuddhādi vapussatvaguṇotpādakam || 1.87 ||
 
-- yatrasthā rasāstattadbhūtajātāste dhātupoṣakāḥ
+yatrasthā rasāstattadbhūtajātāste dhātupoṣakāḥ || 1.88 ||
 
-- athāta ādibhūtaṃ yaḥ kartā yāvatkṛtestathā tadeva bheṣajaṃ manaḥkāmahṛdgatakaphaśuklādibhirāvṛtaṃ śarīraṃ daśa
+athāta ādibhūtaṃ yaḥ kartā yāvatkṛtestathā tadeva bheṣajaṃ manaḥkāmahṛdgatakaphaśuklādibhirāvṛtaṃ śarīraṃ daśa || 1.89 ||
+
+- **1.1 1.2 1.3 1.4 1.5 1.6 1.7 1.8 1.9 1.10 1.11 1.12 1.13 1.14 1.15 1.16 1.17 1.18 1.19 1.20 1.21 1.22 1.23 1.24 1.25 1.26 1.27 1.28 1.29 1.30 1.31 1.32 1.33 1.35 1.36 1.37 1.38 1.39 1.40 1.41 1.42 1.43 1.44 1.45 1.46 1.47 1.48 1.49 1.50 1.51 1.52 1.53 1.54 1.55 1.56 1.57 1.58 1.59 1.60 1.61 1.62 1.63 1.64 1.65 1.66 1.67 1.68 1.69 1.71 1.72 1.73 1.74 1.75 1.76 1.77 1.78 1.79 1.80 1.81 1.82 1.83 1.84 1.85 1.86 1.87 1.88 1.89**
 
 ## Chapter 2
 
-- dvirasārtharasahīnārthahīnarasavānanilanivārakaḥ
+dvirasārtharasahīnārthahīnarasavānanilanivārakaḥ || 2.1 ||
 
-- ṣaṭsahasratriṃśatsirāstriṃśacchalyāśśatadvayadaśottarasandhayo navāśītisnāyupeśidharā bhavanti
+ṣaṭsahasratriṃśatsirāstriṃśacchalyāśśatadvayadaśottarasandhayo navāśītisnāyupeśidharā bhavanti || 2.2 ||
 
-- saptadhātudharāssaptāśayāstanmadhyagagrahaṇīkalājātaḥ svāduraso ‘nilaprakopaṃ harati
+saptadhātudharāssaptāśayāstanmadhyagagrahaṇīkalājātaḥ svāduraso ‘nilaprakopaṃ harati || 2.3 ||
 
-- aṣṭamo garbhāśayaḥ strīṇām
+aṣṭamo garbhāśayaḥ strīṇām || 2.4 ||
 
-- svaṃ svaṃ svoṣmaṇā sravadrasātmaṃ caujaḥ | svaṃ svaṃ svasya svayameva heturbhavati
+svaṃ svaṃ svoṣmaṇā sravadrasātmaṃ caujaḥ | svaṃ svaṃ svasya svayameva heturbhavati || 2.5 ||
 
-- śiraḥpāṇipādapārśvapṛṣṭhorūdarajaṅghaśiśnopasthapāyvaṅgāni bhavanti
+śiraḥpāṇipādapārśvapṛṣṭhorūdarajaṅghaśiśnopasthapāyvaṅgāni bhavanti || 2.6 ||
 
-- śrotratvakcakṣurjihvāghrāṇāstathā
+śrotratvakcakṣurjihvāghrāṇāstathā || 2.7 ||
 
-- sarandhrakābhyantaradharāstrayastrayassirāḥ | pādayoścatutriṃśatsarandhrakābhyantaradharāḥ
+sarandhrakābhyantaradharāstrayastrayassirāḥ | pādayoścatutriṃśatsarandhrakābhyantaradharāḥ || 2.8 ||
 
-- pādasthitapadmamavarṇajanakaṁ catustriṃśatsirāvṛtam
+pādasthitapadmamavarṇajanakaṁ catustriṃśatsirāvṛtam || 2.9 ||
 
-- jānupadmagatamivarṇajanakaṃ catustriṃśatsirāvṛtam
+jānupadmagatamivarṇajanakaṃ catustriṃśatsirāvṛtam || 2.10 ||
 
-- uvarṇātmakamūrupradeśapadmaṃ viṃśatisirāvṛtam
+uvarṇātmakamūrupradeśapadmaṃ viṃśatisirāvṛtam || 2.11 ||
 
-- ṛvarṇajanakaṃ śroṇipradeśapadmaṃ viṃśatisirāvṛtam
+ṛvarṇajanakaṃ śroṇipradeśapadmaṃ viṃśatisirāvṛtam || 2.12 ||
 
-- lṛvarṇajanakaṃ śroṇipradeśapadmaṃ catustriṃśatsirāvṛtam
+lṛvarṇajanakaṃ śroṇipradeśapadmaṃ catustriṃśatsirāvṛtam || 2.13 ||
 
-- evarṇajanakaṃ kaṭipradeśagatapadmaṃ catustriṃśatsirāvṛtam
+evarṇajanakaṃ kaṭipradeśagatapadmaṃ catustriṃśatsirāvṛtam || 2.14 ||
 
-- aivarṇajanakaṃ bījagatapārśvagatapadmaṃ catustriṃśatsirāvṛtam
+aivarṇajanakaṃ bījagatapārśvagatapadmaṃ catustriṃśatsirāvṛtam || 2.15 ||
 
-- ovarnājanakaṃ vaṅkṣaṇapradeśagataṃ padmaṃ dvādaśasirāvṛtam
+ovarnājanakaṃ vaṅkṣaṇapradeśagataṃ padmaṃ dvādaśasirāvṛtam || 2.16 ||
 
-- auvarṇajanakaṃ bījapradeśagataṃ padmaṃ dvisirāvṛtam
+auvarṇajanakaṃ bījapradeśagataṃ padmaṃ dvisirāvṛtam || 2.17 ||
 
-- gaghavarṇajanakameḍhrapradeśastriṣaṣṭisirāvṛtaḥ
+gaghavarṇajanakameḍhrapradeśastriṣaṣṭisirāvṛtaḥ || 2.19 ||
 
-- ṅoccāraṇahetukaṃ pṛṣṭhadeśagataṃ padmaṃ catustriṃśatsirāvṛtam
+ṅoccāraṇahetukaṃ pṛṣṭhadeśagataṃ padmaṃ catustriṃśatsirāvṛtam || 2.20 ||
 
-- ṅoccāraṇahetukaṃ pṛṣṭhadeśagataṃ padmaṃ catustriṃśatsirāvṛtam
+ṅoccāraṇahetukaṃ pṛṣṭhadeśagataṃ padmaṃ catustriṃśatsirāvṛtam || 2.21 ||
 
-- cachavarṇotpādakaṃ tatpārśvapadmaṃ caturdaśasirāvṛtam
+cachavarṇotpādakaṃ tatpārśvapadmaṃ caturdaśasirāvṛtam || 2.22 ||
 
-- jajhavarṇoccāraṇahetukaṃ jaṭharānalapadmaṃ caturdaśasirāvṛtam
+jajhavarṇoccāraṇahetukaṃ jaṭharānalapadmaṃ caturdaśasirāvṛtam || 2.23 ||
 
-- ñavarṇotpādakaṃ nābhipradeśapadmaṃ viṃśatisirāvṛtam
+ñavarṇotpādakaṃ nābhipradeśapadmaṃ viṃśatisirāvṛtam || 2.24 ||
 
-- ṭaṭhavarṇotpādakaṃ nābhipradeśapadmaṃ triṃśatsirāvṛtam
+ṭaṭhavarṇotpādakaṃ nābhipradeśapadmaṃ triṃśatsirāvṛtam || 2.25 ||
 
-- ḍaḍhavarṇahetukaṃ romarājipārśvagataṃ dvāviṃśatisirāvṛtam
+ḍaḍhavarṇahetukaṃ romarājipārśvagataṃ dvāviṃśatisirāvṛtam || 2.26 ||
 
-- ṇavarṇādhārabhūtaṃ hṛtkamalaṃ triṃśatsirāvṛtam
+ṇavarṇādhārabhūtaṃ hṛtkamalaṃ triṃśatsirāvṛtam || 2.27 ||
 
-- tathavarṇotpādakaṃ stanadvayapadmaṃ pañcāśatsirāvṛtam
+tathavarṇotpādakaṃ stanadvayapadmaṃ pañcāśatsirāvṛtam || 2.28 ||
 
-- dadhavarṇotpādakaṃ kaṇṭhadeśapadmaṃ pañcāśatsirāvṛtam
+dadhavarṇotpādakaṃ kaṇṭhadeśapadmaṃ pañcāśatsirāvṛtam || 2.29 ||
 
-- navarṇotpādakaṃ grīvāpadmaṃ ṣoḍaśasirāvṛtam
+navarṇotpādakaṃ grīvāpadmaṃ ṣoḍaśasirāvṛtam || 2.30 ||
 
-- paphavarṇotpādakaṃ bāhupadmaṃ ṣoḍaśasirāvṛtam
+paphavarṇotpādakaṃ bāhupadmaṃ ṣoḍaśasirāvṛtam || 2.31 ||
 
-- babhavarṇajanakaṃ prakoṣṭhapradeśapadmaṃ pañcāśatsirāvṛtam
+babhavarṇajanakaṃ prakoṣṭhapradeśapadmaṃ pañcāśatsirāvṛtam || 2.32 ||
 
-- mavarṇoccāraṇahetukaṃ sakalaśabdārthajñāpakaṃ hastagatapadmaṃ pañcāśatsirāvṛtam
+mavarṇoccāraṇahetukaṃ sakalaśabdārthajñāpakaṃ hastagatapadmaṃ pañcāśatsirāvṛtam || 2.33 ||
 
-- yavarṇajñāpakaṃ rasabandhanapadmaṃ dvisirāvṛtam
+yavarṇajñāpakaṃ rasabandhanapadmaṃ dvisirāvṛtam || 2.34 ||
 
-- rephavarṇotpādakamoṣṭhapadmaṃ ṣoḍaśasirāvṛtam
+rephavarṇotpādakamoṣṭhapadmaṃ ṣoḍaśasirāvṛtam || 2.35 ||
 
-- lavarṇajanakaṃ vācaspatipradeśasthaṃ dvisirāvṛtam
+lavarṇajanakaṃ vācaspatipradeśasthaṃ dvisirāvṛtam || 2.36 ||
 
-- vavarṇotpādakaṃ nāsikāgragatapadmaṃ catustriṃśatsirāvṛtam
+vavarṇotpādakaṃ nāsikāgragatapadmaṃ catustriṃśatsirāvṛtam || 2.37 ||
 
-- śavarṇajñāpakaṃ gandhavahapadmaṃ dvisirāvṛtam
+śavarṇajñāpakaṃ gandhavahapadmaṃ dvisirāvṛtam || 2.38 ||
 
-- ṣavarṇotpādakatāludvayapadmamekaikasiravṛtam
+ṣavarṇotpādakatāludvayapadmamekaikasiravṛtam || 2.39 ||
 
-- savarṇajñāpakamakṣipradeśagatapadmaṃ catuḥpañcāśatsirāvṛtam
+savarṇajñāpakamakṣipradeśagatapadmaṃ catuḥpañcāśatsirāvṛtam || 2.40 ||
 
-- havarṇotpādakaṃ pakṣapradeśapadmaṃ dvisirāvṛtam
+havarṇotpādakaṃ pakṣapradeśapadmaṃ dvisirāvṛtam || 2.41 ||
 
-- ḷavarṇotpādakamapāṅgadeśapadmaṃ dvisirāvṛtam
+ḷavarṇotpādakamapāṅgadeśapadmaṃ dvisirāvṛtam || 2.42 ||
 
-- kṣavarṇajñāpakaṃ dantapaṅktipradeśapadmaṃ triṃśatsirāvṛtam
+kṣavarṇajñāpakaṃ dantapaṅktipradeśapadmaṃ triṃśatsirāvṛtam || 2.43 ||
 
-- rephotpādakaṃ kapolapadmaṃ ravarṇadevatātmakam
+rephotpādakaṃ kapolapadmaṃ ravarṇadevatātmakam || 2.44 ||
 
-- sirāsyadoṣagatijātaśabdaḥ karṇayoḥ prapadyate
+sirāsyadoṣagatijātaśabdaḥ karṇayoḥ prapadyate || 2.45 ||
 
-- riktātiriktātipūrṇāssirā na vedhyāḥ
+riktātiriktātipūrṇāssirā na vedhyāḥ || 2.46 ||
 
-- tāssirā marmāśayagā riktāḥ
+tāssirā marmāśayagā riktāḥ || 2.47 ||
 
-- sirāsṛgvibhāgavidhiṃ jñātvā vimocayet
+sirāsṛgvibhāgavidhiṃ jñātvā vimocayet || 2.48 ||
 
-- nīrujāvayavādīdṛśau pitarau
+nīrujāvayavādīdṛśau pitarau || 2.49 ||
 
-- śuddhāśayaśuddhadoṣaśuddhānalaśuddhendriyaguṇahetukapārthivadravyaiḥ prajāḥ prajāyante
+śuddhāśayaśuddhadoṣaśuddhānalaśuddhendriyaguṇahetukapārthivadravyaiḥ prajāḥ prajāyante || 2.50 ||
 
-- śukraśoṇitasannipāto yoniḥ
+śukraśoṇitasannipāto yoniḥ || 2.51 ||
 
-- yonyāmāvirabhūdajo vidhicoditaḥ
+yonyāmāvirabhūdajo vidhicoditaḥ || 2.52 ||
 
-- yāvadāhārānuguṇarūpavān bhavati
+yāvadāhārānuguṇarūpavān bhavati || 2.53 ||
 
-- yāvadārogyadā rasā nivartakāḥ
+yāvadārogyadā rasā nivartakāḥ || 2.54 ||
 
-- yāvadabhyavahṛtarasebhyo mātṛjaṃ pālayet
+yāvadabhyavahṛtarasebhyo mātṛjaṃ pālayet || 2.55 ||
 
-- reto ‘dhikātpituḥ putro bhavati
+reto ‘dhikātpituḥ putro bhavati || 2.56 ||
 
-- raktādhikānmātuḥ putrikā bhavati
+raktādhikānmātuḥ putrikā bhavati || 2.57 ||
 
-- dvisamo yatra ṣanḍo bhavati
+dvisamo yatra ṣanḍo bhavati || 2.58 ||
 
-- ajo nānā jāyate
+ajo nānā jāyate || 2.59 ||
 
-- caturthe ‘hni snāyāt
+caturthe ‘hni snāyāt || 2.61 ||
 
-- śuddhā patiṃ vrajet
+śuddhā patiṃ vrajet || 2.62 ||
 
-- prajākāmāstāvatprayatnaṃ mithunaṃ tāvaddhetukam
+prajākāmāstāvatprayatnaṃ mithunaṃ tāvaddhetukam || 2.63 ||
 
-- dvicatuḥṣaṣṭhāṣṭadaśadvādaśe ‘hani jātāh putrāḥ taditare ‘hani jātāḥ putrikāḥ
+dvicatuḥṣaṣṭhāṣṭadaśadvādaśe ‘hani jātāh putrāḥ taditare ‘hani jātāḥ putrikāḥ || 2.64 ||
 
-- prathamartau poṣakaṃ nivartakam
+prathamartau poṣakaṃ nivartakam || 2.65 ||
 
-- tadūrdhve ṛtau śoṣakaṃ tadanantaramapi śoṣakarasāḥ garbhābhivardhakā yāvatkālopayogyāḥ
+tadūrdhve ṛtau śoṣakaṃ tadanantaramapi śoṣakarasāḥ garbhābhivardhakā yāvatkālopayogyāḥ || 2.66 ||
 
-- prathamadvitrimāseṣu madhurarasāḥ pavanaharā nivartakāḥ
+prathamadvitrimāseṣu madhurarasāḥ pavanaharā nivartakāḥ || 2.67 ||
 
-- catuḥpañcaṣaṭsu māseṣu amlarasāḥ pittaharā nivartakāḥ
+catuḥpañcaṣaṭsu māseṣu amlarasāḥ pittaharā nivartakāḥ || 2.68 ||
 
-- ṣaṣṭhāṣṭanavamāseṣūṣṇarasāḥ kaphaśoṣakāh pravartakāḥ
+ṣaṣṭhāṣṭanavamāseṣūṣṇarasāḥ kaphaśoṣakāh pravartakāḥ || 2.69 ||
 
-- nivartyo vikāraḥ
+nivartyo vikāraḥ || 2.70 ||
 
-- āmavṛddhivikārassarvarogahetubhūtaḥ
+āmavṛddhivikārassarvarogahetubhūtaḥ || 2.71 ||
 
-- tattaddravyaṃ tattatkāle tattadviṣaye tattannivartyeṣu nivartakam
+tattaddravyaṃ tattatkāle tattadviṣaye tattannivartyeṣu nivartakam || 2.72 ||
 
-- nivartakaṃ bheṣajam
+nivartakaṃ bheṣajam || 2.73 ||
 
-- doṣatrayahetukaḥ
+doṣatrayahetukaḥ || 2.74 ||
 
-- sarvajantūnāmanāmapālanaṃ nivartakam
+sarvajantūnāmanāmapālanaṃ nivartakam || 2.75 ||
 
-- vahnipravardhakadravyaṃ yāvaccharīropavṛṃhaṇajaṭharānalapravardhakadravyam
+vahnipravardhakadravyaṃ yāvaccharīropavṛṃhaṇajaṭharānalapravardhakadravyam || 2.76 ||
 
-- tattadarthāssnehayogyāḥ pravardhakāḥ
+tattadarthāssnehayogyāḥ pravardhakāḥ || 2.77 ||
 
-- viśuddhasnehamayaṃ nivartakam
+viśuddhasnehamayaṃ nivartakam || 2.78 ||
 
-- aṅgāṅgasaṅgo ‘ṅgavilepanādaṅgāṅgavibhajanaṃ vibhāti
+aṅgāṅgasaṅgo ‘ṅgavilepanādaṅgāṅgavibhajanaṃ vibhāti || 2.79 ||
 
-- antarvatnījanyajātavedā antarvatnīghṛtādanajanyaḥ
+antarvatnījanyajātavedā antarvatnīghṛtādanajanyaḥ || 2.80 ||
 
-- khecarāṇāṃ janayatassaha sārpiṣā pakṣiśarīre
+khecarāṇāṃ janayatassaha sārpiṣā pakṣiśarīre || 2.81 ||
 
-- ārohaṇaṃ gaganavartmasu vrajatām
+ārohaṇaṃ gaganavartmasu vrajatām || 2.82 ||
 
-- ghṛtaplutānnādanādvāyustejoretāṃsi dadhāti
+ghṛtaplutānnādanādvāyustejoretāṃsi dadhāti || 2.83 ||
 
-- yogyadravyopayogairabhivardhate
+yogyadravyopayogairabhivardhate || 2.84 ||
 
-- edhante ‘smā ṛtavaḥ
+edhante ‘smā ṛtavaḥ || 2.85 ||
 
-- annādbhūtāni jāyante
+annādbhūtāni jāyante || 2.86 ||
 
-- jātānyannena vardhante
+jātānyannena vardhante || 2.87 ||
 
-- adyate ‘tti ca bhūtāni
+adyate ‘tti ca bhūtāni || 2.88 ||
 
-- tasmādannaṃ taducyata iti
+tasmādannaṃ taducyata iti || 2.89 ||
 
-- ghṛtaplutānnamantarvatnyāḥ pradāpayet
+ghṛtaplutānnamantarvatnyāḥ pradāpayet || 2.90 ||
 
-- tasmātsvāvayavavibhavaṃ dhātuvardhanaṃ kurvatyaḥ prajāḥ prajāyante
+tasmātsvāvayavavibhavaṃ dhātuvardhanaṃ kurvatyaḥ prajāḥ prajāyante || 2.91 ||
 
-- tacchoṣakapoṣakadravyaṃ tatra bheṣajam
+tacchoṣakapoṣakadravyaṃ tatra bheṣajam || 2.92 ||
 
-- evamuttarottarābhivṛddhirmāse māse
+evamuttarottarābhivṛddhirmāse māse || 2.93 ||
 
-- yāvadvārdhikāstatra bheṣajāḥ
+yāvadvārdhikāstatra bheṣajāḥ || 2.94 ||
 
-- sarpiṣā poṣyapoṣakāḥ
+sarpiṣā poṣyapoṣakāḥ || 2.95 ||
 
-- na poṣakakāle śoṣakāḥ
+na poṣakakāle śoṣakāḥ || 2.96 ||
 
-- ṣaḍrasāssaptadhātupoṣakāḥ
+ṣaḍrasāssaptadhātupoṣakāḥ || 2.97 ||
 
-- raso hyasṛk
+raso hyasṛk || 2.98 ||
 
-- raso vai saḥ
+raso vai saḥ || 2.99 ||
+
+- **2.1 2.2 2.3 2.4 2.5 2.6 2.7 2.8 2.9 2.10 2.11 2.12 2.13 2.14 2.15 2.16 2.17 2.19 2.20 2.21 2.22 2.23 2.24 2.25 2.26 2.27 2.28 2.29 2.30 2.31 2.32 2.33 2.34 2.35 2.36 2.37 2.38 2.39 2.40 2.41 2.42 2.43 2.44 2.45 2.46 2.47 2.48 2.49 2.50 2.51 2.52 2.53 2.54 2.55 2.56 2.57 2.58 2.59 2.61 2.62 2.63 2.64 2.65 2.66 2.67 2.68 2.69 2.70 2.71 2.72 2.73 2.74 2.75 2.76 2.77 2.78 2.79 2.80 2.81 2.82 2.83 2.84 2.85 2.86 2.87 2.88 2.89 2.90 2.91 2.92 2.93 2.94 2.95 2.96 2.97 2.98 2.99**
 
 ## Chapter 3
 
-- atha yogānuśāsanam
+atha yogānuśāsanam || 3.1 ||
 
-- prakṛtipuruṣāntarmukhajñānagocarapratyayaprakṛtipariṇāmo yogaḥ
+prakṛtipuruṣāntarmukhajñānagocarapratyayaprakṛtipariṇāmo yogaḥ || 3.3 ||
 
-- raja udrekaādasthiraṃ bahirmukhātsukhaduḥkhahetuḥ
+raja udrekaādasthiraṃ bahirmukhātsukhaduḥkhahetuḥ || 3.4 ||
 
-- tama udrekātkṛtyākṛtyājñānātkrodhādhibhirniyamito mūḍhaḥ
+tama udrekātkṛtyākṛtyājñānātkrodhādhibhirniyamito mūḍhaḥ || 3.5 ||
 
-- sātvikodayātsukham
+sātvikodayātsukham || 3.6 ||
 
-- madhurarasānnādanādanusātvikaguṇahetukam
+madhurarasānnādanādanusātvikaguṇahetukam || 3.7 ||
 
-- amlībhūtānnādanaṃ rājasaguṇakārakam
+amlībhūtānnādanaṃ rājasaguṇakārakam || 3.8 ||
 
-- kaṭukāstamoguṇahetukāḥ
+kaṭukāstamoguṇahetukāḥ || 3.9 ||
 
-- mumukṣormādhuryam
+mumukṣormādhuryam || 3.10 ||
 
-- āmlarasādanātsukhamekamanubhūyate
+āmlarasādanātsukhamekamanubhūyate || 3.11 ||
 
-- uṣṇaraso duḥkhānuṣaṅgātsukhaṃ janayati
+uṣṇaraso duḥkhānuṣaṅgātsukhaṃ janayati || 3.12 ||
 
-- tadā draṣṭussvarūpāvasthānam
+tadā draṣṭussvarūpāvasthānam || 3.13 ||
 
-- sukhaduḥkhamohātmikādhyāstrayaḥprādurbhavanti
+sukhaduḥkhamohātmikādhyāstrayaḥprādurbhavanti || 3.14 ||
 
-- tadrajastaddhetuguṇabhūtajātam
+tadrajastaddhetuguṇabhūtajātam || 3.15 ||
 
-- yathāroganivartakāḥ śoṣakapoṣakāḥ
+yathāroganivartakāḥ śoṣakapoṣakāḥ || 3.16 ||
 
-- yogyayogo yogaḥ
+yogyayogo yogaḥ || 3.17 ||
 
-- cittavibhramo viparyayaḥ
+cittavibhramo viparyayaḥ || 3.18 ||
 
-- atasmiṁstaditi pratyayaḥ
+atasmiṁstaditi pratyayaḥ || 3.19 ||
 
-- pittādhikaikajātātpītaśśaṅkhaḥ
+pittādhikaikajātātpītaśśaṅkhaḥ || 3.20 ||
 
-- sā pratītiḥ pittaviruddhāhārajanyā
+sā pratītiḥ pittaviruddhāhārajanyā || 3.21 ||
 
-- atinirīkṣaṇe doṣapramāyāṃ saṃśayo bhavati
+atinirīkṣaṇe doṣapramāyāṃ saṃśayo bhavati || 3.22 ||
 
-- atyantānimiṣadṛṣṭyā cakṣurindriyadoṣassambhavati
+atyantānimiṣadṛṣṭyā cakṣurindriyadoṣassambhavati || 3.23 ||
 
-- rajastamoguṇahetukadravyapariṇāmakāt pittādvibhramo bhavati
+rajastamoguṇahetukadravyapariṇāmakāt pittādvibhramo bhavati || 3.24 ||
 
-- tadviṣaye cākṣuṣāṇyanubhūtārtheṣu
+tadviṣaye cākṣuṣāṇyanubhūtārtheṣu || 3.25 ||
 
-- yāvadgarbhāśayasthaṃ piṇḍaṃ tāvaddravyaparipālanam
+yāvadgarbhāśayasthaṃ piṇḍaṃ tāvaddravyaparipālanam || 3.26 ||
 
-- adoṣajātapiṇḍaṃ kvacinnivartayet
+adoṣajātapiṇḍaṃ kvacinnivartayet || 3.27 ||
 
-- nimitte hi pathyaṃ bheṣajam
+nimitte hi pathyaṃ bheṣajam || 3.28 ||
 
-- yāvadāhārapariṇāmajātāḥ kliṣṭāḥ
+yāvadāhārapariṇāmajātāḥ kliṣṭāḥ || 3.29 ||
 
-- kliṣṭāḥ kleśāḥ, akliṣṭā akleśāḥ
+kliṣṭāḥ kleśāḥ, akliṣṭā akleśāḥ || 3.30 ||
 
-- yāvatprastutamaharaharbheṣajam
+yāvatprastutamaharaharbheṣajam || 3.31 ||
 
-- yāvadudbhūtaśoṣakaguṇajātā rujaḥ tattadudbhūtapoṣakadravyaṃ tatra bheṣajam
+yāvadudbhūtaśoṣakaguṇajātā rujaḥ tattadudbhūtapoṣakadravyaṃ tatra bheṣajam || 3.32 ||
 
-- āmanissaraṇakāryaṃ kartavyam
+āmanissaraṇakāryaṃ kartavyam || 3.33 ||
 
-- yāvaddhātvaṅkurābhivardhakadravyābhāvajātarogāḥ tatpoṣakasaṃskārayukta-snehādayo nivartakāḥ
+yāvaddhātvaṅkurābhivardhakadravyābhāvajātarogāḥ tatpoṣakasaṃskārayukta-snehādayo nivartakāḥ || 3.34 ||
 
-- māturāhārarasāhārajanitāvayavasthitarasāḥ pravartakāḥ
+māturāhārarasāhārajanitāvayavasthitarasāḥ pravartakāḥ || 3.35 ||
 
-- avikāraṃ nirīkṣyaināṃ mātṛjaṃ pāyayet
+avikāraṃ nirīkṣyaināṃ mātṛjaṃ pāyayet || 3.36 ||
 
-- yogyadravyeṇa ca tānpoṣayet
+yogyadravyeṇa ca tānpoṣayet || 3.37 ||
 
-- yāvatstanyapāḥ tāvadbālakāḥ stanyapānam
+yāvatstanyapāḥ tāvadbālakāḥ stanyapānam || 3.38 ||
 
-- bālayogyanivartakaṃ kuryāt
+bālayogyanivartakaṃ kuryāt || 3.39 ||
 
-- śrotrendriyācchabdajñānam
+śrotrendriyācchabdajñānam || 3.40 ||
 
-- rasanendriyajanyabhramādāmavirasadoṣādikaikarasātsaṃśayavibhramau bhavataḥ
+rasanendriyajanyabhramādāmavirasadoṣādikaikarasātsaṃśayavibhramau bhavataḥ || 3.41 ||
 
-- ghrāṇendriyādgandhapratītistathā
+ghrāṇendriyādgandhapratītistathā || 3.42 ||
 
-- śrotrendriyācchabdajñānaṃ tathā
+śrotrendriyācchabdajñānaṃ tathā || 3.43 ||
 
-- śoṣakadravyādhikyajātāsṛkpratibandhakapavanānalagatijātadoṣaviṣayakaviparyayajñānaṃ pramāpratibandhakahetukam
+śoṣakadravyādhikyajātāsṛkpratibandhakapavanānalagatijātadoṣaviṣayakaviparyayajñānaṃ pramāpratibandhakahetukam || 3.44 ||
 
-- sārdradravyaṃ tatra bheṣajam
+sārdradravyaṃ tatra bheṣajam || 3.45 ||
 
-- sasnehamārdraṃ kāryam
+sasnehamārdraṃ kāryam || 3.46 ||
 
-- cākṣuṣapratītītarajanyabhinnaviṣayakajñānapramā pramāṇam
+cākṣuṣapratītītarajanyabhinnaviṣayakajñānapramā pramāṇam || 3.47 ||
 
-- nirdoṣacakṣustatra janakam
+nirdoṣacakṣustatra janakam || 3.48 ||
 
-- cakṣurgṛhītalaiṅgikajñānaṃ pramāṇam
+cakṣurgṛhītalaiṅgikajñānaṃ pramāṇam || 3.49 ||
 
-- bhramābhāvajanakamāptavacanamāgamaḥ
+bhramābhāvajanakamāptavacanamāgamaḥ || 3.50 ||
 
-- doṣajanyajñānaviṣayako viparyayaḥ
+doṣajanyajñānaviṣayako viparyayaḥ || 3.51 ||
 
-- śabdaprayogajanitajñānapratītiviṣayo vikalpaḥ
+śabdaprayogajanitajñānapratītiviṣayo vikalpaḥ || 3.52 ||
 
-- sadasatsambandhavivekavidhirahitajñānaviṣayakam
+sadasatsambandhavivekavidhirahitajñānaviṣayakam || 3.53 ||
 
-- abhāvapratyayāvalambanā vṛttiḥ nidrā
+abhāvapratyayāvalambanā vṛttiḥ nidrā || 3.54 ||
 
-- sā pratītiḥ tiktakaṭurasavaddravyādanādbhavati
+sā pratītiḥ tiktakaṭurasavaddravyādanādbhavati || 3.55 ||
 
-- pramāṇenānubhūtārthāsaṃpramoṣaḥ smṛtiḥ
+pramāṇenānubhūtārthāsaṃpramoṣaḥ smṛtiḥ || 3.56 ||
 
-- madhurarasapariṇāmājjātasātvikodayāt so ‘yamiti vyapadeśaḥ
+madhurarasapariṇāmājjātasātvikodayāt so ‘yamiti vyapadeśaḥ || 3.57 ||
 
-- itarendriyayogavirāmo ‘ntarniyamito ‘bhyāsaḥ
+itarendriyayogavirāmo ‘ntarniyamito ‘bhyāsaḥ || 3.58 ||
 
-- viṣayavirāgataḥ pravāhotsāhāt punaḥpunarabhiniveśanaṃ vairāgyam
+viṣayavirāgataḥ pravāhotsāhāt punaḥpunarabhiniveśanaṃ vairāgyam || 3.59 ||
 
-- dṛṣṭānuśrāvikaviṣayatṛṣṇāvaśīkaraṇasaṃjñāstathā
+dṛṣṭānuśrāvikaviṣayatṛṣṇāvaśīkaraṇasaṃjñāstathā || 3.60 ||
 
-- tābhyāṃ cittavṛttinirodhaḥ
+tābhyāṃ cittavṛttinirodhaḥ || 3.61 ||
 
-- yāvaddhātusirādisañcaratprāṇāpānavyānodānasamānānilanirodhanaṃ bhramahetukam
+yāvaddhātusirādisañcaratprāṇāpānavyānodānasamānānilanirodhanaṃ bhramahetukam || 3.62 ||
 
-- āsannaviṣayakajñānahetukāntarātmāntaḥkaraṇayogābhyāsavaśāt pavananirodhanādarogī sa cirāyurbhavati
+āsannaviṣayakajñānahetukāntarātmāntaḥkaraṇayogābhyāsavaśāt pavananirodhanādarogī sa cirāyurbhavati || 3.63 ||
 
-- tasmātprāṇādipañcakaphalībhūtaṃ kāryam
+tasmātprāṇādipañcakaphalībhūtaṃ kāryam || 3.64 ||
 
-- adṛṣṭenendriyeṇātmā manasā saṃyujyate
+adṛṣṭenendriyeṇātmā manasā saṃyujyate || 3.65 ||
 
-- sarvadhātavaḥ satvavaśaṃ gatāḥ
+sarvadhātavaḥ satvavaśaṃ gatāḥ || 3.66 ||
 
-- yatkāle yadyoge yathāvidhi phalapradāḥ prajāḥ prajāyante
+yatkāle yadyoge yathāvidhi phalapradāḥ prajāḥ prajāyante || 3.67 ||
 
-- tatsaṃyogajātadhātavaḥ pravartakāh (yāṃ kāmayeta duhitaraṃ priyā syaditi | tāṃ niṣṭhāya dadyāt | priyaiva bhavati | sa na tu punarāgacchati)
+tatsaṃyogajātadhātavaḥ pravartakāh (yāṃ kāmayeta duhitaraṃ priyā syaditi | tāṃ niṣṭhāya dadyāt | priyaiva bhavati | sa na tu punarāgacchati) || 3.68 ||
 
-- strīpuṃsāvātmabhāgau bhinnamūrtessisṛkṣayā
+strīpuṃsāvātmabhāgau bhinnamūrtessisṛkṣayā || 3.69 ||
 
-- prakṛtipuruṣau pitarāviti smṛtau
+prakṛtipuruṣau pitarāviti smṛtau || 3.70 ||
 
-- vṛttivyavahitasvarūpaniṣṭhamana utsāhātpunaḥpunarabhiniveśanaṃ yogābhyāsaḥ
+vṛttivyavahitasvarūpaniṣṭhamana utsāhātpunaḥpunarabhiniveśanaṃ yogābhyāsaḥ || 3.71 ||
 
-- ādarātiśayodbhūtabhūyobhūyonirīkṣāyogādiṣu bhūmiḥ
+ādarātiśayodbhūtabhūyobhūyonirīkṣāyogādiṣu bhūmiḥ || 3.72 ||
 
-- tāṃ niṣṭhāya dadyāt
+tāṃ niṣṭhāya dadyāt || 3.73 ||
 
-- priyaiva bhavati
+priyaiva bhavati || 3.74 ||
 
-- neha punarāgacchati
+neha punarāgacchati || 3.75 ||
 
-- aihikāmuṣmikaviṣayānubhāvyabhogaikanāśyamiti jñānaṃ vairāgyam
+aihikāmuṣmikaviṣayānubhāvyabhogaikanāśyamiti jñānaṃ vairāgyam || 3.76 ||
 
-- aviṣayānandātmakanairantaryajñānānandahetukaṃ vairāgyam
+aviṣayānandātmakanairantaryajñānānandahetukaṃ vairāgyam || 3.77 ||
 
-- tasmāddhātavastadrogabhūmyāvaṣṭambhāḥ
+tasmāddhātavastadrogabhūmyāvaṣṭambhāḥ || 3.78 ||
 
-- bhogāyatanaṃ śarīram
+bhogāyatanaṃ śarīram || 3.79 ||
 
-- tatparamapuruṣakhyāterguṇavaitṛṣṇyam
+tatparamapuruṣakhyāterguṇavaitṛṣṇyam || 3.80 ||
 
-- yāvadindriyaviṣayajñānānāṃ yadārthollekhibhāvanā kriyate savitarkaḥ
+yāvadindriyaviṣayajñānānāṃ yadārthollekhibhāvanā kriyate savitarkaḥ || 3.81 ||
 
-- antaḥkaraṇadharmāvacchinnaviṣayāvalambitadeśakālabhāvanāyogaḥ savicāraḥ
+antaḥkaraṇadharmāvacchinnaviṣayāvalambitadeśakālabhāvanāyogaḥ savicāraḥ || 3.83 ||
 
-- asmindeśakāladharmāvacchinnadharmamātrāvabhāsanaṃ nirvicāraḥ
+asmindeśakāladharmāvacchinnadharmamātrāvabhāsanaṃ nirvicāraḥ || 3.84 ||
 
-- sukhaprakāśodrekāccicchaktiviṣayakassa ānandaḥ
+sukhaprakāśodrekāccicchaktiviṣayakassa ānandaḥ || 3.85 ||
 
-- asmingrāhyasatyasattāmātraviṣayakatvena samādhiḥ sā smṛta
+asmingrāhyasatyasattāmātraviṣayakatvena samādhiḥ sā smṛta || 3.86 ||
 
-- madhuraraso rasāsṛggatapavanāvikṛtamadhupravāhotsāhodayaḥ pūrayan aṅguṣṭhaṃ ca samāśritaḥ
+madhuraraso rasāsṛggatapavanāvikṛtamadhupravāhotsāhodayaḥ pūrayan aṅguṣṭhaṃ ca samāśritaḥ || 3.87 ||
 
-- tatra sthitakalā daśadalakamalaṃ vikāsayantī pracalati
+tatra sthitakalā daśadalakamalaṃ vikāsayantī pracalati || 3.88 ||
 
-- aṅguṣṭhamātraḥ puruṣo ‘ṅguṣṭhaṃ ca samāśritaḥ
+aṅguṣṭhamātraḥ puruṣo ‘ṅguṣṭhaṃ ca samāśritaḥ || 3.89 ||
 
-- īśvarassarvasya jagataśśarīraṃ vahati
+īśvarassarvasya jagataśśarīraṃ vahati || 3.90 ||
 
-- mūlādhāramādibhūtaṃ sakaladhātupoṣakam
+mūlādhāramādibhūtaṃ sakaladhātupoṣakam || 3.91 ||
 
-- sirāpathagatapavanaśśiraḥkamalasthāmṛtamāharansiñcati
+sirāpathagatapavanaśśiraḥkamalasthāmṛtamāharansiñcati || 3.92 ||
 
-- śarīrāṅkuraśākhānāmādibhūtaṃ tathā
+śarīrāṅkuraśākhānāmādibhūtaṃ tathā || 3.93 ||
 
-- tattadadhiṣṭhānavarṇadevatānāṃ sirāmārgagatāmṛtaṃ poṣakam
+tattadadhiṣṭhānavarṇadevatānāṃ sirāmārgagatāmṛtaṃ poṣakam || 3.94 ||
 
-- tatpādapadmādhāre saritpravahati
+tatpādapadmādhāre saritpravahati || 3.95 ||
 
-- māṃsānusṛtasirāmārgagatapavanena kalāḥ pūrayan amṛtaṃ secayet
+māṃsānusṛtasirāmārgagatapavanena kalāḥ pūrayan amṛtaṃ secayet || 3.96 ||
 
-- māṃsānusṛtasirābhāvāssanti
+māṃsānusṛtasirābhāvāssanti || 3.97 ||
 
-- dvisahasrasirāśākhāvat pādapadmamūlakam
+dvisahasrasirāśākhāvat pādapadmamūlakam || 3.98 ||
 
-- saptadhātumayaṃ śarīram
+saptadhātumayaṃ śarīram || 3.99 ||
+
+- **3.1 3.3 3.4 3.5 3.6 3.7 3.8 3.9 3.10 3.11 3.12 3.13 3.14 3.15 3.16 3.17 3.18 3.19 3.20 3.21 3.22 3.23 3.24 3.25 3.26 3.27 3.28 3.29 3.30 3.31 3.32 3.33 3.34 3.35 3.36 3.37 3.38 3.39 3.40 3.41 3.42 3.43 3.44 3.45 3.46 3.47 3.48 3.49 3.50 3.51 3.52 3.53 3.54 3.55 3.56 3.57 3.58 3.59 3.60 3.61 3.62 3.63 3.64 3.65 3.66 3.67 3.68 3.69 3.70 3.71 3.72 3.73 3.74 3.75 3.76 3.77 3.78 3.79 3.80 3.81 3.83 3.84 3.85 3.86 3.87 3.88 3.89 3.90 3.91 3.92 3.93 3.94 3.95 3.96 3.97 3.98 3.99**
 
 ## Chapter 4
 
-- gatāgatāmṛtavaśādāgatasamādhikriyayā yogasānnidhyam
+gatāgatāmṛtavaśādāgatasamādhikriyayā yogasānnidhyam || 4.1 ||
 
-- tīvrasaṃyogākhyāmāsannaḥ samādhiḥ
+tīvrasaṃyogākhyāmāsannaḥ samādhiḥ || 4.2 ||
 
-- saṃvegaḥ kriyāheturdṛḍhatarasaṃskāraḥ
+saṃvegaḥ kriyāheturdṛḍhatarasaṃskāraḥ || 4.3 ||
 
-- gatāgatopāyabhedavatāṃ samādhiphalaṃ cāsannam
+gatāgatopāyabhedavatāṃ samādhiphalaṃ cāsannam || 4.4 ||
 
-- mṛdumadhyātimātratvāttato viśeṣaḥ
+mṛdumadhyātimātratvāttato viśeṣaḥ || 4.5 ||
 
-- mṛdumadhyātimātrā ityupāyabhedāḥ
+mṛdumadhyātimātrā ityupāyabhedāḥ || 4.6 ||
 
-- mṛdusaṃyogo madhyamasaṃyogastīvrasaṃyogaśca
+mṛdusaṃyogo madhyamasaṃyogastīvrasaṃyogaśca || 4.7 ||
 
-- tridhā bhedanena vāyornavayogino bhavanti
+tridhā bhedanena vāyornavayogino bhavanti || 4.8 ||
 
-- pañcadaśakamalaṃ jaṅghādeśagataṃ sahasrasirādhārakaṃ pañcāśanmarmagatam
+pañcadaśakamalaṃ jaṅghādeśagataṃ sahasrasirādhārakaṃ pañcāśanmarmagatam || 4.9 ||
 
-- gatāgatasaṃskāropakārakapavanayogassamādhiḥ
+gatāgatasaṃskāropakārakapavanayogassamādhiḥ || 4.10 ||
 
-- īśvarapreritaceṣṭāśrayaṃ hitāhitakāryoddeśyaviṣayapravartakaceṣṭāśrayaṃ śarīram
+īśvarapreritaceṣṭāśrayaṃ hitāhitakāryoddeśyaviṣayapravartakaceṣṭāśrayaṃ śarīram || 4.11 ||
 
-- śuddharasāhārajanyadhātupreritasirāgatapavanavaśaccalanātmakam
+śuddharasāhārajanyadhātupreritasirāgatapavanavaśaccalanātmakam || 4.12 ||
 
-- jaṅghāpadmapoṣakāmṛtapravāhapariṇāmayogavaśaccalati
+jaṅghāpadmapoṣakāmṛtapravāhapariṇāmayogavaśaccalati || 4.13 ||
 
-- lavaṇarasajanyapavanayogarasapravartaka kleśakarmavipākāśayāparāmṛṣṭaḥ puruṣaviśeṣa īśvaraḥ
+lavaṇarasajanyapavanayogarasapravartaka kleśakarmavipākāśayāparāmṛṣṭaḥ puruṣaviśeṣa īśvaraḥ || 4.14 ||
 
-- srotomārgasirātriśatadharāṣṭādaśadaḷapadmaṃ pratītigamanāgamana ceṣṭāśrayaṃ bhavati
+srotomārgasirātriśatadharāṣṭādaśadaḷapadmaṃ pratītigamanāgamana ceṣṭāśrayaṃ bhavati || 4.15 ||
 
-- svādvamlalavaṇarasajanyānilasirayā pūrayan jaghanapadmaviṣayaṃ pracalati
+svādvamlalavaṇarasajanyānilasirayā pūrayan jaghanapadmaviṣayaṃ pracalati || 4.16 ||
 
-- svādurasavirasadravyādanādajīrṇādāmāmbuvṛddhirudaraṃ jāyate
+svādurasavirasadravyādanādajīrṇādāmāmbuvṛddhirudaraṃ jāyate || 4.17 ||
 
-- svādurasavadvirecanadravyaṃ tatra bheṣajam
+svādurasavadvirecanadravyaṃ tatra bheṣajam || 4.18 ||
 
-- śanaiśśanaireva recayet
+śanaiśśanaireva recayet || 4.19 ||
 
-- pavanādyaprakopādagnerbalaṃ poṣayankriyākramaḥ
+pavanādyaprakopādagnerbalaṃ poṣayankriyākramaḥ || 4.20 ||
 
-- virasadravyādanājīrṇajanyasirāmārgasthitapavanavigatyā sirārasātiprasravaṇād ajīrṇādāmāmbuvṛddherudaraṃ jāyate
+virasadravyādanājīrṇajanyasirāmārgasthitapavanavigatyā sirārasātiprasravaṇād ajīrṇādāmāmbuvṛddherudaraṃ jāyate || 4.21 ||
 
-- pavanaprakopahetukarūkṣātiśītalalaghvativedanārucivivarṇavirasāsyatandrāmūrchādāhabhramatṛṣṇājvarātisārāṅgapītatvaṃ pittaprakopodarāmayahetukam
+pavanaprakopahetukarūkṣātiśītalalaghvativedanārucivivarṇavirasāsyatandrāmūrchādāhabhramatṛṣṇājvarātisārāṅgapītatvaṃ pittaprakopodarāmayahetukam || 4.23 ||
 
-- śvāsakhāsabhramavidāhatimiratvakpalitatanuretodhātusirājātarasaḥ kaphaḥ kaphaṃ karoti
+śvāsakhāsabhramavidāhatimiratvakpalitatanuretodhātusirājātarasaḥ kaphaḥ kaphaṃ karoti || 4.24 ||
 
-- pavanapittaprakopajanakadvitrirasajātānusarita uktobhayalakṣaṇagrasta-vātapittodarāmayo jñeyaḥ
+pavanapittaprakopajanakadvitrirasajātānusarita uktobhayalakṣaṇagrasta-vātapittodarāmayo jñeyaḥ || 4.25 ||
 
-- kaphapittaprakopajanakadvitrirasajātānusaritatattallakṣaṇalakṣitakapha-pittodarāmayo jñeyaḥ | kaphavātodarāmayaṃ dvitrirasajātānusaritobhayalakṣaṇa-jñānajanyakaphavātāmayaṃ vidyāt | rasāsṛṅmāṃsamedovikārajanakadvitrirasānusaritatattallakṣaṇajñānagocarapavanapittakaphodarāmayo dussādhyaḥ
+kaphapittaprakopajanakadvitrirasajātānusaritatattallakṣaṇalakṣitakapha-pittodarāmayo jñeyaḥ | kaphavātodarāmayaṃ dvitrirasajātānusaritobhayalakṣaṇa-jñānajanyakaphavātāmayaṃ vidyāt | rasāsṛṅmāṃsamedovikārajanakadvitrirasānusaritatattallakṣaṇajñānagocarapavanapittakaphodarāmayo dussādhyaḥ || 4.26 ||
 
-- krimijanakaplīhodarāmayastathā
+krimijanakaplīhodarāmayastathā || 4.27 ||
 
-- kaṭvamlalavaṇarasavaddravyādanajātamalamārgāvarodhanāt tatsirārandhramārgagatordhvahṛtparipūraṇapavanaprakopanāt pāṇḍuśophavisarparukprado bhavati
+kaṭvamlalavaṇarasavaddravyādanajātamalamārgāvarodhanāt tatsirārandhramārgagatordhvahṛtparipūraṇapavanaprakopanāt pāṇḍuśophavisarparukprado bhavati || 4.28 ||
 
-- bhramavamipipāsācharditṛṣṇāmūrchāntarvidāhāṅgaspandanārucipāṇḍutā pittapānḍuśobhalakṣaṇam | pādajānujaṅghrorukaṭipṛṣṭhabījapārśvāti vyathātisāra-rūkṣatātiśītasarvāṅgaspandanaṃ pavanaśobhapāṇḍulakṣaṇam
+bhramavamipipāsācharditṛṣṇāmūrchāntarvidāhāṅgaspandanārucipāṇḍutā pittapānḍuśobhalakṣaṇam | pādajānujaṅghrorukaṭipṛṣṭhabījapārśvāti vyathātisāra-rūkṣatātiśītasarvāṅgaspandanaṃ pavanaśobhapāṇḍulakṣaṇam || 4.29 ||
 
-- śvāsakhāsanāsākṣipakṣmakarṇakapoladantārtipīnasaśirastodanaṃ pāṇḍuśobhavisarpāmayalakṣaṇam
+śvāsakhāsanāsākṣipakṣmakarṇakapoladantārtipīnasaśirastodanaṃ pāṇḍuśobhavisarpāmayalakṣaṇam || 4.30 ||
 
-- bāhyaviṣagrastavaddhātudūṣakāḥ
+bāhyaviṣagrastavaddhātudūṣakāḥ || 4.31 ||
 
-- vātapittarasavirasadravyasaṃsargajātavātagatirodhanādrasāsṛgdhātuvidūṣaṇat-tvakpālityaṃ pāṇḍurogahetukam
+vātapittarasavirasadravyasaṃsargajātavātagatirodhanādrasāsṛgdhātuvidūṣaṇat-tvakpālityaṃ pāṇḍurogahetukam || 4.32 ||
 
-- hṛdi sthitāmapittaviṣasāraṃ pādapadmaśoṣakam avarṇabodhakacatustriṃśatsirāsaṃsargavaśādamṛtapravāharodhanātpavanajanyāmayāḥ pravardhante
+hṛdi sthitāmapittaviṣasāraṃ pādapadmaśoṣakam avarṇabodhakacatustriṃśatsirāsaṃsargavaśādamṛtapravāharodhanātpavanajanyāmayāḥ pravardhante || 4.33 ||
 
-- amṛtapravāhālavālopajīvyāvarṇodbodhaka sarandhrakābhyantaradharaṣaṭsirāmapittaviṣasāragrasanaṃ pavanaprakopahetukam
+amṛtapravāhālavālopajīvyāvarṇodbodhaka sarandhrakābhyantaradharaṣaṭsirāmapittaviṣasāragrasanaṃ pavanaprakopahetukam || 4.34 ||
 
-- sirāmārgagatapavanamāṃsadhātvanusṛtajānujaṅghorubījapārśvapadmagata i, u, ṛ, e, o, ai varṇodbodhakasarandhrakābhyantaradharasirāmārgagatapavanagati-nirodhānādanilaprkopo bhavati
+sirāmārgagatapavanamāṃsadhātvanusṛtajānujaṅghorubījapārśvapadmagata i, u, ṛ, e, o, ai varṇodbodhakasarandhrakābhyantaradharasirāmārgagatapavanagati-nirodhānādanilaprkopo bhavati || 4.35 ||
 
-- tatsirāmārgagatapavanaprakopabhedādhiṣṭhānopādhibhedātpavanavikāra-bhedāḥ | āmapittaviṣarasavirodhiddravyaṃ bheṣajam
+tatsirāmārgagatapavanaprakopabhedādhiṣṭhānopādhibhedātpavanavikāra-bhedāḥ | āmapittaviṣarasavirodhiddravyaṃ bheṣajam || 4.36 ||
 
-- pūrvasmāddviguṇaṃ pṛthutayā bhāti
+pūrvasmāddviguṇaṃ pṛthutayā bhāti || 4.37 ||
 
-- trisahasrasirāhetukaṃ madhurībhūtaṃ jvalayati
+trisahasrasirāhetukaṃ madhurībhūtaṃ jvalayati || 4.38 ||
 
-- prajotpādakahetubhūtaṃ bhavati
+prajotpādakahetubhūtaṃ bhavati || 4.39 ||
 
-- madhurarasādanādasṛgdhāturbhavati
+madhurarasādanādasṛgdhāturbhavati || 4.40 ||
 
-- āmlarasādanaṃ māṃsadhātupradaṃ bhavati
+āmlarasādanaṃ māṃsadhātupradaṃ bhavati || 4.41 ||
 
-- lavaṇaraso medodhātupradaḥ
+lavaṇaraso medodhātupradaḥ || 4.42 ||
 
-- ādyadvidhātusāraṃ jaṅghāpadmahetukam
+ādyadvidhātusāraṃ jaṅghāpadmahetukam || 4.43 ||
 
-- tiktarasābhivardhitaṃ medodhātusthitadaśadalapadmaṃ kaṭipradeśagatam | sahasrasirādāgatāmṛtaṃ tasya tatpoṣakam | tiktarasādhikakaphapradeśāmṛtaṃ tatra doṣajanyam | piṅgalāmārgādāgatapavananirodhanaṃ subheṣajaṃ supoṣakam
+tiktarasābhivardhitaṃ medodhātusthitadaśadalapadmaṃ kaṭipradeśagatam | sahasrasirādāgatāmṛtaṃ tasya tatpoṣakam | tiktarasādhikakaphapradeśāmṛtaṃ tatra doṣajanyam | piṅgalāmārgādāgatapavananirodhanaṃ subheṣajaṃ supoṣakam || 4.44 ||
 
-- bahiḥ pavanaṃ recayet tameva pūrayet
+bahiḥ pavanaṃ recayet tameva pūrayet || 4.45 ||
 
-- tasmāccirāyurbhavati
+tasmāccirāyurbhavati || 4.46 ||
 
-- candrakalāyatamarutpracoditapadmaṃ mukulībhavati | sūryakalāgatapavanād vikasati
+candrakalāyatamarutpracoditapadmaṃ mukulībhavati | sūryakalāgatapavanād vikasati || 4.47 ||
 
-- ṣaṭkamalānāmādibhūtaṃ mūlādhārakam
+ṣaṭkamalānāmādibhūtaṃ mūlādhārakam || 4.49 ||
 
-- tiktoṣaṇarasapradānajanyamedomajjādhārakadaśadalapadmaṃ sahasrasirād āgatāmṛtaṃ tatra siñcati
+tiktoṣaṇarasapradānajanyamedomajjādhārakadaśadalapadmaṃ sahasrasirād āgatāmṛtaṃ tatra siñcati || 4.50 ||
 
-- iḍāpiṅgalāgatāmṛtaṃ siñcati
+iḍāpiṅgalāgatāmṛtaṃ siñcati || 4.51 ||
 
-- sarvārthānāṃ hetubhūtānāṃ sarvasukhasādhakam
+sarvārthānāṃ hetubhūtānāṃ sarvasukhasādhakam || 4.52 ||
 
-- prakṛtipuruṣayoraikyaṃ bhavati
+prakṛtipuruṣayoraikyaṃ bhavati || 4.53 ||
 
-- pārthivāvayavādhikyopalabdhiryatra tatsārakaṃ pārthivaguṇam
+pārthivāvayavādhikyopalabdhiryatra tatsārakaṃ pārthivaguṇam || 4.54 ||
 
-- ekadoṣanivartakaṃ yāvattadekasārakam
+ekadoṣanivartakaṃ yāvattadekasārakam || 4.55 ||
 
-- abdravyāvayavādhikyajanyasvādurasopalabdhiryadyattattatsārakam
+abdravyāvayavādhikyajanyasvādurasopalabdhiryadyattattatsārakam || 4.56 ||
 
-- ye ye śarīrāssamadravyātmakāḥ tatra tatra kiṃciducitasvādurasaḥ
+ye ye śarīrāssamadravyātmakāḥ tatra tatra kiṃciducitasvādurasaḥ || 4.57 ||
 
-- tatpavananivartakaṃ subheṣajam
+tatpavananivartakaṃ subheṣajam || 4.58 ||
 
-- analadravyāvayavādhikyajātādhikarūpopalambhakayāvadrasavaddravyaṃ tatsārakam
+analadravyāvayavādhikyajātādhikarūpopalambhakayāvadrasavaddravyaṃ tatsārakam || 4.59 ||
 
-- gaganadravyādhikaśabdaguṇopalambhakatvaṃ pramāṇam
+gaganadravyādhikaśabdaguṇopalambhakatvaṃ pramāṇam || 4.60 ||
 
-- tiktoṣaṇakaṣāyarasāḥ rasāsṛṅmāṃsamedobalapradāḥ
+tiktoṣaṇakaṣāyarasāḥ rasāsṛṅmāṃsamedobalapradāḥ || 4.61 ||
 
-- recakapūrakadhārakebhyo vikasati
+recakapūrakadhārakebhyo vikasati || 4.62 ||
 
-- liṅgayonisaṃyogācca prajayā paśubhiḥ prajananaṃ prajāyate
+liṅgayonisaṃyogācca prajayā paśubhiḥ prajananaṃ prajāyate || 4.63 ||
 
-- pṛṣṭhajaṅghrāśiśnopasthadeśabhedātsvarādayaḥ prabhavanti
+pṛṣṭhajaṅghrāśiśnopasthadeśabhedātsvarādayaḥ prabhavanti || 4.64 ||
 
-- kaṭipradeśagataṃ kāyādhārakam
+kaṭipradeśagataṃ kāyādhārakam || 4.65 ||
 
-- nābheradhassthitaṃ kuṇḍalyādibhūtaṃ pañcasahasrasirāvṛtaṃ śatadaḷapadmaṃ prajāyate
+nābheradhassthitaṃ kuṇḍalyādibhūtaṃ pañcasahasrasirāvṛtaṃ śatadaḷapadmaṃ prajāyate || 4.66 ||
+
+- **4.1 4.2 4.3 4.4 4.5 4.6 4.7 4.8 4.9 4.10 4.11 4.12 4.13 4.14 4.15 4.16 4.17 4.18 4.19 4.20 4.21 4.23 4.24 4.25 4.26 4.27 4.28 4.29 4.30 4.31 4.32 4.33 4.34 4.35 4.36 4.37 4.38 4.39 4.40 4.41 4.42 4.43 4.44 4.45 4.46 4.47 4.49 4.50 4.51 4.52 4.53 4.54 4.55 4.56 4.57 4.58 4.59 4.60 4.61 4.62 4.63 4.64 4.65 4.66**
 
 ## Chapter 5
 
-- nābheradhastādūrdhvaṃ hṛdi sthitavātapittakaphadoṣāssamastā asamastā asamagrā anyonyaṃ te āmayotpādakāḥ
+nābheradhastādūrdhvaṃ hṛdi sthitavātapittakaphadoṣāssamastā asamastā asamagrā anyonyaṃ te āmayotpādakāḥ || 5.1 ||
 
-- yatrasthā ye rasāstattadudbhūtajātāste dhātupoṣakāḥ
+yatrasthā ye rasāstattadudbhūtajātāste dhātupoṣakāḥ || 5.2 ||
 
-- dvirasārtharasahīnārthahīnarasavānanilanivārakaḥ
+dvirasārtharasahīnārthahīnarasavānanilanivārakaḥ || 5.3 ||
 
-- madhurātimadhuraṃ kramādvātapittaghnau kaphaṃ kurutaḥ
+madhurātimadhuraṃ kramādvātapittaghnau kaphaṃ kurutaḥ || 5.4 ||
 
-- āmlātyāmlau ca tathā
+āmlātyāmlau ca tathā || 5.5 ||
 
-- lavaṇaṃ pavanaṃ hanti | kaphapittakaraṇam
+lavaṇaṃ pavanaṃ hanti | kaphapittakaraṇam || 5.6 ||
 
-- hīnādhikalavaṇarasaḥ kaphapavanaṃ hanti pittaṃ kurute
+hīnādhikalavaṇarasaḥ kaphapavanaṃ hanti pittaṃ kurute || 5.7 ||
 
-- tiktaḥ kaphapittaṃ hanti mārutaṃ kurute
+tiktaḥ kaphapittaṃ hanti mārutaṃ kurute || 5.8 ||
 
-- kaṭu kaphaṃ hanti | vātapittahetukam
+kaṭu kaphaṃ hanti | vātapittahetukam || 5.9 ||
 
-- kaṭukātikaṭukaḥ kaphānilaṃ hanti | pittaṃ kurute
+kaṭukātikaṭukaḥ kaphānilaṃ hanti | pittaṃ kurute || 5.10 ||
 
-- kaṣāyaḥ kaphapittaṃ hanti | mārutaṃ kurute | hīnādhikakaṣāyaḥ kaphamārutaṃ hanti | pittaṃ kurute
+kaṣāyaḥ kaphapittaṃ hanti | mārutaṃ kurute | hīnādhikakaṣāyaḥ kaphamārutaṃ hanti | pittaṃ kurute || 5.11 ||
 
-- doṣe tridoṣahetvanyahetukavikāraviruddhayāvadrasaikabhāvātmakaikarasādiḥ nivartakaḥ
+doṣe tridoṣahetvanyahetukavikāraviruddhayāvadrasaikabhāvātmakaikarasādiḥ nivartakaḥ || 5.12 ||
 
-- rasādidravyasārajāssakalāmayanivartakāḥ
+rasādidravyasārajāssakalāmayanivartakāḥ || 5.13 ||
 
-- adoṣadhātupoṣakasārakam
+adoṣadhātupoṣakasārakam || 5.14 ||
 
-- pakvāmāśayagāḥ pavanādyāḥ svādukaṣāyakaṭukaistiktāmlalavaṇaiḥ kālapākajayogyaiḥ dhāraṇarecakātmakadravyairvividhaiḥ dvividhāmayāḥ pravardhante
+pakvāmāśayagāḥ pavanādyāḥ svādukaṣāyakaṭukaistiktāmlalavaṇaiḥ kālapākajayogyaiḥ dhāraṇarecakātmakadravyairvividhaiḥ dvividhāmayāḥ pravardhante || 5.15 ||
 
-- bhūguṇau gurumandau | snigdhahimāvāpaḥ | ślakṣṇasāndratarāgneḥ | mṛdusthitā gurumārutaḥ | sukṣmaviśadā viyataḥ | viruddhaviṣayakāḥ pratikārakāḥ | deśadehakāladravyakarmaṇāṃ yathāyogo yāvadrogapātakaḥ
+bhūguṇau gurumandau | snigdhahimāvāpaḥ | ślakṣṇasāndratarāgneḥ | mṛdusthitā gurumārutaḥ | sukṣmaviśadā viyataḥ | viruddhaviṣayakāḥ pratikārakāḥ | deśadehakāladravyakarmaṇāṃ yathāyogo yāvadrogapātakaḥ || 5.16 ||
 
-- svasthāsvasthāssāmajāmayāssadoṣagā vidoṣagāḥ
+svasthāsvasthāssāmajāmayāssadoṣagā vidoṣagāḥ || 5.17 ||
 
-- dehadeśakāladravyakarmaṇāṃ yathāyogakaraṇaṃ yāvadrogaghātakam
+dehadeśakāladravyakarmaṇāṃ yathāyogakaraṇaṃ yāvadrogaghātakam || 5.19 ||
 
-- virasaviṣamapacanajātadvidoṣaikavidhadhātumārgagā dvidoṣagāḥ
+virasaviṣamapacanajātadvidoṣaikavidhadhātumārgagā dvidoṣagāḥ || 5.20 ||
 
-- caramarasapacatarogastridoṣagaḥ
+caramarasapacatarogastridoṣagaḥ || 5.21 ||
 
-- yāvadādoṣapacanaṃ nirvitarkaṃ
+yāvadādoṣapacanaṃ nirvitarkaṃ || 5.22 ||
 
-- yāvaddhātuprasādādhīno doṣapacanakālaḥ
+yāvaddhātuprasādādhīno doṣapacanakālaḥ || 5.23 ||
 
-- viruddharasajātayāvaddhātvadhirohaṇādekadhātukaḥ
+viruddharasajātayāvaddhātvadhirohaṇādekadhātukaḥ || 5.24 ||
 
-- rasājīrṇavirasādhikaviruddharasajadoṣādhikaikavaśābhibhūtassvasthānacyuto bahirujjvalayan jvarassāmajātaḥ
+rasājīrṇavirasādhikaviruddharasajadoṣādhikaikavaśābhibhūtassvasthānacyuto bahirujjvalayan jvarassāmajātaḥ || 5.25 ||
 
-- viṣamarasapacanarasavirasādiyāvaddhātuprasādādhīno doṣapacanakālaḥ
+viṣamarasapacanarasavirasādiyāvaddhātuprasādādhīno doṣapacanakālaḥ || 5.26 ||
 
-- ekamekaadhātugatāssusādhyāḥ
+ekamekaadhātugatāssusādhyāḥ || 5.27 ||
 
-- dvirasadvidoṣapracāramāṃsamedonugatarasapradhānaikadoṣapacanadvidoṣajā dussādhyāḥ
+dvirasadvidoṣapracāramāṃsamedonugatarasapradhānaikadoṣapacanadvidoṣajā dussādhyāḥ || 5.28 ||
 
-- evamanyonyadoṣajātāśca
+evamanyonyadoṣajātāśca || 5.29 ||
 
-- dvirasādhikaikajātatridoṣarasarūpānuguṇarogā asādhyāḥ
+dvirasādhikaikajātatridoṣarasarūpānuguṇarogā asādhyāḥ || 5.30 ||
 
-- evamekadhātugatāścāsādhyāḥ
+evamekadhātugatāścāsādhyāḥ || 5.31 ||
 
-- adoṣāssadoṣāssamadoṣāssarujā rujaḥ
+adoṣāssadoṣāssamadoṣāssarujā rujaḥ || 5.32 ||
 
-- te trayo doṣahetubhūtāssaptadhātava iti
+te trayo doṣahetubhūtāssaptadhātava iti || 5.33 ||
 
-- sānilānanilādhikānilarūkṣalaghubhāvito rasāsṛggataḥ
+sānilānanilādhikānilarūkṣalaghubhāvito rasāsṛggataḥ || 5.34 ||
 
-- pittāśrayāttadadhīnapittamāṃsamedonusarannasthimṛdukārakaḥ
+pittāśrayāttadadhīnapittamāṃsamedonusarannasthimṛdukārakaḥ || 5.35 ||
 
-- mandoṣṇādisamadoṣādhikākṣīṇavṛddhiguṇakāsthimajjāmedo ‘dhiṣṭhitāḥ
+mandoṣṇādisamadoṣādhikākṣīṇavṛddhiguṇakāsthimajjāmedo ‘dhiṣṭhitāḥ || 5.36 ||
 
-- adoṣadhāturasānusārānusarāsthirasapacanacaramadhātupracārakāḥ
+adoṣadhāturasānusārānusarāsthirasapacanacaramadhātupracārakāḥ || 5.37 ||
 
-- bhūtapūrvapadārthajātadhātuhetubhūtānalasamarasapacanaviruddhārtharasapākayogād-viparyaya
+bhūtapūrvapadārthajātadhātuhetubhūtānalasamarasapacanaviruddhārtharasapākayogād-viparyaya || 5.38 ||
 
-- ṣaṭkamalānāmādibhūtaṃ mūlādhārakam
+ṣaṭkamalānāmādibhūtaṃ mūlādhārakam || 5.39 ||
 
-- iḍāpiṅgalāpūritānilatatsarāgatāmṛtaṃ siñcati
+iḍāpiṅgalāpūritānilatatsarāgatāmṛtaṃ siñcati || 5.40 ||
 
-- pṛṣṭhorūdarajaṅghāśiśnopasthadeśādyairabhivardhate
+pṛṣṭhorūdarajaṅghāśiśnopasthadeśādyairabhivardhate || 5.41 ||
 
-- nābheradhassthitaṃ kuṇḍalyādhibhūtaṃ śatadalapadmaṃ pañcasahasrasirāvṛtaṃ saroruhamajāyate
+nābheradhassthitaṃ kuṇḍalyādhibhūtaṃ śatadalapadmaṃ pañcasahasrasirāvṛtaṃ saroruhamajāyate || 5.42 ||
 
-- jaṭarāgnerālavālakatayā bhāti
+jaṭarāgnerālavālakatayā bhāti || 5.43 ||
 
-- madhurarasaṃ pracālayan śukladhātusthāne svatejasā bhāti
+madhurarasaṃ pracālayan śukladhātusthāne svatejasā bhāti || 5.44 ||
 
-- āmlarasaṃ vipācayan mahhādhātusthāne svatejasā bhāti
+āmlarasaṃ vipācayan mahhādhātusthāne svatejasā bhāti || 5.45 ||
 
-- lavaṇarasaṃ vipācayan asthidhātusthāne svatejasā bhāti
+lavaṇarasaṃ vipācayan asthidhātusthāne svatejasā bhāti || 5.46 ||
 
-- tiktarasaṃ vipācayan medodhātusthāne svatejasā bhāti
+tiktarasaṃ vipācayan medodhātusthāne svatejasā bhāti || 5.47 ||
 
-- ūṣaṇarasaṃ vipācayan māṃsadhātusthāne svatejasā bhāti
+ūṣaṇarasaṃ vipācayan māṃsadhātusthāne svatejasā bhāti || 5.48 ||
 
-- kaṣāyarasaṃ vipācayan rasāsṛgdhātusthāne svatejasā bhāti
+kaṣāyarasaṃ vipācayan rasāsṛgdhātusthāne svatejasā bhāti || 5.49 ||
 
-- sakalarasādhārādibhūtamaṅguṣṭhadalaṃ nābhipadmādhiṣṭhitaṃ trikoṇaṃ nāma saroruhamajāyata
+sakalarasādhārādibhūtamaṅguṣṭhadalaṃ nābhipadmādhiṣṭhitaṃ trikoṇaṃ nāma saroruhamajāyata || 5.50 ||
 
-- tasmāttanurajāyata | tasmācchākhāśśarīre bhānti
+tasmāttanurajāyata | tasmācchākhāśśarīre bhānti || 5.51 ||
 
-- tajjanyāmṛtaṃ tapoṣakam
+tajjanyāmṛtaṃ tapoṣakam || 5.52 ||
 
-- acalo ‘jo manoviṣayakaḥ
+acalo ‘jo manoviṣayakaḥ || 5.53 ||
 
-- tadjñānaṃ tatpuruṣārthakam
+tadjñānaṃ tatpuruṣārthakam || 5.54 ||
 
-- sātvikadravyādanaṃ tadbodhakam
+sātvikadravyādanaṃ tadbodhakam || 5.55 ||
 
-- itarārthādanāttanna bhāti
+itarārthādanāttanna bhāti || 5.56 ||
 
-- rajastamoguṇau ātmajñānapratibandhakau
+rajastamoguṇau ātmajñānapratibandhakau || 5.57 ||
 
-- sarvārthānāṃ hetubhūtaṃ śarīram
+sarvārthānāṃ hetubhūtaṃ śarīram || 5.58 ||
 
-- so ‘jassamaṃ paśyati
+so ‘jassamaṃ paśyati || 5.59 ||
 
-- sa sarvānnamatti
+sa sarvānnamatti || 5.60 ||
 
-- tatpoṣakocitarasāstacchākhāphalakāṇḍatatpoṣakāḥ
+tatpoṣakocitarasāstacchākhāphalakāṇḍatatpoṣakāḥ || 5.61 ||
 
-- prātaḥpūrvāhṇādanai rasavikāraṃ nirīkṣayet
+prātaḥpūrvāhṇādanai rasavikāraṃ nirīkṣayet || 5.62 ||
 
-- visṛṣṭaviṇmūtrādvimalāśayaḥ
+visṛṣṭaviṇmūtrādvimalāśayaḥ || 5.63 ||
 
-- arogasyāśayāssarvaśarīrasādhakāh
+arogasyāśayāssarvaśarīrasādhakāh || 5.64 ||
 
-- rasāśayassāśayassarvāśayo vā śarīrī
+rasāśayassāśayassarvāśayo vā śarīrī || 5.65 ||
 
-- ṣaṭpañcāśadvasumatīkalā hṛddeśā bhānti
+ṣaṭpañcāśadvasumatīkalā hṛddeśā bhānti || 5.66 ||
 
-- nābhyāmudbhūtajātāḥ pañcāśatprabhāḥ pravibhānti
+nābhyāmudbhūtajātāḥ pañcāśatprabhāḥ pravibhānti || 5.67 ||
 
-- tadūrdhvānale dvāṣaṣṭimayūkhāḥ pratibhānti
+tadūrdhvānale dvāṣaṣṭimayūkhāḥ pratibhānti || 5.68 ||
 
-- catuḥpañcāśatkukṣau pavananiṣṭhāḥ prabhāḥ prapadyante
+catuḥpañcāśatkukṣau pavananiṣṭhāḥ prabhāḥ prapadyante || 5.69 ||
 
-- tadūrdhvaṃ viyadgatā dvāṣaṣṭiprabhāḥ prakāśante
+tadūrdhvaṃ viyadgatā dvāṣaṣṭiprabhāḥ prakāśante || 5.70 ||
 
-- śrotranetranāsikāmadhyagatamanassu mayūkhā vikasanti
+śrotranetranāsikāmadhyagatamanassu mayūkhā vikasanti || 5.71 ||
 
-- tadūrdhvakāyāntassthitasahasrāre padme śuklarūpadvayaṃ yatra pratibhāti
+tadūrdhvakāyāntassthitasahasrāre padme śuklarūpadvayaṃ yatra pratibhāti || 5.72 ||
 
-- kṣityādimano ‘ntāḥ ṣaḍṛtava iti
+kṣityādimano ‘ntāḥ ṣaḍṛtava iti || 5.73 ||
 
-- ṣaḍrasāssamarasāstāḥ kalārūpāḥ kalākhyāḥ pratyahaṃ pradṛśyante
+ṣaḍrasāssamarasāstāḥ kalārūpāḥ kalākhyāḥ pratyahaṃ pradṛśyante || 5.74 ||
 
-- kṣitimabbhaktakalāḥ puṣṇanti
+kṣitimabbhaktakalāḥ puṣṇanti || 5.75 ||
 
-- āpo ‘nalapoṣitāḥ
+āpo ‘nalapoṣitāḥ || 5.76 ||
 
-- anilādanalaḥ
+anilādanalaḥ || 5.77 ||
 
-- analādākāśaḥ
+analādākāśaḥ || 5.78 ||
 
-- anantaraṃ manaḥ
+anantaraṃ manaḥ || 5.79 ||
 
-- mano yugātmetyabhidhīyate
+mano yugātmetyabhidhīyate || 5.80 ||
 
-- ebhirāvṛttaṃ śarīram
+ebhirāvṛttaṃ śarīram || 5.81 ||
 
-- ṣaṭpadārthajātāṣṣaḍrasātmakāstattaddravyādeśā ityupadeśaḥ
+ṣaṭpadārthajātāṣṣaḍrasātmakāstattaddravyādeśā ityupadeśaḥ || 5.82 ||
 
-- tattadrasānāsvādya viraktamanojaḥ anyonyamanyonyamanubhūyate
+tattadrasānāsvādya viraktamanojaḥ anyonyamanyonyamanubhūyate || 5.83 ||
 
-- svatassvayamevaṃvit
+svatassvayamevaṃvit || 5.84 ||
 
-- tattallokātpretya etamānandamayamātmānamupasaṅkrāmati
+tattallokātpretya etamānandamayamātmānamupasaṅkrāmati || 5.85 ||
 
-- etaṃ vijñānamayamātmānamuppasaṅkrāmati
+etaṃ vijñānamayamātmānamuppasaṅkrāmati || 5.86 ||
 
-- etaṃ manomayamātmānamupasaṅkrāmati
+etaṃ manomayamātmānamupasaṅkrāmati || 5.87 ||
 
-- imānlokānkāmarūpyanusaṃcarannetatsāma gāyannāste
+imānlokānkāmarūpyanusaṃcarannetatsāma gāyannāste || 5.88 ||
 
-- ūrdhvādhastiryaṅmayūkhānalo bhavati
+ūrdhvādhastiryaṅmayūkhānalo bhavati || 5.89 ||
 
-- tacchākhāgravirāṭpuruṣassarvamaśnute
+tacchākhāgravirāṭpuruṣassarvamaśnute || 5.90 ||
 
-- anāmapālanamanāmayahetukam
+anāmapālanamanāmayahetukam || 5.91 ||
 
-- dhātupoṣakamānandahetukam
+dhātupoṣakamānandahetukam || 5.92 ||
 
-- rasadravyavijñānamānandahetukam
+rasadravyavijñānamānandahetukam || 5.93 ||
 
-- tadanyonyasaṃyogajñānapūrvakamātmasvarūpavijñānamānandahetukam
+tadanyonyasaṃyogajñānapūrvakamātmasvarūpavijñānamānandahetukam || 5.94 ||
 
-- vijñānasāmagrī ātmamanoviṣayapūrvakaṃ tattadviṣayavijñānasyāśrayavān bhavati
+vijñānasāmagrī ātmamanoviṣayapūrvakaṃ tattadviṣayavijñānasyāśrayavān bhavati || 5.95 ||
 
-- rogapāpavisarjanaṃ sāśrayasthitasthāpakam
+rogapāpavisarjanaṃ sāśrayasthitasthāpakam || 5.96 ||
 
-- tābhyāmadhibhūtaṃ abhayadaṃ sarvaśarīradhārakaṃ dhātulakṣaṇam
+tābhyāmadhibhūtaṃ abhayadaṃ sarvaśarīradhārakaṃ dhātulakṣaṇam || 5.97 ||
 
-- ivartyanivartakaviṣayavidhiṃ jñātvā viṣaye napramattaṃ sādhyāsādhyavidhiniṣedhajñānapūrvikā kāryā cikitsā
+ivartyanivartakaviṣayavidhiṃ jñātvā viṣaye napramattaṃ sādhyāsādhyavidhiniṣedhajñānapūrvikā kāryā cikitsā || 5.98 ||
 
-- ekaikaśarīradravyabhedamekaikabheṣajam
+ekaikaśarīradravyabhedamekaikabheṣajam || 5.99 ||
 
-- pṛthivyudbhavaguṇo ‘mlarasavannirasadravyayośśoṣakapoṣakaḥ
+pṛthivyudbhavaguṇo ‘mlarasavannirasadravyayośśoṣakapoṣakaḥ || 5.100 ||
 
-- abbhūtaguṇo gatarasavannirasadravyayośśoṣakapoṣakaḥ
+abbhūtaguṇo gatarasavannirasadravyayośśoṣakapoṣakaḥ || 5.101 ||
 
-- tejobhūtodbhavāvūṣaṇarasāntarhitalavaṇoṣaṇarasau ambupavanayośśoṣakapoṣakau
+tejobhūtodbhavāvūṣaṇarasāntarhitalavaṇoṣaṇarasau ambupavanayośśoṣakapoṣakau || 5.102 ||
 
-- pavanabhūtodbhavaḥ sakalarasāvagatasparśayogyadravyarasāpahṛtarasādikīrṇarakta-rasassakaladoṣanivartakaḥ
+pavanabhūtodbhavaḥ sakalarasāvagatasparśayogyadravyarasāpahṛtarasādikīrṇarakta-rasassakaladoṣanivartakaḥ || 5.103 ||
 
-- gaganabhūtodbhavatacchāyātmabhūniṣṭhatiktarasādhīnānilānaloṣmaruja ākāśādhīnakaṣāyarasā yāvatsarvadoṣasthāmayāpahāḥ
+gaganabhūtodbhavatacchāyātmabhūniṣṭhatiktarasādhīnānilānaloṣmaruja ākāśādhīnakaṣāyarasā yāvatsarvadoṣasthāmayāpahāḥ || 5.104 ||
 
-- yāvaddhātupoṣakadravyādanāttattadroganivartakāḥ
+yāvaddhātupoṣakadravyādanāttattadroganivartakāḥ || 5.105 ||
 
-- viṣayaviṣayāṇāmātmābhidhātānmārutodrekahetukam
+viṣayaviṣayāṇāmātmābhidhātānmārutodrekahetukam || 5.106 ||
 
-- adanābhidhātajarujo ‘danābhidhātahetoradanajāmanivartakanivṛttiḥ
+adanābhidhātajarujo ‘danābhidhātahetoradanajāmanivartakanivṛttiḥ || 5.107 ||
 
-- dussādhyā abhidhātajāḥ
+dussādhyā abhidhātajāḥ || 5.108 ||
 
-- sirānivartakāśśarīranāśakāh
+sirānivartakāśśarīranāśakāh || 5.109 ||
 
-- antyakālavyasanādabhidhātaja iti
+antyakālavyasanādabhidhātaja iti || 5.110 ||
 
-- kṣayārśogulmanetrarukpravacanahetukam
+kṣayārśogulmanetrarukpravacanahetukam || 5.111 ||
 
-- dehaśoṣāddehapākāddehasāro ‘tisarati
+dehaśoṣāddehapākāddehasāro ‘tisarati || 5.112 ||
 
-- svādurasaśśuklapoṣakaḥ
+svādurasaśśuklapoṣakaḥ || 5.113 ||
 
-- svādurasavirasaśśuklaśoṣakaḥ
+svādurasavirasaśśuklaśoṣakaḥ || 5.114 ||
 
-- amlaraso majjāpravardhakaḥ
+amlaraso majjāpravardhakaḥ || 5.115 ||
 
-- amlarasaviraso majjāhīnatāpradaḥ
+amlarasaviraso majjāhīnatāpradaḥ || 5.116 ||
+
+- **5.1 5.2 5.3 5.4 5.5 5.6 5.7 5.8 5.9 5.10 5.11 5.12 5.13 5.14 5.15 5.16 5.17 5.19 5.20 5.21 5.22 5.23 5.24 5.25 5.26 5.27 5.28 5.29 5.30 5.31 5.32 5.33 5.34 5.35 5.36 5.37 5.38 5.39 5.40 5.41 5.42 5.43 5.44 5.45 5.46 5.47 5.48 5.49 5.50 5.51 5.52 5.53 5.54 5.55 5.56 5.57 5.58 5.59 5.60 5.61 5.62 5.63 5.64 5.65 5.66 5.67 5.68 5.69 5.70 5.71 5.72 5.73 5.74 5.75 5.76 5.77 5.78 5.79 5.80 5.81 5.82 5.83 5.84 5.85 5.86 5.87 5.88 5.89 5.90 5.91 5.92 5.93 5.94 5.95 5.96 5.97 5.98 5.99 5.100 5.101 5.102 5.103 5.104 5.105 5.106 5.107 5.108 5.109 5.110 5.111 5.112 5.113 5.114 5.115 5.116**

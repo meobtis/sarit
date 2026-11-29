@@ -5,29 +5,23 @@ buddhist: true
 language: sa
 sarit_id: jitari-jatinirakrti
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/jitari-jatinirakrti.xml
-script: romanized
+script: iast
 author: Jitāri
-source_edition: 'Gudrun Bühnemann (ed.). Jitāri: Kleine Texte. Wien: Arbeitskreis für tibetische und buddhisitsche
-  Studien Universität Wien, 1982 (Wiener Studien zur Tibetologie und Buddhismskunde 8)'
+source_edition: 'Gudrun Bühnemann (ed.). Jitāri: Kleine Texte. Wien: Arbeitskreis für tibetische und buddhisitsche Studien Universität Wien, 1982 (Wiener Studien zur Tibetologie und Buddhismskunde 8)'
 contributors:
 - 'data entry by: Aurorachana, Auroville'
 - 'prepared for SARIT by: Liudmila Olalde'
-funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology"
-  (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017'
+funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology" (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017'
 copyright: Copyright 2016-2018 SARIT
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
 ---
 
 # Jātinirākṛti
 
-[^1] `[p. IB.2.9]`
-
-namaḥ samantabhadrāya[^2] ||
+[^1]namaḥ samantabhadrāya[^2] ||
 
 mugdhāṅgulīkisalayāṅghrisuvarṇakumbha[^3]  
 vāntena kāntipayasā ghusṛṇāruṇena |  
@@ -38,11 +32,11 @@ hriyaṃ vihāya likhyante vādasthānāni kānicit[^8] |⟨|⟩
 
 tatra tāvad ādau jātivāda eva nirākriyate | iha[^9] yad yad[^10] vastuno bhedābhedābhyām abhidheyaṃ na bhavati | tat tat[^11] sarvaṃ[^12] vastu na bhavati | yathā vyomakamalam | na ca vastuno[^13] bhedābhedābhyām abhidheyaṃ sāmānyam iti vyāpakānupalabdhiḥ | na tāvad ayam asiddho hetuḥ | na hi vyaktibhyo bhinnam abhinnaṃ vā sāmānyaṃ śakyam abhidhātum ubhayathāpy asāmānyasvabhāvatāprasaṅgāt[^14] | tathā hi yadi tāvad vyaktibhyo [^15]arthāntaram eva sāmānyābhimataṃ[^16] vastu tadā kathaṃ[^17] tat tāsāṃ sāmānyaṃ nāma | yat khalu yato 'rthāntaraṃ na tat tasya sāmānyam | yathā gor aśvaḥ | arthāntaraṃ ca gor[^18] gotvam iti viruddhavyāptopalabdhiḥ[^19] |
 
-nanu[^20] ca vyaktibhyo arthā `[p. IA.2.9]` ntaraṃ ca syāt {|} sāmānyaṃ ca tāsām iti na[^21] virodhaṃ[^22] paśyāmaḥ | na caitan mantavyam arthāntaraṃ ced arthāntarasya sāmānyaṃ [^23]sarvaṃ sarvasya sāmānyaṃ syāt viśeṣābhāvād iti |{|} yad dhi khalv ekaṃ[^24] vastv anekatra[^25] samavetaṃ[^26] tat[^27] tadīyaṃ sāmānyam | goṣu cāśvo na samaveta iti katham asau gavāṃ sāmānyaṃ syād iti kuto viśeṣābhāvaḥ | tad ayam anaikāntiko hetuḥ katham iṣṭasiddhaye paryāpnuyāt[^28] |
+nanu[^20] ca vyaktibhyo arthā ntaraṃ ca syāt {|} sāmānyaṃ ca tāsām iti na[^21] virodhaṃ[^22] paśyāmaḥ | na caitan mantavyam arthāntaraṃ ced arthāntarasya sāmānyaṃ [^23]sarvaṃ sarvasya sāmānyaṃ syāt viśeṣābhāvād iti |{|} yad dhi khalv ekaṃ[^24] vastv anekatra[^25] samavetaṃ[^26] tat[^27] tadīyaṃ sāmānyam | goṣu cāśvo na samaveta iti katham asau gavāṃ sāmānyaṃ syād iti kuto viśeṣābhāvaḥ | tad ayam anaikāntiko hetuḥ katham iṣṭasiddhaye paryāpnuyāt[^28] |
 
 tad etad api bālapralāpam anuharati[^29] | sa hi viśeṣo buddhimatā vaktavyo yaḥ sāmānyābhimatapadārthamātrabhāvī[^30] san na saṃkareṇa[^31] vyavasthām upapādayet | ayaṃ cānekasamavāyaḥ[^32] saṃkhyāsaṃyogakāryadravyādiṣv[^33] apy astīti tāny api saṃkhyādisaṃmatāni[^34] sāmānyāni syuḥ |
 
-atha[^35] manyetāḥ | saty api anekārthasamavāye yad eva samānajñānābhidhānapravṛttinimittaṃ tad eva sāmānyaṃ nānyat[^36] | samānānāṃ[^37] hi[^38] bhāvaḥ sāmānyaṃ ⟨|⟩ bhavato asmā `[p. IIB.4]` d[^39] abhidhānapratyayāv iti ca[^40] bhāvaḥ | tad āhākṣapādaḥ[^41] |
+atha[^35] manyetāḥ | saty api anekārthasamavāye yad eva samānajñānābhidhānapravṛttinimittaṃ tad eva sāmānyaṃ nānyat[^36] | samānānāṃ[^37] hi[^38] bhāvaḥ sāmānyaṃ ⟨|⟩ bhavato asmād[^39] abhidhānapratyayāv iti ca[^40] bhāvaḥ | tad āhākṣapādaḥ[^41] |
 
 [^42]samānaprasavātmikā[^43] jātir iti |
 
@@ -50,7 +44,7 @@ etad api svaprakriyāmātraparidīpanam[^44] | tathā hy atra {|} vikalpadvitaya
 
 svayam asamānasvabhāvā api tenaiva samānās ta iti cet |
 
-kiṃ[^61] te kriyante āhosvid[^62] adhyavasīyante[^63] | `[p. IIA.4]` tatra na tāvat kriyante teṣāṃ svahetubhir eva kṛtatvāt | kṛtasya ca punaḥ karaṇāyogāt | abhūtaprādurbhāvalakṣaṇatvāt karaṇasya |
+kiṃ[^61] te kriyante āhosvid[^62] adhyavasīyante[^63] | tatra na tāvat kriyante teṣāṃ svahetubhir eva kṛtatvāt | kṛtasya ca punaḥ karaṇāyogāt | abhūtaprādurbhāvalakṣaṇatvāt karaṇasya |
 
 samānātmanā kriyanta iti cet |
 
@@ -62,7 +56,7 @@ evaṃ tarhi tad eva samānaṃ rūpaṃ sāmānyena kriyata[^71] iti syāt | ta
 
 arthāntaram eva tad bhavatu na kiṃcid aniṣṭam āpadyata iti cet |
 
-sāmānyāntaram eva tarhi tan nityasāmānyajanyam[^76] abhyupetaṃ syāt | tathā ca tad api[^77] bhedānām asamānānāṃ kathaṃ sāmānyam i `[p. IIB.5]` ti paryanuyoge[^78] tenāpi tadvyatiriktasamānarūpakaraṇopagame[^79] saty aparāparakāryasāmānyaparikalpanātmakam[^80] anavasthānam apratividhānam āsajyeta[^81] | na ca[^82] bhedānām asamānarūpaṃ[^83] pracyaveta[^84] |
+sāmānyāntaram eva tarhi tan nityasāmānyajanyam[^76] abhyupetaṃ syāt | tathā ca tad api[^77] bhedānām asamānānāṃ kathaṃ sāmānyam iti paryanuyoge[^78] tenāpi tadvyatiriktasamānarūpakaraṇopagame[^79] saty aparāparakāryasāmānyaparikalpanātmakam[^80] anavasthānam apratividhānam āsajyeta[^81] | na ca[^82] bhedānām asamānarūpaṃ[^83] pracyaveta[^84] |
 
 nāpi dvitīyapakṣāśrayaṇaṃ[^85] śreyaḥ | na hy anyenānye samānā nāma pratīyante ⟨|⟩ tadvanto[^86] nāma pratīyeran | bhūtavat kaṇṭhe[^87] guṇena ⟨|⟩ anyathā hi yena kenacid[^88] anyena ye kecana samānāḥ pratīyeran pratiniyamanibandhanābhāvāt[^89] |
 
@@ -72,13 +66,19 @@ ekenānekasamavāyinānyenānye[^90] samānāḥ pratīyante | tato nātiprasa�
 
 atha teṣāṃ svāśrayeṣu samānajñānābhidhānavidhānasāmarthyābhāvād[^97] adoṣa eṣaḥ |
 
-nanu sāmānyam api bhedeṣv ekatvānekasamavā `[p. IIA.5]` yābhyām eva samānapratyayāpratyayatayā[^98] parikalpitam | tau[^99] cāvayavyādīnām[^100] api yuṣmābhir[^101] abhyupetāv iti teṣām api tathābhāvaḥ katham apākriyeta[^102] |
+nanu sāmānyam api bhedeṣv ekatvānekasamavāyābhyām eva samānapratyayāpratyayatayā[^98] parikalpitam | tau[^99] cāvayavyādīnām[^100] api yuṣmābhir[^101] abhyupetāv iti teṣām api tathābhāvaḥ katham apākriyeta[^102] |
 
 asāmānyasvabhāvatvān[^103] na te samānajñānahetava[^104] iti cet |
 
-nanu samānajñānahetutve sati sāmānyasvabhāvatā[^105] {|} tasyāṃ ca satyāṃ samānajñānahetutvam iti sthiram[^106] itaretarāśrayatvam[^107] | tathā hy[^108] ekatvādeḥ[^109] samānatvāt[^110] {|} sāmānyābhimatabhāvavad ārabdhadravyāder[^111] api kiṃ na sāmānyarūpateti pa- ryanuyoge[^112] samānapratyayāpratyayatvād[^113] ity uttaram uktavān asi[^114] | tatas tad api samānapratītinimittatvaṃ[^115] nimittasya[^116] samānatvāt samānam avayavyāder api kiṃ na syād ity asmadīye[^117] punaḥ paryanuyoge[^118] saty asāmānyarūpatvād iti bruvāṇaḥ[^119] {|} [^120]katham itaretarāśrayadoṣān muktim āsādayasi ⟨|⟩ etenaitad api prayuktaṃ yad uktam uddyotakareṇa[^121] ⟨|⟩ `[p. IIB.7]` [^122]na[^123] gavi gotvaṃ yena[^124] gotvayogāt {|} prāg gaur evāsāv iti vyarthaṃ gotvaṃ syāt | api tu yadaiva vastu tadaiva gotvena saṃbadhyate | gotvayogāt[^125] prāg vastv eva nāsti ⟨|⟩ na cāvidyamānaṃ gaur iti vā[^126] agaur iti[^127] vā śakyaṃ vyapadeṣṭum iti | tathā hi yadaiva vastu tadaiva[^128] yadi gorūpaṃ[^129] tat[^130] svahetor utpannaṃ kiṃ tasyānyena gotvena | athāgorūpaṃ na tarhi tasyāśvāder[^131] iva gotvena saha saṃbandhaḥ syāt | na hy agor[^132] bhāvo gotvaṃ nāma | tasmān nārthāntaram arthāntarasya[^133] sāmānyam ity asāmānyarūpatayārthāntaratvaṃ vyāptaṃ sāmānyātmatām apahastayatīti[^134] kuto anekāntaḥ | abhinnam eva tarhi sāmānyam[^135] astv[^136] iti[^137] vyatiriktasāmānyanirākaraṇe[^138] dattasāhāyyakaḥ[^139] sāṃkhya idānīṃ pratyavatiṣṭhate | sa evaṃ[^140] vaktavyaḥ | kiṃ nu vai bhavān vyaktīnāṃ sāmānyasaṃjñākaraṇakāma[^141] āhosvid[^142] ātmātiśayapratipādanakāmaḥ | ādye pakṣe na kiṃci `[p. IIA.7]` t kṣīyate[^143] | na hi[^144] vayaṃ nāmni vivadāmahe | dvitīyo 'pi[^145] pakṣo mahatīṃ manorājyasaṃpadam āvedayati | tathā hy atrāpi vikalpadvayam udayate | kiṃ vyaktibhyaḥ sāmānyasyābhedaḥ[^146] | uta vyaktīnāṃ sāmānyād iti |
+nanu samānajñānahetutve sati sāmānyasvabhāvatā[^105] {|} tasyāṃ ca satyāṃ samānajñānahetutvam iti sthiram[^106] itaretarāśrayatvam[^107] | tathā hy[^108] ekatvādeḥ[^109] samānatvāt[^110] {|} sāmānyābhimatabhāvavad ārabdhadravyāder[^111] api kiṃ na sāmānyarūpateti paryanuyoge[^112] samānapratyayāpratyayatvād[^113] ity uttaram uktavān asi[^114] | tatas tad api samānapratītinimittatvaṃ[^115] nimittasya[^116] samānatvāt samānam avayavyāder api kiṃ na syād ity asmadīye[^117] punaḥ paryanuyoge[^118] saty asāmānyarūpatvād iti bruvāṇaḥ[^119] {|} [^120]katham itaretarāśrayadoṣān muktim āsādayasi ⟨|⟩ etenaitad api prayuktaṃ yad uktam uddyotakareṇa[^121] ⟨|⟩ [^122]na[^123] gavi gotvaṃ yena[^124] gotvayogāt {|} prāg gaur evāsāv iti vyarthaṃ gotvaṃ syāt |
 
-ādye[^147] vikalpe[^148] vyaktivad anekatvam anityatvaṃ[^149] ca sāmānyasya syād ⟨|⟩ iti[^150] prayogaḥ | vyaktibhyo yad abhinnaṃ tad anekam anityaṃ ca yathā tāsāṃ prātisvikaṃ[^151] rūpaṃ ⟨|⟩ vyaktibhyaś cābhinnaṃ[^152] sāmānyam iti svabhāvahetuprasaṅgaḥ[^153] | nānaikāntiko hetur ekatvanityatvayoḥ sāmānyasya viruddhadharmādhyāsena vyaktibhyaḥ sukhādibhya iva caitanyasyaikāntena[^154] bhedaprasaṅgāt[^155] | aparasmin punar vikalpe sāmānyavad vyaktīnām[^156] apy ekatvanityatve syātām | prayogaḥ | yad sāmānyād abhinnaṃ na tad bhinnaṃ anityaṃ ca yathā tasyaiva sāmānyatā[^157] | sāmānyād[^158] abhinnam ca vyaktīnāṃ rūpam iti {|} vyāpakaviruddhopalabdhipra `[p. IIB.8]`saṅgaḥ[^159] | na cānekāntaḥ[^160] ⟨|⟩ sāmānyād abhinnaṃ hi sāmānyam eva | tac caikaṃ nityaṃ ceti[^161] kathaṃ tad abhinnaṃ bhinnam anityaṃ ca nāma | evaṃ hi[^162] bruvāṇaḥ sāmānyam evānekam[^163] anityaṃ[^164] ca brūyāt | tasya ca sākṣād ekatvanityatve[^165] pratijñāya punar upadeśāntareṇa[^166] te[^167] eva prativahatīti[^168] kathaṃ nonmattaḥ[^169] | tasmād bhedābhedābhyām avācyaṃ[^170] sāmānyam iti siddham |
+api tu yadaiva vastu tadaiva gotvena saṃbadhyate | gotvayogāt[^125] prāg vastv eva nāsti ⟨|⟩ na cāvidyamānaṃ gaur iti vā[^126] agaur iti[^127] vā śakyaṃ vyapadeṣṭum iti | tathā hi yadaiva vastu tadaiva[^128] yadi gorūpaṃ[^129] tat[^130] svahetor utpannaṃ kiṃ tasyānyena gotvena | athāgorūpaṃ na tarhi tasyāśvāder[^131] iva gotvena saha saṃbandhaḥ syāt | na hy agor[^132] bhāvo gotvaṃ nāma | tasmān nārthāntaram arthāntarasya[^133] sāmānyam ity asāmānyarūpatayārthāntaratvaṃ vyāptaṃ sāmānyātmatām apahastayatīti[^134] kuto anekāntaḥ | abhinnam eva tarhi sāmānyam[^135] astv[^136] iti[^137] vyatiriktasāmānyanirākaraṇe[^138] dattasāhāyyakaḥ[^139] sāṃkhya idānīṃ pratyavatiṣṭhate |
+
+sa evaṃ[^140] vaktavyaḥ | kiṃ nu vai bhavān vyaktīnāṃ sāmānyasaṃjñākaraṇakāma[^141] āhosvid[^142] ātmātiśayapratipādanakāmaḥ | ādye pakṣe na kiṃcit kṣīyate[^143] | na hi[^144] vayaṃ nāmni vivadāmahe | dvitīyo 'pi[^145] pakṣo mahatīṃ manorājyasaṃpadam āvedayati | tathā hy atrāpi vikalpadvayam udayate | kiṃ vyaktibhyaḥ sāmānyasyābhedaḥ[^146] | uta vyaktīnāṃ sāmānyād iti |
+
+ādye[^147] vikalpe[^148] vyaktivad anekatvam anityatvaṃ[^149] ca sāmānyasya syād ⟨|⟩ iti[^150] prayogaḥ | vyaktibhyo yad abhinnaṃ tad anekam anityaṃ ca yathā tāsāṃ prātisvikaṃ[^151] rūpaṃ ⟨|⟩ vyaktibhyaś cābhinnaṃ[^152] sāmānyam iti svabhāvahetuprasaṅgaḥ[^153] | nānaikāntiko hetur ekatvanityatvayoḥ sāmānyasya viruddhadharmādhyāsena vyaktibhyaḥ sukhādibhya iva caitanyasyaikāntena[^154] bhedaprasaṅgāt[^155] | aparasmin punar vikalpe sāmānyavad vyaktīnām[^156] apy ekatvanityatve syātām | prayogaḥ | yad sāmānyād abhinnaṃ na tad bhinnaṃ anityaṃ ca yathā tasyaiva sāmānyatā[^157] | sāmānyād[^158] abhinnam ca vyaktīnāṃ rūpam iti {|} vyāpakaviruddhopalabdhiprasaṅgaḥ[^159] |
+
+na cānekāntaḥ[^160] ⟨|⟩ sāmānyād abhinnaṃ hi sāmānyam eva | tac caikaṃ nityaṃ ceti[^161] kathaṃ tad abhinnaṃ bhinnam anityaṃ ca nāma | evaṃ hi[^162] bruvāṇaḥ sāmānyam evānekam[^163] anityaṃ[^164] ca brūyāt | tasya ca sākṣād ekatvanityatve[^165] pratijñāya punar upadeśāntareṇa[^166] te[^167] eva prativahatīti[^168] kathaṃ nonmattaḥ[^169] | tasmād bhedābhedābhyām avācyaṃ[^170] sāmānyam iti siddham |
 
 nanv[^171] ayam[^172] anaikāntiko hetuḥ | yady api hi sāmānyaṃ bhedābhedābhyāṃ[^173] kevalābhyām avācyaṃ[^174] tathāpi nāvastu[^175] prakārāntarasyāpy ubhayātmatālakṣaṇasya[^176] saṃbhavāt | bhinnābhinnam eva hi sāmānyaṃ jainajaiminīyāḥ[^177] pratijānate | yad āhuḥ |
 
@@ -86,7 +86,7 @@ nanv[^171] ayam[^172] anaikāntiko hetuḥ | yady api hi sāmānyaṃ bhedābhed
 śokapramodamādhyasthyaṃ[^180] jano yāti sahetukam |⟨|⟩
 
 [^181]na sāmānyātmanodeti na vyeti vyaktam anvayāt |  
-vyety udeti viśeṣeṇa sahaikatrodayādima `[p. IIA.8]` t[^182] |⟨|⟩
+vyety udeti viśeṣeṇa sahaikatrodayādimat[^182] |⟨|⟩
 
 [^183]yathā kalmāṣavarṇasya yatheṣṭhaṃ[^184] varṇanigrahaḥ[^185] |  
 citratvād vastuno 'py evaṃ bhedābhedāvadhāraṇā[^186] ||
@@ -133,7 +133,7 @@ kathaṃ tarhi jvālādiviṣayāyāḥ pratyabhijñāyāḥ[^229] pratyakṣāy
 
 *jātinirākṛtir iyaṃ jitāripādānām[^242] ||*
 
-[^1]: Dieser Text gehört wie wahrscheinlich auch der folgende zur Sammlung der vādasthānas Jitāris. Er ist bereits von TUCCI 1930 und von IYENGAR 1952 ediert worden. TUCCIs Text weist mehrere Lücken auf und gibt viele von IYENGARs Manuskript abweichende Lesarten. IYENGAR hat in seiner Edition TUCCIs Edition benutzt, hat jedoch die abweichenden Lesarten nicht verzeichnet. Das vorliegende Manuskript kommt in seinen Lesarten TUCCIs Manuskript sehr nahe, weist aber nicht die dort vorhandene Lücke (57.27; vgl. IYENGAR 76.4-77.15) auf. Dafür bricht der Text 58.14 (TUCCI) bzw. 79.5 (IYENGAR) ab. Möglicherweise befindet sich der Schluß des Textes auch unter den unlesbaren Teilen des Manuskripts. Der erhaltene Text umfaßt die Folios IB|2|9; IA|2|9; IIB|4; IIA|4; IIB|5; IIA|5; IIB|7; IIA|7; IIB|8; IIA|8. \[...\]Für die folgende Edition wurden die Lesarten des vorliegenden Manuskripts zur Grundlage genommen, die sich in vielen Fällen mit TUCCIs Text decken. Dem letzten Teil, der im Manuskript nicht mehr erhalten ist, wurde TUCCIs Text zugrundegelegt. Das gleiche Prinzip gilt beim Gebrauch der Daṇḍas. IYENGARs Text ist an vielen Stellen ausführlicher und bringt einfachere Lesarten. Bühnemann 1982, pp. 17-18.
+[^1]: Dieser Text gehört wie wahrscheinlich auch der folgende zur Sammlung der vādasthānas Jitāris. Er ist bereits von TUCCI 1930 und von IYENGAR 1952 ediert worden. TUCCIs Text weist mehrere Lücken auf und gibt viele von IYENGARs Manuskript abweichende Lesarten. IYENGAR hat in seiner Edition TUCCIs Edition benutzt, hat jedoch die abweichenden Lesarten nicht verzeichnet. Das vorliegende Manuskript kommt in seinen Lesarten TUCCIs Manuskript sehr nahe, weist aber nicht die dort vorhandene Lücke (57.27; vgl. IYENGAR 76.4-77.15) auf. Dafür bricht der Text 58.14 (TUCCI) bzw. 79.5 (IYENGAR) ab. Möglicherweise befindet sich der Schluß des Textes auch unter den unlesbaren Teilen des Manuskripts. Der erhaltene Text umfaßt die Folios IB|2|9; IA|2|9; IIB|4; IIA|4; IIB|5; IIA|5; IIB|7; IIA|7; IIB|8; IIA|8. [...] Für die folgende Edition wurden die Lesarten des vorliegenden Manuskripts zur Grundlage genommen, die sich in vielen Fällen mit TUCCIs Text decken. Dem letzten Teil, der im Manuskript nicht mehr erhalten ist, wurde TUCCIs Text zugrundegelegt. Das gleiche Prinzip gilt beim Gebrauch der Daṇḍas. IYENGARs Text ist an vielen Stellen ausführlicher und bringt einfachere Lesarten. Bühnemann 1982, pp. 17-18.
 [^2]: mañjuśriye T
 [^3]: °kumbhād Konjektur T
 [^4]: abhisi° T

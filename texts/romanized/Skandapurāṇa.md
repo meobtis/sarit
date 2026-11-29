@@ -5,25 +5,21 @@ buddhist: false
 language: sa
 sarit_id: skandapurana-iast
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/skandapurana.xml
-script: romanized
+script: iast
 transliterated_from: texts/devanagari/Skandapurāṇa.md
 transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
-  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are
-    written | and ||.
-source_edition: 'Adriaensen, R., H.T. Bakker and H. Isaacson (ed.). The Skandapurāṇa. Vol. I. Adhyāyas
-  1-25. Critically Edited with Prolegomena and English Synopsis. Groningen: Egbert Forsten, 1998'
+  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
+source_edition: 'Adriaensen, R., H.T. Bakker and H. Isaacson (ed.). The Skandapurāṇa. Vol. I. Adhyāyas 1-25. Critically Edited with Prolegomena and English Synopsis. Groningen: Egbert Forsten, 1998'
 contributors:
 - 'Conversion from the original TeX-files: Peter Pasedach'
 funder: NWO
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
 ---
 
 # Skandapurāṇa
@@ -6165,7 +6161,7 @@ prācetasātmajasyemaṃ yajñaṃ gaccha vināśaya |
 bhadrakālyā sahāśu tvametatkṛtyaṃ gaṇeśvara || 19 ||
 
 tato 'sya bhagavāndevo gaṇeśānkāmarūpiṇaḥ |  
-- - - - - - - - - - - - - - - - || 20 ||
+\- - - - - - - - - - - - - - - - || 20 ||
 
 pasparśa bāhuṃ samyaktu tasmiñjātā mahābalāḥ |  
 koṭyastā navatiścaiva śataṃ caiva tadā prabhoḥ |  
@@ -6793,8 +6789,8 @@ sarvaprāṇabhṛtāṃ devīṃ prāṇāpaharaṇe śubhām || 198 ||
 sāpi tatkāryakaraṇe niyuktā brahmaṇā svayam |  
 † udvavāha sadeveśā sadodyuktā tvayā mayā† || 199 ||
 
-- - - - - - - - - - - - - - - - |  
-- - - - - - - - - - - - - - - - || 200 ||
+\- - - - - - - - - - - - - - - - |  
+\- - - - - - - - - - - - - - - - || 200 ||
 
 ya imaṃ dakṣayajñasya vidhvaṃsanamanuttamam |  
 bhadreśvarapratiṣṭhāṃ ca dakṣānugrahameva ca || 201 ||
@@ -7304,7 +7300,7 @@ agamatparamāṃ tuṣṭimidaṃ covāca susvaram || 8 ||
 devyuvāca |
 
 tvaṃ guruḥ sarvalokasya pūjyo bhartā mamaiva ca |  
-- - - - - - - - - - - - - - - - || 9 ||
+\- - - - - - - - - - - - - - - - || 9 ||
 
 iti teneṣṭavacasā tuṣṭo devyāḥ pinākadhṛk |  
 vareṇa cchandayāmāsa tayaiṣo 'bhyarthito varaḥ || 10 ||
@@ -10203,7 +10199,7 @@ provāca karuṇāviṣṭasteṣāmeva śubhepsayā || 37 ||
 śuśrūṣitaḥ purā viprairyuṣmābhirahamādarāt |  
 karmaṇā tena cedānīm - - - - - - - - || 38 ||
 
-- - - - - - - - govadhyākṛtaśāpitāḥ |  
+\- - - - - - - - govadhyākṛtaśāpitāḥ |  
 vyādhatvamiha samprāptāḥ kutsitaṃ hiṃsravṛttimat || 39 ||
 
 sā ca gauḥ pitṛkāryeṇa bhakṣitā vo na hiṃsayā |  
@@ -10304,7 +10300,7 @@ brahmavadhyābhayādghorātpitaraṃ paripṛṣṭavān || 70 ||
 
 provāca na bhayaṃ te 'sti brahmavadhyā kutastava |  
 jātyantaraśataṃ gatvā - - - - - - - - |  
-- - - - - - - - dṛṣṭametatsvayambhuvā || 71 ||
+\- - - - - - - - dṛṣṭametatsvayambhuvā || 71 ||
 
 tato 'haṃ parayā bhaktyā pitṛśuśrūṣaṇe rataḥ |  
 anayā bhāryayā sārdhaṃ sthito vai bahulāḥ samāḥ || 72 ||
@@ -10603,7 +10599,7 @@ tasya patnī sudharmābhūnnāmnā rūpavatī dṛḍham || 53 ||
 kathayanti hi tāṃ devāḥ siddhāśca saha cāraṇaiḥ |  
 asamā rūpato 'nyābhistriṣu lokeṣu bhāminī || 54 ||
 
-- - - - - - - - - - - - - - - - |  
+\- - - - - - - - - - - - - - - - |  
 na ca tasyāḥ śubhāpāṅgyā antaraṃ sa bubodha ha |  
 yasminkāle bhavettasyā virahaḥ patinā saha || 55 ||
 
@@ -12692,7 +12688,7 @@ ajeyā sarvabhūtānāṃ mahāyogā mahādyutiḥ |
 vicariṣyasi lokāṃstvaṃ sarvatrāpratighātinī || 34 ||
 
 imāśca devatāḥ sarvāstvatprasādādanindite |  
-- - - - - - - - - - - - - - - - || 35 ||
+\- - - - - - - - - - - - - - - - || 35 ||
 
 bhaktyā balyupahāraiśca pūjayiṣyanti mānavāḥ |  
 varadā cāpi bhaktānāṃ bhaviṣyasi sadānaghe || 36 ||

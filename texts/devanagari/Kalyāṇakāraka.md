@@ -5,29 +5,23 @@ buddhist: false
 language: sa
 sarit_id: ugraditya-kalyanakaraka
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/ugraditya-kalyanakaraka.xml
-script: devanagari
+script: deva
 author: Ugrāditya
-source_edition: 'Śāstrī, Vardhamāna Pārśvanātha (ed.). Ugrādityācāryakṛta Kalyāṇakāraka (rāṣṭrabhāṣānuvādasahita).
-  Solāpura: Seṭha Goviṃdajī Rāvajī Dośī, 1940 (Sakhārāma Nemacaṃda Graṃthamālā)'
+source_edition: 'Śāstrī, Vardhamāna Pārśvanātha (ed.). Ugrādityācāryakṛta Kalyāṇakāraka (rāṣṭrabhāṣānuvādasahita). Solāpura: Seṭha Goviṃdajī Rāvajī Dośī, 1940 (Sakhārāma Nemacaṃda Graṃthamālā)'
 contributors:
 - 'Data entry by: Aurorachana, Auroville'
 - 'Prepared for SARIT by: Liudmila Olalde'
-funder: The transcription was made possible through funding from the European Union’s Horizon 2020 research
-  and innovation programme under grant agreement No. 639363.
+funder: The transcription was made possible through funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement No. 639363.
 copyright: Copyright 2018 SARIT and Dagmar Wujastyk
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
 ---
 
 # Kalyāṇakāraka
 
 ## कल्याणकारकम्
-
-`[p. 1]`
 
 ## ⟨अथ प्रथमः परिच्छेदः ।⟩
 
@@ -39,8 +33,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 साक्षादकारणजगत्त्रितयैकवंधुः ॥ १ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 2]`
 
 ### भगवान् आदिनाथसे प्रार्थना ।
 
@@ -70,8 +62,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शीतांतितापहिमवृष्टिनिपीडितानां  
 कालक्रमात्कदशनाशनतत्पराणाम् ॥ ५ ॥
 
-`[p. 3]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 नानाविधामयभयादतिदुःखिताना--  
@@ -99,8 +89,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 4]`
-
 ### आयुर्वेदशास्त्रका परम्परागमनक्रम
 
 दिव्यध्वनिप्रकटितं परमार्थजातं  
@@ -123,8 +111,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रोद्यत्तरंगनिसृताल्पसुशीकरं वा  
 वक्ष्यामहे सकललोकहितैकधाम  
 कल्याणकारकमिति प्रथितार्थयुक्तम् ॥ ११ ॥
-
-`[p. 5]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -153,8 +139,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 6]`
-
 केचित्पुनः स्वगृहमान्यगुणाः परेषां  
 दुष्यंत्यशेषविदुषां न हि तत्र दोषः  
 पापात्मनां प्रकृतिरेव परेष्वसूया--  
@@ -176,9 +160,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सर्वज्ञवक्त्रनिसृतं गणदेवलब्धं  
 पश्चाम्महामुनिपरंपरयावतीर्णम् ॥ १७ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^1] `[p. 7]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^1]
 
 ### वैद्यशद्वकी व्युत्पत्ति
 
@@ -207,8 +189,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 8]`
-
 ### आयुर्वेदाध्ययनयोग्य शिष्य ।
 
 राजन्यविप्रवरवैश्यकुलेषु कश्चि--  
@@ -235,8 +215,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शास्त्रार्थिनां सततमेवमुदाहृतानि ॥ २३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 9]`
 
 ### वैद्यशास्त्रका प्रधानध्येय ।
 
@@ -265,8 +243,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 10]`
-
 तेषां क्रिया प्रतिदिनं क्रियते भिषग्भि--  
 रायुर्वयोऽग्निबलसत्वसुदेशसात्म्यम्  
 विख्यातसत्प्रकृतिभेषजदेहरोगान्  
@@ -292,8 +268,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 11]`
-
 ### चिकित्सापध्दति
 
 प्रश्नैर्निमित्तविधिना शकुनागमेन  
@@ -318,8 +292,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तोये निमज्जनमथातुरनाशहेतुः ॥ ३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 12]`
 
 ### रिष्ट सूचकदूतलक्षण ।
 
@@ -352,8 +324,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 13]`
-
 मार्जारसर्पशशशल्यककाष्ठधारा--  
 ण्यग्निर्वराहमहिषा नकुलाः शुगालाः  
 रक्ताः स्रजस्समलिना रजकस्यं भाराः  
@@ -379,8 +349,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्राप्यातुरं प्रवरलक्षणलक्षितांगम्  
 दृष्ट्वा विचार्य परमायुरपीह वैद्यो  
 यातं कियत्कियदनागतमेव पश्येत् ॥ ४० ॥
-
-`[p. 14]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -417,7 +385,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तस्याधिकं धनमतीव च दीर्घमायुः ॥ ४६ ॥
 
 इत्येवंसकलसुलक्षणैः पुमांस्या--  
-द्दीर्घायुस्तदपरमर्धमायुरर्धैः `[p. 15]`  
+द्दीर्घायुस्तदपरमर्धमायुरर्धैः  
 हीनायुर्विदितविलक्षणस्य साक्षा--  
 त्तत्स्वास्थ्यं प्रवरवयो विचार्यतेऽतः ॥ ४७ ॥
 
@@ -432,16 +400,12 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 16]`
-
 इति जिनशक्त्रनिर्गतसुशास्त्रमहांबुनिधेः  
 सकलपदार्थविस्तृततरंगकुलाकुलतः  
 उभयभवार्थसाधनतटद्वयभासुरतो  
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ ४९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 17]`
 
 ## अथ द्वितीयः परिच्छेदः ।
 
@@ -471,9 +435,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स१माग्निधातुत्वमदोषविभ्रमो । मलक्रियात्मेंद्रियसुप्रसन्नता ।  
 मनःप्रसादश्च नरस्य सर्वदा । तदेवमुक्तं व्यवहारजं खलु ॥ ४ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^2] `[p. 18]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^2]
 
 ### साम्य विचार
 
@@ -504,9 +466,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### अवस्था+ओंके कार्य
 
 दशेति बाल्यं परिवृद्धिरुद्धतं । युवत्वमन्यच्च सहैवमेव यत् ।  
-त्वग१स्थिशुक्तामलविक्रमाधिकः । प्रधानबुद्धीद्रिंय सन्निवर्तनत् ॥ ९ ॥
-
-[^3] `[p. 19]`
+त्वग१स्थिशुक्तामलविक्रमाधिकः । प्रधानबुद्धीद्रिंय सन्निवर्तनत् ॥ ९ ॥[^3]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -530,8 +490,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 गुणोपि मंदानिलपित्तसत्कफैः । क्रमेण तेषामिह वक्ष्यते क्रिया ॥ १२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 20]`
 
 ### विबमाग्नि आदि की चिकित्सा
 
@@ -564,9 +522,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### बलोत्पत्तिके अंतरंग कारण
 
 स्वकर्मणामौपशमात् क्षयादपि । क्षयोपशम्यादपि नित्यमुत्तमम् ।  
-सुसत्वमुद्यत्पुरुषस्य जायते । परीषहान्यो सहते सुसत्ववान् ॥ १७ ॥
-
-[^4] `[p. 21]`
+सुसत्वमुद्यत्पुरुषस्य जायते । परीषहान्यो सहते सुसत्ववान् ॥ १७ ॥[^4]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -603,8 +559,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 22]`
-
 ### अनूपदेश लक्षण ।
 
 य एवमुक्तः स च जांगलस्ततः पुनस्तथानूपविधानमुच्यते ।  
@@ -635,9 +589,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 अतीव च स्थूलशरीरवृत्तयः कफाधिका वातकृतामयान्विताः ॥ ३३ ॥
 
 ततश्च तेषां कफवातयोः क्रिया सदैव वैद्यैः क्रियतेऽत्र निश्चितैः  
-इतीत्थमानूपविधिः प्रकीर्तितः तथैव साधारणलक्षणे कथा ॥ ३४ ॥
-
-[^5] `[p. 23]`
+इतीत्थमानूपविधिः प्रकीर्तितः तथैव साधारणलक्षणे कथा ॥ ३४ ॥[^5]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -654,8 +606,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ततश्च साधारणमेव शोभनं यतश्च देशद्वयलक्षणेक्षितम् ।  
 जनास्सुखं तत्र वसंति संततं क्रमात्सुसात्म्यक्रम उच्यतेऽधुना ॥ ३८ ॥
-
-`[p. 24]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -678,8 +628,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 इति प्रयत्नाद्वरसात्म्यलक्षणं निगद्य पुंसां प्रकृतिः प्रवक्ष्यते ।  
 विचार्य सम्यक् सह गर्भलक्षणम् प्रतीतजातित्मरणादिहेतुभिः ॥ ४१ ॥
 
-`[p. 25]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### ऋतुमती स्त्री केनियम ।
@@ -691,7 +639,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### गर्भाधानक्रम ।
 
-विवर्जयेत्तां च दिनत्रयं पतिः । ततश्चतुर्थेऽहनि तोयगाहनैः ॥  
+विवर्जयेत्तां च दिनत्रयं पतिः । ततश्चतुर्थेऽहनि तोयगाहनैः ॥
+
 शुभाभिषिक्तां कृतमंगलोज्वलां । सतैलमुष्णां कृशरान्नभोजनीम् ॥ ४३ ॥
 
 स्वयं घृतक्षीरगुडप्रमेलितं--प्रभूतवृष्याधिकभक्ष्यभोजनः ।  
@@ -709,8 +658,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 तृतीयरात्रौ म्रियतेऽथवा पुनः सगद्गदोंधो बधिरोऽतिमिम्मिनः  
 स्वभावतः क्रूरतरोऽपि वाऽभवेत् ततश्चतुर्थेऽहनि बीजमावहेत् ॥ ४७ ॥
-
-`[p. 26]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -738,9 +685,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### शरीरवृद्धिकेलि+ए षट्पर्याप्ति ।
 
 ततस्तदाहारशरीरविश्रुतस्स्वकेंद्रियोच्छ्वासमनोवचांस्यपि ।  
-प्रधानपर्याप्तिगणास्तु वर्णितो यथाक्रमाज्जीवशरीरवद्धये ॥ ५१ ॥
-
-[^6] `[p. 27]`
+प्रधानपर्याप्तिगणास्तु वर्णितो यथाक्रमाज्जीवशरीरवद्धये ॥ ५१ ॥[^6]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -765,9 +710,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सशुषिरमुत्तमांगमुपलभ्य मुहुः स्फुरणं च मासतो ।  
 नवदशमासतो निजनिजविनिर्गमनं विकृतीस्ततोऽन्यथा ॥ ५४ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^7] `[p. 28]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^7]
 
 ### गर्भस्थ बालककी पोषणविधि ।
 
@@ -795,8 +738,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सुषिरमधोमुखं गुदसमीपविवर्ति निरीक्षणासहं ।  
 कथयितुमप्ययोग्यमधिगच्छति कर्मवशात्सगर्भजः ॥ ५८ ॥
 
-`[p. 29]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शरीरलक्षणकथन प्रतिज्ञा ।
@@ -814,8 +755,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ ६० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 30]`
 
 ## अथ तृतीयः परिच्छेदः ।
 
@@ -838,9 +777,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 नाभेः समंता२दिह विंशतिश्च तिर्यक्चतस्त्रश्च धमन्य उक्ताः ।  
 नित्यं तथा षोडश कंदराणि रिक्तां च कूर्चानि षडेवमाहुः ॥ ३ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^8] [^9] `[p. 31]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^8] [^9]
 
 ### मांसरज्जु आदि की गणना ।
 
@@ -866,9 +803,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### वसा आदिकका प्रमाण ।
 
 सम्यक्त्रायोऽप्यंजलयो वसायाः । पित्तं कफश्च प्रसृ४तिश्च देहे ।  
-प्रत्येकमेकं षडिह प्रदिष्टा । रक्तं तथार्धाढ५कमात्रयुक्तम् ॥ ७ ॥
-
-[^10] [^11] `[p. 32]`
+प्रत्येकमेकं षडिह प्रदिष्टा । रक्तं तथार्धाढ५कमात्रयुक्तम् ॥ ७ ॥[^10] [^11]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -901,9 +836,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### शरीरका अशुचित्व प्रदर्शन
 
 एवं स्रवद्भिन्नघटोप्रमानो देहो नवद्वारगलन्मलाढ्यः ।  
-स्वेदं वमत्युत्कटरोमकूपैर्यूकासलिक्षाष्टपदाश्च तज्जाः ॥ १२ ॥
-
-[^12] `[p. 33]`
+स्वेदं वमत्युत्कटरोमकूपैर्यूकासलिक्षाष्टपदाश्च तज्जाः ॥ १२ ॥[^12]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -935,8 +868,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 34]`
-
 ### प्रकृतिकी उत्पत्ति
 
 निर्दिश्य जातिस्मरलक्षणत्वं वक्ष्यामहे सत्प्रकृतिं यथाक्रमात् ।  
@@ -956,8 +887,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 धैर्येण हीनोऽस्थिरबुद्धिरल्पः स्वप्ने च शैलाग्रनभोविहारी ॥ २० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 35]`
 
 ### पित्तप्रकृतिके मनुष्यका लक्षण
 
@@ -983,12 +912,11 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्रीमान् मृदंगांबुदसिंहघोषः स्निग्धः स्थिरः सन्मधुरप्रियश्च ।  
 माधुर्यवीर्याधिकधैर्ययुक्तः कातः सहिष्णुर्व्यसनैर्विहीनः ॥ २६ ॥
 
-शिक्षाकलावानपि शीघ्रमेव ज्ञातुं न शक्तः सुभगः सुनेत्रः ॥  
+शिक्षाकलावानपि शीघ्रमेव ज्ञातुं न शक्तः सुभगः सुनेत्रः ॥
+
 हंसाढ्यपद्मोत्पलषण्डवापीस्रोतस्विनीः पश्यति संप्रसुप्तः ॥ २७ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^13] `[p. 36]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^13]
 
 ### क्षेत्रलक्षण कथन--पतिज्ञा ।
 
@@ -1012,8 +940,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 सुस्वादुतोयं सुसमं सुरूपं साधारणं सर्वरसायनाढ्यम् ।  
 क्षेत्रं सुकृष्णं मृदुसप्रसन्नं ज्ञेयं सदा ह्यौषधसंग्रहाय ॥ ३२ ॥
-
-`[p. 37]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -1044,8 +970,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मात्राधिकं ह्यौषधमत्र दत्तं । कुर्यादजीर्णं विषमाग्नितां च ॥ ३६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 38]`
 
 ### औषध प्रयोग विधान ।
 
@@ -1080,8 +1004,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्थूलस्य कार्श्यं करणीयमत्र रूक्ष्यौषधैर्भोजनपानकाद्यैः ।  
 स्निग्धैस्तथा पुष्टिकरैःकृशस्य पथ्यैस्सदा मध्यमरक्षणं स्यात् ॥ ४१ ॥
 
-`[p. 39]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### साध्यासाध्य विचार
@@ -1112,8 +1034,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 40]`
-
 ### स्वास्थ्य बाधक कारणोंका परिहार ।
 
 अत्यम्लरूक्षाधिकभोजनाति--व्यायामवातातपमैथुनानि ।  
@@ -1142,8 +1062,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 41]`
-
 ### पित्तका स्थान ।
 
 पक्वाशयामाशययोस्तु मध्ये हृद्वत्क्वचित्प्रोक्तयकृत्प्लिहासु ।  
@@ -1156,8 +1074,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शोणीकटीवंक्षणगुप्तदेशे । वायुः स्थितः सर्वशरीरसारी ।  
 दोषांश्च धातून् नयति स्वभावात् । दुष्टः स्वयं दूषयतीह देहम् ॥ ५१ ॥
 
-`[p. 42]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रकुपित दोष सबको कोपन करता है ।
@@ -1166,8 +1082,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तेषां प्रकोपानिह शास्त्रमार्गाद्वक्षामहे व्याधिसमुद्भवार्थान् ॥ ५२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 43]`
 
 ### दोषप्रकोपोपशम के प्रधानकारण
 
@@ -1188,8 +1102,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 रूक्षन्नपानैरतिशीतलैर्वा वातःप्रकोपः समुपैति नित्यम् ॥ ५६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 44]`
 
 ### पित्तप्रकोप के कारण
 
@@ -1214,15 +1126,14 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### दोषोंके भेद
 
 प्रत्येकसंयोगसमूहभंगैः पुंसो२ दशैवात्र भवंति दोषाः ।  
-रक्तंच दोषैस्सह संविभाज्यं धातुस्तथा दूषकदूष्यभावात् ॥ ६१ ॥
-
-[^14] [^15] `[p. 45]`
+रक्तंच दोषैस्सह संविभाज्यं धातुस्तथा दूषकदूष्यभावात् ॥ ६१ ॥[^14] [^15]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रकुपितदोषोंका लक्षण
 
-तेषां प्रकोपादुदरे सतोदः । संचारकः साम्लकदाहदोषाः ॥  
+तेषां प्रकोपादुदरे सतोदः । संचारकः साम्लकदाहदोषाः ॥
+
 हृल्लासतारोचकताच दोषास्ससंख्यानतो लक्षणमुच्यतेऽतः ॥ ६२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -1241,8 +1152,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 उष्मातिशोषातिविमोहदाहधूमायनारोचकरोषातापाः  
 देहोष्मतास्वेदबहुप्रलापाः पित्तग्रकोपे प्रभवंति रोगाः ॥ ६५ ॥
-
-`[p. 46]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -1269,8 +1178,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 47]`
-
 ### अंतिमकथन ।
 
 इति जिनवक्त्रनिर्गतसुशास्त्रमहांबुनिधेः ।  
@@ -1279,8 +1186,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ ६९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 48]`
 
 ## अथ चतुर्थः परिच्छेदः ।
 
@@ -1304,9 +1209,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 अन्योऽनन्यतरोऽव्यतिक्रमगतिः सूक्ष्मोऽविभागी पुनः ।  
 सोऽयं स्यात्समयोऽप्यमूर्तगुणवानावर्तनालक्षणः ॥ २ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^16] `[p. 49]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^16]
 
 सोऽयं स्याद्विविधोऽनुमानविषयो रूपाद्यपेतोऽक्रियो  
 लोकाकाशसमस्तदेशनिचितोप्येकैक एवाणुकः  
@@ -1331,9 +1234,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मासाद्वादश षड्च ते ऋतुगणाः चैत्रादिकेषु क्रमात् ।  
 द्वे चैवाप्ययने तयोर्मिलितयोर्यर्षं हि संज्ञाकृता ॥ ५ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^17] `[p. 50]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^17]
 
 ### ऋतुविभाग ।
 
@@ -1354,8 +1255,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 51]`
-
 ### दोषों का संचयप्रकोप ।
 
 श्लेष्मा कुप्यति सद्वसंतसमये हेमंतकालार्जितः ।  
@@ -1368,18 +1267,15 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **विशेष**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 52]`
-
 ### प्रकुपित दोषोंसे व्याधिजनन क्रम ।
 
 क्रुद्धास्ते प्रसरंति रक्तसहिता दोषास्तथैकैकशो ।  
 द्वौद्वौ वाप्यथवा त्रयस्त्रय इमे चत्वार एवात्र वा ।  
-अन्योन्याश्रयमाप्नुवंति विसृता व्यक्तिप्रपन्नाः पुनः ॥  
+अन्योन्याश्रयमाप्नुवंति विसृता व्यक्तिप्रपन्नाः पुनः ॥
+
 ते व्याधिं जनयंति कालवशगाः षण्णां यथोक्तं बलम् ॥ ९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 53]`
 
 सम्यक्संचयमत्र कोपमखिलं पंचादशोत्सर्पणम् ।  
 चान्योन्याश्रयणं निजप्रकटितं व्यक्तिप्रभेदं तथा ।  
@@ -1395,8 +1291,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सम्यक्शोधनमादरादिति मतं स्वस्थस्य संरक्षणम् ॥ ११ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 54]`
 
 ### वसंत ऋतुमें हित ।
 
@@ -1425,8 +1319,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 55]`
-
 ### शिशिर ऋतुमें हित ।
 
 अम्लक्षीरकषायतिक्तलवणप्रस्पष्टमुष्णाधिकं ।  
@@ -1452,8 +1344,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ज्ञात्वा सात्म्यबलं सुखासनतले स्वच्छे स्थिरस्तत्परः  
 क्षिप्रं कोष्णमथ द्रवोत्तरतरं सर्वर्तुसाधारणम् ॥ १७ ॥
 
-`[p. 56]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भोजन समय में अनुपान
@@ -1474,8 +1364,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 भुक्तं शुष्कमजीर्णतामुपगतं बाधाकरं देहिनाम् ॥ १९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 57]`
 
 ### शालि+आदि के गुण कथन
 
@@ -1504,8 +1392,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 उक्ताः सोष्णकुलुत्थकाः कफमरुद्व्याधिप्रणाशास्तु ते ।  
 गुल्माष्ठींलयकृत्प्लिहाविघटनाः पित्तासृगुद्रेकिणः ॥ २२ ॥
 
-`[p. 58]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### माब आदि के गुण ।
@@ -1525,8 +1411,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सर्वेषां प्रकृतिस्वदेशसमयव्याधिक्रमाद्योजनं ॥ २४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 59]`
 
 ### तिल आदिके गुण ।
 
@@ -1555,9 +1439,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्तेषां मूलत+एव साधु फलपर्यंतं विधास्यामहे ॥
 
 मूलान्यत्र मृणालमूलकलसत्प्रख्यातनालीदला--।  
-श्चान्ये चालुकयुक्तपिण्डमधुगंगाह१स्तिशूकादयः ॥ २७ ॥
-
-[^18] `[p. 60]`
+श्चान्ये चालुकयुक्तपिण्डमधुगंगाह१स्तिशूकादयः ॥ २७ ॥[^18]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -1580,8 +1462,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मृष्टाः पुष्टिकरा विषप्रशमना वातामयेभ्यो हिताः ॥ २९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 61]`
 
 ### वंशाग्र आदि अंकुरशाकगुण ।
 
@@ -1611,8 +1491,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 62]`
-
 ### गुह्याक्षी आदि पत्र शाकगुण
 
 गुह्याक्षी सकुसुंभ शाकलवणीराज्याजिगंधादयो ।  
@@ -1638,9 +1516,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वातश्लेष्मकराणि पित्तरुधिरे शांतिप्रदान्यादरात् ।  
 कुक्षौ ये क्रिमयो भवंति नितरां तान् पातयंति स्फुटं ॥ ३५ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^19] `[p. 63]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^19]
 
 ### पंचलवणगिण का गुण
 
@@ -1669,8 +1545,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पित्तघ्नाः कफनाशनाः क्रिमिहराः कुष्ठे हिता वातलाः  
 कासश्वासविषज्वरप्रशमना रक्ते च पथ्यास्सदा ॥ ३८ ॥
 
-`[p. 64]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### गृध्रादिवृक्षज फलशाकगुण ।
@@ -1698,9 +1572,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तुंबीबिंबलताफलप्रभृतयो मृष्टाः सुपुष्टिप्रदा ॥
 
 श्लेष्मोद्रेककरास्सुशीतलगुणा पित्तेऽतिरक्ते हिताः ।  
-किंचिद्वातकरा बहिर्गतमलाः पथ्यातिवृष्यास्तथा ॥ ४१ ॥
-
-[^20] `[p. 65]`
+किंचिद्वातकरा बहिर्गतमलाः पथ्यातिवृष्यास्तथा ॥ ४१ ॥[^20]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -1727,8 +1599,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 क्षुद्रारुष्करसत्परूषकुतुलक्यादिद्रुमाणां फला-  
 न्यत्यंतं मलसंग्रहाणि शिशिराण्युक्तानि पित्ते कफे ॥ ४४ ॥
-
-`[p. 66]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -1757,8 +1627,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 अत्रादौ तोयमेव प्रकटयितुमतः प्रक्रमः प्राणिनां हि ।  
 प्राणं बाह्यं द्रवाणांमपि परममहाकारणं स्वप्रधानम् ॥ ४७ ॥
 
-`[p. 67]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अंत्यमंगल ।
@@ -1770,8 +1638,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिमं जगदेकहितम् ॥ ४८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 68]`
 
 ## अथ पंचमपरिच्छेदः ।
 
@@ -1796,8 +1662,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निजगुणरचनेयं गौणमुख्यप्रभेदात् ॥ २ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 69]`
 
 ### अथ जलवर्गः ।
 
@@ -1831,8 +1695,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 70]`
-
 ### अग्निगुणधिक्यभूमि एवं वहांका जलस्वरूप ।
 
 बहुविधवरवर्णात्यंतधातूष्णयुक्ता ।  
@@ -1861,9 +1723,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 गिरिगहनकुदेशोत्पन्नपत्रादिजुष्टं ।  
 परिहृतमितिचोक्तं दोषजालैरुपेतम् ॥ ८ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^21] `[p. 71]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^21]
 
 ### जलका स्पर्श व रूप दोष ।
 
@@ -1903,8 +1763,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दिनकरकरतप्तं चंद्रपादैर्निशीथे ।  
 परिकलितमनेकैश्शोधितं गालितं तत् ॥ १२ ॥
 
-`[p. 72]`
-
 जलजदललवंगोशीरसच्चंदनाद्यै--।  
 र्हिमकरतुटिकुष्ठप्रस्फुरन्नागपुष्पैः ॥
 
@@ -1937,8 +1795,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्वसनकसनमेदश्लेष्मवातामनाशं ।  
 ज्वरहरमपि चोक्तम् शोधनं दीपनं च ॥ १६ ॥
 
-`[p. 73]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सिद्धान्नपानवर्गः ।
@@ -1963,9 +1819,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 बहलगुरुतराख्यं बल्यमत्यंतपथ्यं ।  
 क्रिमिजननविषघ्नं मण्ड१माहुर्मुनींद्राः ॥ १८ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^22] `[p. 74]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^22]
 
 ### मुद्गयूष गुण ।
 
@@ -1995,9 +1849,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पय इति बहुनाम्ना क्षीरमष्टप्रभेदम् ॥
 
 विविधतरुतृणाख्यातौषधोत्पन्नवीर्यै--।  
-र्हितकरमिह सर्वप्राणिनां सर्वमेव ॥ २१ ॥
-
-[^23] `[p. 75]`
+र्हितकरमिह सर्वप्राणिनां सर्वमेव ॥ २१ ॥[^23]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -2037,8 +1889,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सोष्णं हि संशोधनमादरेण ।  
 संधानकृत्तछ्रितशीतलं स्यात् ॥ २६ ॥
 
-`[p. 76]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दही के गुण ।
@@ -2055,10 +1905,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 तक्रं लघूष्णाम्लकषायरूक्ष--।  
 मग्निप्रदं श्लेष्मविनाशनं च ।  
-शुक्लं हि पित्तं मरुतः प्रकोपी ॥  
-संशोधनं मूत्रपुरीषयोश्च ॥ २८ ॥
+शुक्लं हि पित्तं मरुतः प्रकोपी ॥
 
-`[p. 77]`
+संशोधनं मूत्रपुरीषयोश्च ॥ २८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -2092,8 +1941,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 78]`
-
 ### घृतगुण ।
 
 वीर्याधिकं शीतगुणं विपाकि ।  
@@ -2123,8 +1970,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 हृद्यं गुरु प्राणबलप्रदं च ॥ ३४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 79]`
 
 ### अथ मूत्रवर्गः ।
 
@@ -2165,8 +2010,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वक्षाम्यहं सर्वरसानुपानं ।  
 मान्यं मनोहारि मतानुसारि ॥ ३८ ॥
 
-`[p. 80]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सर्व भोज्यपदार्थों के अनुपान ।
@@ -2196,9 +2039,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पथ्यं तथैवात्र कषायपानं ।  
 क्षीरं हितं सर्वरसानुपानम् ॥ ४१ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^24] `[p. 81]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^24]
 
 ### अनुपानविधानका उपसंहार
 
@@ -2228,9 +2069,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वामं पार्श्वमथ प्रपीडय शनकैः पूर्वं शयीत क्षणं ।  
 व्यायामादिविवर्जितो द्रवतरासेवी निषण्णो भवेत् ॥ ४४ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^25] `[p. 82]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^25]
 
 ### अंत्यमंगल ।
 
@@ -2241,8 +2080,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ ४५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 83]`
 
 ## अथ षष्ठः परिच्छेदः ।
 
@@ -2277,8 +2114,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सर्वे वर्ज्याः दन्तकाष्ठप्रयोगे ॥ ३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 84]`
 
 ### तैलाभ्यंग गुण ।
 
@@ -2317,8 +2152,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कुर्यात्कांतिं पुष्टिमारोग्यमायु--।  
 र्व्यायामोऽयं यौवनं देहदाद्र्यम् ॥ ७ ॥
 
-`[p. 85]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### व्यायामकोलिये अयोग्यव्यक्ति
@@ -2350,8 +2183,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 86]`
-
 ### विशिष्ट उद्वर्तन गुण
 
 फेनोघ्दर्षाच्छोदसंवाहनाद्यैः ।  
@@ -2380,8 +2211,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 भुक्ते साक्षात्सज्वरे वा मनुष्ये ॥ १३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 87]`
 
 ### तांबूल भक्षण गुण
 
@@ -2417,8 +2246,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पादाभ्यंगात्पाददाहप्रशांतिं ।  
 निद्रासौख्यं निर्मलां चापि दृष्टिम् ॥ १७ ॥
 
-`[p. 88]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### रात्रिचर्याधिकारः ।
@@ -2451,8 +2278,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वृष्यान्योगान्योगराजाधिकारे ।  
 वक्ष्याम्यक्षूणान् लक्षणैरुत्तरत्र ॥ २० ॥
 
-`[p. 89]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### ब्रह्मचर्य के गुण ।
@@ -2481,8 +2306,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निद्रा सेव्या ग्राम्यधर्मावसाने ॥ २३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 90]`
 
 ### निद्राकी आवश्यकता ।
 
@@ -2515,8 +2338,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 नैव ब्रूयात्स्वस्य संपत्सुखार्थी ॥ २६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 91]`
 
 ### शैलाद्यारोहण निषेध
 
@@ -2558,8 +2379,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 चक्षुस्पर्शश्रोत्रनासासुखानि ।  
 प्राथेणैतत्कामिनां कामहेतु ॥ ३० ॥
 
-`[p. 92]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कामोद्दीपन करनेबाली स्त्री ।
@@ -2592,8 +2411,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पक्वापूपान्भक्षयेदक्षयं तत् ।  
 वृष्यं वांछन् कामिनीतृप्तिहेतुं ॥ ३३ ॥
 
-`[p. 93]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वृष्य सक्तू ।
@@ -2625,8 +2442,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निर्वीर्योपि प्रत्यहं कामतप्तः ॥ ३६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 94]`
 
 ### वृष्यामलकादि चूर्ण ।
 
@@ -2666,8 +2481,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 साध्यत्क्लैब्यं यत्क्षयाज्जातमेषु ।  
 प्रोक्ता योगास्तेऽत्र योज्या विधिज्ञैः ॥ ४० ॥
 
-`[p. 95]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### रसायनाधिकार ।
@@ -2690,9 +2503,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कल्याणांगस्तीव्रचक्षुश्चिरायु--  
 र्भूत्वाजीवेद्धर्मकामार्थयुक्तः ॥ ४२ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^26] `[p. 96]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^26]
 
 ### वृष्य विडंग व यष्टिचूर्ण ।
 
@@ -2723,8 +2534,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 97]`
-
 ### विडङ्गसार रसायन ।
 
 साराणां वा सद्विडंगोद्भवानां ।  
@@ -2752,8 +2561,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मासास्वादाद्दिव्यमाप्नोति रूपं ॥ ४९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 98]`
 
 ### बलारसायन ।
 
@@ -2791,8 +2598,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 99]`
-
 ### ब्राम्ह्यादि रसायन ।
 
 ब्राह्मीं मंडूकपर्णीमधिकतरवचाशर्कराक्षीरसर्पि--।  
@@ -2822,8 +2627,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शश्वत्सर्वज्ञभक्तो मुनिगणवृषभान्पूजयेदौषदार्थी ॥ ५६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 100]`
 
 ### चंद्रामृत रसायन ।
 
@@ -2862,8 +2665,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 विद्युन्मालासहस्रद्युतियुतीवलसद्भूषणैर्भूषितांगो ।  
 दिव्यस्रक्चंदनाद्यैरमलिनवसनैरन्वितोऽतर्मुहूर्तात् ॥ ६२ ॥
 
-`[p. 101]`
-
 पाताले चांतरिक्षे दिशि दिशि विदिशि द्वीपशैलाब्धिदेशे ।  
 यत्रेच्छा तत्र तत्राप्रतिहतगतिकश्चाद्वितीयं बलं च ॥
 
@@ -2871,8 +2672,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शक्तश्चायुष्यमाप्नोत्यमलिनचरितः पूर्वकोटीसहस्रम् ॥ ६३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 102]`
 
 ### विविध रसायन ।
 
@@ -2894,8 +2693,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 103]`
-
 ### दिव्यौषध प्राप्त न होने के कारण ।
 
 दैवादज्ञानतो वा धनरहिततया भेषजालाभतो वा ।  
@@ -2915,8 +2712,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ ६७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 104]`
 
 ## अथ सप्तम परिच्छेदः ।
 
@@ -2951,8 +2746,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्स एव जानाति स पश्यतीह ॥ ३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 105]`
 
 ### आत्माके कर्तृत्व आदि स्वभाव ।
 
@@ -2989,8 +2782,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 एवं विधो जीवपदार्थभेदो ।  
 मतं भवेद्यस्य चिकित्सकस्य ॥
 
-`[p. 106]`
-
 सोऽयं भवेदौषधसंविधानं ।  
 सुखैकहेतुं तनुमद्गणस्य ॥ ७ ॥
 
@@ -3020,8 +2811,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 107]`
-
 ### रोगोत्पत्ति के हेतु ।
 
 सहेतुकास्सर्वविकारजाता--।  
@@ -3049,8 +2838,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ग्रहप्रकोपात्प्रभवंति रोगाः ।  
 कर्मोदयोदीरणभावतस्ते ॥ १३ ॥
-
-`[p. 108]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -3081,8 +2868,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दोषप्रपाको द्विविधः प्रसिद्धः ॥ १६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 109]`
 
 ### उपाय और कालपाकका लक्षण ।
 
@@ -3120,8 +2905,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मनोहरं रक्षकरक्षणीयम् ।  
 परीक्षितस्त्रीपुरुषप्रवेशनन् ॥ २० ॥
 
-`[p. 110]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 निवातनिश्च्छिद्रमपेतदोष--।  
@@ -3156,8 +2939,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 प्रातः समुत्थाय यथोचितात्मा ।  
 नित्यौषधाहारविचारधर्मः ॥
-
-`[p. 111]`
 
 आस्तिक्यबुद्धिस्सतताप्रमत्त--।  
 स्सर्वात्मना वैद्यवचोऽनुवर्ती ॥ २४ ॥
@@ -3194,8 +2975,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 एवंविधो दूरत एव पापा--।  
 द्विमुच्यते किं खलु रोगजालैः ॥ २८ ॥
 
-`[p. 112]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 सर्वात्मना धर्मपरो नरस्स्या--।  
@@ -3225,9 +3004,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 भावं समाश्रित्य नरस्सुखी स्यात् ॥
 
 स्नेहादिभिर्वा सुविशेषयुक्तम् ।  
-छेद्यादिभिर्वा निगृहीतदेहः ॥ ३१ ॥
-
-[^27]
+छेद्यादिभिर्वा निगृहीतदेहः ॥ ३१ ॥[^27]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -3261,8 +3038,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 एवं कृता सर्वफलप्रसिद्धिं ।  
 स्वयं विदध्यादिह सा चिकित्सा ॥
-
-`[p. 114]`
 
 सम्यक्कृता साधु कृषिर्यथार्थं ।  
 ददाति तत्पूरुषदैवयोगात् ॥ ३५ ॥
@@ -3299,8 +3074,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 115]`
-
 ### रोगीके गुण ।
 
 अथातुरोप्यर्थपतिश्चिरायु--।  
@@ -3336,8 +3109,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 एते भवंत्यप्रतिमास्तुपादा--।  
 श्चिकित्सितस्यांगतया प्रतीताः ॥
 
-`[p. 116]`
-
 तस्तद्विकारानचिरेण हंति ।  
 चतुष्टयेनैव बलेन शत्रून् ॥ ४२ ॥
 
@@ -3371,8 +3142,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सर्वप्रकारैस्सतताप्रमत्तो ।  
 रक्षेन्नरं क्षीणमथो वृषार्थम् ॥ ४५ ॥
 
-`[p. 117]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### योग्य वैद्य
@@ -3404,8 +3173,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 क्रियां विधातुं भिषगत्र योग्यः ॥ ४८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 118]`
 
 ### अज्ञ वैद्यसे हानि ।
 
@@ -3442,8 +3209,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ततस्तुवैद्यास्सुतिथौ सुवारे ।  
 नक्षत्रयोगे करणे मुहूर्ते ॥
 
-`[p. 119]`
-
 संचद्रताराबलसंयुते वा ।  
 दूतैर्निमित्तैश्शकुनानुरूपैः ॥ ५२ ॥
 
@@ -3473,8 +3238,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दसात्म्यसात्म्यक्रममत्र विद्यात् ॥ ५५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 120]`
 
 ### दर्शनपरीक्षा ।
 
@@ -3506,8 +3269,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 121]`
-
 ### अनुपक्रम याप्य के लक्षण ।
 
 कालांतरासाध्यतमास्तु याप्या ।  
@@ -3538,8 +3299,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 122]`
-
 ### चिकित्सा के विषय में उपेक्षां न करें ।
 
 साध्याः कृच्छ्रतरा भवंत्यविहिताः कृच्छ्राश्च याप्यात्मकाः ।  
@@ -3559,8 +3318,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ ६३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 123]`
 
 ## अथाष्टमः परिच्छेद ।
 
@@ -3594,8 +3351,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 करोति कुपितस्स्वयं श्वसनकासहिक्वाधिका--।  
 ननेकविधतीत्रवेगकृतवेदनाव्याकुलान् ॥ ३ ॥
 
-`[p. 124]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उदानवायु ।
@@ -3628,8 +3383,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 125]`
-
 ### व्यानवायु ।
 
 सकृत्स तनुमाश्रितस्सततमेव यो व्यान इ--।  
@@ -3658,8 +3411,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 द्भविष्यति नरस्य वातविधिरेवमत्र त्रिधा ॥ ९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 126]`
 
 ### वातव्याधि के भेद ।
 
@@ -3691,8 +3442,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 127]`
-
 ### अर्दित का असाध्य लक्षण व पक्षाघातकी संप्राप्ति व लक्षण ।
 
 त्रिवर्षकृतयेपमानशिरसश्चिराद्भाषिणो ।  
@@ -3723,8 +3472,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 128]`
-
 ### दण्डापतानक, धनुस्तम्भ, बहिरायाम, अतंरायामकी संप्राप्ति व लक्षण ।
 
 समस्तधमनीगतप्रकुपितोऽनिलः श्लेष्मणा ।  
@@ -3752,9 +3499,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कटीगत इहानिलः खलः कलायखंजत्वकृत् ।  
 नरं तरलपंगुमंगविकलं समापादयेत् ॥
 
-`[p. 129]`
+तथोरुगत+ऊरुयुग्ममपि निश्चलं स्तंभयेत् ॥
 
-तथोरुगत+ऊरुयुग्ममपि निश्चलं स्तंभयेत् ॥  
 स्ववातकृतकंटकानपि च पादहर्षं पदे ॥ १८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -3779,8 +3525,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 130]`
-
 **तूनी**--⟨The Hindi commentary was not digitized.⟩
 
 **प्रतितूनी**--⟨The Hindi commentary was not digitized.⟩
@@ -3802,8 +3546,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 र्गदैर्निगदितैर्गदाशनिनिभैः क्रियैका मता ॥ २० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 131]`
 
 ### वातरक्त का निदान, संप्राप्ति व लक्षण ।
 
@@ -3830,8 +3572,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 भवंति कथितामया विहितपादयोः प्राणिनाम् ॥ २३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 132]`
 
 ### क्रोष्टुकशीर्ष लक्षण ।
 
@@ -3863,8 +3603,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 133]`
-
 ### आमाशयगतवातरोगचिकित्सा ।
 
 अथ प्रकुपितेऽनिले सति निजामसंज्ञाशये ।  
@@ -3892,8 +3630,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 दृढेंद्रियशतायुषः स्थिरवयस्सुरूपास्सदा ।  
 भवंति भुवि संतत्तं घृतमिदं पिबंतो नराः ॥ २९ ॥
-
-`[p. 134]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -3925,8 +3661,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 जलोदरविषार्तमूर्छितनरार्भकान् गर्भिणीं ।  
 स्वयं प्रकृतिपित्तरक्तगुणमत्र न स्वेदयेत् ॥ ३२ ॥
 
-`[p. 135]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वमनविधि ।
@@ -3951,8 +3685,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **विशेषः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 136]`
-
 **पेयाः**--⟨The Hindi commentary was not digitized.⟩
 
 **विलेपीः**--⟨The Hindi commentary was not digitized.⟩
@@ -3962,8 +3694,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 **कृतयूषः**--⟨The Hindi commentary was not digitized.⟩
 
 **अकृतयूषः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 137]`
 
 ### वमनगुण ।
 
@@ -4000,8 +3730,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कटुत्रिकविडंगहिंगुविडसैंधवैलाग्निकान् ।  
 सुवर्चलसुरेंद्रदारुकटुरोहिणीजीरकान् ॥
 
-`[p. 138]`
-
 विचूर्ण्य घृतमातुलुंगरससक्ततक्रादिकैः ।  
 पिबन्कफसमीरणामयगणान्जयत्यातुरः ॥ ३८ ॥
 
@@ -4035,8 +3763,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 महौषधहरीतकी लवणकल्कमुष्णोदकै--।  
 स्सतैलसितपिप्पलीकमथवा विवृद्वातनुत् ॥ ४१ ॥
 
-`[p. 139]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### विरेचन फल ।
@@ -4066,8 +3792,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 सितत्रिकटुचूर्णकैरहिमवारिणा वान्वितै--।  
 स्त्रिवृल्लवणनागरैमृदुविरैचनैर्योजयेत् ॥ ४४ ॥
-
-`[p. 140]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -4101,8 +3825,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 141]`
-
 ### बस्तिनेत्रलक्षण ।
 
 दृढातिमृदुचर्मनिर्मितनिरास्रवच्छागल--।  
@@ -4127,9 +3849,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 न्यनूनगुलिकामुखान्यतिविपक्वमुद्गाढकी ॥
 
 कलायगतिपातितात्मसुषिरानुधारान्विता--।  
-न्यमूनि परिकल्पयेदुदितलक्षनेत्राण्यलम् ॥ ५० ॥
-
-[^28] [^29] `[p. 142]`
+न्यमूनि परिकल्पयेदुदितलक्षनेत्राण्यलम् ॥ ५० ॥[^28] [^29]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -4143,7 +3863,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 सदेवतरुकुष्टहिंगुबिडजीरकैलात्रिवृ--।  
 द्यवान्यतिविषासयष्टिसितसर्षपैस्सर्षपैः ।  
-सुपिष्टवरभेषजैः पलचतुर्थभागांशकै ॥  
+सुपिष्टवरभेषजैः पलचतुर्थभागांशकै ॥
+
 विलोड्य मथितं कदुष्णमिह सेचयेद्बस्तिषु ॥ ५२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -4157,8 +3878,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 द्रवोपरि निबंधयेद्विहितबस्तिवातोद्गमम् ॥ ५३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 143]`
 
 ### औषधका उत्कृष्टप्रमाण ।
 
@@ -4188,8 +3907,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 144]`
-
 ### सुनिरूढलक्षण ।
 
 क्रमाद्द्रवपुरीषदोषपरिशुद्धिमालोक्य त--।  
@@ -4209,8 +3926,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 द्भिषग्जघनपादताडन सुमंचकोत्क्षेपणैः ॥ ५८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 145]`
 
 ### अनुवास के पश्चाद्विधेय विधि ।
 
@@ -4241,8 +3956,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निरूहमपि योजयेत्तदनुवासमध्ये पुनः ॥ ६१ ॥
 
 **अर्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 146]`
 
 ### बस्तिकर्म के लिये अपात्र.
 
@@ -4275,8 +3988,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 बलेन गजमश्वमाशुगमनेन बुध्या गुरुं ।  
 दिवाकरनिशाकरावपिच तेजसा कांतितः ॥
 
-`[p. 147]`
-
 सुवर्णमिह सूक्ष्मदृष्टिगुणतोंऽगजं रूपतो ।  
 जयेदमलिनानुवासनशतोपयोगान्नरः ॥ ६५ ॥
 
@@ -4308,8 +4019,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 148]`
-
 ### अवमर्ष नस्य ।
 
 यद्यन्नस्यं तत्त्रिवारं प्रयोज्यं ।  
@@ -4338,8 +4047,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 अन्नक्षीणा गर्भिणी रक्तपित्ताः ।  
 श्वासैस्सद्यः पीनसेनाभिभूताः ॥ ७१ ॥
 
-`[p. 149]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नस्यफल
@@ -4361,8 +4068,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ ७३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 150]`
 
 ## अथ नवम परिच्छेदः
 
@@ -4398,8 +4103,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 151]`
-
 ### पित्तप्रकोप का लक्षण ।
 
 आरक्तलोचनमुखः कटुवाक्प्रचण्डः ।  
@@ -4434,8 +4137,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 नीलोत्पलाभनयनैर्वनितास्तमाशु ।  
 संल्हादयेयुरतिशीतकरावमर्षैः ॥ ७ ॥
 
-`[p. 152]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पित्तोपशमकारक अन्य उपाय ।
@@ -4464,8 +4165,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 कर्कोलजातिफलनागलवंगकल्क--।  
 मिश्रं पिवेदधिकतापविनाशनार्थम् ॥ १० ॥
-
-`[p. 153]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -4499,8 +4198,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 154]`
-
 ### निंबादि क्वाथ
 
 निंबाम्रमंबुदपटोलसुचंदनानां ।  
@@ -4529,8 +4226,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 रूपाणि शोधनमधः कुरु रक्तपित्ते ॥ १६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 155]`
 
 ### रक्तपित्तका असाध्यलक्षण ।
 
@@ -4567,8 +4262,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कासेक्षुखंडपुटजातिरसं विगृह्य ।  
 स्नात्वार्द्रवस्त्रसहितश्शिशिरोदकेन ॥
 
-`[p. 156]`
-
 यष्ठ्याह्वकल्कगुडमाहिषदुग्धमिश्रं ।  
 पीत्वास्रपित्तमचिरेण पुमान्निहंति ॥ २० ॥
 
@@ -4598,8 +4291,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 नस्येन नाशयति शोणितमाशु सर्वं ।  
 दूर्वाजलामृतपयः पयसा विपक्वं ॥
-
-`[p. 157]`
 
 स्तन्येय दाडिमरसो निचुलस्य वापि ।  
 घ्राणागतं घृतमथापि च पूर्वमुक्तं ॥ २३ ॥
@@ -4636,8 +4327,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 158]`
-
 ### खर्जूरादि लेप
 
 खर्जूरसर्जरसदाडिमनालिकेर ।  
@@ -4666,9 +4355,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तं वर्जयेद्भिषगसृक्परितप्तदेहम् ।  
 हिक्कान्विंत कु१पितलोहितपूतिगंधिम् ॥ २९ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^30] `[p. 159]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^30]
 
 ### अथ प्रदराधिकारः ।
 
@@ -4704,8 +4391,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 160]`
-
 ### विसर्प का भेद
 
 वातात्कफात्त्रिभिरपि प्रभवेद्विसर्पः ।  
@@ -4737,8 +4422,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 संक्षेपतः क्षपितदोषगणैः प्रयोगैः ॥ ३५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 161]`
 
 ### रास्नादिलेप ।
 
@@ -4778,8 +4461,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कल्कैर्घृतेक्षुरसदुग्धयुतानि शीतै--।  
 रालेपयेदधिकमारुतशोणितेऽस्मिन् ॥ ३९ ॥
 
-`[p. 162]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मुस्तादिलेप ।
@@ -4817,8 +4498,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 टुंटूकपीलुबृहतीद्वयपाटलाग्नि--।  
 मंथाश्वगंधसुष वीमधुकांबुपक्वम् ॥
 
-`[p. 163]`
-
 क्षीरं पिबेत् घृतगुडान्वितमीषदुष्णं ।  
 सर्वास्रपित्तपवनामयनाशनार्थम् ॥ ४३ ॥
 
@@ -4852,8 +4531,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 164]`
-
 ### सर्वरोगनाशक उपाय ।
 
 शाल्योदनो घृतदधीक्षुविकारदुग्धं ।  
@@ -4881,8 +4558,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मुत्कर्पतो भवति तद्गुणमुख्यभेदात् ॥ ४९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 165]`
 
 ### अथ ज्वराधिकार ।
 
@@ -4921,8 +4596,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 हृत्पृष्ठगात्रशिरसामतिवेदनानि ।  
 विष्टंभरूक्षविरसत्वविजंभणानि ॥
 
-`[p. 166]`
-
 आध्मानशूलमललोचनकृष्णताति--।  
 श्वासोरुकासविषमोष्मककंपनानि ॥ ५३ ॥
 
@@ -4954,8 +4627,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 निद्रालुतारुचिरतीवशिरोगुरुत्वं ।  
 मंदोष्णतातिमधुराननरोमहर्षा ॥
-
-`[p. 167]`
 
 स्रोतावरोधनमिहाल्परुगक्षिपात ।  
 छर्दिप्रसेकधवलाक्षिमलाननत्वम् ॥ ५७ ॥
@@ -4989,8 +4660,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 यस्ताम्यति स्वपिति शीतलगात्रयष्टि--।  
 रंतर्विदाहसहितः स्मरणादपेतः ॥
 
-`[p. 168]`
-
 रक्तेक्षणो हृषितरोमचयस्सशूल--।  
 स्तं वर्जयेद्भिषगिहज्वरलक्षणज्ञः ॥ ६१ ॥
 
@@ -5015,8 +4684,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 व्यक्तज्वरे भवति लंघनमेव कार्यम् ॥ ६३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 169]`
 
 ### लंघन व जलपान विधि ।
 
@@ -5050,8 +4717,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 भार्ङीफलत्रयकटुत्रिकपक्वतोय--।  
 मुष्णं पिबेत्कफकृतज्वरपाचनार्थम् ॥
-
-`[p. 170]`
 
 लघ्वी तनुः प्रकृतिमूत्रमलप्रवृत्ति--।  
 र्मंदज्वरश्शिथिलकुक्षिरपीह पक्वे ॥ ६७ ॥
@@ -5087,8 +4752,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्संभावयेदधिकसत्वलान्ज्वरार्तान् ॥ ७० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 171]`
 
 ### वातज्वरमें क्वाथ
 
@@ -5128,8 +4791,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मूर्वामृतांबुदबिभीतकरोहिणीनां ।  
 क्वाथं पिबेद्रखिलदोषकृतज्वरेषु ॥ ७४ ॥
 
-`[p. 172]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### विषमज्वर चिकित्सा ।
@@ -5156,8 +4817,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 गोशृंगहिंगुमरिचार्कपलाशसर्प--।  
 निर्मोकनिर्मलमहौषधचाषपत्रैः ॥
-
-`[p. 173]`
 
 कार्पासबीजसितसर्षपबर्हिबर्है--।  
 र्धूपो ग्रहज्वरपिशाचविनाशहेतुः ॥ ७७ ॥
@@ -5193,8 +4852,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वीक्ष्यातुरं ज्वरविमुक्तमिति व्यवस्येत् ॥ ८० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 174]`
 
 ### ज्वरका पुनरावर्तन ।
 
@@ -5233,8 +4890,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शूलान्वितो मलमपानरुजा प्रगाढं ।  
 यस्तोयफेनसहितं सरुजं सशद्धम् ॥
 
-`[p. 175]`
-
 रूक्षं सृजत्यतिमुहुर्मुहुरल्पमल्पम् ।  
 वातातिसार इति तं मुनयो वदंति ॥ ८४ ॥
 
@@ -5268,8 +4923,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दुर्गंधमप्स्वपि निमग्नममेध्यमामं ।  
 पक्वातिसारमिति तद्विपरीतमाहुः ॥ ८७ ॥
 
-`[p. 176]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अतिसार का असाध्य लक्षण ।
@@ -5301,8 +4954,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कल्कान्वितोष्णजलपानत एव कुर्यात् ॥ ९० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 177]`
 
 ### वमनपश्चात्क्रिया ।
 
@@ -5339,8 +4990,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दार्वीनिशात्रिकटुकांबुदचित्रकाणां ।  
 पाठाजमोदमरिचामलकाभयानाम् ॥
 
-`[p. 178]`
-
 कल्कं पिबेदशिशिरेण जलेन शुंठी--।  
 मेकां तथा कफकृतामयुतातिसारे ॥ ९४ ॥
 
@@ -5373,8 +5022,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तक्रे विपाच्य परिपीतमपीह सद्यः ॥ ९७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 179]`
 
 ### जम्ब्वादि पाणितक ।
 
@@ -5411,8 +5058,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 गव्यं क्षीरं सुखोष्णं हितमतिचिरकालातिसारज्वरोन्मा--।  
 {??} ॥
 
-`[p. 180]`
-
 अष्टीलाशर्करासृग्दरमदतनुदाहभ्रमक्षीणरेतो ।  
 मूच्छाक्रांतेषु पीतं किमुत तदनुरूपौषधैस्सप्रयुक्तम् ॥ १०१ ॥
 
@@ -5438,8 +5083,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 181]`
-
 ## अथ दशमः परिच्छेदः
 
 ### कफरोगाधिकारः ।
@@ -5461,7 +5104,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्तब्धं शैत्यं महत्त्वं गुरुतरकठिनत्वातिशीतातिकडूं--।  
 स्नेहक्लेदप्रसेकारुचिबमथुशिरोगौरवात्यंतनिद्राः ॥
 
-मंदाग्नित्वाविपाकौ मुखगतलवणस्वादुता सुप्ततादिः ॥  
+मंदाग्नित्वाविपाकौ मुखगतलवणस्वादुता सुप्ततादिः ॥
+
 श्लेष्मव्याधिस्वरूपाण्यविकलमधिगम्याचरेदौषधानि ॥ २ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -5470,8 +5114,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 सक्षारैरुष्णवर्गैर्लघुतरविशदैरल्पमात्रान्नपानैः ।  
 कौलस्थैर्मुद्गयूषैरतिकटुककलायाढकीनां रसैर्वा ॥
-
-`[p. 182]`
 
 तीव्रस्वेदोपवासैस्तिलजपरिगतोन्मर्दनादिव्यवायैः ।  
 श्लेष्मोद्रेकप्रशांतिं व्रजति कटुकतिक्तातिरूक्षैः कषायैः ॥ ३ ॥
@@ -5494,9 +5136,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कुष्टं शुंठीसपाठाकुटजफलमहानिंबबीजाजमोदाः ॥
 
 चव्याजाजीशताहादहनगजकणापिप्पलीग्रंथिसिंधून् ।  
-चूर्णीकृत्याम्लवर्गैर्लुळितमसकृदाशोषितं चूर्णितं तत् ॥ ५ ॥
-
-[^31] `[p. 183]`
+चूर्णीकृत्याम्लवर्गैर्लुळितमसकृदाशोषितं चूर्णितं तत् ॥ ५ ॥[^31]
 
 पीत्बा सौवीरमिश्रं क्षपयति यकृदष्टीलगुल्माग्निमांद्यं ।  
 कासोर्ध्वश्वासशूलावमथुजठरकुक्ष्यामयार्शप्लिहादीन् ॥
@@ -5525,8 +5165,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्लेष्मव्याधीनशेषान् क्षपयति बहुमूत्रामयानप्रमेयान् ॥ ८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 184]`
 
 ### हिंग्वादि चूर्णत्रय ।
 
@@ -5558,8 +5196,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 185]`
-
 ### धात्र्यादि लेप ।
 
 धात्र्यक्षाहाभयाख्या त्रिकटुकरजनीचक्रमर्दाद्रिकर्णी ।  
@@ -5590,8 +5226,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 186]`
-
 ### तालीसादि मोदक ।
 
 तालीसंचैकभागं द्विगुणितमरिचं त्र्यंशशुंठीचतुर्भा--।  
@@ -5618,9 +5252,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 यत्क्षारं यच्च तीक्ष्णं यदपि च विशदं यल्लघुद्रव्यमुष्णं ॥
 
 तत्तत्सर्वं कफघ्नं रसगुणमसकृत्सम्यगास्वाद्य सर्वं ।  
-योज्यं भोज्येषु दोषक्रममिममवगम्यातुराणां हितार्थम् ॥ १७ ॥
-
-[^32] `[p. 187]`
+योज्यं भोज्येषु दोषक्रममिममवगम्यातुराणां हितार्थम् ॥ १७ ॥[^32]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -5652,8 +5284,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 जबूरंभाम्बुदांब्वंम्बुजवरनिचुलैश्चंदनैलासमंगै--।  
 र्न्यग्रोधाश्वत्थवृक्षैः कुमुदकुवलयैः पित्तमायाति शांतिम् ॥ २० ॥
 
-`[p. 188]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पित्तघ्न औषधियोंके समुच्चय ।
@@ -5682,9 +5312,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्लोकैःस्तौकैर्यथोक्तैरधिकृतमधिगम्यामयानप्रमेयान् ॥
 
 तत्तत्सर्वं नियुज्य प्रशमयतु भिषग्दोषभेदानुभेद--।  
-व्यामिश्राधिक्ययुक्त्या तदनुगुणलसद्भेषजानां प्रयोगैः ॥ २३ ॥
-
-[^33] `[p. 189]`
+व्यामिश्राधिक्ययुक्त्या तदनुगुणलसद्भेषजानां प्रयोगैः ॥ २३ ॥[^33]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -5700,7 +5328,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### चिकित्सासूत्र ।
 
-दोषान्विचार्य गुणदोषविशेषयुक्त्या । सद्भेषजान्यपि महामयलक्षणानि ॥  
+दोषान्विचार्य गुणदोषविशेषयुक्त्या । सद्भेषजान्यपि महामयलक्षणानि ॥
+
 योग्यौषधैः प्रतिविधाय भिषग्विपश्चि--द्रोगान् जयत्यखिलरोगबलप्रमाथी ॥ २५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -5709,8 +5338,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 सर्वैरेतैः प्रोक्तसद्भेषजैर्वाप्यर्धैरर्धैर्वा यथालाभतो वा ।  
 योग्यैर्योगैः प्रत्यनीकैः प्रयोगैः रोगाश्शाम्यंत्यद्वितीयैरमोघैः ॥ २६ ॥
-
-`[p. 190]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -5734,22 +5361,22 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 191]`
-
 ## अथैकादशः परिच्छेदः
 
 ### महामयाधिकारः ।
 
 ### मंगलाचरण व प्रतिज्ञा
 
-श्रियामधीशं परमेश्वरं जिनं । प्रमाणनिक्षेपनयप्रवादिनम् ॥  
+श्रियामधीशं परमेश्वरं जिनं । प्रमाणनिक्षेपनयप्रवादिनम् ॥
+
 प्रणम्य सर्वामयलक्षैणस्सह । प्रवक्ष्यते सिद्धचिकित्सितं क्रमात् ॥ १ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रतिज्ञा
 
-न कश्चिदप्यस्ति विकारसंभवो । विना समस्तैरिह दोषकारणैः ॥  
+न कश्चिदप्यस्ति विकारसंभवो । विना समस्तैरिह दोषकारणैः ॥
+
 तथापि नामाकृतिलक्षणेक्षितानेशषरोगान्सचिकित्सितान् ब्रुवे ॥ २ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -5763,12 +5390,11 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### महामय संज्ञा ।
 
-महामया इत्यखिलामयाधिकाः । प्रमेहकुष्ठोदरदुष्टवातजः ॥  
+महामया इत्यखिलामयाधिकाः । प्रमेहकुष्ठोदरदुष्टवातजः ॥
+
 समूढगर्भं गुदजांकुराश्मरी । भगंदरं चाहुरशेषवेदिनः ॥ ४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 192]`
 
 ### महामय वर्णनक्रम ।
 
@@ -5781,67 +5407,72 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### प्रमेह निदान ।
 
-गुरुद्रवस्निग्धहिमातिभोजनं । दिवातिनिद्रालुतया श्रमालसं ॥  
+गुरुद्रवस्निग्धहिमातिभोजनं । दिवातिनिद्रालुतया श्रमालसं ॥
+
 नरं प्रमेहो हि भविष्यतीरितं । विनिर्दिशेदाशु विशेषलक्षणैः ॥ ६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रमेहका पूर्वरूप ।
 
-स्वपाणिपादांगविदाहता तृषा । शरीरसुस्निग्धतयातिचिक्कणम् ॥  
+स्वपाणिपादांगविदाहता तृषा । शरीरसुस्निग्धतयातिचिक्कणम् ॥
+
 मुखातिमाधुर्यमिहातिभोजनम् । प्रमेहरूपाणि भवंति पूर्वतः ॥ ७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रमेहकी संप्राप्ति.
 
-अथ प्रवृत्ताः कफपित्तमारुतास्समेदसो बस्तिगताः प्रपाकिनः ॥  
+अथ प्रवृत्ताः कफपित्तमारुतास्समेदसो बस्तिगताः प्रपाकिनः ॥
+
 प्रमेहरोगान् जनयंन्त्यथाविल--। प्रभूतमूत्रं बहुशस्स्रुवंति ते ॥ ८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रमेह विविध है ।
 
-इह प्रमेहा विविधा स्त्रिदोषजा--स्स्वदोषभेदात् गुणमुख्यभावतः ॥  
-त एव सर्वे निजदुर्जया मताः । नटा इवानेकरसस्वभाविनः ॥ ९ ॥
+इह प्रमेहा विविधा स्त्रिदोषजा--स्स्वदोषभेदात् गुणमुख्यभावतः ॥
 
-`[p. 193]`
+त एव सर्वे निजदुर्जया मताः । नटा इवानेकरसस्वभाविनः ॥ ९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रमेहका लक्षण ।
 
-स पूर्वरूपेषु बहूदकं यदा । स्रवेत्प्रमेहीति विनिर्दिशेन्नरं ॥  
+स पूर्वरूपेषु बहूदकं यदा । स्रवेत्प्रमेहीति विनिर्दिशेन्नरं ॥
+
 प्रमीढ इत्येव भवेत्प्रमेद्दवान् । मधुप्रमेही पिटकाभिरन्वितः ॥ १० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दशविध प्रमेहपिटकाः ।
 
-शराविका सर्षपिका सजालिनी । सपुत्रिणी कच्छपिका मसूरिका ॥  
+शराविका सर्षपिका सजालिनी । सपुत्रिणी कच्छपिका मसूरिका ॥
+
 विदारिका विद्रधिकालजी मता । प्रमेहिणां स्युः पिटका दशैव ताः ॥ ११ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शराविकालक्षण ।
 
-समेचका क्लेदयुतातिवेदना । सनिम्नमध्योन्नततोष्ठसंयुता ॥  
+समेचका क्लेदयुतातिवेदना । सनिम्नमध्योन्नततोष्ठसंयुता ॥
+
 शरावसंस्थानवरप्रमाणता । शराविकेति प्रतिपाद्यते बुधैः ॥ १२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सर्षपिका लक्षण ।
 
-सशीघ्रपाका महती सवेदना । ससर्षपाकारसमप्रमाणता ॥  
+सशीघ्रपाका महती सवेदना । ससर्षपाकारसमप्रमाणता ॥
+
 ससूक्ष्मका स्वल्पघना द्विधा च सा । प्रभाषिता सर्षपिका विदग्धकैः ॥ १३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 194]`
-
 ### जालिनी लक्षण ।
 
-समांसनाडीचयजालकावृता । महाशयात्यर्तिसतोदनान्विता ॥  
+समांसनाडीचयजालकावृता । महाशयात्यर्तिसतोदनान्विता ॥
+
 सुस्निग्धसंस्रावि ससूक्ष्मरंध्रका । स्तब्धा सजालिन्यपि कीर्त्यते ततः ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -5867,30 +5498,32 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तृण्मोहसंजूर्तिकरी सदाहा भूयिष्ठकष्टाप्यलजी समुक्ता ।  
 पृष्ठोदराद्यन्यतरप्रसिद्धाधिस्थानभूता महती सतोदा ॥ १९ ॥
 
-गाढातिरुक्क्लेदयुता सनीला । संकल्पितेयं विनता विराजिता ॥  
+गाढातिरुक्क्लेदयुता सनीला । संकल्पितेयं विनता विराजिता ॥
+
 त्रिदोषजास्सर्वगुणास्समस्ता--स्त्रिदोषलक्ष्मांकितवर्णयुक्ता ॥ २० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 195]`
-
 ### पिटिका+ओंके अन्वर्थ नाम ।
 
-शराविकाद्याः प्रथितार्थनामकास्सविद्रधिश्चापि भवेत्सविद्रधिः ॥  
+शराविकाद्याः प्रथितार्थनामकास्सविद्रधिश्चापि भवेत्सविद्रधिः ॥
+
 सरक्तविस्फोटवृतालजी मता--प्युपद्रवान् दोषकृतान् ब्रवीम्यहम् ॥ २१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफप्रेमहका उपद्रव ।
 
-अरोचकाजीर्णकफप्रसेकता--प्रपीनसालस्यमथातिनिद्राः ॥  
+अरोचकाजीर्णकफप्रसेकता--प्रपीनसालस्यमथातिनिद्राः ॥
+
 समक्षिकासर्पणमास्यपिच्छिलं । कफप्रमेहेषु भवंत्युपद्रवाः ॥ २२ ॥
 
 **अर्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पैत्तिक प्रमेहके उपद्रव ।
 
-समेढ्रमुष्कक्षतबस्तितोदनं । विदाहकृच्छूलपिपासिकाम्लिकम् ॥  
+समेढ्रमुष्कक्षतबस्तितोदनं । विदाहकृच्छूलपिपासिकाम्लिकम् ॥
+
 ज्वरातिमूर्च्छामदपाण्डुरोगताः । सपित्तमेहेषु भवंत्युपद्रवाः ॥ २३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -5900,38 +5533,39 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सहृद्ग्रहं लौल्यमनिद्रया सह । प्रक्वम्पशूलातिपुरीषबंधनम् ।  
 प्रकासहिक्काश्वसनास्थशोषणं । सवातमेहेषु भवंत्युपद्रवाः ॥ २४ ॥
 
-`[p. 196]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रमेहका असाध्य लक्षण ।
 
-वसाघृतक्षौद्रनिभं स्त्रवंति ये । मदांधगंधेभजलप्रवाहवत् ॥  
+वसाघृतक्षौद्रनिभं स्त्रवंति ये । मदांधगंधेभजलप्रवाहवत् ॥
+
 सृजंति ये मूत्रमजस्रमाविलं । समन्विता ये कथितैरुपद्रवैः ॥ २५ ॥
 
-गुदांसहृत्पृष्ठशिरोगलोदरस्वमर्मजाभिः पिटकाभिरन्विताः ॥  
+गुदांसहृत्पृष्ठशिरोगलोदरस्वमर्मजाभिः पिटकाभिरन्विताः ॥
+
 पिबंति ये स्वप्नगतास्तरंति ये नदीसमुद्रादिषु तोयमायतम् ॥ २६ ॥
 
-यथोक्तदोषानुगतैरुपद्रवै--स्समन्विता ये मधुवत्क्षरंत्यपि ॥  
+यथोक्तदोषानुगतैरुपद्रवै--स्समन्विता ये मधुवत्क्षरंत्यपि ॥
+
 विशीर्णगात्रा मनुजाः प्रमेहिणोऽचिरान्म्रियंते न च तानुपाचरेत् ॥ २७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रमेहचिकित्सा ।
 
-सदा त्रिदोषाकृतिलक्षणेक्षित--प्रमेहरूपाण्यधिगम्य यत्नतः ॥  
+सदा त्रिदोषाकृतिलक्षणेक्षित--प्रमेहरूपाण्यधिगम्य यत्नतः ॥
+
 भिषक्तदुद्रेकवशादशेषवित् क्रियां विदध्यादखिलप्रमेहिणां ॥ २८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कर्षणबृंहण चिकित्सा ।
 
-कृशस्तथा स्थूल इति प्रमेहिणौ । स्वजन्मतोऽपथ्यनिमित्ततोऽपि यौ ॥  
+कृशस्तथा स्थूल इति प्रमेहिणौ । स्वजन्मतोऽपथ्यनिमित्ततोऽपि यौ ॥
+
 तयोः कृशस्याधिकपुष्टिवर्धनैः । क्रियां प्रकुर्यादपरस्य कर्षणैः ॥ २९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 197]`
 
 ### प्रमेहियोंके लिये पथ्यापथ्य ।
 
@@ -5963,10 +5597,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### आमलकारिष्ट ।
 
-निशां विचूर्ण्यामलकांबुमिश्रितां । घटे निषिक्य प्रपिधाय संस्कृते ॥  
-सधान्यकूपे निहितं यथाबलं निहंति मेहान् क्रमतो निषेवितम् ॥ ३४ ॥
+निशां विचूर्ण्यामलकांबुमिश्रितां । घटे निषिक्य प्रपिधाय संस्कृते ॥
 
-`[p. 198]`
+सधान्यकूपे निहितं यथाबलं निहंति मेहान् क्रमतो निषेवितम् ॥ ३४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -5993,16 +5626,16 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### खर आदिके मलोपयोग ।
 
-खरोष्ट्रगोमाहिषवाजिनां शकृ--द्रसेन संमिश्रितपिष्टभक्षणैः ॥  
+खरोष्ट्रगोमाहिषवाजिनां शकृ--द्रसेन संमिश्रितपिष्टभक्षणैः ॥
+
 तथैव तद्भस्मविगालितोदक--प्रपानभोजैर्जयति प्रमेहवान् ॥ ३८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 199]`
-
 ### त्रिफला क्वाथ ।
 
-फलत्रिकक्वाथघृतं शिलाजतु । प्रपाय मेहानखिलानशेषतः ॥  
+फलत्रिकक्वाथघृतं शिलाजतु । प्रपाय मेहानखिलानशेषतः ॥
+
 जयेत्प्रमेहान् सकलैरुपद्रवैः । सह प्रतीतान् पिटकाभिरन्वितान् ॥ ३९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6033,8 +5666,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 यथोक्तमार्गाचरणौषधादिभिः । क्रियाविहीनस्य नरस्य दुस्सहाः ।  
 अधःशरीरे विविधा विशेषतो । भवन्त्यथोक्ताः पिटिकाः प्रमेहिणः ॥ ४३ ॥
 
-`[p. 200]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रमेहपिटिका चिकित्सा ।
@@ -6046,24 +5677,25 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### विलयन पाचन योग ।
 
-सुसर्षपं मूलकबीजसंयुतं । स सैंधवोष्णीमधुशिग्रुणा सह ॥  
+सुसर्षपं मूलकबीजसंयुतं । स सैंधवोष्णीमधुशिग्रुणा सह ॥
+
 कटुत्रिकोष्णाखिलभेषजान्यपि । प्रपाचनान्यामविलायनानि च ॥ ४५ ॥
 
 ### दारणशोधनरोपणक्रिया ।
 
-प्रपीडनालेपनबंधनादिकान् । क्रियाविशेषानभिभूय यद्बलात् ॥  
+प्रपीडनालेपनबंधनादिकान् । क्रियाविशेषानभिभूय यद्बलात् ॥
+
 स्वयं प्रपक्वाः पिटिका भिषग्वरो । विदार्य संशोधनरोपणैर्जयेत् ॥ ४६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शोधन ओषधियां ।
 
-करंजकांजीरनिशाससारिवाः । सनिंवपाठाकटुरोहिणींगुदी ॥  
+करंजकांजीरनिशाससारिवाः । सनिंवपाठाकटुरोहिणींगुदी ॥
+
 सराजवृक्षेंद्रयवेंद्रवारुणी पटोलजातीर्व्रणशोधने हिताः ॥ ४७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 201]`
 
 ### रोपण औषधियां ।
 
@@ -6081,7 +5713,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### सद्योव्रण चिकित्सा ।
 
-विशोध्य सद्यो व्रणवक्त्रपूरणं । घृतेन संरोपणकल्कितेन वा ॥  
+विशोध्य सद्यो व्रणवक्त्रपूरणं । घृतेन संरोपणकल्कितेन वा ॥
+
 सुपिष्टयष्टीमधुकान्वितेन वा । क्षतोष्मणः संहरणार्थमिष्यते ॥ ५० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6097,8 +5730,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ततो द्वितीयेऽहनि बंधमोक्षणं । विधाय पूयं विनिवर्स्य पीडनैः ।  
 कषायधौतं व्रणमौषधैः पुन--र्विधाय बंधं विदधीत पूर्ववत् ॥ ५२ ॥
-
-`[p. 202]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -6118,19 +5749,19 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### शुद्ध व रूढ व्रणलक्षण ।
 
-स्थिरो निरस्रावपरो विवेदनः । कपोतवर्णान्तयुतोऽतिमांसलः ॥  
+स्थिरो निरस्रावपरो विवेदनः । कपोतवर्णान्तयुतोऽतिमांसलः ॥
+
 व्रणस्स रोहत्यतिशुद्धलक्षणः । समस्सवर्णो भवति प्ररूढवान् ॥ ५५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रमेहविमुक्त लक्षण ।
 
-यदा प्रमेही विशदातितिक्तकं । सरूक्षसक्षारकदुष्णमूत्रकम् ॥  
+यदा प्रमेही विशदातितिक्तकं । सरूक्षसक्षारकदुष्णमूत्रकम् ॥
+
 कदाचिदल्पं विसृजेदनाविलं । तदा भवेन्मेहविहीनलक्षणम् ॥ ५६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 203]`
 
 ### प्रमेह पिडिका का उपसंहार ।
 
@@ -6161,10 +5792,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कुष्ठका पूर्वरूप.
 
-प्रस्वेदनास्वेदनरोमहर्षा--स्सुप्तत्वकृष्णरुधिरातिगुरुत्वंकडूः ॥  
-पारुष्यविस्पंदनरूपकाणि । कुष्ठे भविष्यति सति प्रथमं भवंति ॥ ६० ॥
+प्रस्वेदनास्वेदनरोमहर्षा--स्सुप्तत्वकृष्णरुधिरातिगुरुत्वंकडूः ॥
 
-[^34] `[p. 204]`
+पारुष्यविस्पंदनरूपकाणि । कुष्ठे भविष्यति सति प्रथमं भवंति ॥ ६० ॥[^34]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -6175,14 +5805,16 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-श्लेष्मोद्भ्रवं दद्रुसपुण्डरीकं । कण्डूयुताधिकसितं बहुलं चिरोत्थम् ॥  
+श्लेष्मोद्भ्रवं दद्रुसपुण्डरीकं । कण्डूयुताधिकसितं बहुलं चिरोत्थम् ॥
+
 धातुप्रवेशादधिकादसाध्यात् । कुष्ठानि सप्त कथितानि महांति लोके ॥ ६२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### क्षुद्रकुष्ठ ।
 
-क्षुद्राण्यरुष्कुष्ठमिहापि सिध्म । श्लेष्मान्वित रक्ततया सहस्रम् ॥  
+क्षुद्राण्यरुष्कुष्ठमिहापि सिध्म । श्लेष्मान्वित रक्ततया सहस्रम् ॥
+
 प्रदिष्टरूपेऽद्भुतकण्डुराणि श्वेतं तनुत्वचि भवं परुषं च सिध्म ॥ ६३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6193,8 +5825,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कण्डूयुताः सूक्ष्मबहुप्रकाराः स्निग्धाः कफादधिकृता रकेंशति दृष्टाः ॥ ६४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 205]`
 
 ### कुष्ठमें दोषोंकी प्रधानता ।
 
@@ -6231,13 +5861,12 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पाण्योः स्फिचोः संभवति प्रभूता ।  
 या सैव कच्छुरिति शास्त्रविदोपदिष्टा ॥ ६९ ॥
 
-`[p. 206]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### असाध्यकुष्ठ ।
 
-अन्यत्किलासाख्यमपीहकुष्ठं कुष्ठात्परं त्रिविधदोषकृतं स्वरूपम् ॥  
+अन्यत्किलासाख्यमपीहकुष्ठं कुष्ठात्परं त्रिविधदोषकृतं स्वरूपम् ॥
+
 त्वक्स्थं निरास्रावि विपाण्डुरं त--त्तद्वर्णमाप्तसहजं च न सिद्धिमेति ॥ ७० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6260,23 +5889,24 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### रक्तमांसगत कुष्ठ लक्षण ।
 
-प्रस्वेदनस्वापविरूपशोफा । रक्ताश्रिते निखिलकुष्ठविकारनाम्नि ॥  
-स्रावान्विताः स्फोटगणास्तुतीव्राः । संधिष्वतिप्रबलमोसगतोरुकुष्ठे ॥ ७३ ॥
+प्रस्वेदनस्वापविरूपशोफा । रक्ताश्रिते निखिलकुष्ठविकारनाम्नि ॥
 
-`[p. 207]`
+स्रावान्विताः स्फोटगणास्तुतीव्राः । संधिष्वतिप्रबलमोसगतोरुकुष्ठे ॥ ७३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मेदसिरास्नायुत कुलष्ठक्षण ।
 
-कौव्यं क्षतस्यापि विसर्पणत्व--मंगक्षतिं गमनविघ्नमिहावसादम् ॥  
+कौव्यं क्षतस्यापि विसर्पणत्व--मंगक्षतिं गमनविघ्नमिहावसादम् ॥
+
 मेदस्सिरास्नायुगतं हि कुष्ठं । दुष्टव्रणत्वमपि कष्टतरं करोति ॥ ७४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मज्जास्थिगत कुष्ठलक्षण ।
 
-तीक्ष्णाक्षिरोगक्रिमिसंभवपाटनाद्या । नासास्वरक्षतिरपि प्रबला विकाराः ॥  
+तीक्ष्णाक्षिरोगक्रिमिसंभवपाटनाद्या । नासास्वरक्षतिरपि प्रबला विकाराः ॥
+
 मज्जास्थिसंप्राप्तमहोग्रकुष्ठे ते पूर्वपूर्वकथिताश्च भवंति पश्चात् ॥ ७५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6290,23 +5920,24 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### आसाध्य कुष्ठ ।
 
-यत्पुण्डरीकं सितपद्मतुल्यं । बंधूकपुष्पसदृशं कनकावभासम् ॥  
+यत्पुण्डरीकं सितपद्मतुल्यं । बंधूकपुष्पसदृशं कनकावभासम् ॥
+
 बिंबोपमं काकणकं सपित्तं । तद्वर्जयेदुदितजन्मत एव जातम् ॥ ७७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### असाध्यकुप व रिष्ट ।
 
-यत्कुष्ठिदुष्टार्तवशुक्रजाता--पत्यं भवेदधिककुष्ठिगतं त्वसाध्यम् ॥  
-रिष्टं भवेत्तीव्रतराक्षिरोग--नष्टस्वरव्रणमुखो गलितप्रपूयम् ॥ ७८ ॥
+यत्कुष्ठिदुष्टार्तवशुक्रजाता--पत्यं भवेदधिककुष्ठिगतं त्वसाध्यम् ॥
 
-`[p. 208]`
+रिष्टं भवेत्तीव्रतराक्षिरोग--नष्टस्वरव्रणमुखो गलितप्रपूयम् ॥ ७८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कुष्ठीके लि+ए अपथ्य पदार्थ ।
 
-कुष्ठी सदा दुग्धदधीक्षुजात--निष्पावमाषतिलतैलकुलत्थवर्गं ॥  
+कुष्ठी सदा दुग्धदधीक्षुजात--निष्पावमाषतिलतैलकुलत्थवर्गं ॥
+
 पिष्टालसांद्राम्लफलानि सर्वं । मांसं त्यजेल्लवणपुष्टिकरान्नपानम् ॥ ७९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6315,14 +5946,16 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कुष्ठमें पथ्यशाक ।
 
-वासागुलूचीसपुनर्नवार्क--पुष्पादितिक्तकटुकाखिलशाकवर्गैः ॥  
+वासागुलूचीसपुनर्नवार्क--पुष्पादितिक्तकटुकाखिलशाकवर्गैः ॥
+
 आरग्वधारुष्करनिंबतोय--पक्वैस्सदा खदिरसारकषायपौनः ॥ ८० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कुष्ठ में पथ्य धान्य ।
 
-मुद्गाढकीसूपरसप्रयुक्तम् । श्यामाककंगुवरकादिविरूक्षणान्नं ॥  
+मुद्गाढकीसूपरसप्रयुक्तम् । श्यामाककंगुवरकादिविरूक्षणान्नं ॥
+
 भुंजीत कुष्ठी नृपनिंबवृक्ष--तोयेन सिद्धमथवा खदिरांबुपक्वम् ॥ ८१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6334,11 +5967,10 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 209]`
-
 ### रक्त व मांसगत कुष्ठ चिकित्सा ।
 
-रक्ताश्रिते पूर्वमुदाहृतानि । रक्तस्य मोक्षणकषायनिषेवणं च ॥  
+रक्ताश्रिते पूर्वमुदाहृतानि । रक्तस्य मोक्षणकषायनिषेवणं च ॥
+
 मांसस्थिते पूर्वकृतानि कृत्वा । पश्चान्महाविविधभेषजयोगसिद्धम् ॥ ८३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6352,7 +5984,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### त्रिदोषकुष्ठचिकित्सा ।
 
-दोषत्रयोद्भूतसमस्तकुष्ठ--दर्पापहैर्विविधभेषजसंविधानैः ॥  
+दोषत्रयोद्भूतसमस्तकुष्ठ--दर्पापहैर्विविधभेषजसंविधानैः ॥
+
 पक्वं घृतं वापि सुतैलयेतत् । पीत्वातुरस्तनुविशोधनमेव कार्यम् ॥ ८५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6366,38 +5999,39 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 एतानि सर्वाणि विशोषितानि । सम्यक्तुलासमधृतानि विचूर्णितानि ।  
 निंवासनारग्वधधावनीनां । क्वाथेन सम्यक्परिभावितानि ॥ ८८ ॥
 
-ब्राम्हीरसेनापि पुनः पुनश्च । संभावितानि सकलं बदरप्रमाणात् ॥  
+ब्राम्हीरसेनापि पुनः पुनश्च । संभावितानि सकलं बदरप्रमाणात् ॥
+
 आरभ्य तद्यावदिहाक्षमात्रं । खादेत्ततस्सुविहिताक्षपरिप्रमाणं ॥ ८९ ॥
 
-कुष्ठानि मेहानखिलोदराणि । दुर्नामकान्कृमिभगंदरदुष्टनाडीः ॥  
-ग्रंथीन् सशोफानखिलामयान--प्येतद्धरेस्सततमेव निषेव्यमाणम् ॥ ९० ॥
+कुष्ठानि मेहानखिलोदराणि । दुर्नामकान्कृमिभगंदरदुष्टनाडीः ॥
 
-`[p. 210]`
+ग्रंथीन् सशोफानखिलामयान--प्येतद्धरेस्सततमेव निषेव्यमाणम् ॥ ९० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### निंबास्थिसारादि चूर्ण ।
 
-निंबास्थिसारं सविडंगचूर्णं । भल्लातकास्थिरजनीद्वयसंप्रयुक्तम् ॥  
+निंबास्थिसारं सविडंगचूर्णं । भल्लातकास्थिरजनीद्वयसंप्रयुक्तम् ॥
+
 निम्बास्थितैलेन समन्वितं त--त्क्षुण्णं निहंति सकलामपि कुष्ठजातिम् ॥ ९१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पुन्नागबीजादिलेप ।
 
-अत्युच्छ्रितान्यत्र हि मण्डलानि । शस्त्रैस्सफेननिशितेष्ठिकया विघृष्य ॥  
+अत्युच्छ्रितान्यत्र हि मण्डलानि । शस्त्रैस्सफेननिशितेष्ठिकया विघृष्य ॥
+
 पुन्नागबीजैः सह सैंधवार्कै--स्सौवर्चलैः कुटजकल्कयुतैः प्रलिंपेत् ॥ ९२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पलाशक्षारलेप ।
 
-पालाशभस्मन्युदकाश्रिते तत् । सम्यक्परिस्रुतमिहापि पुनर्विपक्वम् ॥  
+पालाशभस्मन्युदकाश्रिते तत् । सम्यक्परिस्रुतमिहापि पुनर्विपक्वम् ॥
+
 तस्मिन् हरिद्रां गृहधूमकुष्ट--। सौवर्चलत्रिकटुकान् प्रतिवाप्य लिंपेत् ॥ ९३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 211]`
 
 ### लेपद्वय ।
 
@@ -6420,19 +6054,19 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### भल्लातकास्थ्यादलेप ।
 
-भल्लातकास्थ्यग्निकबिल्वपेशी । भृंगार्कदुग्धहरितालमनश्शिलाश्च ॥  
+भल्लातकास्थ्यग्निकबिल्वपेशी । भृंगार्कदुग्धहरितालमनश्शिलाश्च ॥
+
 द्वैप्यं तथा चर्म गजाजिनं वा । दग्ध्वा विचूर्ण्य तिलतैलयुतः प्रलेपः ॥ ९७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भल्लातकादिलेप ।
 
-भल्लातकाक्षामलकाभयार्क--दुग्धं तिलास्त्रिकटुकं क्रिमिहापमार्गं ॥  
+भल्लातकाक्षामलकाभयार्क--दुग्धं तिलास्त्रिकटुकं क्रिमिहापमार्गं ॥
+
 कांजीरधामार्गवतिक्ततुंबी । निंबास्थिदग्धमिह तैलयुतः प्रलेपः ॥ ९८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 212]`
 
 ### ऊर्ध्वाधःशोधन ।
 
@@ -6443,28 +6077,31 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कुष्ठ में वमन विरेचन रक्तमोक्षणका क्रम ।
 
-पक्षादतः पक्षत एव वम्याः । कुष्टातुरान्वरविरेचनमेव मासात् ॥  
+पक्षादतः पक्षत एव वम्याः । कुष्टातुरान्वरविरेचनमेव मासात् ॥
+
 मासाच्च तेषां विदधीत रक्तं । निर्मोक्षयेदपि च षट्सु दिनेपु षट्सु ॥ १०० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-सम्यक्शिरश्शुद्धिमपीह कुर्या--। द्वैद्यस्त्रिभिस्त्रिभिरहोभिरिहाप्रमादी ॥  
+सम्यक्शिरश्शुद्धिमपीह कुर्या--। द्वैद्यस्त्रिभिस्त्रिभिरहोभिरिहाप्रमादी ॥
+
 सर्वेषु रोगेष्वयमेव मार्ग--स्तत्साध्यसाधनविशेषविदां प्रकर्षः ॥ १०१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-कुष्ठप्रमेहोदरदुष्टनाडी--स्थूलेषु शोफकफरोगयुतेषु मेदः--॥  
+कुष्ठप्रमेहोदरदुष्टनाडी--स्थूलेषु शोफकफरोगयुतेषु मेदः--॥
+
 प्रायेषु भैषज्यमिहातिकार्श्य--मिच्छत्सु साधु कथयामि यथाप्रयोगैः ॥ १०२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-गोधूमकान्रेणुयवान्यवान्वा । क्षुण्णांस्तुषापहरणानतिशुद्धशुष्कान् ॥  
+गोधूमकान्रेणुयवान्यवान्वा । क्षुण्णांस्तुषापहरणानतिशुद्धशुष्कान् ॥
+
 गोमूत्रकेणापि पुनः पुनश्च । संभावितानभिनवामलपात्रभृष्टान् ॥ १०३ ॥
 
-भल्लातकावल्युजमार्कवार्क । मुस्ताविडंगकृतर्चूणचतुर्थभागान् ॥  
-चूर्णीकृतानक्षपरिप्रमाणान् । संयोजितान्कटुकतिक्तकषायपिष्टान् ॥ १०४ ॥
+भल्लातकावल्युजमार्कवार्क । मुस्ताविडंगकृतर्चूणचतुर्थभागान् ॥
 
-`[p. 213]`
+चूर्णीकृतानक्षपरिप्रमाणान् । संयोजितान्कटुकतिक्तकषायपिष्टान् ॥ १०४ ॥
 
 गोभिस्तथाश्वैरपि भक्षितांस्तां--स्तद्वत्क्रियानतिसुसूक्ष्मतरं विचूर्ण्य ।  
 सालाजकर्णार्जुनशिंशपानां । सालोदकेन सहितान् प्रपिबेत्ससक्थून् ॥ १०५ ॥
@@ -6484,21 +6121,24 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-दंती त्रिवृच्चित्रकदेवदारु--पूतीकसत्त्रिकटुकत्रिफलासुगंधि ॥  
+दंती त्रिवृच्चित्रकदेवदारु--पूतीकसत्त्रिकटुकत्रिफलासुगंधि ॥
+
 प्रत्येकमेवं कुडबप्रमाणं । चूर्णं भवेदमलतीक्ष्णरजोऽर्धभागम् ॥ १०९ ॥
 
-प्रागाज्यकुंभं पुनरग्निदग्धं । जंबूकपित्थसुरसाम्रकमातुंलग--॥  
+प्रागाज्यकुंभं पुनरग्निदग्धं । जंबूकपित्थसुरसाम्रकमातुंलग--॥
+
 पत्रैर्विपक्वं परिधौतमंत--र्गंधोदकैर्मरिचमागधिकाविचूर्णैः ॥ ११० ॥
 
-सच्छर्करांभःपरिमिश्रितैस्तै--र्लिप्तान्तरं कुसुमवासितंरूपितांतः ॥  
+सच्छर्करांभःपरिमिश्रितैस्तै--र्लिप्तान्तरं कुसुमवासितंरूपितांतः ॥
+
 बाह्यं दृढं सूत्रकृतोरुबद्धम् । कृत्वोक्तभेषजविचूर्णमिह क्षिपेत्तत् ॥ १११ ॥
 
-`[p. 214]`
+तस्मिन्गुडस्यार्धतुलां निधाय । सारोदकस्य कुडबाष्टकमिश्रितं तत् ॥
 
-तस्मिन्गुडस्यार्धतुलां निधाय । सारोदकस्य कुडबाष्टकमिश्रितं तत् ॥  
 सम्यक्पिधायास्य घटस्य वक्त्रं । संस्थापयेदधिकधान्ययवोरुकूपे ॥ ११२ ॥
 
-एवं समस्तानमृतप्रयोगान् । संयोजयेत्कथितमार्गत एव सर्वान् ॥  
+एवं समस्तानमृतप्रयोगान् । संयोजयेत्कथितमार्गत एव सर्वान् ॥
+
 संस्कार एषोऽभिहितस्समस्तः । सर्वौषधादारघटे विधेयम् ॥ ११३ ॥
 
 उध्दृत्य तत्सप्तदिनाच्च पक्षात् । मासादतः प्रचुरगंधरसं सवीर्यं ।  
@@ -6506,72 +6146,78 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-आरग्वधारुष्करमुष्कनिंब । रंभार्कतालतिलमंजरिकासुभस्म ॥  
+आरग्वधारुष्करमुष्कनिंब । रंभार्कतालतिलमंजरिकासुभस्म ॥
+
 द्रोणं चतुर्द्रोणजलैर्विपक्वं । रक्तं रसं स्रवति शुद्धपटाबवद्धम् ॥ ११५ ॥
 
-अत्र क्षिपेदाढकसप्रमाणं । शुद्धं गुडं त्रिकटुकं त्रिफलाविडंगम् ॥  
+अत्र क्षिपेदाढकसप्रमाणं । शुद्धं गुडं त्रिकटुकं त्रिफलाविडंगम् ॥
+
 {??} । चूर्णं लवंगलबलीबहुलाप्रगाढम् ॥ ११६ ॥
 
-`[p. 215]`
+कुंभे निधायोक्तबहुप्रकार । धान्ये स्थितं मासपरिप्रमाणम् ॥
 
-कुंभे निधायोक्तबहुप्रकार । धान्ये स्थितं मासपरिप्रमाणम् ॥  
 तद्भक्षयेदक्षयरोगराजान् । संक्षेपतः क्षपयितुं मनसाभिवांछन् ॥ ११७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### ग्वदिर चूर्ण ।
 
-सारद्रुमाणामपि सारचूर्णं । सारद्रुमस्वरसभावितशोषितं तत् ॥  
+सारद्रुमाणामपि सारचूर्णं । सारद्रुमस्वरसभावितशोषितं तत् ॥
+
 सारांघ्रिपक्वाथयुतं प्रपीतं । सारौषधं भवति सारमहामयघ्नम् ॥ ११८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तीक्ष्ण लोह भस्भ.
 
-तीक्ष्णस्य लोहस्य तनूनि पात्रा--। ण्यालिप्य पंचलवणाम्लकृतोरुकल्कैः ॥  
+तीक्ष्णस्य लोहस्य तनूनि पात्रा--। ण्यालिप्य पंचलवणाम्लकृतोरुकल्कैः ॥
+
 दग्ध्वा पुटेनैव सुगोमयाग्नौ । निर्वाप्य सारतरुसत्त्रिफलारसेन ॥ ११९ ॥
 
-एवं पुनः पूर्ववदेव दग्ध्वा । निर्वाप्य तद्वदिहषोडशवारमात्रम् ॥  
+एवं पुनः पूर्ववदेव दग्ध्वा । निर्वाप्य तद्वदिहषोडशवारमात्रम् ॥
+
 पश्चात्पुनः खादिरकाष्टदग्धं । शांतं विचूर्ण्य पटनिसृतमत्र कृत्वा ॥ १२० ॥
 
-तच्चूर्णमाज्यान्वितर्शकराक्तं । ज्ञात्वा बलं सततमेव निषेव्यमाणम् ॥  
+तच्चूर्णमाज्यान्वितर्शकराक्तं । ज्ञात्वा बलं सततमेव निषेव्यमाणम् ॥
+
 कुष्टप्लिहार्शादिकपाण्डुरोगान् । हत्वा वयोबलशरीरसुखं करोति ॥ १२१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 216]`
-
 ### लोह भस्म फल.
 
-जीर्णामहायस्कृतिभेषजेऽस्मिन् । रोगानुरूपलवणाम्लविवर्जितान्नम् ॥  
+जीर्णामहायस्कृतिभेषजेऽस्मिन् । रोगानुरूपलवणाम्लविवर्जितान्नम् ॥
+
 भुक्त्वा तुलामेतदिहोपयुज्य । जीवेदनामयशरीरयुतः शतायुः ॥ १२२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नवायसचूर्ण ।
 
-मुस्ताविडंगं त्रिफलाग्निकैस्स--द्व्योषं विचूर्ण्य नवभाग समं तथायः--॥  
+मुस्ताविडंगं त्रिफलाग्निकैस्स--द्व्योषं विचूर्ण्य नवभाग समं तथायः--॥
+
 चूर्णं सिताज्येन विमिश्रितं तत् । संभक्ष्य मंक्षु शययत्यधिकान्विकारान् ॥ १२३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-एवं नवायसमिति प्रथिताषधाख्यं । कृत्वोपयुज्य विधिना विविधप्रकारान् ॥  
+एवं नवायसमिति प्रथिताषधाख्यं । कृत्वोपयुज्य विधिना विविधप्रकारान् ॥
+
 पाण्डुप्रमेहगुदजांकुरदुष्टकुष्ठ--। नाडीव्रणक्रिमिरुजः शमयेन्मनुष्यः ॥ १२४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### संक्षेपसे सम्पूर्णकुष्ठचिकित्सा कथन ।
 
-कुष्ठघ्नसद्विविधभेषजकल्कतोयैः । पक्वं घृतं तिलजमप्युपहंति नित्यं ॥  
+कुष्ठघ्नसद्विविधभेषजकल्कतोयैः । पक्वं घृतं तिलजमप्युपहंति नित्यं ॥
+
 अभ्यंगपानपरिषेकशिरोविरेकै--र्योयुज्य मानमचिरात्प्रचुरप्रयोगैः ॥ १२५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 217]`
-
 ### खदिरप्रयोग ।
 
-सर्वात्मना खदिरसारकषायमेकं । पीत्वाभिषिक्ततनुरप्यतिकुष्ठजुष्टः ॥  
+सर्वात्मना खदिरसारकषायमेकं । पीत्वाभिषिक्ततनुरप्यतिकुष्ठजुष्टः ॥
+
 नीचैर्नखैस्तनुरुहैस्सुविशुद्धगात्रः । सद्यः सुखी भवति शांतमहामयार्तिः ॥ १२६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6580,44 +6226,48 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### उदररोगनिदान ।
 
-नृणां समस्तैः पृथगेव दोषै--। र्यकृत्प्लिहाभ्यामुदकोपयोगात् ॥  
+नृणां समस्तैः पृथगेव दोषै--। र्यकृत्प्लिहाभ्यामुदकोपयोगात् ॥
+
 विषप्रयोगांत्रनिरोधशल्या--। द्भवंति घोराणि महोदराणि ॥ १२७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातोदर लक्षण ।
 
-श्रपथ्यमिथ्याचरणाहृतिभ्यां । प्रदुष्टवातोऽन्नरसान् प्रदूष्य ॥  
+श्रपथ्यमिथ्याचरणाहृतिभ्यां । प्रदुष्टवातोऽन्नरसान् प्रदूष्य ॥
+
 {??}शूलमाध्मानमनेकतोदं । महोदरं कृष्णशिरां करोति ॥ १२८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पित्तोदर लक्षण ।
 
-सदाहतृष्णाज्वरशोषयुक्तम् । सपीत{??}ण्मूत्रशिराप्रतानम् ॥  
-महोदरं शीघ्रविसारि साक्षात् । करोति पित्तं स्वनिमित्तदुष्टम् ॥ १२९ ॥
+सदाहतृष्णाज्वरशोषयुक्तम् । सपीत{??}ण्मूत्रशिराप्रतानम् ॥
 
-`[p. 218]`
+महोदरं शीघ्रविसारि साक्षात् । करोति पित्तं स्वनिमित्तदुष्टम् ॥ १२९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफोदर लक्षण ।
 
-गुरुस्थिरं स्निग्धतरं सुशीतं । महत्सितं शुक्लशिरावनद्धम् ॥  
+गुरुस्थिरं स्निग्धतरं सुशीतं । महत्सितं शुक्लशिरावनद्धम् ॥
+
 क्रमात्प्रवृद्धं जठरं सशोफम् । कफः करोति स्वयमेव दुष्टः ॥ १३० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सन्निपातोदर निदान ।
 
-समूत्रविट्शुक्ररजोयुतान्नै--। र्विषोदकैश्चापि विषप्रयोगैः ॥  
+समूत्रविट्शुक्ररजोयुतान्नै--। र्विषोदकैश्चापि विषप्रयोगैः ॥
+
 सरक्तदोषाः कुपिताः प्रकुर्यु--। र्महोदरं दूषिविषांबुजातम् ॥ १३१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सन्निपातोदरलक्षण ।
 
-तदेतदत्यंबुददुर्दिनेषु । विशेषतः कोपमुपैति नित्यम् ॥  
+तदेतदत्यंबुददुर्दिनेषु । विशेषतः कोपमुपैति नित्यम् ॥
+
 तदानुगो मूर्च्छति तृष्णया च । विदाह्यते दाहपरीतदेहः ॥ १३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6626,8 +6276,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ज्वरातिदाहात्प्रचुरांबुपाना--द्विदाहिभिर्दूषितरक्तकोपात् ।  
 यकृत्प्लिहाभ्यामधिकं प्रवृद्धं । महोदरं दक्षिणवामपार्श्वे ॥ १३३ ॥
-
-`[p. 219]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -6657,13 +6305,12 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 बहज्जलापूर्णधृतिप्रकल्पं । प्रकंपते क्षुभ्यति विस्तृतं तत् ।  
 सच{??}रः कृश्यति मुह्यतीह । पिपासुराहारविरक्तभावः ॥ १३७ ॥
 
-`[p. 220]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उदररोग के साधारण लक्षण ।
 
-सदाहमूर्च्छोदरपूरणाग्नि । मरुत्पुरीषातिविरोधनानि ॥  
+सदाहमूर्च्छोदरपूरणाग्नि । मरुत्पुरीषातिविरोधनानि ॥
+
 सशोफकार्श्यांगनिपीडनानि । भवंति सर्वाणि महोदराणि ॥ १३८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6677,63 +6324,68 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कृच्छ्रसाध्योदर ।
 
-अथावशिष्टानि महोदराणि । सुकृच्छ्रसाध्यानि भवंति तानि ॥  
+अथावशिष्टानि महोदराणि । सुकृच्छ्रसाध्यानि भवंति तानि ॥
+
 भिषक्प्रतिक्रम्य यथानुरूपं । चिकित्सितं तत्र करोति नित्यम् ॥ १४० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भैषजशस्त्रसाध्योदरों के पृथक्वरण ।
 
-तदर्धमप्यष्टमहोदरेषु । वरौषधैस्साध्यमथापरार्धम् ॥  
+तदर्धमप्यष्टमहोदरेषु । वरौषधैस्साध्यमथापरार्धम् ॥
+
 सशस्त्रसाध्यं सकलानिकालाद्भवंति शस्त्रौषधसाधनानि ॥ १४१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 221]`
-
 ### असाध्य लक्षण ।
 
-अरोचकोद्यत्परिभग्नपार्श्वं । सशोफकुक्ष्यामयपीडितांगम् ॥  
+अरोचकोद्यत्परिभग्नपार्श्वं । सशोफकुक्ष्यामयपीडितांगम् ॥
+
 विरिक्तमप्याशु निपूरंयतम् । विवर्जयेत्तं जठरामयार्तम् ॥ १४२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अथोदर चिकित्सा ।
 
-बिडोग्रगंधामधुशिग्रुवल्कं । कषायकल्कं घृतमत्र पीत्वा ॥  
+बिडोग्रगंधामधुशिग्रुवल्कं । कषायकल्कं घृतमत्र पीत्वा ॥
+
 विरेचयेत्तिल्वकर्सीपषासौ । गवांबुना चापि निरूहयेत्तम् ॥ १४३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातोदर चिकित्सा ।
 
-महोदरं तैलविलिप्तमाशु । मरुत्कृतं क्षीरदधिप्रपक्वैः ॥  
+महोदरं तैलविलिप्तमाशु । मरुत्कृतं क्षीरदधिप्रपक्वैः ॥
+
 सुशिग्रुमूलैस्सकरंजयुग्मै--। स्सपत्रदानैरुपनाहयेत्तम् ॥ १४४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-सदैव संस्वेदनमप्यभीक्ष्णं । महोदरे मारुतजे विधेयम् ॥  
+सदैव संस्वेदनमप्यभीक्ष्णं । महोदरे मारुतजे विधेयम् ॥
+
 महौषधैस्सैंधवशिग्रुमूलै । स्सुसिद्धदुग्धादिकभोजनं च ॥ १४५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पित्तोदर चिकित्सा ।
 
-सपित्तदुष्टोदरिणं सुमृष्ट--। विशिष्टशीतौषधसाधुसिद्धम् ॥  
-घृतं प्रपाय त्रिवृता येथेष्टं । विरेचयेत्तं समशर्करेण ॥ १४६ ॥
+सपित्तदुष्टोदरिणं सुमृष्ट--। विशिष्टशीतौषधसाधुसिद्धम् ॥
 
-`[p. 222]`
+घृतं प्रपाय त्रिवृता येथेष्टं । विरेचयेत्तं समशर्करेण ॥ १४६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पैत्तिकोदर में निरूह बस्ति ।
 
-सशर्करा क्षीरघृतप्रगाढै--। र्वनस्पतिक्वाथगणैस्सुखोष्णैः ॥  
+सशर्करा क्षीरघृतप्रगाढै--। र्वनस्पतिक्वाथगणैस्सुखोष्णैः ॥
+
 निरूहणैः पित्तकृतोदरार्तं । निरूहयेदौषधसंप्रयुक्तैः ॥ १४७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-घृत प्रलिप्तं सुविशुद्धकोष्ठं । सपत्रबद्धं कुरु पायसेन ॥  
+घृत प्रलिप्तं सुविशुद्धकोष्ठं । सपत्रबद्धं कुरु पायसेन ॥
+
 सुखोष्णदुग्धाधिकभोजनानि । विधीयतां तस्य सतिक्तशाकैः ॥ १४८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6750,68 +6402,74 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-सदैव शोभांजनकार्द्रकाणां । रसेन संपक्वपयः प्लवान्नम् ॥  
+सदैव शोभांजनकार्द्रकाणां । रसेन संपक्वपयः प्लवान्नम् ॥
+
 कषायतिक्तातिकटुप्रकारै--। स्सुशाकवर्गैस्सह भोजयेत्तम् ॥ १५१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 223]`
-
 ### सन्निपातोदर चिकित्सा ।
 
-यथोक्तदूषीविषजं महोदरं । त्रिदोषभैषज्यविशेषमार्गतः ॥  
+यथोक्तदूषीविषजं महोदरं । त्रिदोषभैषज्यविशेषमार्गतः ॥
+
 उपाचरेदाशुकरंजलांगली--। शिरीषकल्कैरनुलेपयेद्बहिः ॥ १५२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### निदिग्धिकादि घृत ।
 
-निदिग्धिका निंबकरंजपाटली । पलाशनीली कुटजांघ्रिपांबुभिः ॥  
+निदिग्धिका निंबकरंजपाटली । पलाशनीली कुटजांघ्रिपांबुभिः ॥
+
 विडंगपाठास्नुहिदुग्धमिश्रितैः । पचेद्धृतं तच्च पिबेद्विषोदरी ॥ १५३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### एरण्डतैल प्रयोग ।
 
-ससैंधवं नागरचूर्णमिश्रितं । विचित्रबीजोद्भवतैलमेव वा ॥  
+ससैंधवं नागरचूर्णमिश्रितं । विचित्रबीजोद्भवतैलमेव वा ॥
+
 लिहेत्समस्तोदरनाशहेतुकं । सुखोष्णगोक्षीरतनुं पिबेदपि ॥ १५४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उदर नाशक योग ।
 
-तथैव दुग्धार्द्रकजातिसद्रवै--। र्विपक्वमाशु क्षपयच्छेतांशकैः ॥  
+तथैव दुग्धार्द्रकजातिसद्रवै--। र्विपक्वमाशु क्षपयच्छेतांशकैः ॥
+
 तथा मरुंग्या स्वरसेन साधितं । पुनर्नवस्यापि रसैर्महोदरम् ॥ १५५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अन्यान्य योग ।
 
-सुवर्चिका हिंगुयुतं सनागरं । सुखोष्णदुग्धं शमयेन्महोदरं ॥  
-गुडं द्वितीयं सततं निषेवितं । हरीतकीनामयुतं प्रयत्नतः ॥ १५६ ॥
+सुवर्चिका हिंगुयुतं सनागरं । सुखोष्णदुग्धं शमयेन्महोदरं ॥
 
-`[p. 224]`
+गुडं द्वितीयं सततं निषेवितं । हरीतकीनामयुतं प्रयत्नतः ॥ १५६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-स्नुहीपयोभावितजातपिप्पली ।--सहस्त्रमेवाशु जयेन्महोदरम् ॥  
+स्नुहीपयोभावितजातपिप्पली ।--सहस्त्रमेवाशु जयेन्महोदरम् ॥
+
 हरीतकीचूर्णचतुर्गुणं घृतं निहंति तप्तं मथितं भुविस्थितं ॥ १५७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नाराच घृत ।
 
-महातरुक्षीरचतुर्गुणं गवां । पयो विपाच्यं प्रतितक्रसंधितं ॥  
+महातरुक्षीरचतुर्गुणं गवां । पयो विपाच्यं प्रतितक्रसंधितं ॥
+
 खजेन मंथा नवनीतमुध्घृतं । पुनर्विपक्वं पयसा महातरोः ॥ १५८ ॥
 
-तदर्धमासं वरमासमेव वा । पिबेच्च नाराचघृतं घृतोत्तमं ॥  
+तदर्धमासं वरमासमेव वा । पिबेच्च नाराचघृतं घृतोत्तमं ॥
+
 महामयानामिदमेव साधनं । विरेचनद्रव्यकषायसाधितम् ॥ १५९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### महानाराच घृ ।
 
-त्रिवृत्सदेती त्रिफला सशंखिनी । कषायभागैर्नृपवृक्षसत्फलैः ॥  
+त्रिवृत्सदेती त्रिफला सशंखिनी । कषायभागैर्नृपवृक्षसत्फलैः ॥
+
 महातरुक्षीस्युतैस्सचित्रकै--। विडंगचव्यक्षणदा कटुत्रिकैः ॥ १६० ॥
 
 पचेत्सनाराचघृतं महाख्यं । महोदराष्टीलकनिष्ठकुष्ठिनाम् ।  
@@ -6819,117 +6477,126 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 225]`
-
 ### मूत्रवर्तिका ।
 
-समस्तसंशोधनभेषजैस्समैः । कटुप्रकारैर्लवणैर्गवां जलैः ॥  
+समस्तसंशोधनभेषजैस्समैः । कटुप्रकारैर्लवणैर्गवां जलैः ॥
+
 महातरुक्षीरयुतैस्सुसाधितै--। र्महामयघ्ना वरमूत्रवर्तिका ॥ १६२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### द्वितीय वर्तिका ।
 
-संशोधनद्रव्ययुतैस्सुसर्षपै--। स्ससैंधवक्षारगणानुमिश्रितैः ॥  
+संशोधनद्रव्ययुतैस्सुसर्षपै--। स्ससैंधवक्षारगणानुमिश्रितैः ॥
+
 कटुत्रिकै मूत्रफलाम्लेपषितै--। र्विधीयते वर्तिरियं महोदरे ॥ १६३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वर्तिका प्रयोगविधि ।
 
-गुदे विलिप्ते तिलतैलसैंधवैः । प्रलिप्तवर्तिं च विधाय यत्नतः ॥  
+गुदे विलिप्ते तिलतैलसैंधवैः । प्रलिप्तवर्तिं च विधाय यत्नतः ॥
+
 जयेन्महानाहमिहोदराश्रितान् । क्रिमीन्मरुन्मूत्रपुरीषरोधनम् ॥ १६४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दूष्योदर चिकित्सा ।
 
-तदाशु दूष्योदरिणं परित्यजे--द्विषाणि वा सेवितुमस्य दापयेत् ॥  
-कदाचिदेवाशु च रोगनिवृति--र्भवेत्कदाचिन्मरणं यथासुखम् ॥ १६५ ॥
+तदाशु दूष्योदरिणं परित्यजे--द्विषाणि वा सेवितुमस्य दापयेत् ॥
 
-`[p. 226]`
+कदाचिदेवाशु च रोगनिवृति--र्भवेत्कदाचिन्मरणं यथासुखम् ॥ १६५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### यकृत्प्लीहोदर चिकित्सा ।
 
-यकृत्प्लिहोद्भूतमहोदरे शिरां । स्वदाक्षिणे वामकरे च मध्यमे ॥  
+यकृत्प्लिहोद्भूतमहोदरे शिरां । स्वदाक्षिणे वामकरे च मध्यमे ॥
+
 यथाक्रमात्तां व्यधयेद्विमर्दयन् । प्लिहां करेणातिदधिप्रभोजिनम् ॥ १६६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-सुधांशुतीक्ष्णाम्बररोपमप्रभां । सुखोष्णगोक्षीरविमिश्रितां पिबेत् ॥  
+सुधांशुतीक्ष्णाम्बररोपमप्रभां । सुखोष्णगोक्षीरविमिश्रितां पिबेत् ॥
+
 यकृत्प्लिहाध्मातमहोदरो नरः । क्रमात्सुखं प्राप्तुमना मनोहरम् ॥ १६७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### यकृत्प्लिहानाशकयोग ।
 
-सौवर्चिकाहिंगुमहौषधान्विता । पलाशभस्मसृतमिश्रितां पिबेत् ॥  
+सौवर्चिकाहिंगुमहौषधान्विता । पलाशभस्मसृतमिश्रितां पिबेत् ॥
+
 निहंति सक्षारगणैर्विपाचितं । समुद्रजातं लवणं प्लिहोदरम् ॥ १६८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पिप्पल्यादि चूर्ण ।
 
-सपिप्पलीसैंधवचित्रकान्वितं । यवोद्भवं साधु विचूर्णितं समम् ॥  
+सपिप्पलीसैंधवचित्रकान्वितं । यवोद्भवं साधु विचूर्णितं समम् ॥
+
 रसेन सौभांजनकस्य मिश्रितं । लिहेद्यकृत्प्लीह्युदरोपशांतये ॥ १६९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### षट्पलसर्पि ।
 
-सपिप्पली नागरहस्तिपिप्पली । शटीसमुद्राग्नियवोद्भवैः शुभैः ॥  
+सपिप्पली नागरहस्तिपिप्पली । शटीसमुद्राग्नियवोद्भवैः शुभैः ॥
+
 कषायकल्कैः पलषट्कसंमितै--। रिदं घृतं प्रस्थसमांशगोमयम् ॥ १७० ॥
 
-`[p. 227]`
+लिहेदिदं षट्पलसर्पिरुत्तमं । यकृत्प्लिहाध्मानमहोदरेष्वपि ॥
 
-लिहेदिदं षट्पलसर्पिरुत्तमं । यकृत्प्लिहाध्मानमहोदरेष्वपि ॥  
 सकासगुल्मोर्द्ध्वमरुत्प्रपीडिता--। त्युदासमुद्वर्तनिवारणं परम् ॥ १७१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बद्ध व स्राव्युदरचिकित्सा ।
 
-विबद्धसंस्राव्युदरेऽपि वामतो । विपाट्य नाभेश्चतुरंगुलादधः ॥  
+विबद्धसंस्राव्युदरेऽपि वामतो । विपाट्य नाभेश्चतुरंगुलादधः ॥
+
 तदांत्रमाकृष्य निरीक्ष्य रोधनं । व्यपोह्य सिव्यादचिराद्बहिर्व्रणम् ॥ १७२ ॥
 
-प्रवन्महांत्रं रजतेन कीलये--। च्छ्रितं पयः पातुमिहास्य दापयेत् ॥  
+प्रवन्महांत्रं रजतेन कीलये--। च्छ्रितं पयः पातुमिहास्य दापयेत् ॥
+
 सुखोष्णतैलप्रकटावगाहनं । विधाय रक्षेत्परिपाटितोदरम् ॥ १७३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### जलोदर चिकित्सा ।
 
-जलोदरे तैलविलिप्तदेहिनं । सुखोष्णतोयैः परिषिक्तमातुरम् ॥  
+जलोदरे तैलविलिप्तदेहिनं । सुखोष्णतोयैः परिषिक्तमातुरम् ॥
+
 पटेन कक्ष्यात्परिवेष्टितोदरम् । यथोक्तदेशं व्यथयेदधारया ॥ १७४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उदरसे जल निकालने की विधि ।
 
-निधाय नाडीं तनुधारयान्वितां । क्रमादिहाल्पाल्पजलं निषेचयेत् ॥  
-न चैकवारं निखिलं सृजेत्तृषा । तीव्रातिमूर्च्छाज्वरदाहसंभवात् ॥ १७६ ॥
+निधाय नाडीं तनुधारयान्वितां । क्रमादिहाल्पाल्पजलं निषेचयेत् ॥
 
-`[p. 228]`
+न चैकवारं निखिलं सृजेत्तृषा । तीव्रातिमूर्च्छाज्वरदाहसंभवात् ॥ १७६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-यथा यथा दोषजलस्रुतिर्भवेत् । तथा तथा गाढतरातिबंधनम् ॥  
+यथा यथा दोषजलस्रुतिर्भवेत् । तथा तथा गाढतरातिबंधनम् ॥
+
 विधाय पक्षादथवापि वामतः । समस्तदोषोदकमुत्सृजेद्बुधः ॥ १७७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### जलोदरीको पथ्य ।
 
-ततश्च षण्मासमिहोदरार्दितं । सुखोष्णदुग्धेन सदैव भोजयेत् ॥  
+ततश्च षण्मासमिहोदरार्दितं । सुखोष्णदुग्धेन सदैव भोजयेत् ॥
+
 क्रियासु सर्वास्वथ सर्वथैव । महोदरे क्षीरमिह प्रयोजयेत् ॥ १७८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दुग्धका विशेष गुण ।
 
-क्षीरं महोदरहितं परितापशोष--। तृष्णास्रपित्तपवनामयनाशहेतुम् ॥  
+क्षीरं महोदरहितं परितापशोष--। तृष्णास्रपित्तपवनामयनाशहेतुम् ॥
+
 वृष्यं बलप्रजननं परिशोधनं च । संधानकृत्तदनुरूपगुणौषधाढ्यम् ॥ १७९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -6944,13 +6611,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 229]`
-
 इत्युग्रादित्याचार्यकृत कल्याणकारके चिकित्साधिकारे महाव्याधिचिकित्सितं नामादितो एकादशमः परिच्छेदः ।
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 230]`
 
 ## अथ द्वादशः परिच्छेदः
 
@@ -6958,44 +6621,48 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### मंगल व प्रतिज्ञा ।
 
-देवदेवमाभिवंद्य जिनेंद्रं । भावितामखिलवातचिकित्सां ॥  
+देवदेवमाभिवंद्य जिनेंद्रं । भावितामखिलवातचिकित्सां ॥
+
 श्रावयामि वरभेषजयुक्तां । सावशेषकथितां सहरिष्टैः ॥ १ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बातरोग का चिकित्सासूत्र ।
 
-यत्र यत्र नियताखिलरोगः । तत्र तत्र विदधीत विधानम् ॥  
+यत्र यत्र नियताखिलरोगः । तत्र तत्र विदधीत विधानम् ॥
+
 तैललेपनविमर्दनयुक्त--। स्वेदनोपनहनैरनिलघ्नैः ॥ २ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### त्वक्सिरादिगतवातचिकित्सा ।
 
-त्वक्सिरापिहितसंश्रितवाते । रक्तमोक्षणमथासत्कृदुक्तम् ॥  
+त्वक्सिरापिहितसंश्रितवाते । रक्तमोक्षणमथासत्कृदुक्तम् ॥
+
 अस्थिसंधिधमनीगतमास्वे--। द्याशु बंधनविधिं विदधीत ॥ ३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अस्थिगत वातचिकित्सा ।
 
-अस्थिसंश्रितमथावयवस्थं । शृंगमाशु जयतीह नियुक्तम् ॥  
+अस्थिसंश्रितमथावयवस्थं । शृंगमाशु जयतीह नियुक्तम् ॥
+
 पाणिमन्थनविदारितमस्थ्या । व्यापयेन्नलिकया पवनं वा ॥ ४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 231]`
-
 ### श्लेष्मादियुक्त व सुप्तवात चिकित्सा ।
 
-श्लेष्मपित्तरुधिरान्वितवायौ । तत्प्रति प्रवरभेषजवर्गैः ॥  
+श्लेष्मपित्तरुधिरान्वितवायौ । तत्प्रति प्रवरभेषजवर्गैः ॥
+
 सुप्तवातमसृजः परिमोक्षै--। र्योजयेदुपशमक्रिययापि ॥ ५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफ पित्त युक्त वात चिकित्सा ।
 
-तापबंधनमहोष्मनिजाख्यैः । स्वेदनैः कफयुताद्भुतवातम् ॥  
+तापबंधनमहोष्मनिजाख्यैः । स्वेदनैः कफयुताद्भुतवातम् ॥
+
 स्वेदयेद्रुधिरपित्तसमेतं । क्षीरवारिघृतकांजिकमिश्रैः ॥ ६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7006,30 +6673,29 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **(3) ऊष्मस्वेदः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 232]`
-
 **(4) द्रवस्वेदः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातघ्न+उपनाह ।
 
-तैलतक्रदधिदुग्धघृताम्लैः । तण्डुलैर्मधुरभेषजवर्गैः ॥  
+तैलतक्रदधिदुग्धघृताम्लैः । तण्डुलैर्मधुरभेषजवर्गैः ॥
+
 क्षारमूत्रलवणैस्सह सिद्धं । पत्रबंधनमिदं पवनध्नम् ॥ ७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सर्वदेहाश्रितवातचिकित्सा
 
-सर्वदेहमिहसंश्रितवातं । वातरोगशमैनरवगौहः ॥  
+सर्वदेहमिहसंश्रितवातं । वातरोगशमैनरवगौहः ॥
+
 पक्वधान्यनिचयास्तरणाद्यैः । स्वेदयेत्कुरुत वस्तिविधानम् ॥ ८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### स्तब्धादिवातचिकित्सा ।
 
-स्तब्धदेहमिह कुंचितगात्रं । गाढबंधयुतमाचरणीयम् ॥  
-स्कंधजत्रुगलवक्षसि वातं । नस्यमाशुशमयेद्वमनं च ॥ ९ ॥
+स्तब्धदेहमिह कुंचितगात्रं । गाढबंधयुतमाचरणीयम् ॥
 
-`[p. 233]`
+स्कंधजत्रुगलवक्षसि वातं । नस्यमाशुशमयेद्वमनं च ॥ ९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -7044,87 +6710,95 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### अतिवृद्धवातचिकित्सा ।
 
-स्नेहिकैर्वमनलेपविरेका--। भ्यंगधूपकबलाखिलबस्तिम् ॥  
+स्नेहिकैर्वमनलेपविरेका--। भ्यंगधूपकबलाखिलबस्तिम् ॥
+
 प्रोक्तनस्यमखिलं परिकर्म । प्रारभेत बहुवातविकारे ॥ ११ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातरोग में हित ।
 
-स्निग्धदुग्धदधिभोजनपाना--। न्यम्लकानि लवणोष्णगृहाणि ॥  
+स्निग्धदुग्धदधिभोजनपाना--। न्यम्लकानि लवणोष्णगृहाणि ॥
+
 कुष्टपत्रबहुलागुरुयुक्ता--। लेपनान्यनिलरोगहितानि ॥ १२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 234]`
-
 ### वातरोग में हित ।
 
-साग्नियानगुरुसंवरणानि । ब्रम्हचर्यशयनानि मृदूनि ॥  
+साग्नियानगुरुसंवरणानि । ब्रम्हचर्यशयनानि मृदूनि ॥
+
 धान्ययूषसहितानि खलानि । प्रस्तुतान्यनिलरोगिषु नित्यम् ॥ १३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातरोग में हित ।
 
-आज्यतैलयुतभक्षणभौज्यो--। ष्णावगाहपरिषेककरीषैः ॥  
+आज्यतैलयुतभक्षणभौज्यो--। ष्णावगाहपरिषेककरीषैः ॥
+
 स्वेदनान्यतिसुखोष्णसुखानी--। त्येवमाद्यनिलवारणमिष्टम् ॥ १४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तिल्वकादि घृत ।
 
-तिल्वकाम्लपरिपेषितकल्कं । बिल्वमात्रमवगृह्य सुदंती ॥  
+तिल्वकाम्लपरिपेषितकल्कं । बिल्वमात्रमवगृह्य सुदंती ॥
+
 क्षीरकंचुकमिति त्रिवृतारव्या--। न्यक्षमात्रपरिमाणयुतानि ॥ १५ ॥
 
-आढकं दधिफलत्रयजात--। क्वाथमाढकमथापि घृतस्य ॥  
+आढकं दधिफलत्रयजात--। क्वाथमाढकमथापि घृतस्य ॥
+
 प्रस्थयुग्ममखिलं परिपक्वं । वातिनां हितविरेचनसर्पिः ॥ १६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अणुतैल ।
 
-पीलुकोपकरणानि तिलानां । खण्डखण्डशकलानि विधाय ॥  
+पीलुकोपकरणानि तिलानां । खण्डखण्डशकलानि विधाय ॥
+
 क्वाथयेद्बहुतरोदकमध्ये । तैलमुत्पतितमत्र गृहीत्वा ॥ १७ ॥
 
-`[p. 235]`
+तच्च वातहरभेषजकल्क--। क्वाथदुग्धदधिभागविपक्कम् ॥
 
-तच्च वातहरभेषजकल्क--। क्वाथदुग्धदधिभागविपक्कम् ॥  
 वातरोगमणुतैलमशेषं । हंति शांतिरिव कर्मकलंकम् ॥ १८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सहस्रविपाक तैल ।
 
-सर्ववातहरवृक्षविशेषै--। श्शोषितैरवनिमाशु विदग्धाम् ॥  
+सर्ववातहरवृक्षविशेषै--। श्शोषितैरवनिमाशु विदग्धाम् ॥
+
 तैर्विपक्ववरतैलघटैर्नि--। र्वाप्य नक्तमुषितां ह्यपरेद्युः ॥ १९ ॥
 
 स्नेहभावितसमस्तमृदं निः--। क्वाथ्य पूर्ववदिहोत्थिततैलम् ।  
 आम्लदुग्धदधिवातहरक्वा--। थौषधैरीप ससहस्रगुणांशैः ॥ २० ॥
 
-सर्वगंधपरिवापविपक्वं । पूजया सततमेव महत्या ॥  
+सर्वगंधपरिवापविपक्वं । पूजया सततमेव महत्या ॥
+
 पूजितं रजतकांचनकुंभ--। स्थापितं वरसहस्रविपाकम् ॥ २१ ॥
 
-राजराजसदृशोंऽतिधनाढ्यः । श्रीमतां समुचितं भुवि साक्षात् ॥  
+राजराजसदृशोंऽतिधनाढ्यः । श्रीमतां समुचितं भुवि साक्षात् ॥
+
 तैलमेतदुपयुज्य मनुष्यो । नाशयेदखिलवातविकारान् ॥ २२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पत्रलवण ।
 
-नक्तमालबृहतीद्वयपूति--काग्निकेक्षुरकमुष्कपुनर्नै--॥  
+नक्तमालबृहतीद्वयपूति--काग्निकेक्षुरकमुष्कपुनर्नै--॥
+
 रण्डपत्रगणमत्र गृहीत्वा । क्षुण्णमंबुलवणेन समानम् ॥ २३ ॥
 
-`[p. 236]`
+तत्सुपात्रनिहितं प्रपिधाया--रण्यगोमयमहाग्निविदग्धम् ॥
 
-तत्सुपात्रनिहितं प्रपिधाया--रण्यगोमयमहाग्निविदग्धम् ॥  
 पत्रनामलवणं पवनघ्नम् । ग्रंथिगुल्मकफशोफविनाशम् ॥ २४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### क्वाथ सिद्धलवण ।
 
-नक्तमालपिचुंमदपटोला--पाटलीनृपतरूत्रिफलाग्नि--॥  
+नक्तमालपिचुंमदपटोला--पाटलीनृपतरूत्रिफलाग्नि--॥
+
 क्वाथसिद्धलवणं स्नुहिदुग्धो--न्मिश्रितं प्रशमयेदुदरादीन् ॥ २५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7145,23 +6819,24 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 237]`
+अग्निमांद्यगुदजांकुरगुल्म--। ग्रंथिकीटकठिनोदरशूला--॥
 
-अग्निमांद्यगुदजांकुरगुल्म--। ग्रंथिकीटकठिनोदरशूला--॥  
 नाहकुक्षिपरिवर्तविषूची । साररोगशमनं लवणं तत् ॥ ३० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### साध्यासाध्य विचारपूर्वक चिकित्सा करनी चाहि+ए ।
 
-उक्तलक्षणमहानिलरोगे--ष्वप्यसाध्यमधिगम्य विधिज्ञः ॥  
+उक्तलक्षणमहानिलरोगे--ष्वप्यसाध्यमधिगम्य विधिज्ञः ॥
+
 साधयेदधिकसाधनवेदी । वक्ष्यमाणकथितौषधयोगैः ॥ ३१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अपतानकका असाध्यलक्षण ।
 
-स्रस्तलोचनमतिश्रमबिंदु--। व्याप्तगात्रमभिजृंभितमेदम् ॥  
+स्रस्तलोचनमतिश्रमबिंदु--। व्याप्तगात्रमभिजृंभितमेदम् ॥
+
 मंचकाहतबहिर्गतदेहम् । वर्जयेत्तदपतानकतप्तम् ॥ ३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7173,18 +6848,18 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 238]`
-
 ### आक्षेपक+अपतानकचिकित्सा ।
 
-स्नेहनाद्युपकृतातुरमोक्ष--। पापतानकनिपीडितगात्रम् ॥  
+स्नेहनाद्युपकृतातुरमोक्ष--। पापतानकनिपीडितगात्रम् ॥
+
 शोधयेच्छिरसि शोधनवर्गैः । पाययेद्धृतमनंतरमच्छम् ॥ ३४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातहर तैल ।
 
-ख्यातवातहरभेषजकल्क--। क्वाथकोलयवतोयकुलुत्थो--॥  
+ख्यातवातहरभेषजकल्क--। क्वाथकोलयवतोयकुलुत्थो--॥
+
 त्पन्नयूषदधिदुग्धफलाम्लै--। स्तैलमाज्यसहितं परिपक्वम् ॥ ३५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7203,55 +6878,58 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 239]`
-
 ### शुद्ध व मिश्रवातचिकित्सा ।
 
-शुद्धवातहितमेतदशेषं । मिश्रितेष्वपि च मिश्रितमिष्टम् ॥  
+शुद्धवातहितमेतदशेषं । मिश्रितेष्वपि च मिश्रितमिष्टम् ॥
+
 दोषभेदरसभेदविधिज्ञो । योजयेत्प्रतिविधानविशेषैः ॥ ३८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पक्षाघात अर्दितवात चिकित्सा ।
 
-पक्षघातमपि साधु विशोध्या--। स्थापनाद्यखिलरोगचिकित्सा ॥  
+पक्षघातमपि साधु विशोध्या--। स्थापनाद्यखिलरोगचिकित्सा ॥
+
 संविधाय विदितार्दितसंज्ञम् । स्वेदनैरुपचरेदवपीडैः ॥ ३९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### आर्दितवात के लि+ए कासादि तैल ।
 
-काशदर्भकुशपाटलबिल्व । क्वाथभागयुगलैकसुदुग्धम् ॥  
+काशदर्भकुशपाटलबिल्व । क्वाथभागयुगलैकसुदुग्धम् ॥
+
 तैलमर्धमखिलं परिपक्कं । सर्वथार्दितविनाशनमेतत् ॥ ४० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### गृध्रसी प्रभृतिवात रोग चिकित्सा ।
 
-गृध्रसिप्रभृतिवातविकारा--। त्रक्तमोक्षणमहानिलरोग--॥  
+गृध्रसिप्रभृतिवातविकारा--। त्रक्तमोक्षणमहानिलरोग--॥
+
 प्रोक्तसर्वपरिकर्मविधानैः । साधयेदुरुतरौषधयोगैः ॥ ४१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कोष्ठगतवातचिकित्सा ।
 
-कोष्ठजानपि महानिलरोगान् । कुष्टपत्रलवणादिघृतैर्वा ॥  
-वस्तिभिर्विविधभेषजयोगैः । साधयेदनिलरोगविधिज्ञः ॥ ४२ ॥
+कोष्ठजानपि महानिलरोगान् । कुष्टपत्रलवणादिघृतैर्वा ॥
 
-`[p. 240]`
+वस्तिभिर्विविधभेषजयोगैः । साधयेदनिलरोगविधिज्ञः ॥ ४२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातव्याधिका उपसंहार.
 
-केवलोऽयमितरैस्सहयुक्तो । वात इत्युदितलक्षणमार्गात् ॥  
+केवलोऽयमितरैस्सहयुक्तो । वात इत्युदितलक्षणमार्गात् ॥
+
 आकलय्य सकलं सविशेषै--। र्भेषजैरुपचरेदनुरूपैः ॥ ४३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कर्णशूल चिकित्सा ।
 
-कर्णशूलमपि सैंधवहिंगु--। च्छृंगवेररसतैलसमेतैः ॥  
+कर्णशूलमपि सैंधवहिंगु--। च्छृंगवेररसतैलसमेतैः ॥
+
 पूरयेच्छ्रवणमाशु जयेत्तं । छागतोयलशुनार्कपयोभिः ॥ ४४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7260,53 +6938,56 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### मूढगर्भकथनप्रतिज्ञा ।
 
-उक्तमेतदखिलामययोग्यं । सच्चिकिकित्सितमतःपरमन्ये ॥  
+उक्तमेतदखिलामययोग्यं । सच्चिकिकित्सितमतःपरमन्ये ॥
+
 मूढगर्भगतिलक्षणरिष्ट--। प्रोद्यदुद्धरणयुक्तकथेयम् ॥ ४५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### गर्भपात का कारण ।
 
-वाहनाध्वगमनस्खलनाति--। ग्राम्यधर्मपतनाद्यभिघातात् ॥  
-प्रच्युतः पतति विसृतगर्भ--। स्स्वाशयात्फलमिवांघ्रिपवृंदात् ॥ ४६ ॥
+वाहनाध्वगमनस्खलनाति--। ग्राम्यधर्मपतनाद्यभिघातात् ॥
 
-`[p. 241]`
+प्रच्युतः पतति विसृतगर्भ--। स्स्वाशयात्फलमिवांघ्रिपवृंदात् ॥ ४६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### गर्भस्नान स्वरूप ।
 
-गर्भघातविपुलीकृतवायुः । पार्श्वबस्त्युदरयोनिशिरस्था--॥  
+गर्भघातविपुलीकृतवायुः । पार्श्वबस्त्युदरयोनिशिरस्था--॥
+
 नाहशूलजलरोधकरोऽस्रं । स्रावयत्यतितरां तरुणश्चेत् ॥ ४७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मूढगर्भलक्षण ।
 
-कश्चिदेवमभिवृद्धिमुपेतोऽ--। पानवायुविपुटीकृतमार्गम् ॥  
+कश्चिदेवमभिवृद्धिमुपेतोऽ--। पानवायुविपुटीकृतमार्गम् ॥
+
 मूढगर्भ इति तं प्रवदंति । द्वारमाश्वलभमानमसुघ्नम् ॥ ४८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मूढगर्भकी गतिके प्रकार ।
 
-कश्चिदेव करपादयुगाभ्या--। मुत्तमांगविनिवृत्तकराभ्याम् ॥  
+कश्चिदेव करपादयुगाभ्या--। मुत्तमांगविनिवृत्तकराभ्याम् ॥
+
 पृष्ठपार्श्वजठरेण च कश्चित् । स्फिक्छिरोघ्रिभिरपि प्रतिभुग्नः ॥ ४९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 242]`
-
 ### मूढगर्भ का अन्य भेद ।
 
-योनिवायुगतपादयुगाभ्यां । प्राप्नुयाद्बहुविधागमभेदैः ॥  
+योनिवायुगतपादयुगाभ्यां । प्राप्नुयाद्बहुविधागमभेदैः ॥
+
 मूढगर्भ इति तं प्रविचार्या--। श्वाहरेदसुहरं निजमातुः ॥ ५० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मूढगर्भका असाध्य लक्षण ।
 
-वेदनाभिरतिविश्रुतमत्या--। ध्मानपीडितमतिप्रलपंतीं ॥  
+वेदनाभिरतिविश्रुतमत्या--। ध्मानपीडितमतिप्रलपंतीं ॥
+
 मूर्च्छयाकुलितमुद्गतदृष्टीं । वर्जयेदधिकमूढजगर्भाम् ॥ ५१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7320,19 +7001,20 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### मृतगर्भ लक्षण ।
 
-श्वासपूतिरतिशूलपिपासा । पाण्डुवक्त्रमचलोदरतात्या--॥  
+श्वासपूतिरतिशूलपिपासा । पाण्डुवक्त्रमचलोदरतात्या--॥
+
 ध्मानमाविपरिणाशनमेत--। ज्जायते मृतशिशावबलायाः ॥ ५३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 243]`
-
 ### मूढगर्भ+उद्धरणविधि ।
 
-मूढगर्भमतिकष्टमिहांत्रा--। द्यंतराक्तमपहर्तुमशक्यम् ॥  
+मूढगर्भमतिकष्टमिहांत्रा--। द्यंतराक्तमपहर्तुमशक्यम् ॥
+
 तन्निवेद्य नरपाय परेभ्यः । तस्य कृच्छतरतां प्रतिपाद्य ॥ ५४ ॥
 
-पिच्छिलौषधघृतप्रविलिप्त--। कॢप्तकुंठनखरेण करेण ॥  
+पिच्छिलौषधघृतप्रविलिप्त--। कॢप्तकुंठनखरेण करेण ॥
+
 प्रोद्धरेत्समुचितं कृपया त--। द्गर्भिणीमपि च गर्ममहिंसन् ॥ ५५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7349,157 +7031,172 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### सुखप्रसवार्थ उपायान्तर ।
 
-तीर्थकृत्प्रवरनामपदैर्वा । मंत्रितं तिलजपानमनूनम् ॥  
+तीर्थकृत्प्रवरनामपदैर्वा । मंत्रितं तिलजपानमनूनम् ॥
+
 चाषपत्रमथ योनिमुखस्थं । कारयेत्सुखतरप्रसवार्थम् ॥ ५८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 244]`
-
 ### मृतगर्भाहरणविधान ।
 
-पूर्वमेव तदनंतरमास--। न्नागतं ह्यपहरेयुरपत्यं ॥  
+पूर्वमेव तदनंतरमास--। न्नागतं ह्यपहरेयुरपत्यं ॥
+
 मुद्रिकानिहितशस्त्रमुखेना--। श्वाहरेन्मृतशिशुं प्रविदार्य ॥ ५९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### स्थूलगर्भाहरणविधान ।
 
-स्थौल्यदोषपरिलग्नमपीह । प्राहरेत्प्रबलपिच्छिलतैला--॥  
+स्थौल्यदोषपरिलग्नमपीह । प्राहरेत्प्रबलपिच्छिलतैला--॥
+
 लिप्तहस्तशिशुयोनिमुखान्त--। र्मार्गगर्भमतियत्नपरस्सन् ॥ ६० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### गर्भको छेदनकर निकालना ।
 
-येन येन सकलावयवेन । सज्यते मृदुशरीरमपत्यम् ॥  
+येन येन सकलावयवेन । सज्यते मृदुशरीरमपत्यम् ॥
+
 तं करेण परिमृज्य विधिज्ञः । छेदनैरपहरेदतियत्नात् ॥ ६१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सर्वमूढगर्भापहरण विधान ।
 
-मूढगर्भगतिरत्र विचित्रा । तत्वविद्विविधमार्गविकल्पैः ॥  
+मूढगर्भगतिरत्र विचित्रा । तत्वविद्विविधमार्गविकल्पैः ॥
+
 निर्हरेत्तदनुरूपविशेषै--। र्गर्भिणीमुपचरेदपि पश्चात् ॥ ६२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रसूता का उपचार ।
 
-योनितर्पणशरीरपरिषे--। कावगाहनविलेपननस्ये--॥  
-षूक्ततैलमनिलध्नमशेषं । योजयेदपि बलाविहितं च ॥ ६३ ॥
+योनितर्पणशरीरपरिषे--। कावगाहनविलेपननस्ये--॥
 
-`[p. 245]`
+षूक्ततैलमनिलध्नमशेषं । योजयेदपि बलाविहितं च ॥ ६३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बलातैल ।
 
-क्वाथ एव च वलांध्रिविपक्व--। ष्पड्गुणस्सदृशदुग्धविमिश्रः ॥  
+क्वाथ एव च वलांध्रिविपक्व--। ष्पड्गुणस्सदृशदुग्धविमिश्रः ॥
+
 कोलबिल्वबृहतीद्वयटुंटू--। काग्निमंथयवहस्तकुलुत्थैः ॥ ६४ ॥
 
-विश्रुतैः कृतकषायविभागैः । तैलभागसहितास्तु समस्ताः ॥  
+विश्रुतैः कृतकषायविभागैः । तैलभागसहितास्तु समस्ताः ॥
+
 तच्चतुर्दशमहाढकभागं । पाचयेदधिकभेषजकल्कैः ॥ ६५ ॥
 
-अष्टवर्गमधुरौषधयुक्तैः । क्षीरिका मधुकचंदनमंजि--॥  
+अष्टवर्गमधुरौषधयुक्तैः । क्षीरिका मधुकचंदनमंजि--॥
+
 ष्ठाश्वगंधसुरदारुशताव--। र्यंघ्रिकुष्ठसरलस्वगरैला ॥ ६६ ॥
 
-सारिवासुरससर्ज्जरसाख्ये । पत्रशैलजजटागुरुगंधो--॥  
+सारिवासुरससर्ज्जरसाख्ये । पत्रशैलजजटागुरुगंधो--॥
+
 ग्राख्यसैंधवयुतैः परिपिष्टैः । कल्कितैस्समशृतैस्सहपक्वम् ॥ ६७ ॥
 
-साधुसिद्धमवतार्य सुतैलं । राजते कनकमृण्मयकुंभे ॥  
+साधुसिद्धमवतार्य सुतैलं । राजते कनकमृण्मयकुंभे ॥
+
 सन्निधाय विदधीत सदेदं । राजराजसदृशां महतां च ॥ ६८ ॥
 
-पाननस्यपरिषेकविशेषा--। लेपबस्तिषु विधानविधिज्ञैः ॥  
+पाननस्यपरिषेकविशेषा--। लेपबस्तिषु विधानविधिज्ञैः ॥
+
 योजितं पवनपित्तकफोत्था--। न्नाशयेदखिलरोगसमूहान् ॥ ६९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 246]`
-
 ### शतपाकवला तल ।
 
-तत्कषायबहुभावितशुष्क । कृष्णसत्तिलनिपीडिततैलम् ॥  
+तत्कषायबहुभावितशुष्क । कृष्णसत्तिलनिपीडिततैलम् ॥
+
 तद्बलाक्वथिततोयशतांशैः । पक्कमेतदसकृच्छतपाकम् ॥ ७० ॥
 
-तद्रसायनविधानबिशेषै--। स्सेव्यमान शतपाकबलाख्यम् ॥  
+तद्रसायनविधानबिशेषै--। स्सेव्यमान शतपाकबलाख्यम् ॥
+
 दीर्घमायुरनवद्यशरीरं । द्रोणमेव कुरतेऽत्र नराणाम् ॥ ७१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नागवलादि तैल ।
 
-तद्वदुत्तमगजातिबलाको--। रंटमूलशतमूलगुळूच्या--॥  
+तद्वदुत्तमगजातिबलाको--। रंटमूलशतमूलगुळूच्या--॥
+
 दित्यपर्णितुरगार्कविशारी--। ण्यादितैलमखिलं पचनीयम् ॥ ७२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रसूता स्त्री के लिये सेव्य औषध ।
 
-मार्कवेष्वपि पिबेद्यवजं सं--। त्क्षारमाज्यसहितोष्णजलैर्वा ॥  
+मार्कवेष्वपि पिबेद्यवजं सं--। त्क्षारमाज्यसहितोष्णजलैर्वा ॥
+
 पिप्पलीत्रिकटुकद्वययुक्तं । सैंधवं तिलजमिश्रितमेव ॥ ७३ ॥
 
-सत्रिजातककटुत्रयमिश्रं । मिश्रशोधनपुराणगुडं वा ॥  
+सत्रिजातककटुत्रयमिश्रं । मिश्रशोधनपुराणगुडं वा ॥
+
 भक्षयेन्मरिचमागधिकाकु--। स्तुंबरक्वथितसोष्णजलं वा ॥ ७४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 247]`
-
 ### गर्भिणी आदिके सुखकारक उपाय ।
 
-गर्भिणीं प्रसविनीं तदपत्यं । प्रोक्तवातहरभेषजमार्गैः ॥  
+गर्भिणीं प्रसविनीं तदपत्यं । प्रोक्तवातहरभेषजमार्गैः ॥
+
 संविनीय सुखितामतियत्ना--। द्बालपोषणमपि प्रविदध्यात् ॥ ७५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बालरक्षणाधिकारः ।
 
-बालकं बहुविधौषधरक्षा--। रक्षितं कृतसुमंगलकार्यम् ॥  
+बालकं बहुविधौषधरक्षा--। रक्षितं कृतसुमंगलकार्यम् ॥
+
 यंत्रतंत्रनुतमंत्रविधानै--। र्मंत्रितं परिचरेदुपचारैः ॥ ७६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शिशुसेव्यघृत ।
 
-गव्यमेव नवनीतघृतं वा । हेमचूर्णसहितं वचयात्र ॥  
+गव्यमेव नवनीतघृतं वा । हेमचूर्णसहितं वचयात्र ॥
+
 पाययेच्छिशुमिहाग्निबलेना--। त्यल्पमल्पमधिकं च यथावत् ॥ ७७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### धात्री लक्षण ।
 
-दुग्धवत्कृशतरस्तनयुक्तां । शोधितामतिहितामिह धात्रीं ॥  
+दुग्धवत्कृशतरस्तनयुक्तां । शोधितामतिहितामिह धात्रीं ॥
+
 गोत्रजां कुशलिनीमंपि कुर्या--। दायुरर्थमतिबुद्धिकरार्थं ॥ ७८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बालग्रहपरीक्षा ।
 
-बालकाकृतिशरीरसुचेष्टां । संविलोक्य परिपृच्छ्यच धात्रीम् ॥  
-भूतवैकृतविशेषविकारा--। नाकलय्य सकलं विदधीत ॥ ७९ ॥
+बालकाकृतिशरीरसुचेष्टां । संविलोक्य परिपृच्छ्यच धात्रीम् ॥
 
-`[p. 248]`
+भूतवैकृतविशेषविकारा--। नाकलय्य सकलं विदधीत ॥ ७९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बालग्रहचिकित्सा ।
 
-होमधूमबलिमण्डलयंत्रान् । भूततंत्रविहितौषधमार्गात् ॥  
+होमधूमबलिमण्डलयंत्रान् । भूततंत्रविहितौषधमार्गात् ॥
+
 संविधाय शमयेच्छमनीयम् । बालकग्रंहगृहीतमपत्यम् ॥ ८० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बालरोग चिकित्सा.
 
-आमयानपि समस्तशिशूनां । दोषभेदकथितौषधयोगैः ॥  
+आमयानपि समस्तशिशूनां । दोषभेदकथितौषधयोगैः ॥
+
 साधयेदधिकसाधनवेदी । मात्रयात्र महतामिव सर्वान् ॥ ८१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बालकोंको अग्निकर्म आदिका निषेध.
 
-अग्निकर्मसविरेकाविशेष--। क्षारकर्मभिरशेषशिशूनाम् ॥  
+अग्निकर्मसविरेकाविशेष--। क्षारकर्मभिरशेषशिशूनाम् ॥
+
 आमयान्न तु चिकित्सयितव्या--। स्तत्र तत्तदुचितेषु मृदुस्यात् ॥ ८२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7508,60 +7205,64 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### अर्शकथन प्रतिज्ञा ।
 
-मूढगर्भमखिलं प्रतिपाद्य । प्रोद्यदुद्धतमहामयसंब--॥  
+मूढगर्भमखिलं प्रतिपाद्य । प्रोद्यदुद्धतमहामयसंब--॥
+
 न्ध्यर्शसामपि निदानचिकित्सां । स्थानरिष्टसहितां कथयामि ॥ ८३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 249]`
-
 ### अर्श निदान ।
 
-वेगधारणचिरासनविष्टं--। भाभिघातविषमाद्यशनाद्यैः ॥  
+वेगधारणचिरासनविष्टं--। भाभिघातविषमाद्यशनाद्यैः ॥
+
 अर्शसां प्रभवकारणमुक्तं । वातपित्तकफरक्तसमस्तैः ॥ ८४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्शभेद व वातार्श लक्षण ।
 
-षड्विधा गुदगदांकुरजातिः । प्रोक्तमार्गसहजक्रमभेदात् ॥  
+षड्विधा गुदगदांकुरजातिः । प्रोक्तमार्गसहजक्रमभेदात् ॥
+
 वातजानि परुषाणि सशूला--। ध्मानवातमलरोधकराणि ॥ ८५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पित्तरक्त कफार्शलक्षण ।
 
-पित्तरक्तजनितानि मृदून्य--। त्युष्णमस्रमसकृद्विसृजंति ॥  
+पित्तरक्तजनितानि मृदून्य--। त्युष्णमस्रमसकृद्विसृजंति ॥
+
 श्लेष्मजान्यपि महाकठिनान्य--। त्युग्रकण्डुरतराणि बृहन्ति ॥ ८६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सन्निपातसहजार्शलक्षण ।
 
-सर्वजान्यखिललक्षणलक्ष्या--। णीक्षितानि सहजान्यतिसूक्ष्मा--॥  
+सर्वजान्यखिललक्षणलक्ष्या--। णीक्षितानि सहजान्यतिसूक्ष्मा--॥
+
 ण्युक्तदोषसहितान्यतिकृच्छ्रा--। ण्यर्शसां समुदितानि कुलानि ॥ ८७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 250]`
-
 ### अर्शके स्थान ।
 
-तिस्र एव वलयास्तु गुदोष्टा--दंगुलांतरनिवेशितसंस्थाः ॥  
+तिस्र एव वलयास्तु गुदोष्टा--दंगुलांतरनिवेशितसंस्थाः ॥
+
 तत्र दोषविहितात्मकता दु--र्नामकान्यनुदिनं प्रभवंति ॥ ८८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्शका पूर्वरूप ।
 
-अम्लिकारुचिविदाहमहोद--राविपाककृशतोदरकंषाः ॥  
+अम्लिकारुचिविदाहमहोद--राविपाककृशतोदरकंषाः ॥
+
 संभवंति गुदजांकुरपूर्वो--त्पन्नरूपकृतिभूरिविकाराः ॥ ८९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मूलरोगसंज्ञा ।
 
-ग्रंथिगुल्मयकृदद्भुतवृध्य--। ष्टीलकोदरबलक्षयशूलाः ॥  
+ग्रंथिगुल्मयकृदद्भुतवृध्य--। ष्टीलकोदरबलक्षयशूलाः ॥
+
 तन्निमित्तजनिता यत एते । मूलरोग इति तं प्रवदंति ॥ ९० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7573,113 +7274,124 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 251]`
-
 ### मेढ्रादि स्थानोंमें अर्शरोगकी उत्पत्ति ।
 
-मेढ्रयोनिनयनश्रवणास्य--। घ्राणजेष्वपि तदाश्रयरोगाः ॥  
+मेढ्रयोनिनयनश्रवणास्य--। घ्राणजेष्वपि तदाश्रयरोगाः ॥
+
 संभवंत्यतितरां त्वचि जाता--। श्चर्मकीलनिजनामयुतीस्ते ॥ ९२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्शका असाध्य लक्षण ।
 
-प्रसृतातिरुधिराद्यतिसार--। श्वासशूलपरिशोषतृषार्तम् ॥  
+प्रसृतातिरुधिराद्यतिसार--। श्वासशूलपरिशोषतृषार्तम् ॥
+
 वर्जयेद्गुदगदांकुरवर्गो--। त्पीडितं पुरुषमाशु यशोऽर्थी ॥ ९३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अन्य असाध्य लक्षण ।
 
-अंतरंगवलिजैर्गुदकीलै--। स्सर्वजैरपि निपीडितगात्राः ॥  
+अंतरंगवलिजैर्गुदकीलै--। स्सर्वजैरपि निपीडितगात्राः ॥
+
 पिच्छिलास्रकफमिश्रमलं येऽ--। जस्त्रमाशु विसृजंति सतोदम् ॥ ९४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अन्य असाध्य लक्षण ।
 
-वल्य एव बहुलाविलदुर्ना--। मांकुरैरुपहता गुदसंस्थाः ॥  
+वल्य एव बहुलाविलदुर्ना--। मांकुरैरुपहता गुदसंस्थाः ॥
+
 तान्नरानखिलरोगसमूहैः--। कालयान्परिहरेदिह येषां ॥ ९५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्शरोग की चिकित्सा ।
 
-तच्चिकित्सितमतः परमुद्य--। त्पाटयंत्रवरभेषजशस्त्रैः ॥  
-उच्यतेऽधिकमहागुणयुक्तः । क्षारपाकविधिरप्यतियत्नात् ॥ ९६ ॥
+तच्चिकित्सितमतः परमुद्य--। त्पाटयंत्रवरभेषजशस्त्रैः ॥
 
-`[p. 252]`
+उच्यतेऽधिकमहागुणयुक्तः । क्षारपाकविधिरप्यतियत्नात् ॥ ९६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मुष्ककादिक्षार ।
 
-कृष्णमुष्ककतरुं परिगृह्यो--। त्पाट्य शुष्कमवदह्य सुभस्म ॥  
+कृष्णमुष्ककतरुं परिगृह्यो--। त्पाट्य शुष्कमवदह्य सुभस्म ॥
+
 द्रोणमिश्रितजलाढकषट्कं । क्वाथयेन्महति निर्मलपात्रे ॥ ९७ ॥
 
-यावदच्छमतिरक्तसुतीक्ष्णं । तावदुत्क्वथितमाशुविगाल्यो--॥  
+यावदच्छमतिरक्तसुतीक्ष्णं । तावदुत्क्वथितमाशुविगाल्यो--॥
+
 द्धट्टयन् परिपचेदथ दर्व्या । यद्यथा द्रवघनं न भवेत्तत् ॥ ९८ ॥
 
-शंखनाभिमवदह्य सुतीक्ष्णं । शर्करामपि निषिच्य यथावत् ॥  
+शंखनाभिमवदह्य सुतीक्ष्णं । शर्करामपि निषिच्य यथावत् ॥
+
 क्षारतोयपरिपेषितपूति--। काग्निकं प्रतिनिवापितमेतत् ॥ ९९ ॥
 
-साधुपात्रनिहितं परिगृह्या--। भ्यंतरांकुरमहोदरकीले ॥  
+साधुपात्रनिहितं परिगृह्या--। भ्यंतरांकुरमहोदरकीले ॥
+
 ग्रंथिगुल्मयकृति प्रपिबेत्त । द्बाह्यजं प्रति विलेपनमिष्ठम् ॥ १०० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्श यंत्र विधान ।
 
-गोस्तनप्रतिमयंत्रमिहद्वि--। च्छिद्रमंगुलिचतुष्कसमानम् ॥  
+गोस्तनप्रतिमयंत्रमिहद्वि--। च्छिद्रमंगुलिचतुष्कसमानम् ॥
+
 अंगुलीप्रवरपंचकवृत्तम् । कारयेद्रजतकांचनताम्रैः ॥ १०१ ॥
 
-यंत्रवक्त्रमवलोकनिमित्तं । स्यादिहांगुलिमितोन्नमितोष्ठं ॥  
-त्र्यंगुलायतमिहांगुलिदेशं । पार्श्वतो विवरमंकुरकार्ये ॥ १०२ ॥
+यंत्रवक्त्रमवलोकनिमित्तं । स्यादिहांगुलिमितोन्नमितोष्ठं ॥
 
-`[p. 253]`
+त्र्यंगुलायतमिहांगुलिदेशं । पार्श्वतो विवरमंकुरकार्ये ॥ १०२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्शपातन विधि ।
 
-स्नेहनाद्युपकृतं गुदकीलैः । पीडितं वालिनमन्यतरस्यो--॥  
+स्नेहनाद्युपकृतं गुदकीलैः । पीडितं वालिनमन्यतरस्यो--॥
+
 त्संगसंनिहितपूर्वशरीरं । भुक्तवंतमिह संवृतदेशे ॥ १०३ ॥
 
-व्यभ्रसौम्यसमये समकायो--। त्थानशायितगुदप्रतिसूर्यम् ॥  
+व्यभ्रसौम्यसमये समकायो--। त्थानशायितगुदप्रतिसूर्यम् ॥
+
 शाटकेन गुदसंधिनिबद्धम् । संगृहीतमपि कृत्य सुहृद्भिः ॥ १०४ ॥
 
-तस्य पायुनि यथा सुखमाज्या--। लिप्तयंत्रमुपधाय घृताक्ते ॥  
+तस्य पायुनि यथा सुखमाज्या--। लिप्तयंत्रमुपधाय घृताक्ते ॥
+
 यंत्र पार्श्वविवरागतमर्श--। पातकेन पिचुनाथ विमृज्य ॥ १०५ ॥
 
-संविलोक्य बलितेन गृहीत्वा । कर्तरीनिहितशस्त्रमुखेन ॥  
+संविलोक्य बलितेन गृहीत्वा । कर्तरीनिहितशस्त्रमुखेन ॥
+
 छर्दयेदपि दहेदचिरार्तः । शोणितं स्थितिविधाननिमित्तम् ॥ १०६ ॥
 
-कूर्चकेन परिगृह्य विपक्व--। क्षारमेव परिलिप्य यथार्शः ॥  
+कूर्चकेन परिगृह्य विपक्व--। क्षारमेव परिलिप्य यथार्शः ॥
+
 पातयेन्निहितयंत्रमुखं त--। द्वाकृतं करतलेन पिधाय ॥ १०७ ॥
 
-पक्वजांबवसमप्रतिभासं । मानमीषदवसन्नमदार्शः ॥  
+पक्वजांबवसमप्रतिभासं । मानमीषदवसन्नमदार्शः ॥
+
 प्रेक्ष्य दुग्धजलमस्तुसधान्या--म्लैस्सुधौतमसकृद्धिमशीतैः ॥ १०८ ॥
 
-सर्पिषा मधुकचंदनकल्का--। लेपनैः प्रशमयेदतितीव्रम् ॥  
+सर्पिषा मधुकचंदनकल्का--। लेपनैः प्रशमयेदतितीव्रम् ॥
+
 क्षारदाहमपनीय च यंत्रम् । स्नापयेत्तमपि शीतलतोयैः ॥ १०९ ॥
 
-तन्निवातसुखशीतलगेहे । सन्निवेश्य घृतदुग्धविमिश्रम् ॥  
+तन्निवातसुखशीतलगेहे । सन्निवेश्य घृतदुग्धविमिश्रम् ॥
+
 शालिषाष्ठिकयचाद्युचितान्नं । भोजयेत्तदनुरूपकशाकैः ॥ ११० ॥
 
-सप्त सप्त दिवसात्तत्त+एकै--। कांकुरक्षतमिहाचरणीयम् ॥  
+सप्त सप्त दिवसात्तत्त+एकै--। कांकुरक्षतमिहाचरणीयम् ॥
+
 सावशेषमपि तत्पुनरेवं । संदहेत्कथितमार्गविधानात् ॥ १११ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 254]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 255]`
 
 ### भिन्न २ अर्शोंकी भिन्न २ चिकित्सा ।
 
-तत्र वातकफजान्गुदकीलान् । साधयेदधिकतीव्रतराग्नि--॥  
+तत्र वातकफजान्गुदकीलान् । साधयेदधिकतीव्रतराग्नि--॥
+
 क्षारपातविधिना तत उद्यत्--। क्षारतो रुधिरपित्तकृतानि ॥ ११२ ॥
 
 स्थूलमूलकठिनातिमहान्तं । छेदनाग्निविधिना गुदकीलम् ।  
@@ -7689,7 +7401,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### अर्शघ्व लेप ।
 
-अर्कदुग्धहीरतालहरिद्रा--। चूर्णमिश्रितविलेपनमिष्टम् ॥  
+अर्कदुग्धहीरतालहरिद्रा--। चूर्णमिश्रितविलेपनमिष्टम् ॥
+
 वज्रवृक्षपयसाग्निकगुजा--। सैंधवोज्वलनिशान्वितमन्यत् ॥ ११४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7699,17 +7412,17 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-अश्वमारकविडंगसुदन्ती--चित्रमूलहरितालसुधार्क ॥  
+अश्वमारकविडंगसुदन्ती--चित्रमूलहरितालसुधार्क ॥
+
 क्षीरसैंधवविपक्वमथार्श--स्तैलमेव शमयेदिहलेपात् ॥ ११६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अदृर्श्यार्श नाशक चूर्ण ।
 
-यान्यदृश्यतररूपकदुर्ना--मानि तेषु विदधीत विधिज्ञः ॥  
-प्रातरग्निकहरीतकचूर्णं । भक्षणं पलशतं गुडयुक्तम् ॥ ११७ ॥
+यान्यदृश्यतररूपकदुर्ना--मानि तेषु विदधीत विधिज्ञः ॥
 
-`[p. 256]`
+प्रातरग्निकहरीतकचूर्णं । भक्षणं पलशतं गुडयुक्तम् ॥ ११७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -7722,116 +7435,125 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### चित्रकादि चूर्ण ।
 
-चित्रकान्वितभरुष्करबीजैः । क्षुण्णसत्तिलगुडं सततं तत् ॥  
+चित्रकान्वितभरुष्करबीजैः । क्षुण्णसत्तिलगुडं सततं तत् ॥
+
 भक्षयन् जयति सर्वजदुर्ना--। मान्युपद्रवयुतान्यपि मर्त्यः ॥ ११९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्शनाशकतक्र ।
 
-श्लक्ष्णपिष्टवरचित्रकलिप्ता--। भ्यन्तराभिनवनिर्मलकुंभे ॥  
+श्लक्ष्णपिष्टवरचित्रकलिप्ता--। भ्यन्तराभिनवनिर्मलकुंभे ॥
+
 न्यस्ततक्रमुपयुज्य समस्ता--। न्यर्शसां शमयतीह कुलानि ॥ १२० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सूरण मोदक ।
 
-सत्क्रमान्मरिचनागरविख्या--। ताग्निकप्रकटसूरणकन्दान् ॥  
+सत्क्रमान्मरिचनागरविख्या--। ताग्निकप्रकटसूरणकन्दान् ॥
+
 उत्तरोत्तरकृतद्विगुणांशान् । मर्दितान् समगुडेन विचूर्णान् ॥ १२१ ॥
 
-मोदकान्विदितनिष्परिहारान् । भक्षयन्नधिकमृष्टसुगंधान् ॥  
-दुर्जयानपि जयत्यतिगर्भा--। दर्शसां सकलरोगसमूहान् ॥ १२२ ॥
+मोदकान्विदितनिष्परिहारान् । भक्षयन्नधिकमृष्टसुगंधान् ॥
 
-`[p. 257]`
+दुर्जयानपि जयत्यतिगर्भा--। दर्शसां सकलरोगसमूहान् ॥ १२२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तक्रकल्प
 
-तक्रमेव सततं प्रपिबेद--। त्यम्लमन्नरहितं गुदजघ्नम् ॥  
+तक्रमेव सततं प्रपिबेद--। त्यम्लमन्नरहितं गुदजघ्नम् ॥
+
 श्रृंगवेरकुटजाग्निपुनर्भू--। सिद्धतोयपरिपक्वपयो वा ॥ १२३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्शनाशक पाणितक ।
 
-तत्कषायमिह पाणितकं कृ--। त्वाग्निकत्रिकटुजीरकदीप्य--॥  
+तत्कषायमिह पाणितकं कृ--। त्वाग्निकत्रिकटुजीरकदीप्य--॥
+
 ग्रंथिचव्यविहितप्रतिवाप्यं । भक्षयेद्गुदगदांकुररोगी ॥ १२४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पाटलादियोग ।
 
-पाटलीकबृहतीद्वयपूति--। कापमार्गकुटजाग्निपलाश--॥  
+पाटलीकबृहतीद्वयपूति--। कापमार्गकुटजाग्निपलाश--॥
+
 क्षारमेव सततं प्रपिबेद्दु--। र्नामरोगशमनं श्रृतमच्छम् ॥ १२५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्शघ्न कल्क ।
 
-कल्कमेव नियतं प्रपिबेत्ते--। षां कृतं दधिरसाम्लकतक्रैः ॥  
-क्षारवारिसद्दितं च तथादु--। र्नामनामसद्दितामयतप्तः ॥ १२६ ॥
+कल्कमेव नियतं प्रपिबेत्ते--। षां कृतं दधिरसाम्लकतक्रैः ॥
 
-`[p. 258]`
+क्षारवारिसद्दितं च तथादु--। र्नामनामसद्दितामयतप्तः ॥ १२६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भल्लातक कल्प ।
 
-साधुवेश्मनि विशुद्धतनुं भ--। ल्लातकैः क्वथितचारुकषायम् ॥  
+साधुवेश्मनि विशुद्धतनुं भ--। ल्लातकैः क्वथितचारुकषायम् ॥
+
 आज्यलिप्तवदनोष्ठगलं तम् । पाययेत्प्रतिदिनं क्रमवेदी ॥ १२७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-प्रातरौषधमिदं परिपीतं । जीर्णतामुपगतं सुविचार्य ॥  
+प्रातरौषधमिदं परिपीतं । जीर्णतामुपगतं सुविचार्य ॥
+
 सर्पिषोदनमतः पयसा सं--। भोजयेदलवणाम्लकमग्र्यम् ॥ १२८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भल्लातकास्थिरसायन.
 
-पक्कशुष्कपरिशुद्धबृहद्भ--। ल्लातकाननुविदार्य चतुर्थ्यै--॥  
+पक्कशुष्कपरिशुद्धबृहद्भ--। ल्लातकाननुविदार्य चतुर्थ्यै--॥
+
 कैकमंशमभिवर्ध्य यथास्थ्यै--। कैकमेव परिवर्धयितव्यम् ॥ १२९ ॥
 
-अस्थिपंचकगणैः प्रतिपूर्णे । पंचपंचभिरतः परिवृद्धिम् ॥  
+अस्थिपंचकगणैः प्रतिपूर्णे । पंचपंचभिरतः परिवृद्धिम् ॥
+
 यावदस्थिशतमत्रसुपूर्णं । हासयेदपि च पंच च पंच ॥ १३० ॥
 
-यावदेकमवशिष्टमतः पू--। र्वोक्तमार्गपरिवृध्यवतौरः ॥  
+यावदेकमवशिष्टमतः पू--। र्वोक्तमार्गपरिवृध्यवतौरः ॥
+
 सेवितैर्दशसहस्रसुबीजै--। र्निर्जरो भवति निर्गतरोगः ॥ १३१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 259]`
-
 ### भल्लातक तैल रसायन ।
 
-स्नेहमेव सततं प्रपिबेदा--। रुष्करीयमखिलोक्तविधानम् ॥  
+स्नेहमेव सततं प्रपिबेदा--। रुष्करीयमखिलोक्तविधानम् ॥
+
 मासमात्रमुपयुज्य शतायु--। र्मास मासत इतः परिवृद्धिः ॥ १३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्शहर उत्कारिका ।
 
-अम्लिकाघृतपयः परिपक्वो--। त्कारिका प्रतिदिनं परिभक्ष्य ॥  
+अम्लिकाघृतपयः परिपक्वो--। त्कारिका प्रतिदिनं परिभक्ष्य ॥
+
 प्राप्नुयादतिसुखं गुदकीलो--। त्पन्नदुःखशमनं प्रविधाय ॥ १३३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वृद्धदारुकादि चूर्ण ।
 
-वृद्धदारुकमहौषधभल्ला--। ताग्निचूर्णमसकृद्गुडमिश्रम् ॥  
+वृद्धदारुकमहौषधभल्ला--। ताग्निचूर्णमसकृद्गुडमिश्रम् ॥
+
 भक्षयेद्गुदगदांकुररोगी । सर्वरोगशमनं सुखहेतुम् ॥ १३४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्श में तिलप्रयोग ।
 
-नित्यं खादेत्सत्तिलान् कृष्णवर्णान् । प्रातः प्रातः कौडुबार्धप्रमाणम् ॥  
+नित्यं खादेत्सत्तिलान् कृष्णवर्णान् । प्रातः प्रातः कौडुबार्धप्रमाणम् ॥
+
 शीतं तोयं संप्रपायत्तुं जीर्णे । भुंजीतान्नं दुष्टदुर्नामरोगी ॥ १३५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 260]`
 
 ### अंतिम कथन ।
 
@@ -7843,29 +7565,30 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 261]`
-
 ## अथ त्रयोदशपरिच्छेदः
 
 ### अथ शर्कराधिकारः
 
 ### मंगलाचरण च मतिज्ञा ।
 
-समस्तसंपत्सहिताच्युतश्रियं । प्रणम्य वीरं कथयामि सत्क्रियाम् ॥  
+समस्तसंपत्सहिताच्युतश्रियं । प्रणम्य वीरं कथयामि सत्क्रियाम् ॥
+
 सशर्करामद्भुतवेदनाश्मरी--। भगन्दरं च प्रतिसर्वयत्नतः ॥ १ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बस्तिस्वरूप ।
 
-कटित्रिकालंबंननाभिवक्षण--। प्रदेशमध्यस्थितबस्तिसंज्ञितम् ॥  
+कटित्रिकालंबंननाभिवक्षण--। प्रदेशमध्यस्थितबस्तिसंज्ञितम् ॥
+
 अलाबुंसंस्थानमधोमुखाकृतिम् । कफःसमूत्रानुगतो विशत्यतः ॥ २ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शर्करा संप्राप्ति ।
 
-नवे घटे स्वच्छजलप्रपूरिते । यथात्र पंकः स्वयमेव जायते ॥  
+नवे घटे स्वच्छजलप्रपूरिते । यथात्र पंकः स्वयमेव जायते ॥
+
 कफस्तथा बस्तिगतोष्मशोषितो । मरुद्विशीर्णः सिकतां समावहेत् ॥ ३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7875,13 +7598,12 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स एव तीव्रानिलघातजर्झरा । द्विधा त्रिधा वा बहुधा विभेदतः ।  
 कफः कटीवंक्षणबस्तिशेफसां । स्वमूत्रसंगाद्बहुवेदनावहः ॥ ४ ॥
 
-`[p. 262]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शर्कराशूल ।
 
-सशर्कराशूलमितीह शर्करा । करोति साक्षात्कटिशर्करोपमा ॥  
+सशर्कराशूलमितीह शर्करा । करोति साक्षात्कटिशर्करोपमा ॥
+
 पतंति तास्तीव्रतरा मुहुर्मुहुः । स्वभेदिसद्भेषजसंप्रयोगतः ॥ ५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -7897,10 +7619,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कफाश्मरीलक्षण ।
 
-अथाश्मरीमात्मसभुद्भवां कफः । करोति गुर्वीं महतीं प्रपाण्डुराम् ॥  
-तया च मूत्रागममार्गरोधतो । गुरुर्भवेद्बास्तिरिवेह भिद्यते ॥ ७ ॥
+अथाश्मरीमात्मसभुद्भवां कफः । करोति गुर्वीं महतीं प्रपाण्डुराम् ॥
 
-`[p. 263]`
+तया च मूत्रागममार्गरोधतो । गुरुर्भवेद्बास्तिरिवेह भिद्यते ॥ ७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -7916,223 +7637,241 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### वार्तिकाश्मरीलक्षण ।
 
-बलास एवाधिकवातसंयुतो । यथोक्तमार्गादभिवृद्धिमागतः ॥  
+बलास एवाधिकवातसंयुतो । यथोक्तमार्गादभिवृद्धिमागतः ॥
+
 करोति रूक्षासितकण्डकाचितां । कदंबपुष्पप्रतिमामथाश्मरीम् ॥ १० ॥
 
-तया च बस्त्याननरोधतो नरो । निरुद्धमूत्रो बहुवेदनाकुलः ॥  
+तया च बस्त्याननरोधतो नरो । निरुद्धमूत्रो बहुवेदनाकुलः ॥
+
 असह्यदुःखश्शयनासनादिषु । प्रतिक्रियाभावतया स धावति ॥ ११ ॥
 
-स नाभिमेढ्रं परिमर्दयन्मुहुः । गुदेंऽगुलिं निक्षिपति प्रपीडया ॥  
+स नाभिमेढ्रं परिमर्दयन्मुहुः । गुदेंऽगुलिं निक्षिपति प्रपीडया ॥
+
 स्वदंतयत्रं प्रविधाय निश्चलं । पतत्यसौ भुग्नतनुर्धरातले ॥ १२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 264]`
-
 ### बालाश्मरी ।
 
-दिवातिनिद्रालुतया प्रणालिका--। सुसूक्ष्मतः स्निग्धमनोज्ञभोजनात् ॥  
+दिवातिनिद्रालुतया प्रणालिका--। सुसूक्ष्मतः स्निग्धमनोज्ञभोजनात् ॥
+
 कफोल्वणाद्दोषकृताश्मरीगणा । भवंति बालेषु यथोक्तवेदनाः ॥ १३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बालकोत्पन्नाश्मरीका सुखसाध्यत्व ।
 
-अथाल्पसत्वादतियंत्रयोग्यत--। स्तथाल्पबस्तेरपि चाल्पमासंतः ॥  
+अथाल्पसत्वादतियंत्रयोग्यत--। स्तथाल्पबस्तेरपि चाल्पमासंतः ॥
+
 सदैव बालेषु यदश्मरीसुखा--। द्गृहीतुमाहर्तुमतीव शक्यते ॥ १४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शुक्राश्मरी संप्राप्ति ।
 
-महत्सु शुक्राश्मरिको भवेत्स्वयं । विनष्टमार्गो विहतो निरोधतः ॥  
+महत्सु शुक्राश्मरिको भवेत्स्वयं । विनष्टमार्गो विहतो निरोधतः ॥
+
 प्रविश्य मुस्कांतरमाशु शोफकृत् । स्वमेव शुक्रो निरुणद्धि सर्वदा ॥ १५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शुक्राश्मरी लक्षण ।
 
-विलीयते तत्र विमर्दितः पुनः । विवर्धते तत्क्षणमात्रसंचितम् ॥  
+विलीयते तत्र विमर्दितः पुनः । विवर्धते तत्क्षणमात्रसंचितम् ॥
+
 कुमार्गगो नारकवन्महातनुं । स एव शुक्रः कुरुतेऽश्मरी नृणाम् ॥ १६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 265]`
-
 ### अश्मरी का कठिनसाध्य लक्षण ।
 
-अथाश्मरीष्वद्भुतवेदनास्वसृ--। ग्विमिश्रमूत्रं बहुकृच्छ्रसंगतम् ॥  
+अथाश्मरीष्वद्भुतवेदनास्वसृ--। ग्विमिश्रमूत्रं बहुकृच्छ्रसंगतम् ॥
+
 व्रणैश्च जातासु तथा विधानवि--। द्विचार्य तासां समुपाचरेत्क्रियाम् ॥ १७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अश्मरी का असाध्य लक्षण ।
 
-स्वनाभिमुष्कध्वजशोफपीडितं । निरुद्धमूत्रातिरुजार्तमातुरम् ॥  
+स्वनाभिमुष्कध्वजशोफपीडितं । निरुद्धमूत्रातिरुजार्तमातुरम् ॥
+
 विवर्जयेत्तत्सिकतां सशर्करा--। महाश्मरीभिः प्रविघट्टितं नरम् ॥ १८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-सदाश्मरी वज्रविषाग्निसर्पवत् । स्वमृत्युरूपो विषमो महामयः ॥  
+सदाश्मरी वज्रविषाग्निसर्पवत् । स्वमृत्युरूपो विषमो महामयः ॥
+
 सदौषधैः कोमल एव साध्यते । प्रवृद्धरूपोऽत्र विभिद्य यत्नतः ॥ १९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वाताश्मरी नाशकघृत ।
 
-इहाश्मरी संभवकाल एव तं । यथोक्तसंशोधनशोधितं नरं ॥  
+इहाश्मरी संभवकाल एव तं । यथोक्तसंशोधनशोधितं नरं ॥
+
 प्रपाययेदश्यमहांतकाश्मभि--। श्शतावरी गोक्षुरपाटलीद्रुमैः ॥ २० ॥
 
-त्रिकंटकोशीरपलाशशाकजैः । सवृक्षचक्रैस्सबलामहाबलैः ॥  
+त्रिकंटकोशीरपलाशशाकजैः । सवृक्षचक्रैस्सबलामहाबलैः ॥
+
 कपोतवंकैर्बृहतीद्वयान्वितैः । यवैः कुलुत्थैः कतकोद्भवैः फलैः ॥ २१ ॥
 
-`[p. 266]`
+सकोलबिल्वैर्वरणाग्निमंथकैः । सुवर्चिकासैधवहिंगुचित्रकैः ॥
 
-सकोलबिल्वैर्वरणाग्निमंथकैः । सुवर्चिकासैधवहिंगुचित्रकैः ॥  
 कषायकल्कैःपरिपाचितं घृतं । भिन्नत्ति तद्वातकृतां महाश्मरीम् ॥ २२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वाताश्मरीके लिये अन्नपान ।
 
-यथोक्तसद्भेषजसाधितोदकैः । कृता यवागूः सविलेप्य सत्खला--॥  
+यथोक्तसद्भेषजसाधितोदकैः । कृता यवागूः सविलेप्य सत्खला--॥
+
 पयांसि संभक्षणभोज्यपानका--। नपि प्रदद्यादनिलाश्मरीष्वलम् ॥ २३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पित्ताश्मरी नाशक योग ।
 
-सकाशदर्भोत्कटमोरटाश्मभि--। त्त्रिकण्टकैस्सारिवया सचंदनैः ॥  
+सकाशदर्भोत्कटमोरटाश्मभि--। त्त्रिकण्टकैस्सारिवया सचंदनैः ॥
+
 शिरीषधत्तूरकुरण्टकाशमी--। वराहपाठाकदलीविदारकैः ॥ २४ ॥
 
-सपुष्पकूष्माण्डकपद्मकोत्पल--। प्रतीतंकोर्वारुकतुं बिबिंबिका--॥  
+सपुष्पकूष्माण्डकपद्मकोत्पल--। प्रतीतंकोर्वारुकतुं बिबिंबिका--॥
+
 विपक्कसत्रायुषबीजसंयुतैः । त्रिजातकैश्शतिलमृष्टभेषजैः ॥ २५ ॥
 
-कृतैः कषायैस्सघृतैस्सशर्करैः । पयोगणैर्भक्षणपानभोजनैः ॥  
+कृतैः कषायैस्सघृतैस्सशर्करैः । पयोगणैर्भक्षणपानभोजनैः ॥
+
 प्रयोजितैः पित्तकृताश्मरी सदा । विनश्यति श्रीरिव दुष्टमंत्रिभिः ॥ २६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 267]`
-
 ### कफाश्मरीनाशकयोग ।
 
-फलत्रिकत्र्यूषणशिग्रुचित्रकै--। र्विडंगकुष्ठैर्वरणैस्तुटित्रयैः ? ॥  
+फलत्रिकत्र्यूषणशिग्रुचित्रकै--। र्विडंगकुष्ठैर्वरणैस्तुटित्रयैः ? ॥
+
 बिडोत्थसौवर्चलसैन्धवान्वितैः । कषायकल्कीकृतचारुभेषजैः ॥ २७ ॥
 
-विपक्वतैलाज्यपयोन्नभक्षणैः । कषायसक्षारयुतैस्सपानकैः ॥  
+विपक्वतैलाज्यपयोन्नभक्षणैः । कषायसक्षारयुतैस्सपानकैः ॥
+
 सुपिष्टकल्कैः कफजाश्मरी सदा । तपोगुणैस्संसृतिवद्विनश्यति ॥ २८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पाटलीकादिक्वाथ.
 
-सपाटलीकैः कपिचूतकांघ्रिभिः । कृतः कषायोश्मजतुप्रवापितः ॥  
+सपाटलीकैः कपिचूतकांघ्रिभिः । कृतः कषायोश्मजतुप्रवापितः ॥
+
 सशर्करः शर्करया सहाश्मरीं । भिन्नत्ति साक्षात्सहसा निषेवितः ॥ २९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कपोतवंकादि क्वाथ ।
 
-कपोतवंकैः सहशाकजैः फलैः । सविष्णुकांतैः कदलांबुजाह्वयैः ॥  
+कपोतवंकैः सहशाकजैः फलैः । सविष्णुकांतैः कदलांबुजाह्वयैः ॥
+
 श्रृतं पयष्टंकणचूर्णमिश्रितं । सशर्करेंदुं प्रपिबेत्सशर्करी ॥ ३० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 268]`
-
 ### अजदुग्धपान ।
 
-सुभृष्टसट्टंकणचूर्णमिश्रितं । पिबेदनाहारपरो नरस्सुखम् ॥  
+सुभृष्टसट्टंकणचूर्णमिश्रितं । पिबेदनाहारपरो नरस्सुखम् ॥
+
 अजापयस्सोष्णतरं सशर्करं । मिन्नत्ति तच्छर्करया सहाश्मरीम् ॥ ३१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नृत्यकाण्डादि कल्क ।
 
-सनृत्यकाण्डोद्भवबीजपाटली । त्रिकण्टकानामपि कल्कमूर्छितम् ॥  
+सनृत्यकाण्डोद्भवबीजपाटली । त्रिकण्टकानामपि कल्कमूर्छितम् ॥
+
 पिबेद्दधिक्षीरयुतं सशर्करं । सशर्कराश्मर्यतिभेदकृद्भवेत् ॥ ३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तिलादिक्षार ।
 
-तिलापमार्गेक्षुरतालमुष्कक । क्षितीश्वराख्यांघ्रिपकिंशुकोद्भवम् ॥  
+तिलापमार्गेक्षुरतालमुष्कक । क्षितीश्वराख्यांघ्रिपकिंशुकोद्भवम् ॥
+
 मुभस्मनिश्राव्य पिबेत्तदश्मरीं । शिलाजतुद्राविलमिश्रितं जयेत् ॥ ३३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-यथोक्तसद्भेषजसाधितैःघृतैः । कषायसक्षारपयोऽवलेहनैः ॥  
+यथोक्तसद्भेषजसाधितैःघृतैः । कषायसक्षारपयोऽवलेहनैः ॥
+
 सदा जयेदश्मतराश्मरीं भिषग् । विशेषतो बस्तिभिरप्यथोत्तरैः ॥ ३४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उत्तरबस्ति विधान ।
 
-अतः परं चोत्तरबस्तिरुच्यते । निरस्तबस्त्यामयवृंदबंधुरा ॥  
+अतः परं चोत्तरबस्तिरुच्यते । निरस्तबस्त्यामयवृंदबंधुरा ॥
+
 प्रतीतनेत्रामलबस्तिलक्षण--। द्रवप्रमाणैरपि तत्क्रियाक्रमैः ॥ ३५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 269]`
-
 ### पुरुषयोग्यनेत्रलक्षण ।
 
-प्रमाणतोऽष्टांगुल नेत्रमायतं । सुवृत्तसुस्निग्धसुरूपसंयुतम् ॥  
+प्रमाणतोऽष्टांगुल नेत्रमायतं । सुवृत्तसुस्निग्धसुरूपसंयुतम् ॥
+
 सुतारनिर्मापितमूलकार्णिकं । सुमालतीवृन्तसमं तु सर्वथा ॥ ३६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कन्या व स्त्रीयोग्य नेत्र लक्षण ।
 
-तदर्धभागं सबृहत्सुकर्णिकं । सुबस्तियुक्तं प्रमादाहितं सदा ॥  
+तदर्धभागं सबृहत्सुकर्णिकं । सुबस्तियुक्तं प्रमादाहितं सदा ॥
+
 तथांगुलीयुग्मनिविष्टकर्णिकं । तदेव कन्याजननेत्रमुच्यते ॥ ३७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### द्रवप्रमाण ।
 
-द्रवप्रमाणं प्रसृतं विधाय तत् । कषायतैलाज्यगुणेषु कस्यचित् ॥  
+द्रवप्रमाणं प्रसृतं विधाय तत् । कषायतैलाज्यगुणेषु कस्यचित् ॥
+
 प्रयोज्यतां बस्तिमर्थेदुलिप्तया--। शलाकया मेढ्रमुखं विशोध्य तम् ॥ ३८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उत्तरबस्तिसे पूर्वपश्चाद्विधेयविधि ।
 
-प्रपीडयेत्तु प्रथमं विधानवित् । नियोजयेदुत्तरबस्तिमूर्जिताम् ॥  
-ततोऽपराण्हे पयसा च भोजयेत् । अतो विधास्ये वरबस्तिसत्क्रियाम् ॥ ३९ ॥
+प्रपीडयेत्तु प्रथमं विधानवित् । नियोजयेदुत्तरबस्तिमूर्जिताम् ॥
 
-`[p. 270]`
+ततोऽपराण्हे पयसा च भोजयेत् । अतो विधास्ये वरबस्तिसत्क्रियाम् ॥ ३९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उत्तरबस्त्यर्थ उपवेशनविधि ।
 
-स्वजानुदघ्नोन्नतसुस्थिरासने । व्यवस्थितस्यादृतकुक्कुटासने ॥  
+स्वजानुदघ्नोन्नतसुस्थिरासने । व्यवस्थितस्यादृतकुक्कुटासने ॥
+
 नरस्य योज्यं वनिताजनस्य च । तथैवमुत्तानगतोर्ध्वपादितः ॥ ४० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-नभोगतेऽप्युत्तरबस्तिगद्रवे । सतैलनिर्गुण्डिरसेंदुलिप्तया ॥  
+नभोगतेऽप्युत्तरबस्तिगद्रवे । सतैलनिर्गुण्डिरसेंदुलिप्तया ॥
+
 शलाकया मेढ्रमुखं विघट्टय--। न्नधश्च नाभेः प्रतिपीडयेद्दृढम् ॥ ४१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अगारधूमादिवर्ति ।
 
-अगारधूमोत्पलकुष्ठपिप्पली । सुसैंधवैः सद्बृहतीफलद्रवैः ॥  
+अगारधूमोत्पलकुष्ठपिप्पली । सुसैंधवैः सद्बृहतीफलद्रवैः ॥
+
 विलिप्तवर्तिं प्रविवेशयेद्बुधः । सुखेन सद्यो द्रवनिर्गमो भवेत् ॥ ४२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उत्तरबस्तिका उपसंहार ।
 
-समूत्ररोगानतिमूत्रकृच्छतां । सशर्करानुग्ररुजाश्मरीगणान् ॥  
+समूत्ररोगानतिमूत्रकृच्छतां । सशर्करानुग्ररुजाश्मरीगणान् ॥
+
 समस्तबस्त्याश्रयरोगसंचयान् । विनाशययेदुत्तरबस्तिरुत्तमः ॥ ४२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 271]`
 
 ### अथ भगंदररोगाधिकारः ।
 
@@ -8145,60 +7884,64 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### भगंदर का भेद ।
 
-क्रमान्मरुत्पित्तकफैरुदीरितैः । समस्तदोषैरपि शल्यघाततः ॥  
+क्रमान्मरुत्पित्तकफैरुदीरितैः । समस्तदोषैरपि शल्यघाततः ॥
+
 भवंति पंचैव भगंद१राणि त--। द्विषाग्निमृत्युप्रतिमानि तान्यलं ॥ ४५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शतयोनक व उष्ट्रगललक्षण ।
 
-सतोदभेदप्रचुरातिवेदनं । मरुत्प्रकोपाच्छतयोनकं भवेत् ॥  
+सतोदभेदप्रचुरातिवेदनं । मरुत्प्रकोपाच्छतयोनकं भवेत् ॥
+
 सतीव्रदाहज्वरमुग्रपैत्तिकं । भगंदरं चोष्ट्रगलोपमांकुरम् ॥ ४६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### परिस्रावि व कंबुकावर्तलक्षण ।
 
-कफात्परिस्रावि भगंदरं महत् । सकण्डुरं सुस्थिरमल्पदुर्घटम् ॥  
-उदीरितानेकविशेषवेदनम् । सुकंबुकावर्तमशेषदोषजम् ॥ ४७ ॥
+कफात्परिस्रावि भगंदरं महत् । सकण्डुरं सुस्थिरमल्पदुर्घटम् ॥
 
-[^35] `[p. 272]`
+उदीरितानेकविशेषवेदनम् । सुकंबुकावर्तमशेषदोषजम् ॥ ४७ ॥[^35]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उन्मार्गि भगंदर लक्षण ।
 
-सशल्यमज्ञानतयान्नमाहृतम् । क्षिणोति तीक्ष्णं गुदमन्यथोगदं ॥  
+सशल्यमज्ञानतयान्नमाहृतम् । क्षिणोति तीक्ष्णं गुदमन्यथोगदं ॥
+
 विमार्गमुन्मार्गविशेषसंचितं । भगंदरं तत्कुरुते भयंकरम् ॥ ४८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भगंदर की व्युत्पत्ति व साध्यासाध्य विचार ।
 
-भगान्विते बस्ति गुदे विदारणात् । भगंदराणीति वदंति तद्विदः ॥  
+भगान्विते बस्ति गुदे विदारणात् । भगंदराणीति वदंति तद्विदः ॥
+
 स्वभावतः कृच्छतराणि तेषुत--। द्विवर्जयेत्सर्वजशल्यसंभवम् ॥ ४९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भगंदर चिकित्सा ।
 
-भगंदरोद्यत्पिटिकाप्रपीडितं । महोपवासैः वमनैर्विरेचनैः ॥  
+भगंदरोद्यत्पिटिकाप्रपीडितं । महोपवासैः वमनैर्विरेचनैः ॥
+
 उपाचरेदाशुविशेषशोणित--। प्रमोक्षसंस्वेदनलेपबंधैनः ॥ ५० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### चिकित्सा उपेक्षासे हानि ।
 
-उपेक्षितान्युत्तरकालमुद्धतै--। स्समस्तदोषैः परिपाकमेत्यतः ॥  
-सृजंति रेतोमलमूत्रमारुत--। क्रिमीनपि स्वव्रणवक्त्रतस्सदा ॥ ५१ ॥
+उपेक्षितान्युत्तरकालमुद्धतै--। स्समस्तदोषैः परिपाकमेत्यतः ॥
 
-`[p. 273]`
+सृजंति रेतोमलमूत्रमारुत--। क्रिमीनपि स्वव्रणवक्त्रतस्सदा ॥ ५१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भगंदर का असाध्य लक्षण ।
 
-पुरीषमूत्रक्रिमिवातरेतसां । प्रवृत्तिमालोक्य भगंदरव्रणे ॥  
+पुरीषमूत्रक्रिमिवातरेतसां । प्रवृत्तिमालोक्य भगंदरव्रणे ॥
+
 चिकित्सकस्तं मनुजं विवर्जये--। दुपद्रवैरप्युपपन्नमुद्धतैः ॥ ५२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -8212,194 +7955,208 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### भगंदर यंत्र ।
 
-यथार्शसां यंत्रमुदाहृतं पुरा । भगंदराणां च तथाविधं भवेत् ॥  
+यथार्शसां यंत्रमुदाहृतं पुरा । भगंदराणां च तथाविधं भवेत् ॥
+
 अयं विशेषोऽर्धशशांकसन्निभं । स्वकर्णिकायां प्रतिपाद्यते बुधैः ॥ ५४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भगंदरमें शस्त्राग्निक्षारप्रयोग ।
 
-अथैषणीमार्गत एव साशयं । विदार्य शस्त्रेण दहेत्तथाग्निना ॥  
-निपातयेत्क्षारमपि व्रणक्रियां । प्रयोजयेच्छोधनरोपणौपधैः ॥ ५५ ॥
+अथैषणीमार्गत एव साशयं । विदार्य शस्त्रेण दहेत्तथाग्निना ॥
 
-`[p. 274]`
+निपातयेत्क्षारमपि व्रणक्रियां । प्रयोजयेच्छोधनरोपणौपधैः ॥ ५५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भगंदर छेदन क्रम ।
 
-यदैवमन्योन्यगतागतिर्भवेत् । तदैकदा छेदनमिष्टमन्यथा ॥  
+यदैवमन्योन्यगतागतिर्भवेत् । तदैकदा छेदनमिष्टमन्यथा ॥
+
 क्रमक्रमेणैव पृथक्पृथग्गतिं । विदारयेद्यन्न बृहद्णं भवेत् ॥ ५६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बृहत्व्रणका दोष व उसका निषेध ।
 
-बृहद्व्रणं यच्च भवेद्त्भगंदरम् । तदैव तस्मिन्मलमूत्ररेतसाम् ॥  
+बृहद्व्रणं यच्च भवेद्त्भगंदरम् । तदैव तस्मिन्मलमूत्ररेतसाम् ॥
+
 प्रवृत्तिरुक्ता महती गतिस्ततो । भिषग्विमुख्यैरपि शस्त्रकर्मवित् ॥ ५७ ॥
 
-ततो न कुर्याद्विवृतं व्रणान्वितं । भगंदरं तत्कुरुते गुदक्षतिम् ॥  
+ततो न कुर्याद्विवृतं व्रणान्वितं । भगंदरं तत्कुरुते गुदक्षतिम् ॥
+
 स शूलमाध्मानमथान्यभावतां । करोति वातःक्षतवक्त्रनिर्गतः ॥ ५८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-अतः प्रयत्नादतिशोफभेदतां । विचार्य सम्यग्विदधीत भेषजम् ॥  
-विधीयते छेदनमर्धलांगल--। प्रतीतगोतीर्थसमाननामकम् ॥ ५९ ॥
+अतः प्रयत्नादतिशोफभेदतां । विचार्य सम्यग्विदधीत भेषजम् ॥
 
-`[p. 275]`
+विधीयते छेदनमर्धलांगल--। प्रतीतगोतीर्थसमाननामकम् ॥ ५९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-सुखोष्णैतेलन निषेचनं हितं । गुदे यदि स्यात्क्षतेवदना नृणां ॥  
+सुखोष्णैतेलन निषेचनं हितं । गुदे यदि स्यात्क्षतेवदना नृणां ॥
+
 तथानिलघ्नौषधपक्वभाजने । सबाष्षिकेप्यासनमिष्टमादरात् ॥ ६० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### स्वेदन ।
 
-सवक्रनाडीगतबाष्पतापनं । हितं शयानस्य गुदे नियोजयेत् ॥  
+सवक्रनाडीगतबाष्पतापनं । हितं शयानस्य गुदे नियोजयेत् ॥
+
 तथैवमभ्यक्तशरीरमातुरं । सुखोदकेष्वप्यगाहयेद्भिषक् ॥ ६१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भगंदरघ्न उपनाह ।
 
-सुतैलदुग्धाज्यविपक्वपायसं । ससैंधवं वातहरौषधान्वितम् ॥  
-सपत्रवस्त्रैर्निहितं यथासुखं । भगंदरस्याहुरिहोपनाहनम् ॥ ६२ ॥
+सुतैलदुग्धाज्यविपक्वपायसं । ससैंधवं वातहरौषधान्वितम् ॥
 
-`[p. 276]`
+सपत्रवस्त्रैर्निहितं यथासुखं । भगंदरस्याहुरिहोपनाहनम् ॥ ६२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शल्यज भगंदराचिकित्सा ।
 
-यदेतदंतर्गतशल्यनामकं । भगंदरं तच्च विदार्य यत्नतः ॥  
+यदेतदंतर्गतशल्यनामकं । भगंदरं तच्च विदार्य यत्नतः ॥
+
 ब्यपोथ्य शल्यं प्रतिपाद्य कृच्छ्रतां । नृपाय पूर्वं विदधीत तत्क्रियाम् ॥ ६३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शोधनरोपण ।
 
-व्रणक्रियां प्राग्विहितां प्रयोजयेत् । प्रमेहतीव्रव्रणशोधनं भिषक् ॥  
+व्रणक्रियां प्राग्विहितां प्रयोजयेत् । प्रमेहतीव्रव्रणशोधनं भिषक् ॥
+
 भगंदरेप्यत्र विधिर्विधीयते । विशेषतश्शोधनरोपणादिकं ॥ ६४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भगंदरघ्न तैल व घृत ।
 
-तिलैस्सदंतीत्रिवृदिंद्रवारुणी--। शताव्हकुष्टैः करवीरलांगलैः ॥  
+तिलैस्सदंतीत्रिवृदिंद्रवारुणी--। शताव्हकुष्टैः करवीरलांगलैः ॥
+
 निशार्ककांजीरकरंजचित्रकैः--। सहिंगुदी ? सैंधवचित्रबीजकैः ॥ ६५ ॥
 
-सनिंबजातीकटुरोहिणीवचा । कटुत्रिकांकोलगिरींद्रकर्णिकैः ॥  
+सनिंबजातीकटुरोहिणीवचा । कटुत्रिकांकोलगिरींद्रकर्णिकैः ॥
+
 सहाश्वमारैः करकर्णिकायुतैः । महातरुक्षीरकरूटिकान्वितैः ॥ ६६ ॥
 
-कषायकल्कीकृतचारुभेषजैः । विपक्वतैलं घृतमेव वा द्वयम् ॥  
+कषायकल्कीकृतचारुभेषजैः । विपक्वतैलं घृतमेव वा द्वयम् ॥
+
 प्रयोगयेत्तच्च भगंदरव्रणे । रुजाहरं शोधनमाशु रोपणं ॥ ६७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 277]`
-
 ### उपरोक्त तैल घृतका विशेष गुण ।
 
-तदेव दुष्टार्बुदनाडिकांकुर--। स्तनक्षतेष्वद्भुतपूतिकर्णयोः ॥  
+तदेव दुष्टार्बुदनाडिकांकुर--। स्तनक्षतेष्वद्भुतपूतिकर्णयोः ॥
+
 प्रमेहकुष्ठव्रणकच्छुदद्रुषु । क्रिमिष्वपीष्टं प्रथितापचीष्वलम् ॥ ६८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### हरीतक्यादि चूर्ण ।
 
-हरीतकी रोहिणि सैंधवं वचा । कटुत्रिकं श्लक्ष्णतरं विचूर्णितं ॥  
+हरीतकी रोहिणि सैंधवं वचा । कटुत्रिकं श्लक्ष्णतरं विचूर्णितं ॥
+
 पिबेत्कुलत्थोद्भवतक्रकांजिकां । द्रवेण केनापि युतं भगंदरी ॥ ६९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भगंदर में अपथ्य ।
 
-व्यवायदूराध्वगमातिवाहन--। प्रयाणयुद्धाद्यभिघातहेतुकम् ॥  
+व्यवायदूराध्वगमातिवाहन--। प्रयाणयुद्धाद्यभिघातहेतुकम् ॥
+
 त्यजेद्विरूढोपि भगंदरव्रणी । मासद्वयं बद्धपुरीषभोजनम् ॥ ७० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अश्मरी आदिके उपसंहार ।
 
-इति क्रमादुद्धतरोगवल्लभा--। नसाध्यसाध्यप्रविचारणान्वितान् ॥  
+इति क्रमादुद्धतरोगवल्लभा--। नसाध्यसाध्यप्रविचारणान्वितान् ॥
+
 निगद्य तल्लक्षणतच्चिकित्सितान् । ब्रवीम्यतः क्षुद्ररुजागणानपि ॥ ७१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 278]`
-
 ### वृद्धि उपदंश आदिके वर्णन की प्रतिज्ञा ।
 
-अतः परं वृध्युपदंशश्लीपद--। प्रतीतवल्मीकपदापचीगल--॥  
+अतः परं वृध्युपदंशश्लीपद--। प्रतीतवल्मीकपदापचीगल--॥
+
 प्रलंबगण्डार्बुदलक्षणैस्सह । प्रवक्ष्यते ग्रंथिचिकित्सितं क्रमात् ॥ ७२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सप्त प्रकारकी वृषणवृद्धि ।
 
-क्रमाच्च दोषै रुधिरेण मेदसा । प्रभूतमूत्रांत्रनिमित्ततोऽपि वा ॥  
+क्रमाच्च दोषै रुधिरेण मेदसा । प्रभूतमूत्रांत्रनिमित्ततोऽपि वा ॥
+
 सनामधेया वृषणाभिवृद्धयो । भवंति पुंसामिह सप्तसंख्यया ॥ ७३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वृद्धि संप्राप्ति ।
 
-अथ प्रवृत्तोन्यतमोऽनिलादिषु । प्रदुष्टदोषः फलकोशवाहिनीं ॥  
+अथ प्रवृत्तोन्यतमोऽनिलादिषु । प्रदुष्टदोषः फलकोशवाहिनीं ॥
+
 समाश्रितोऽसौ पवनः समंततः । करोति शोफं फलकोशयोरिव ॥ ७४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वात, पित्त, रक्तज वृद्धि लक्षण ।
 
-मरुत्प्रपूर्णः परुषो महान्परः । सकण्टकः कृष्णतरोऽतिवेदनः ॥  
+मरुत्प्रपूर्णः परुषो महान्परः । सकण्टकः कृष्णतरोऽतिवेदनः ॥
+
 स एव शोफोऽनिलवृद्धिरुच्यते । ज्वरातिदाहैः सह पित्तरक्तजा ॥ ७५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफ, मेदजवृद्धि लक्षण ।
 
-गुरुस्थिरो मंदरुजोग्रकण्डुरो । बृहत्करो यः कफवृद्धिरुच्यते ॥  
-महान् मृदुस्तालफलोपमाकृतिः । स तीव्रकण्डूरिह मेदसा भवेत् ॥ ७६ ॥
+गुरुस्थिरो मंदरुजोग्रकण्डुरो । बृहत्करो यः कफवृद्धिरुच्यते ॥
 
-`[p. 279]`
+महान् मृदुस्तालफलोपमाकृतिः । स तीव्रकण्डूरिह मेदसा भवेत् ॥ ७६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मूत्रजवृद्धिलक्षण ।
 
-स गच्छतः क्षुभ्यति वारिपूरिता--। दृतिर्यथा मूत्रनिरोधतस्तथा ॥  
+स गच्छतः क्षुभ्यति वारिपूरिता--। दृतिर्यथा मूत्रनिरोधतस्तथा ॥
+
 महातिकृच्छाधिकवेदनायुतो । मृदुर्नृणां मूत्रविवृद्धिरुच्यते ॥ ७७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अंत्रज वृद्धिलक्षण ।
 
-यदांत्रमंतर्गतवायुपीडितं । त्वचं समुन्नम्य विधूय वंक्षणम् ॥  
+यदांत्रमंतर्गतवायुपीडितं । त्वचं समुन्नम्य विधूय वंक्षणम् ॥
+
 प्रविश्य कोशं कुरुतेऽतिवेदनाम् । तदांत्रवृद्धिं प्रतिपादयेद्भिषक् ॥ ७८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सर्व वृद्धिमें वर्जनीय कार्य ।
 
-तथोक्तवृद्धिष्वखिलासु बुद्धिमान् । विवर्जयेद्वेगनिरोधवाहनम् ॥  
+तथोक्तवृद्धिष्वखिलासु बुद्धिमान् । विवर्जयेद्वेगनिरोधवाहनम् ॥
+
 व्यवाययुद्धाद्यभिघातहेतुकं । ततश्च तासां विदधीत तत्क्रियाम् ॥ ७९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातवृद्धि चिकित्सा ।
 
-अथानिलोत्थाधिकवृद्धिमातुरं । विरेचयेत्स्निग्धतमं प्रपाययेत् ॥  
-सदुग्धमेरण्डजतैलमेव वा । निरूहयेद्वाप्यनुवासयेद्भृशम् ॥ ८० ॥
+अथानिलोत्थाधिकवृद्धिमातुरं । विरेचयेत्स्निग्धतमं प्रपाययेत् ॥
 
-`[p. 280]`
+सदुग्धमेरण्डजतैलमेव वा । निरूहयेद्वाप्यनुवासयेद्भृशम् ॥ ८० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### स्वेदन, लेपन, बंधन व दहन ।
 
-सदैव संस्वेदविधायनौषध--। प्रलेपबंधैरपि वृद्धिभुद्धताम् ॥  
+सदैव संस्वेदविधायनौषध--। प्रलेपबंधैरपि वृद्धिभुद्धताम् ॥
+
 उपाचरेदाशु विशेषतो दृढं । शलाकया वाप्यधरोत्तरं दहेत् ॥ ८१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -8413,60 +8170,64 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कफजवृद्धि चिकित्सा ।
 
-कफप्रवृद्धिस्त्रिफलाकटुत्रिकै--। र्गवां जलैः क्षारयुतैस्सुपेषितैः ॥  
+कफप्रवृद्धिस्त्रिफलाकटुत्रिकै--। र्गवां जलैः क्षारयुतैस्सुपेषितैः ॥
+
 प्रलेपयेत्तच्च पिवेदथातुरः । सुखोष्णवर्गैरुपनाहयेत्सदा ॥ ८३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मेदज वृद्धिचिकित्सा ।
 
-विदार्य मेदःप्रमवातिवृद्धिकां । विवर्ज्य यत्नादिह सीवनीं भिषक् ॥  
-व्यपोह्य मेदः सहसाविशोधनै--। रुपाचरेत्सक्रमसोष्णबंधमैः ॥ ८४ ॥
+विदार्य मेदःप्रमवातिवृद्धिकां । विवर्ज्य यत्नादिह सीवनीं भिषक् ॥
 
-`[p. 281]`
+व्यपोह्य मेदः सहसाविशोधनै--। रुपाचरेत्सक्रमसोष्णबंधमैः ॥ ८४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मूत्रजवृद्धिचिकित्सा ।
 
-समूत्रवृद्धिं दृढबंधबंधितां । विभिद्य सुव्रीहिमुखेन यत्नतः ॥  
+समूत्रवृद्धिं दृढबंधबंधितां । विभिद्य सुव्रीहिमुखेन यत्नतः ॥
+
 विगालयेत्संनलिकामुखेन त--। ज्जलोदरप्रोक्तविधानमार्गतः ॥ ८५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अंत्रवृद्धिचिकित्सा ।
 
-अथांत्रवृद्धौ तदसाध्यतां सदा । निवेद्य यत्नादनिलघ्नमाचरेत् ॥  
+अथांत्रवृद्धौ तदसाध्यतां सदा । निवेद्य यत्नादनिलघ्नमाचरेत् ॥
+
 बलाभिधानं तिलजं प्रपाययेत् । ससैंधवैरण्डजतैलमेव वा ॥ ८६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अण्डवृद्धिघ्नलेप ।
 
-सुखाहकांजीरकरंजलांगली--। खरापमार्गांघ्रिभिरेव कल्कितैः ॥  
+सुखाहकांजीरकरंजलांगली--। खरापमार्गांघ्रिभिरेव कल्कितैः ॥
+
 प्रदिह्य पत्रैःसह बंधमाचरेत् । प्रवृद्धवृद्धिप्रशमार्थमाचरेत् ॥ ८७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अण्डवृद्धिघ्नकल्क ।
 
-पिबेत्कुवेराक्षिफलांघ्रिभिः कृतं । सुकल्कमत्यम्लकतक्रकांजिकैः ॥  
+पिबेत्कुवेराक्षिफलांघ्रिभिः कृतं । सुकल्कमत्यम्लकतक्रकांजिकैः ॥
+
 सुशिग्रुमूलं त्रिकटुं ससैंधवं । सहाजमोदैः सह चित्रकेण वा ॥ ८८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 282]`
-
 ### सुवर्चिकादिचूर्ण ।
 
-सुवर्चिकासैंधवहिंगुजीरकैः । करंजयुग्मैः श्रवणाह्वभेषजैः ॥  
+सुवर्चिकासैंधवहिंगुजीरकैः । करंजयुग्मैः श्रवणाह्वभेषजैः ॥
+
 कटुत्रिकैश्चूर्णकृतैः पयः पिबेत् । करोति मुष्कं करिमुष्क्वसन्निभम् ॥ ८९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उपदंशशूकरोग वर्णनप्रतिज्ञा ।
 
-वृषणवृद्धिगणाखिललक्षणं । प्रतिविधानविधिं प्रविधायच ॥  
+वृषणवृद्धिगणाखिललक्षणं । प्रतिविधानविधिं प्रविधायच ॥
+
 तद्ध्वजगतानुपंदशविशेषितान् । निशितशूकविकारकृतान् ब्रुवे ॥ ९० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -8480,8 +8241,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ ९१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 283]`
 
 ## अथ चतुर्दशपरिच्छेदः ।
 
@@ -8499,7 +8258,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### उपदंश चिकित्सा ।
 
-वृषणविविधवृद्धिप्रोक्तदोषक्रमेण ॥  
+वृषणविविधवृद्धिप्रोक्तदोषक्रमेण ॥
+
 प्रकटतरचिकित्सां मेहनोत्पन्नशोफे ॥
 
 वितरतु विधियुक्तां चोपदंशाभिधाने ।  
@@ -8511,8 +8271,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 स भवति खलु शोफो द्विप्रकारो नराणा--।  
 मवयवनियतोऽन्यः सर्वदेहोद्भवश्च ॥
-
-`[p. 284]`
 
 सकलतनुगतो वा मध्यदेहेऽर्धदेहे ।  
 श्वयथुरतिसुकष्टः क्लिष्टशुष्केतरांगः ॥ ३ ॥
@@ -8547,8 +8305,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शिशिरघृतपयोभिः साधयेदाशु धीमान् ।  
 अतिहिमबहुभैषज्यैरपीह प्रलिंपेत् ॥ ६ ॥
 
-`[p. 285]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 यदुचितमभिघाते जातशोफे विधानं ।  
@@ -8566,7 +8322,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 परुषविषमपत्रोद्धट्टनं मेढ्रवृध्यैः ।  
 करमथनविशेषादल्पयोनिप्रसंगात् ॥
 
-अधिकृतबहुशूकाख्यामयाः स्युस्ततस्तान् ॥  
+अधिकृतबहुशूकाख्यामयाः स्युस्ततस्तान् ॥
+
 घृतबहुपरिषेकैः स्वेदनैः स्वेदयेच्च ॥ ८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -8580,8 +8337,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 विदितसकलदोषप्रक्रमेणारभेत ॥ ९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 286]`
 
 व्रणविधिमपि कुर्यान्मेद्रजातव्रणेषु ।  
 प्रकुपितरुधिरस्रावं जलौकाप्रपातैः ।  
@@ -8607,8 +8362,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रचुररुधिरमोक्षाद्यैस्सदोपाचरेच्च ॥ १२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 287]`
 
 ### त्रिकुटुकादि उपनाह ।
 
@@ -8640,8 +8393,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 288]`
-
 ### अपचीलक्षण ।
 
 हनुगलनयनाशेषास्थिंसधि प्रदेशे--।  
@@ -8672,8 +8423,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 289]`
-
 ### नाडीव्रण अपची नाशक योग ।
 
 दिनकरतरुमूलैः पक्वसत्पायसो वा ।  
@@ -8702,14 +8451,13 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 290]`
-
 ### अर्बुद लक्षण ।
 
 पवनरुधिरपित्तश्लेष्ममेदप्रकोपा--।  
 द्भवति पिशितपेशीजालरोगार्बुदाख्यम् ॥
 
-अतिकफबहुमेदोव्यापृतात्मस्वभावा--॥  
+अतिकफबहुमेदोव्यापृतात्मस्वभावा--॥
+
 न्न भवति परिपाकस्तस्य तत्कृच्छसाध्यः ॥ २२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -8730,9 +8478,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्तदनुविहितलिंगा ग्रंथ१योंऽगे भबंति ॥
 
 असकृदभिहितैस्तै दोषभैषज्यभेद--।  
-प्रकटतरविशेषैः साधयेत्तद्यथोक्तैः ॥ २४ ॥
-
-[^36] `[p. 291]`
+प्रकटतरविशेषैः साधयेत्तद्यथोक्तैः ॥ २४ ॥[^36]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -8757,8 +8503,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 विषमतरविपक्वो यश्च भिन्नोऽन्यदेशे ।  
 तमपि च परिहृत्य ब्रूहि दुःसाध्यतां च ॥ २६ ॥
-
-`[p. 292]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -8790,8 +8534,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 विगतविषमदुःखःस्याद्विवर्णो विपक्व--।  
 स्तमिह निशितशस्त्रच्छेदनैः शोधयेत्तम् ॥ २९ ॥
 
-`[p. 293]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अष्टविध शस्त्रकर्म व यंत्रनिर्देश
@@ -8810,8 +8552,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 294]`
-
 **शस्त्र**--⟨The Hindi commentary was not digitized.⟩
 
 **यंत्र**--⟨The Hindi commentary was not digitized.⟩
@@ -8825,8 +8565,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 व्रणविहितविधानैः शोधयेद्रोपयेच्च ॥ ३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 295]`
 
 ### अंतर्विद्रधिनाशक योग.
 
@@ -8860,8 +8598,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 296]`
-
 ### अकथित रोगों की परीक्षा ।
 
 न भवति खलु रोगो दोषजालैर्विना यत् ।  
@@ -8891,8 +8627,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कफपवननिहंतृद्रव्यवर्गप्रयोगैः ॥ ३८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 297]`
 
 ### अलजी, यव, विवृत लक्षण.
 
@@ -8924,8 +8658,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 298]`
-
 ### पाषाणगर्दभ, जालकाली लक्षण.
 
 हनुगतवरसंधौ तद्वदेवातिशोफम् ।  
@@ -8956,8 +8688,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 299]`
-
 ### कक्षालक्षण.
 
 करहृदयकटीपार्श्वांसकक्षप्रदेशे ।  
@@ -8987,8 +8717,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कफशमनविशेषैः शोधयेद्रोपयेच्च ॥ ४७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 300]`
 
 ### विदारिका लक्षण.
 
@@ -9024,8 +8752,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 बहुविधगुणदोषाद्रूक्षपादद्वयेऽस्मिन् ।  
 कदरमिति तले ब्रूयुर्दरीः तीव्ररूपाः ॥ ५१ ॥
 
-`[p. 301]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### इंद्रलुप्तलक्षण.
@@ -9052,8 +8778,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 कुपितरुधिरपित्ताद्वातिरोषातिदुःखा--।  
 द्दहनतपनतापाद्वा सदा क्लेशकोपात् ॥
-
-`[p. 302]`
 
 पवनकृतविशेषादानने स्वच्छमल्पं ।  
 त्वचि भवति सुकृष्णं मंडलं व्यंगसंज्ञम् ॥ ५४ ॥
@@ -9088,8 +8812,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मतियुतमुनिभिस्साध्याः कफध्नैः प्रलेपै--।  
 रनवरतमहानस्यप्रयोगैरनेकैः ॥ ५७ ॥
 
-`[p. 303]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वर्तिंका लक्षण.
@@ -9122,8 +8844,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 304]`
-
 ### स्तनरोग चिकित्सा.
 
 स्तनगतबहुरोगान् दोषभेदादुदीक्ष्य ।  
@@ -9154,8 +8874,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 305]`
-
 ### नाडीव्रण निदान व चिकित्सा.
 
 प्रपूर्णपूयः श्वयथुः समाश्रयो ।  
@@ -9182,8 +8900,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 306]`
-
 ### मुख कांतिकारक लेप.
 
 तालं मनश्शिलंयुतं वटपत्रयुक्तं ।  
@@ -9204,8 +8920,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 307]`
-
 ## अथ पंचदश परिच्छेदः ।
 
 ### अथ शिरो रोगाधिकारः ।
@@ -9219,19 +8933,19 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### शिरोरोगकथन प्रतिज्ञा ।
 
-प्रणम्य तं पापविनाशिनं जिनं । ब्रवीमि रोगानखिलोत्तमांगगान् ॥  
+प्रणम्य तं पापविनाशिनं जिनं । ब्रवीमि रोगानखिलोत्तमांगगान् ॥
+
 प्रतीतसल्लक्षणसच्चिकित्सितान् । प्रधानतो व्याधिविचारणान्वितान् ॥ २ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शिरोरोगोंके भेद ।
 
-शिरोरुजो वातबलासशोणित--। प्रधानपित्तैरखिलैर्ब्रवीम्यहम् ॥  
+शिरोरुजो वातबलासशोणित--। प्रधानपित्तैरखिलैर्ब्रवीम्यहम् ॥
+
 स सूर्यवत्तार्धशिरोवभेदकैः । सशंखकेनापि भवंति देहिनाम् ॥ ३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 308]`
 
 ### क्रिमिज, क्षयज शिरोरोग.
 
@@ -9242,23 +8956,24 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### सूर्यावर्त, अर्धावभेदक लक्षण.
 
-क्रमक्रमाद्वृद्धिमुपैति वेदना । दिनार्धतोऽसौ व्रजतीह सूर्यवत् ॥  
+क्रमक्रमाद्वृद्धिमुपैति वेदना । दिनार्धतोऽसौ व्रजतीह सूर्यवत् ॥
+
 शिरोऽर्धमर्धं क्रमतो रुजत्यलं । ससूर्यवत्तोर्धशिरोऽवभेदकः ॥ ५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शंखक लक्षण.
 
-स्वयं मरुद्वा कफपित्तशोणितैः । समन्वितो वा तु शिरोगतोऽधिकः ॥  
+स्वयं मरुद्वा कफपित्तशोणितैः । समन्वितो वा तु शिरोगतोऽधिकः ॥
+
 सशीतवाताद्भुतदुर्दिने रुजां । करोति यच्छंखकयोर्विशेषतः ॥ ६ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^37] `[p. 309]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^37]
 
 ### रक्तपित्तज, वातकफज शिरोरोग के विशिष्टलक्षण.
 
-दिवातिरुक् शोणितपित्तवेदना । निशासु शांतिं समुपैति सर्वदा ॥  
+दिवातिरुक् शोणितपित्तवेदना । निशासु शांतिं समुपैति सर्वदा ॥
+
 मरुत्कफौ रात्रिकृतातिवेदना--। विह प्रसन्नावहनि स्वभावतः ॥ ७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9272,17 +8987,17 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### क्रिमिज शिरोरोगघ्न योग.
 
-विजालिनीबीजवचाकटुत्रिकैः । सशिगुनिंबास्थिविडंगसैंधवैः ॥  
+विजालिनीबीजवचाकटुत्रिकैः । सशिगुनिंबास्थिविडंगसैंधवैः ॥
+
 सकंगुतैलैरिह नस्यकर्मतः । क्रिमीन् शिरोजानपहंति सर्षपैः ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शिरोरोगका उपसंहार.
 
-दशप्रकारान् शिरसो महामयान् । विधाय साध्यान् विषमोरुशंखकान् ॥  
-अतःपरं कर्णगतानशेषतो । ब्रवीमि संक्षेपविशेषलक्षणैः ॥ १० ॥
+दशप्रकारान् शिरसो महामयान् । विधाय साध्यान् विषमोरुशंखकान् ॥
 
-`[p. 310]`
+अतःपरं कर्णगतानशेषतो । ब्रवीमि संक्षेपविशेषलक्षणैः ॥ १० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -9290,67 +9005,72 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कर्णशूल कर्णनादलक्षण.
 
-अथानिलः कर्णगतोऽन्यथा चरन् । करोति कर्णाधिकशूलमुद्धतम् ॥  
+अथानिलः कर्णगतोऽन्यथा चरन् । करोति कर्णाधिकशूलमुद्धतम् ॥
+
 स एव शद्वाभिवहास्सिराश्रितः । प्रणादसंज्ञः कुरुतेऽन्यथा ध्वनिम् ॥ ११ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बधिर्यकर्ण व क्षोद लक्षण.
 
-स एव वातः कफसंयुतो नृणां । करोति बाधिर्यमिहातिदुःखदम् ॥  
+स एव वातः कफसंयुतो नृणां । करोति बाधिर्यमिहातिदुःखदम् ॥
+
 विशेषतः शद्बपथे व्यवस्थितो । तथा तितत्क्षोद समुद्रघोषणम् ॥ १२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कर्णस्राव लक्षण.
 
-जलप्रपाताच्छिरसोऽभिघाततः । प्रपाकतस्तत्पिटकादिविद्रधेः ॥  
+जलप्रपाताच्छिरसोऽभिघाततः । प्रपाकतस्तत्पिटकादिविद्रधेः ॥
+
 अजस्रमास्रावमिहास्रवत्यलं । स कर्णसंस्राव इति स्मृतो बुधैः ॥ १३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पूतिकर्ण कृमिकर्ण लक्षण.
 
-सपूतिपूयः श्रनणात्स्रवेद्यदा । स पूतिकर्णो भबतीह देहिनम् ॥  
-भवंति यत्र क्रिमयोऽतिदारुणाः । स एव साक्षात्क्रिमिकर्णको भवेत् ॥ १४ ॥
+सपूतिपूयः श्रनणात्स्रवेद्यदा । स पूतिकर्णो भबतीह देहिनम् ॥
 
-`[p. 311]`
+भवंति यत्र क्रिमयोऽतिदारुणाः । स एव साक्षात्क्रिमिकर्णको भवेत् ॥ १४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कर्णकण्डू, कर्णगूथ, कर्णप्रतिनादके लक्षण.
 
-कफेन कण्डूः श्रवणेषु जायते । स एव शुष्को भवतीह गूथकः ॥  
+कफेन कण्डूः श्रवणेषु जायते । स एव शुष्को भवतीह गूथकः ॥
+
 स गूथ एव द्रवतां गतः पुनः । पिधाय कर्णं प्रतिनादमावहेत् ॥ १५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कर्णपाक, विद्रधि, शोथ, अर्शका लक्षण.
 
-सुपक्वभिन्नादिकविद्रधेर्वशात् । स कर्णपाकाख्यमहामयो भवेत् ॥  
+सुपक्वभिन्नादिकविद्रधेर्वशात् । स कर्णपाकाख्यमहामयो भवेत् ॥
+
 अथापरे चार्बुदशोफविद्रधि--। प्रधानदुर्नामगणा भवंत्यपि ॥ १६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातज कर्णव्याधिचिकित्सा.
 
-अतःपरं कर्णगतामयेषु तत् । चिकित्सितं दोषवशाद्विधीयते ॥  
+अतःपरं कर्णगतामयेषु तत् । चिकित्सितं दोषवशाद्विधीयते ॥
+
 अथानिलोत्थेष्वनिलध्नभेषजै--। र्विपक्वतैलैरहिमैर्निषेचयेत् ॥ १७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कर्ण स्वेदन.
 
-निषिक्तकर्णं पुनरुष्णतापनैः । प्रतापयेद्धान्यगणेष्ठिकादिभिः ॥  
+निषिक्तकर्णं पुनरुष्णतापनैः । प्रतापयेद्धान्यगणेष्ठिकादिभिः ॥
+
 प्रणालिकास्वेदनमेव वा हितं । सपत्रभाण्डेऽग्नियुते निधापयेत् ॥ १८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 312]`
-
 ### घृतपान+आदि.
 
-पिबेत्स सर्पिः पयसा समन्वितं । सुखोष्णमस्योपरि कर्णरोगवान् ॥  
+पिबेत्स सर्पिः पयसा समन्वितं । सुखोष्णमस्योपरि कर्णरोगवान् ॥
+
 बलाख्यतैलेन शिरोवितर्पणं । सनस्यकर्मात्र निषेचनं हितं ॥ १९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9360,49 +9080,51 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सपेचुकांकोलफलार्द्रकाद्रवै--। रहिंस्रया शिग्रुरसेंद्रदारुभिः ।  
 सवेणुलेखैर्लशुनैस्सरामठैः । ससैंधवैर्मूत्रगणैः कटुत्रिकैः ॥ २० ॥
 
-पृथक्समस्तैः कथितौषधैर्बुधः । पचेध्दृतं तैलसमन्वितं भिषक् ॥  
+पृथक्समस्तैः कथितौषधैर्बुधः । पचेध्दृतं तैलसमन्वितं भिषक् ॥
+
 प्रपूरयेत्कर्णमनेन सोष्मणा--। निहंति तत्कर्णगताखिलामयान् ॥ २१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफाधिक कर्णरोगचिकित्सा.
 
-सशिग्रुमूलार्द्रकसद्रसेन वा । ससैंधवेनोष्णतरेण पूरयेत् ॥  
+सशिग्रुमूलार्द्रकसद्रसेन वा । ससैंधवेनोष्णतरेण पूरयेत् ॥
+
 अजांबुना वा लशुनार्कसैंधवैः । कफाधिके कर्णगतामये भृशम् ॥ २२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कृमिकर्ण, कर्णपाकचिकित्सा.
 
-सनिंबतैलैर्लवणैस्सुपूरयन् । क्रिमिप्रगाढे क्रिमिनाशनो विधिः ॥  
-विधीयतां पूरणमेभिरेव वा । सुकर्णपाके क्षतवद्विसर्पवत् ॥ २३ ॥
+सनिंबतैलैर्लवणैस्सुपूरयन् । क्रिमिप्रगाढे क्रिमिनाशनो विधिः ॥
 
-`[p. 313]`
+विधीयतां पूरणमेभिरेव वा । सुकर्णपाके क्षतवद्विसर्पवत् ॥ २३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### क्रिमिनाशक योग.
 
-त्रिवृद्धरिद्रानृपवृक्षवृक्षकैः । प्रपक्वतोयैः श्रवणप्रधावनम् ॥  
+त्रिवृद्धरिद्रानृपवृक्षवृक्षकैः । प्रपक्वतोयैः श्रवणप्रधावनम् ॥
+
 प्रदीपिकातैलमपि प्रयोजितं । किमीन्निहंत्युग्रतरातिवेदनान् ॥ २४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कर्णगत आगंतुमल चिकित्सा.
 
-बलाधिकं यन्मलजातमंतरे । व्यवस्थितं कर्णगतं तदा हरेत् ॥  
+बलाधिकं यन्मलजातमंतरे । व्यवस्थितं कर्णगतं तदा हरेत् ॥
+
 अलाबुशृंगान्यतमेन यत्नतो । बली सदा चूषणकर्मकोविदः ॥ २५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पूतिकर्ण, कर्णस्राव, कर्णार्श, विद्रधि, चिकित्सा.
 
-सपूतिपूयास्रवसंयुते द्रवं । प्रपूरयेत् शोधनतैलमीरितं ॥  
+सपूतिपूयास्रवसंयुते द्रवं । प्रपूरयेत् शोधनतैलमीरितं ॥
+
 अथार्शसामप्यथ विद्रधीष्वपि । प्रणीतकर्माण्यसकृत्प्रयोजयेत् ॥ २६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 314]`
 
 ### कर्णरोगचिकित्सा का उपसंहार.
 
@@ -9422,7 +9144,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### पीनसलक्षण व चिकित्सा.
 
-विदाहधूमायनशोषणद्रवै--। र्नवेत्ति नासागतगंधजातकम् ॥  
+विदाहधूमायनशोषणद्रवै--। र्नवेत्ति नासागतगंधजातकम् ॥
+
 कफानिलोत्थोत्तमपीनसामयं । विशोधयेद्वातकफघ्नभैषजैः ॥ २९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9434,18 +9157,18 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 315]`
-
 ### नासापाक लक्षण व चिकित्सा.
 
-अरूंषि पित्तं कुपितं स्वनासिका--। गतं करोत्येवमतो हि नासिका ॥  
+अरूंषि पित्तं कुपितं स्वनासिका--। गतं करोत्येवमतो हि नासिका ॥
+
 विपाकरोगं समुपाचरेद्भिषक् । क्षतद्रवैः पित्तविसर्पभेषजैः ॥ ३१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पूयरक्त लक्षण व चिकित्सा.
 
-ललाटदेशे क्रिमिभक्षितक्षतैः । विदग्धदोषैरभिघाततोपि वा ॥  
+ललाटदेशे क्रिमिभक्षितक्षतैः । विदग्धदोषैरभिघाततोपि वा ॥
+
 सपूयरक्तं स्रवतीह नासिका । ततश्च दुष्टव्रणनाडिकाविधिः ॥ ३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9464,8 +9187,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 316]`
-
 ### आगंतुक्षवथुलक्षण.
 
 सुतीक्ष्णचूर्णान्यतिजिघ्रतोपि वा । निरीक्षणादुष्णकरस्य मण्डलम् ।  
@@ -9475,37 +9196,40 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### महाभ्रंशन लक्षण व चिकित्सा.
 
-ततो महाभ्रंशननामरोगतः । कफोतिसांद्रो लवणः समूर्धतः ॥  
+ततो महाभ्रंशननामरोगतः । कफोतिसांद्रो लवणः समूर्धतः ॥
+
 निरीक्ष्य तत्संशिरसोवपीडनै--। र्विशोधनैरक्रममर्मसंचितम् ॥ ३६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नासाप्रतिनाह लक्षण व चिकित्सा.
 
-उदानवातोतिकफप्रकोपत--। स्सदैव नासाविवरं वृणोति यत् ॥  
+उदानवातोतिकफप्रकोपत--। स्सदैव नासाविवरं वृणोति यत् ॥
+
 तमाशुनासाप्रतिनाहसंयुतैः । सुधूमनस्योत्तरबस्तिभिर्जयेत् ॥ ३७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नासापरिस्राव लक्षण व चिकित्सा.
 
-अहर्निशं यत्कफदोषकोपतः । स्रवत्यजस्रं सलिलं स्वनासिकाम् ॥  
+अहर्निशं यत्कफदोषकोपतः । स्रवत्यजस्रं सलिलं स्वनासिकाम् ॥
+
 ततः परिस्राविविकारिमूर्जितां । जयेत्कफध्नौषधचूर्णपीडनैः ॥ ३८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नासापरिशोष लक्षण व चिकित्सा.
 
-कफोतिशुष्कोधिकपित्तमारुतैः । विशोषयत्यात्मनिवासनासिकां ॥  
-ततोत्र नासापरिशोषसंज्ञितं । जयेत्सदा क्षीरसमुत्थसर्पिषा ॥ ३९ ॥
+कफोतिशुष्कोधिकपित्तमारुतैः । विशोषयत्यात्मनिवासनासिकां ॥
 
-`[p. 317]`
+ततोत्र नासापरिशोषसंज्ञितं । जयेत्सदा क्षीरसमुत्थसर्पिषा ॥ ३९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नासागत रोग में पथ्य.
 
-हितं सनस्यं घृतदुग्धपायसं । यदेतदुक्लेदकरं च भोजनम् ॥  
+हितं सनस्यं घृतदुग्धपायसं । यदेतदुक्लेदकरं च भोजनम् ॥
+
 समस्तनासागतरोगविभ्रमान् । जयेद्यथोक्ताधिकदोषभैषजैः ॥ ४० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9519,60 +9243,64 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### नासार्श आदिकोंकी चिकित्सा.
 
-अथार्बुदार्शोधिकशोफनामका--। न्विनाशयेत्तानपि चोदितौषधैः ॥  
+अथार्बुदार्शोधिकशोफनामका--। न्विनाशयेत्तानपि चोदितौषधैः ॥
+
 यदेतदन्यच्च विकारजातकं । विचार्य साध्यादि भिषग्विशेषवित् ॥ ४२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नासारोगका उपसंहार व मुखरोग वर्णन प्रतिज्ञा.
 
-इति क्रमात्त्रिंशदिहैकसंख्यया । प्रकीर्तिता घ्राणगता महामयाः ॥  
+इति क्रमात्त्रिंशदिहैकसंख्यया । प्रकीर्तिता घ्राणगता महामयाः ॥
+
 अतो मुखोत्थाखिलरोगसंचयान् । ब्रवीम्यशेषाकृतिनामलक्षणैः ॥ ४३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 318]`
 
 ### अथ मुखरोगाधिकारः
 
 ### मुखरोगोंके स्थान.
 
-मुखे विकारायतनानि सप्त तत् । यथा तथोष्ठौ दशना सजिह्वया ॥  
+मुखे विकारायतनानि सप्त तत् । यथा तथोष्ठौ दशना सजिह्वया ॥
+
 स्वदंतमूलानि गलः सतालुकः । प्रणीतसर्वाणि च तेषु दोषजाः ॥ ४४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अष्टविध ओष्ठ रोग.
 
-पृथक् समस्तैरिह दोषसंचितै--। रसृग्विमिश्रैरभिघाततोपि वा ॥  
+पृथक् समस्तैरिह दोषसंचितै--। रसृग्विमिश्रैरभिघाततोपि वा ॥
+
 समांसमेदोभिरिहाष्टभेदतः । सदोषकोपात्प्रभवंति देहिनां ॥ ४५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातपित्त, कफज, ओष्ठ रोगोंके लक्षण.
 
-सवेदनौ रूक्षतरातिनिष्ठुरौ । यदैवमोष्ठौ भवतस्तु वातजौ ॥  
+सवेदनौ रूक्षतरातिनिष्ठुरौ । यदैवमोष्ठौ भवतस्तु वातजौ ॥
+
 सदाहपाकौ स्फुटितौ च पित्तजौ गुरू महांतौ कफतोतिपिच्छिलौ ॥ ४६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सन्निपात रक्तमांस मेदोत्पन्न ओष्ठरोगोंके लक्षण.
 
-समस्तलिंगाविह सन्निपातजा--। वसृक्प्रभूतौ स्रवतोऽतिशोणितौ ॥  
+समस्तलिंगाविह सन्निपातजा--। वसृक्प्रभूतौ स्रवतोऽतिशोणितौ ॥
+
 स्थिरावतिस्थूलतरौ च मांसजौ । वसाघृतक्षौद्रनिभौ च मेदसा ॥ ४७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 319]`
-
 ### सर्व+ओष्ठरोग चिकित्सा.
 
-दलत्स्वरूपावतिशोफसंयुता--। विहाभिघातप्रभवामरौ गतौ ॥  
+दलत्स्वरूपावतिशोफसंयुता--। विहाभिघातप्रभवामरौ गतौ ॥
+
 यथाक्रमाद्दोषचिकित्सितं कुरु । प्रलेपसंस्वेदनरक्तमोक्षणैः ॥ ४८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-इहोष्ठकोपान्वृषवृद्धिमार्गतः । प्रसादयेद्ग्रंथिचिकित्सितेन वा ॥  
+इहोष्ठकोपान्वृषवृद्धिमार्गतः । प्रसादयेद्ग्रंथिचिकित्सितेन वा ॥
+
 निशातशस्त्रौषधदाहकर्मणा । विशेषतः क्षारनिपातनेन वा ॥ ४९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9581,30 +9309,32 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### अष्ठविध दंतरोग वर्णन प्रतिज्ञा व दालनलक्षण.
 
-अथाष्टसंख्यान् दशनाश्रितामयान् । सलक्षणैस्साधुचिकित्सितैर्ब्रुवे ॥  
+अथाष्टसंख्यान् दशनाश्रितामयान् । सलक्षणैस्साधुचिकित्सितैर्ब्रुवे ॥
+
 विदारयंतीव च दंतवेदना । स दालनो नामगदोऽनिलोत्थितः ॥ ५० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कृमिदंतलक्षण.
 
-यदा सितच्छिद्रयुतोतिचंचलः । परिस्रवन्नित्यरुजोऽनिमित्ततः ॥  
+यदा सितच्छिद्रयुतोतिचंचलः । परिस्रवन्नित्यरुजोऽनिमित्ततः ॥
+
 स कीटदंन्तो मुनिभिः प्रफीर्तित--। स्तमुद्धरेदाशु विशेषबुद्धिमान् ॥ ५१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 320]`
-
 ### दंतहर्षलक्षण.
 
-यदा च दंता न सहंति संततं । विचर्वितुं सर्वमिहोष्णशीतजं ॥  
+यदा च दंता न सहंति संततं । विचर्वितुं सर्वमिहोष्णशीतजं ॥
+
 स दंतहर्षो भवतीह नामतः । सवातजः स्पर्शविहीनदोषजः ॥ ५२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भंजनक लक्षण.
 
-मुखं सवक्रं भवतीह देहिनां । सदंतभंगश्च महातिनिष्ठुरः ॥  
+मुखं सवक्रं भवतीह देहिनां । सदंतभंगश्च महातिनिष्ठुरः ॥
+
 त्रिदोषजो भंजनको महागदः । स साधनीयस्त्रिविधौषधक्रमैः ॥ ५३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9618,12 +9348,11 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### श्यामदंतक हनुमोक्ष लक्षण.
 
-सरक्तपित्तेन विदग्धदंतको । भवेत्सदा श्यामविशेषसंज्ञितः ॥  
+सरक्तपित्तेन विदग्धदंतको । भवेत्सदा श्यामविशेषसंज्ञितः ॥
+
 तथैव केनापि विसंगते हनौ । हनुप्रमोक्षोऽर्दितलक्षणो गदः ॥ ५५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 321]`
 
 क्रियामिमां दंतगलामयेष्विह । प्रयोजयेद्दोषविशेषभेषजैः ।  
 चलंतमुद्यच्छुषिराख्यदंतकं । समुद्धरेन्मूलमिहाग्निना दहेत् ॥ ५६ ॥
@@ -9632,37 +9361,40 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### दंतहर्ष चिकित्सा.
 
-स्वदंतहर्षेपि विधिंर्विधीयते । महानिलघ्नाधिकभेषजान्वितः ॥  
+स्वदंतहर्षेपि विधिंर्विधीयते । महानिलघ्नाधिकभेषजान्वितः ॥
+
 हितं च सुस्निग्धसुखोष्णभोजनं । घृतस्य भुक्तोपरि पानमिष्यते ॥ ५७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दंतशर्करा कापालिका चिकित्सा.
 
-स दंतमूलक्षतमावहन् भृशं । समुद्धरेद्दंतगतां च शर्कराम् ॥  
+स दंतमूलक्षतमावहन् भृशं । समुद्धरेद्दंतगतां च शर्कराम् ॥
+
 कपालिकां कृच्छ्रतरां तथा हरेत् । सुखोष्णतैलैः कवलग्रहैस्तयोः ॥ ५८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### हनुमोक्ष-चिकित्सा.
 
-ततो निशायुक्तकटुत्रिकान्वितैः । ससिंधुतैलैः प्रतिसारयेद्भिषक् ॥  
+ततो निशायुक्तकटुत्रिकान्वितैः । ससिंधुतैलैः प्रतिसारयेद्भिषक् ॥
+
 हनुप्रमोक्षार्दितवद्विधीयता--। मितोऽत्र जिह्वामयपंचके तथा ॥ ५९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### जिह्वागत पंचविधरोग.
 
-त्रिभिस्तु दोषैरिह कंटकाः स्मृताः । स्ववेदनाविष्कृतरूपलक्षणाः ॥  
-ततो हरिद्रालवणैः कटुत्रिकै--। र्विघर्षयेत्तैलयुतैर्मरुत्कृतान् ॥ ६० ॥
+त्रिभिस्तु दोषैरिह कंटकाः स्मृताः । स्ववेदनाविष्कृतरूपलक्षणाः ॥
 
-`[p. 322]`
+ततो हरिद्रालवणैः कटुत्रिकै--। र्विघर्षयेत्तैलयुतैर्मरुत्कृतान् ॥ ६० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातपित्तकफजजिह्वारोग लक्षण व चिकित्सा.
 
-विघृष्य पत्रैरपहृत्य शोणितं । सशीतलैरुष्णगणैर्घृतप्लुतैः ॥  
+विघृष्य पत्रैरपहृत्य शोणितं । सशीतलैरुष्णगणैर्घृतप्लुतैः ॥
+
 प्रसारयेत्पित्तकृतोरुकंटकान् । कटुत्रिकैर्मूत्रगणैः कफोत्थितान् ॥ ६१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9688,18 +9420,18 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 323]`
-
 ### उपजिह्वा चिकित्सा.
 
-तमत्र जिह्वालसवत्प्रसारये--। च्छिरोविरेकैः कवलग्रहैस्सदा ॥  
+तमत्र जिह्वालसवत्प्रसारये--। च्छिरोविरेकैः कवलग्रहैस्सदा ॥
+
 तथात्र पंचादशदंतमूलजान् । सलक्षणान् साधुचिकित्सितान्ब्रुवे ॥ ६५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सीतोद लक्षण व चिकित्सा.
 
-स्रवेदकस्मादिह दंतवेष्टतः । कफास्रदोषक्षुभितातिशोणितम् ॥  
+स्रवेदकस्मादिह दंतवेष्टतः । कफास्रदोषक्षुभितातिशोणितम् ॥
+
 गदोत्र शीता१द इति प्रकीर्तित--। स्तमस्रमोक्षैः कवलैरुपाचरेत् ॥ ६६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9713,23 +9445,24 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### दंतवेष्टलक्षण व चिकित्सा.
 
-सपूतिरक्तं स्रंवतीह वेष्टतो । भवंति दंताश्च चलास्समंततः ॥  
-सदंतवेष्टो भवतीह नामतः । स्वदुष्टरक्तस्रवणैः प्रसाध्यते ॥ ६८ ॥
+सपूतिरक्तं स्रंवतीह वेष्टतो । भवंति दंताश्च चलास्समंततः ॥
 
-[^38] [^39] `[p. 324]`
+सदंतवेष्टो भवतीह नामतः । स्वदुष्टरक्तस्रवणैः प्रसाध्यते ॥ ६८ ॥[^38] [^39]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सुषिरलक्षण व चिकित्सा.
 
-रुजाकरश्शोफयुतस्सवेष्टजो । बलासरक्तप्रभवः कफावहः ॥  
+रुजाकरश्शोफयुतस्सवेष्टजो । बलासरक्तप्रभवः कफावहः ॥
+
 भवेत्स्वनाम्ना सुषिरं तमामयं । रुजांजनैर्लोध्रघनैः प्रसारयेत् ॥ ६९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### महासुषिरलक्षण व चिकित्सा.
 
-पतंति दंताः परितः स्ववेष्टतः । विशीर्यते तालु च तीव्रवेदना ॥  
+पतंति दंताः परितः स्ववेष्टतः । विशीर्यते तालु च तीव्रवेदना ॥
+
 भवेन्महाख्यस्सुषिरोरुसर्वजः । स साध्यते सर्वजितौषधक्रमैः ॥ ७० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9746,124 +9479,132 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सदाहवेष्टः परिपक्वमेत्यसौ । प्रचालयत्युद्गतदंतसंततिम् ।  
 भवेत्स दोषो कुशनामको गदः । सपित्तरक्तप्रभवोतिदुःखदः ॥ ७२ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^40] `[p. 325]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^40]
 
 ### वैदर्भ, खल वर्धन खल्ली वर्धन लक्षण.
 
-विघृष्यमाणेऽखिलदंतवेष्टके । महातिसंरंभकरोऽभिघातजः ॥  
+विघृष्यमाणेऽखिलदंतवेष्टके । महातिसंरंभकरोऽभिघातजः ॥
+
 भवेत्स वैदर्भगदोऽधिदंतको । मरुत्कृतः स्यात्खल१वर्द्धनोऽतिरुक् ॥ ७३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अधिमांस लक्षण व चिकित्सा.
 
-हनौ भवैत्पश्चिमदंतमूलज--। स्सदैव लालाजननोऽतिवेदनः ॥  
+हनौ भवैत्पश्चिमदंतमूलज--। स्सदैव लालाजननोऽतिवेदनः ॥
+
 महाधिमांसश्वयथुः कफोल्बण--। स्तमाशु मांसक्षरणैः क्षयं नयेत् ॥ ७४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दंतनाडी लक्षण व चिकित्सा.
 
-तथैव नाड्योऽपि च दंतमूलजाः । प्रकीर्तिताः पंचविकल्पसंख्यया ॥  
+तथैव नाड्योऽपि च दंतमूलजाः । प्रकीर्तिताः पंचविकल्पसंख्यया ॥
+
 यथाक्रमाद्दोषविशेषतो भिषक् । विदार्य संशोधनरोपणैर्जयेत् ॥ ७५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दंतमूलगत रोग चिकित्सा.
 
-दृढातिशोफान्वितमूलमुष्मणा । प्रतप्तमाश्वस्रविमोक्षणैः सदा ॥  
+दृढातिशोफान्वितमूलमुष्मणा । प्रतप्तमाश्वस्रविमोक्षणैः सदा ॥
+
 कषायतैलाज्यकृतैः सुभेषजैः । स्सुखोष्णगण्डूषविशंषणैर्जयेत् ॥ ७६ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^41] `[p. 326]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^41]
 
 ### उपकुश में गण्डूष व नस्य.
 
-सपिप्पलीसैंधवनागरान्वितैः । ससर्षपैस्सोष्णजलप्रमेलितैः ॥  
+सपिप्पलीसैंधवनागरान्वितैः । ससर्षपैस्सोष्णजलप्रमेलितैः ॥
+
 सदैव गण्डूषविधिर्विधीयतां । घृतं स नस्येन फलेन १ पूजितम् ॥ ७७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वैदर्भचिकित्सा.
 
-निशातशस्त्रेण विदर्भसंज्ञितं । विशोधयेत्तद्दशनोरुवेष्टकम् ॥  
+निशातशस्त्रेण विदर्भसंज्ञितं । विशोधयेत्तद्दशनोरुवेष्टकम् ॥
+
 निपातयेत्सारमनंतरं ततः । क्रियास्सुशीताः सकलाः प्रयोजयेत् ॥ ७८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### खलवर्धन चिकित्सा.
 
-अथाधिकं दंतमिहोद्धरेत्ततो । दहेच्च मूलं क्रिमिदंतवत्क्रियाम् ॥  
+अथाधिकं दंतमिहोद्धरेत्ततो । दहेच्च मूलं क्रिमिदंतवत्क्रियाम् ॥
+
 विधाय सम्यग्विदधीत भेषजं । गलामयानां दशसप्तसंख्यया ॥ ७९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### रोहिणी लक्षण.
 
-गलातिसंशोधनतत्परांकुरै--। स्सदोषलिंगैरुपलक्षिताः पृथक् ॥  
+गलातिसंशोधनतत्परांकुरै--। स्सदोषलिंगैरुपलक्षिताः पृथक् ॥
+
 पृथक्समस्तैरनिलादिभिस्तत--। स्तथासृजः स्यादिह रोहिणी नृणाम् ॥ ८० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 327]`
-
 ### रोहिणीके साध्यासाध्य विचार.
 
-स्वभावतः कृच्छ्रतरातिरोहिणी । स्वसन्निपातप्रभवा कफात्मिका ॥  
+स्वभावतः कृच्छ्रतरातिरोहिणी । स्वसन्निपातप्रभवा कफात्मिका ॥
+
 विवर्जयेद्या भिषजासृगुत्थिता । सुखेन साध्यात्र विधिर्विधीयते ॥ ८१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### साध्यरोहिणीकी चिकित्सा.
 
-सरक्तमोक्षैः कवलग्रहैः शुभैः । सधूमपानैर्वमनाविलेहनैः ॥  
+सरक्तमोक्षैः कवलग्रहैः शुभैः । सधूमपानैर्वमनाविलेहनैः ॥
+
 शिरोविरेकैः प्रतिसारणादिभि । जयेत्स्वदोषक्रमतो हि रोहिणीम् ॥ ८२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कण्ठशालूक लक्षण व चिकित्सा.
 
-खरः स्थिरः कंटकसंचितः कफात् । गले भवः कोलफलास्थिसन्निभः ॥  
+खरः स्थिरः कंटकसंचितः कफात् । गले भवः कोलफलास्थिसन्निभः ॥
+
 सकंठशालू१क इति प्रकीर्तितः । तमाशु शस्त्रेण विदार्य शोधयेत् ॥ ८३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### विजिह्विका अधिजिह्विका लक्षण.
 
-रसेंद्रियस्योपरि मूलसंभवां । गले प्रबद्धां रसनोपमांकुरां ॥  
+रसेंद्रियस्योपरि मूलसंभवां । गले प्रबद्धां रसनोपमांकुरां ॥
+
 बलासरक्तप्रभवां विजिह्विकां । विवर्जयेत्तां परिपाकमागतां ॥ ८४ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^42] `[p. 328]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^42]
 
 ### वलपलक्षण.
 
-कफः करोत्युच्छ्रितशोफमायतं । जलान्नरोधादधिकं भयंकरम् ॥  
+कफः करोत्युच्छ्रितशोफमायतं । जलान्नरोधादधिकं भयंकरम् ॥
+
 विवर्जयेत्तं वलयं गलामयं । विषाग्निशस्त्राशनिमृत्युकल्पितम् ॥ ८५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### महालसलक्षण.
 
-कफानिलाभ्यां श्वयथुं गलोत्थितं । महालसाख्यं बहुवेदनाकुलम् ॥  
+कफानिलाभ्यां श्वयथुं गलोत्थितं । महालसाख्यं बहुवेदनाकुलम् ॥
+
 सुदुस्तरश्वासयुतं त्यजेद्बुधः । स्वमर्मविच्छेदनमुग्रविग्रहम् ॥ ८६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### एकवृंदलक्षण.
 
-बलासरक्तप्रभवं सकंडुरं । स्वमन्युदेशे श्वयथुं विदाहिनं ॥  
+बलासरक्तप्रभवं सकंडुरं । स्वमन्युदेशे श्वयथुं विदाहिनं ॥
+
 मुदुं गुरुं वृत्तमिहाल्पवेदनम् । तमेकवृंदं प्रविदार्य साधयेत् ॥ ८७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वृन्दलक्षण.
 
-गले समुत्थं श्वयथुं विदाहिनं । स्ववृत्तमत्युत्कटपित्तरक्तजम् ॥  
+गले समुत्थं श्वयथुं विदाहिनं । स्ववृत्तमत्युत्कटपित्तरक्तजम् ॥
+
 समुन्नतं वृन्दमतिज्वरान्वितम् । भयंकरं प्राणहरं विवर्जयेत् ॥ ८८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9873,43 +9614,44 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सतोदभेदप्रचुरांचितांकुरां । घनोन्नतां वर्तिनिभां निरोधिनीम् ।  
 त्रिदोषलिंगां गलजां विवर्जयेत् । सदा शतघ्नीमिह सार्थनामिकाम् ॥ ८९ ॥
 
-`[p. 329]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शिलातु गिलायु लक्षण.
 
-गलोद्भवं ग्रंथिमिहाल्पवेदनं । बलासरक्तात्मकमूष्मसंयुतम् ॥  
+गलोद्भवं ग्रंथिमिहाल्पवेदनं । बलासरक्तात्मकमूष्मसंयुतम् ॥
+
 विलग्नसिक्थोपममाशु साधेय--। द्विदार्य शस्त्रेण शिलातुसंज्ञिकम् ॥ ९० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### गलविद्रधि व गलौघलक्षण.
 
-स विद्रधिर्विद्रधिरेव सर्वजो । गले नृणां प्राणहरस्तथापरम् ॥  
+स विद्रधिर्विद्रधिरेव सर्वजो । गले नृणां प्राणहरस्तथापरम् ॥
+
 कफास्रगुत्थं श्वयथुं निरोधतो । गले गलौघं ज्वरदाहसंयुतम् ॥ ९१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### स्वरघ्नलक्षण.
 
-बलाससंरुद्धशिरासु मारुत--। प्रवृत्यभावाच्छ्वसितश्रमान्वितं ॥  
+बलाससंरुद्धशिरासु मारुत--। प्रवृत्यभावाच्छ्वसितश्रमान्वितं ॥
+
 हतस्वरः शुष्कगलो विलग्नव--। द्भवेत्स्वरघ्नामयपीडितो नरः ॥ ९२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मांस रोग मांसतान लक्षण
 
-गले तनोति श्वयथुं क्रमात् क्रमात् । त्रिदोषलिंगोच्छ्रयवेदनाकुलम् ॥  
-स मांसरोगाख्यगलामयं नृणां । विनाशकृत्तीव्रविषोरगोपमम् ॥ ९३ ॥
+गले तनोति श्वयथुं क्रमात् क्रमात् । त्रिदोषलिंगोच्छ्रयवेदनाकुलम् ॥
 
-`[p. 330]`
+स मांसरोगाख्यगलामयं नृणां । विनाशकृत्तीव्रविषोरगोपमम् ॥ ९३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### गलामय चिकित्सा व तालुरोगवर्णनप्रतिज्ञा.
 
-गलामयं छर्दननस्यलेपन--। प्रलेपगण्डूषविशेषरूपणैः ॥  
+गलामयं छर्दननस्यलेपन--। प्रलेपगण्डूषविशेषरूपणैः ॥
+
 जयेदतस्तालुगतामयांतरं । ब्रवीमि तल्लक्षणतश्चिकित्सितैः ॥ ९४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -9918,130 +9660,140 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### गलशुंडिका गलशुंडी लक्षण.
 
-असृक्कफाभ्यामिह तालुमूलजं । प्रवृद्धदीर्घायतशोफमुन्नतम् ॥  
+असृक्कफाभ्यामिह तालुमूलजं । प्रवृद्धदीर्घायतशोफमुन्नतम् ॥
+
 सकासतृष्णाश्वसनैः समन्वितम् । वदंति संतो गलशुंडिकामयम् ॥ ९५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### जलशुंडिका चिकित्सा व तुण्डिकेरीलक्षण व चिकित्सा.
 
-विभिद्य शस्त्रेण तमाशु साधयेत् । कटुत्रिकैः कुष्ठकुटन्नटान्वितैः ॥  
+विभिद्य शस्त्रेण तमाशु साधयेत् । कटुत्रिकैः कुष्ठकुटन्नटान्वितैः ॥
+
 स दाहवृत्तोन्नतशोफलक्षणं । स तुण्डिकेरीमपि खण्डयेब्दुधः ॥ ९६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अध्रुष लक्षण व चिकित्सा.
 
-ज्वरातिदाहप्रचुरोऽति रक्तज--। स्सरक्तवर्णः श्वयथुर्मृदुस्तथा ॥  
-तं तालुदेशोद्भवमध्रुषं जयेत् । स शस्त्रकर्मप्रतिसारणादिभिः ॥ ९७ ॥
+ज्वरातिदाहप्रचुरोऽति रक्तज--। स्सरक्तवर्णः श्वयथुर्मृदुस्तथा ॥
 
-`[p. 331]`
+तं तालुदेशोद्भवमध्रुषं जयेत् । स शस्त्रकर्मप्रतिसारणादिभिः ॥ ९७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कच्छपलक्षण व चिकित्सा.
 
-स कच्छपः कच्छपवत्कफाद्भवेत् । सतालुशोफो विगतातिवेदनः ॥  
+स कच्छपः कच्छपवत्कफाद्भवेत् । सतालुशोफो विगतातिवेदनः ॥
+
 तमाशु विश्रम्य विशोधयेत्सदा । फलत्रिकट्यूषणैतलैंसधैवः ॥ ९८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### रक्तार्बुद लक्षण व मांससंघात लक्षण.
 
-स्वतालुमध्ये रुधिरार्बुदं भवेत् । प्रतीतरक्तांबुजसप्रभं महत् ॥  
+स्वतालुमध्ये रुधिरार्बुदं भवेत् । प्रतीतरक्तांबुजसप्रभं महत् ॥
+
 तथैव दुष्टं पिशितं चयं गतं । स मांससंघातगलो विवेदनः ॥ ९९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तालुपुष्णप्पट लक्षण.
 
-अरुक् स्थिरः कोलफलोपमाकृति--। र्बलासमेदः प्रभवोऽल्पवेदनः ॥  
+अरुक् स्थिरः कोलफलोपमाकृति--। र्बलासमेदः प्रभवोऽल्पवेदनः ॥
+
 सतालुजः पुष्पटकस्तमामयं । विदार्य योगैः प्रतिसारयेत् भृशम् ॥ १०० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तालु शोष लक्षण.
 
-विदार्यते तालु विशुष्यति स्फुटं । भवेन्महाश्वासयुतोऽतिरूक्षजः ॥  
-सतालुशोषो घृततैलमिश्रितैः । क्रियाः प्रकुर्यादिह वातपित्तयोः ॥ १०१ ॥
+विदार्यते तालु विशुष्यति स्फुटं । भवेन्महाश्वासयुतोऽतिरूक्षजः ॥
 
-`[p. 332]`
+सतालुशोषो घृततैलमिश्रितैः । क्रियाः प्रकुर्यादिह वातपित्तयोः ॥ १०१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तालुपाक लक्षण.
 
-महोष्मणा कोपितपित्तमुत्कटं । करोति तालुन्यतिपाकमद्भुतम् ॥  
+महोष्मणा कोपितपित्तमुत्कटं । करोति तालुन्यतिपाकमद्भुतम् ॥
+
 स तालुपाकः पठितो जिनोत्तमैः । तमाशु पित्तक्रिययैव साधयेत् ॥ १०२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सर्वमुखगतरोगवर्णनप्रतिज्ञा.
 
-निगद्य तालुप्रभवं नवामयं । मुखेऽखिले तं चतुरं ब्रवीम्यहम् ॥  
+निगद्य तालुप्रभवं नवामयं । मुखेऽखिले तं चतुरं ब्रवीम्यहम् ॥
+
 पृथग्विचारीति विशेषनामकं त्रिदोषजं सर्वसरं तथापरम् ॥ १०३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### विचारी लक्षण ।
 
-विदाहपूत्याननपाकसंयुतः । प्रता१नवानुत्कटपित्तकोपजः ॥  
+विदाहपूत्याननपाकसंयुतः । प्रता१नवानुत्कटपित्तकोपजः ॥
+
 भवेद्विचारी प्रतिपादितो जिनै--। र्महाज्वरस्सर्वगतो भयंकरः ॥ १०४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बातज सर्वसर मुखपाक लक्षण ।
 
-सतोदभेदप्रचुरातिवेदनैः । सरूक्षविस्फोटगणैर्मुखामयैः ॥  
+सतोदभेदप्रचुरातिवेदनैः । सरूक्षविस्फोटगणैर्मुखामयैः ॥
+
 समन्वितस्सर्वसरस्सवातज--। स्तभामयं वातहरौषधैर्जयेत् ॥ १०५ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^43] `[p. 333]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^43]
 
 ### पित्तज सर्वसर लक्षण ।
 
-स दाहपाकज्वरसंयुतैर्मुखं । सरक्तविस्फोटगणैश्चितं यदा ॥  
+स दाहपाकज्वरसंयुतैर्मुखं । सरक्तविस्फोटगणैश्चितं यदा ॥
+
 स पित्तजः सर्वसरोऽत्र वक्त्रज--स्तमाशु पित्तघ्नवरौषधैर्जयेत् ॥ १०६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफज सर्वसर लक्षण ।
 
-खरैस्सुशीतैरतिकण्डुरैर्घनै--। रवेदनैः स्फोटगणैः सुपिच्छिलैः ॥  
+खरैस्सुशीतैरतिकण्डुरैर्घनै--। रवेदनैः स्फोटगणैः सुपिच्छिलैः ॥
+
 चितं मुखं सर्वसरो बलासजः । कफापहैस्तं समुपाचरेद्भिषक् ॥ १०७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सर्व सर्वसररोग चिकित्सा ।
 
-सपित्तरक्तानखिलान्मुखामयान् । जयेद्विरेकैः रुधिरप्रमोक्षणैः ॥  
+सपित्तरक्तानखिलान्मुखामयान् । जयेद्विरेकैः रुधिरप्रमोक्षणैः ॥
+
 मरुत्कफोत्थान्वमनैः सुधूमकै--श्शिरोविरेकैः कवैलः प्रसारणैः ॥ १०८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मधूकादि धूपन वर्ति ।
 
-मधूकराजादननिंबसेंगुदी । पलाशसैरण्डकमज्जमिश्रितैः ॥  
+मधूकराजादननिंबसेंगुदी । पलाशसैरण्डकमज्जमिश्रितैः ॥
+
 सकुष्ठमांसीसुरदारुगुग्गुल । प्रतीतसर्ज्जार्द्रकसा२रिवादिभिः ॥ १०९ ॥
 
-सुपिष्टकल्कैः प्रविलिप्तपट्टकं । विवेष्ट्य वर्ति वरवृत्तगर्भिणीम् ॥  
-विशोषितां प्रज्वलिताग्रधूमिकां विधाय वक्त्रं सततं प्रधूपयेत् ॥ ११० ॥
+सुपिष्टकल्कैः प्रविलिप्तपट्टकं । विवेष्ट्य वर्ति वरवृत्तगर्भिणीम् ॥
 
-[^44] `[p. 334]`
+विशोषितां प्रज्वलिताग्रधूमिकां विधाय वक्त्रं सततं प्रधूपयेत् ॥ ११० ॥[^44]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मुखरोग नाशक धूप.
 
-तथैव दंती किणिही सहिंगुदी । सुरेंद्रकाष्ठैः सरलैश्च धूपयेत् ॥  
+तथैव दंती किणिही सहिंगुदी । सुरेंद्रकाष्ठैः सरलैश्च धूपयेत् ॥
+
 सगुग्गुलुध्यामकमांसिकागुरु--। प्रणीतसूक्ष्मामरिचैस्तथापरैः ॥ १११ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मुखरोगनाशक योगांतरं
 
-अयं हि धूपः कफवातरोगनुत् । घृतेन युक्तः सकलान् जयत्यपि ॥  
+अयं हि धूपः कफवातरोगनुत् । घृतेन युक्तः सकलान् जयत्यपि ॥
+
 सदैव जातीकुसुमांकुरान्वितः । कषायगोमूत्रगणो मुखामयान् ॥ ११२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10058,8 +9810,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सहारिमेदामलकाभयासनैः । कषायकल्कै रजनीकटुत्रिकैः ।  
 विपक्वतैलं पयसा जयत्यलं । स नस्यगण्डूषविधानतो गदान् ॥ ११४ ॥
 
-`[p. 335]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सुरेंद्रकाष्टादि योग.
@@ -10071,30 +9821,32 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### सर्व मुखरोग चिकित्सा संग्रह ।
 
-किमुच्यते वक्त्रगतामयौषधं । कफानिलघ्रं सततं प्रयोजयेत् ॥  
+किमुच्यते वक्त्रगतामयौषधं । कफानिलघ्रं सततं प्रयोजयेत् ॥
+
 स नस्य गण्डूषविलेपसारण--। प्रधूपनोद्यत्कबलानि शास्त्रवित् ॥ ११६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मुखरोगीको पथ्यभोजन ।
 
-समुद्गयूषैः सघृतैस्सलावणैः खलैस्सयूषैः कटुकौषधान्वितैः ॥  
+समुद्गयूषैः सघृतैस्सलावणैः खलैस्सयूषैः कटुकौषधान्वितैः ॥
+
 कषायतिक्ताधिकशाकसंयुतै--। रिहैकवारं लघु भोजनं भवेत् ॥ ११७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मुखगत असाघ्यरोग ।
 
-इति प्रयत्नात्कथिता मुखामयाः । षडुत्तराः षष्ठिरिहात्मसंख्यया ॥  
-ततस्तु तेष्वोष्ठगता विवर्ज्यास्त्रिदोषमांसक्षतजोद्भवास्त्रयः ॥ ११८ ॥
+इति प्रयत्नात्कथिता मुखामयाः । षडुत्तराः षष्ठिरिहात्मसंख्यया ॥
 
-`[p. 336]`
+ततस्तु तेष्वोष्ठगता विवर्ज्यास्त्रिदोषमांसक्षतजोद्भवास्त्रयः ॥ ११८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दंतगत असाध्यरोग ।
 
-स्वदंतमूलेष्वपि वर्जनीयौ । त्रिदोषलिंगौ गतिशौषिरौ परौ ॥  
+स्वदंतमूलेष्वपि वर्जनीयौ । त्रिदोषलिंगौ गतिशौषिरौ परौ ॥
+
 तथैव दंतप्रभवास्ततोऽपरे । सदालनश्यामलभंजनैर्द्विजाः ॥ ११९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10103,96 +9855,104 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कंठगत व सर्वगत असाध्य रोग
 
-रसेंद्रिये चाप्यलसं महागदं । विवर्जयेत्तालुगतं तथार्बुदं ॥  
+रसेंद्रिये चाप्यलसं महागदं । विवर्जयेत्तालुगतं तथार्बुदं ॥
+
 गले स्वरघ्नं वलयं संबृदम् । महालसं मांसचयं च रोहिणीम् ॥ १२० ॥
 
-गलौघमप्युग्रतरं शतघ्निकं । भयप्रदं सर्वगतं विचारिणम् ॥  
+गलौघमप्युग्रतरं शतघ्निकं । भयप्रदं सर्वगतं विचारिणम् ॥
+
 नवोत्तरान्बक्त्रगतामयान्दश । प्रयत्नतस्तान् प्रविचार्य वर्जयेत् ॥ १२१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अथ नेत्ररोगाधिकार.
 
-अतः परं नेत्रगतामयान्ब्रवी--। म्यशेषतः संभवकारणाश्रितान् ॥  
+अतः परं नेत्रगतामयान्ब्रवी--। म्यशेषतः संभवकारणाश्रितान् ॥
+
 विशेषतल्लक्षणतश्चिकित्सितानसाध्यसाध्यानखिलक्रमान्वितान् ॥ १२२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नेत्रका प्रधानत्व.
 
-मुख्यं शरीरार्द्धमथाखिलं मुखं । मुखेऽपि नेत्राधिकतां वदंति तत् ॥  
-त्तथैव नेत्रद्वयहीन मानुष--। स्वरूपमानस्तमसावगुंठितः ॥ १२३ ॥
+मुख्यं शरीरार्द्धमथाखिलं मुखं । मुखेऽपि नेत्राधिकतां वदंति तत् ॥
 
-`[p. 337]`
+त्तथैव नेत्रद्वयहीन मानुष--। स्वरूपमानस्तमसावगुंठितः ॥ १२३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नेत्ररोगं की संख्या.
 
-ततस्तु तद्रक्षणमेव शोभनं । यथार्थनेत्रेंद्रियबाधकाशुभाः ॥  
+ततस्तु तद्रक्षणमेव शोभनं । यथार्थनेत्रेंद्रियबाधकाशुभाः ॥
+
 षडुत्तराः सप्ततिरेव संख्यया । दुरामयास्तान् समुपाचरेद्भिषक् ॥ १२४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नेत्ररोगके कारण.
 
-जलप्रवेशादतितप्तदेहिनः । स्थिरासनात् सं१क्रमणाच्च घमर्तः ॥  
+जलप्रवेशादतितप्तदेहिनः । स्थिरासनात् सं१क्रमणाच्च घमर्तः ॥
+
 व्यवायनिद्राक्षतिसूक्ष्मदर्शना--। द्रजो विधूमश्रमबाष्प२निग्रहात् ॥ १२५ ॥
 
-शिरोतिरूक्षादतिरूक्षभोजनात् । पुरीषमूत्रानिलवेगधारणात् ॥  
+शिरोतिरूक्षादतिरूक्षभोजनात् । पुरीषमूत्रानिलवेगधारणात् ॥
+
 पलांडुराजीलशुनार्द्रभक्षणा--। द्भवंति नेत्रे विविधाः स्वदोषजाः ॥ १२६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नेत्र रोगोंके आश्रय ।
 
-अतस्तु तेषां त्रिविधास्तथाश्रयाः । समण्डलान्यत्र च संधयोऽपरे ॥  
+अतस्तु तेषां त्रिविधास्तथाश्रयाः । समण्डलान्यत्र च संधयोऽपरे ॥
+
 भवंति नेत्रे पटलानि तान्यलं । पृथक् पृथक् पंच षडेव षट्पुनः ॥ १२७ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^45] [^46] `[p. 338]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^45] [^46]
 
 ### पंचमंडल षट् संधि.
 
-स्वपक्ष्मवर्त्मद्वयशुक्लकृष्णस--। द्विशेषदृष्ट्याश्रयमण्डलानि तत् ॥  
+स्वपक्ष्मवर्त्मद्वयशुक्लकृष्णस--। द्विशेषदृष्ट्याश्रयमण्डलानि तत् ॥
+
 द्वयोश्च संधावपि संधयस्ततः । कमीनिकापांगगतौ तथापरौ ॥ १२८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### षट् पटल ।
 
-इमे च साक्षात्पटले स्ववर्त्मनि । तथैव चत्वार्यपि चक्षुषः पुटम् ॥  
+इमे च साक्षात्पटले स्ववर्त्मनि । तथैव चत्वार्यपि चक्षुषः पुटम् ॥
+
 भवेच्च घोरं तिमिरं च येषु तत् । विशेषतस्सर्वगतामयान्ब्रुवे ॥ १२९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अभिष्यंदवर्णनप्रतिज्ञा ।
 
-समस्तनेत्रामयकारणाश्रयान् । ब्रवीम्यभिष्यंदविशेषनामकान् ॥  
+समस्तनेत्रामयकारणाश्रयान् । ब्रवीम्यभिष्यंदविशेषनामकान् ॥
+
 विचा२र्य तत्पूर्णमुपक्रमं च त--। द्विशेषदोषप्रभावाखिलामयान् ॥ १३० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वाताभिष्यंद लक्षण.
 
-सतोदभेदप्रचुरातिवेदना । विशेषपारुष्यसरोमहर्षणम् ॥  
+सतोदभेदप्रचुरातिवेदना । विशेषपारुष्यसरोमहर्षणम् ॥
+
 हिमाश्रुपातोऽशिशिराभिनंदनं । भवत्यभिष्यंद तदेव मारुतम् ॥ १३१ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^47] `[p. 339]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^47]
 
 ### वाताभिष्यंद चिकित्सा.
 
-पुराणसर्पिः प्रविलिप्तमक्षित--। द्विशेषवातघ्नगणैः श्रृतांबुना ॥  
+पुराणसर्पिः प्रविलिप्तमक्षित--। द्विशेषवातघ्नगणैः श्रृतांबुना ॥
+
 सुखोष्णसंस्वेदनमाशु कारयेत् । प्रलेपयेत्तैरहिमैस्ससैंधवैः ॥ १३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वाताभिष्यंद में विरेचन आदि प्रयोग.
 
-ततश्च सुस्निग्धतनुं विरेचयेत् । सिराविमोक्षैरपि बस्तिकर्मणा ॥  
+ततश्च सुस्निग्धतनुं विरेचयेत् । सिराविमोक्षैरपि बस्तिकर्मणा ॥
+
 जयेत्सनस्यैः पुटपाकतर्पणैः । सुधूमनिस्वेदनपत्रबंधनैः ॥ १३३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10201,120 +9961,128 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### पथ्य भोजनपान.
 
-फलाम्लसंभारसुसंस्कृतैः खलैः । घृतैःश्रृतक्षीरयुतैश्च भोजयेत् ॥  
+फलाम्लसंभारसुसंस्कृतैः खलैः । घृतैःश्रृतक्षीरयुतैश्च भोजयेत् ॥
+
 पिबेत्स भुक्तोपरि सौरभं घृतं । सुखोष्णमल्पं तृषितो जलांजलिम् ॥ १३४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 340]`
-
 ### वाताभिष्यंदनाशक अंजन.
 
-समातुलुंगाम्लकसैंधवं घृतं । सतैलमेतद्वनितापयो युतम् ॥  
+समातुलुंगाम्लकसैंधवं घृतं । सतैलमेतद्वनितापयो युतम् ॥
+
 सनीलिकं घृ१ष्टमिदं सदंजनं । कटुत्रिकैर्धूपितमंजयेत्सदा ॥ १३५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वाताभिष्यंदचिकित्सोपसंहार.
 
-बिलोचनोभ्दूतमरुत्कृतामयान् । प्रसाधयेत्प्रोक्तविधानतोऽखिलान् ॥  
+बिलोचनोभ्दूतमरुत्कृतामयान् । प्रसाधयेत्प्रोक्तविधानतोऽखिलान् ॥
+
 यथोक्तवातामयसच्चिकित्सित--। प्रणीतमार्गादथवापि यत्नतः ॥ १३६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पैत्तिकाभिष्यंद लक्षण.
 
-विदाहपाकप्रबलोष्मताधिक--। प्रबाष्पधूमायनसोष्णवारिता ॥  
+विदाहपाकप्रबलोष्मताधिक--। प्रबाष्पधूमायनसोष्णवारिता ॥
+
 तृषा बुभुक्षाननपीतभावता । भवंत्यभिष्यंदगणे तु पैत्तिके ॥ १३७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पैत्तिकाभिष्यंदचिकित्सा.
 
-घृतं प्रपाय प्रथमं मृदूकृतं । विशोधयेत्तत्र शिरां विमोक्षयेत् ॥  
+घृतं प्रपाय प्रथमं मृदूकृतं । विशोधयेत्तत्र शिरां विमोक्षयेत् ॥
+
 त्र्यहाच्च दुग्धोद्भव सर्पिषा शिरो--विरेचयेत्तर्पणमाशु योजयेत् ॥ १३८ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^48] `[p. 341]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^48]
 
 ### पित्ताभिष्यंदमें लेप व रसक्रिया.
 
-मृणालकल्हारकपद्मकोत्पल--। प्रधानदुग्धांघ्रिपश्रृंगिचंदनैः ॥  
+मृणालकल्हारकपद्मकोत्पल--। प्रधानदुग्धांघ्रिपश्रृंगिचंदनैः ॥
+
 पयोनुपिष्टैः घृतशर्करायुतैः । प्रलेपयेत्तैर्वितरेद्रसक्रियाम् ॥ १३९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अंजन.
 
-सुचूर्णितं शंखमिह स्तनांबुना । विघट्टयेदायसभाजनद्वये ॥  
+सुचूर्णितं शंखमिह स्तनांबुना । विघट्टयेदायसभाजनद्वये ॥
+
 मुहुर्मुहुश्शर्करया सुधूपितं । सदांजयेत्पित्तकृता{??}क्षिणि ॥ १४० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अक्षिदाह चिकित्सा.
 
-सयष्टिकल्कं पय एव माहिषं । विगालितं शीतलमिंदुसंयुतम् ॥  
+सयष्टिकल्कं पय एव माहिषं । विगालितं शीतलमिंदुसंयुतम् ॥
+
 निषेवयेदक्षिविदाहबाधिते । घृतेन पौंड्रेक्षुरसेन वा पुनः ॥ १४१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पित्ताभिष्यदं में पथ्यभोजन.
 
-पिबेद्यवागूं पयसा सुसाधितां । घृतप्लुतां शर्करया समन्वितां ॥  
+पिबेद्यवागूं पयसा सुसाधितां । घृतप्लुतां शर्करया समन्वितां ॥
+
 समुद्गयूषं घृतमिश्रपायसं । समुद्गयूषोदनमेव वाशनम् ॥ १४२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 342]`
-
 ### पित्ताभिष्यंद में पथ्यशाक व जल.
 
-कषायतिक्तैर्मधुरैस्सुशीतलैः । विपक्वशाकैरिह भोजयेन्नरम् ॥  
+कषायतिक्तैर्मधुरैस्सुशीतलैः । विपक्वशाकैरिह भोजयेन्नरम् ॥
+
 पिबेज्जलं चंदनगंधबंधुरं । हितं मितं पुष्पघनाधिवासितम् ॥ १४३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पित्तजसर्वाक्षिरोग चिकित्सा.
 
-कियंत एवाक्षिगतामया नृणां । प्रतीतपित्तप्रभवा विदाहिनः ॥  
+कियंत एवाक्षिगतामया नृणां । प्रतीतपित्तप्रभवा विदाहिनः ॥
+
 ततस्तु तान्शीतलसर्वकर्मणा । प्रसाधयेत्पित्तचिकित्सितेन वा ॥ १४४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### रक्तजाभिष्यंद लक्षण.
 
-सलोहितं वक्त्रमथाक्षिलोहितं । प्रतानराजीपरिवेष्टितं यथा ॥  
+सलोहितं वक्त्रमथाक्षिलोहितं । प्रतानराजीपरिवेष्टितं यथा ॥
+
 सपित्तलिंगान्यपि यत्र लोहितं । भवेदभिष्यंद इति प्रकीर्तितः ॥ १४५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### रक्तजाभिष्यंद चिकित्सा ।
 
-तमाशु पित्तक्रियया प्रसाधये--। दसृग्विमोक्षैरपि शोधनादिभिः ॥  
+तमाशु पित्तक्रियया प्रसाधये--। दसृग्विमोक्षैरपि शोधनादिभिः ॥
+
 सदैव पित्तास्रसमुद्भवान्गदा--। नशेषशीतक्रियया समाचरेत् ॥ १४६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफजाभिष्यंद लक्षण.
 
-प्रदेहशीतातिगुरुत्वशोफता । सुतीव्रकण्डूरहिमाभिकांक्षणम् ॥  
-सपिच्छिलास्रावसमुद्भवः कफा--। द्भवन्त्यभिष्यंदविकारनामनि ॥ १४७ ॥
+प्रदेहशीतातिगुरुत्वशोफता । सुतीव्रकण्डूरहिमाभिकांक्षणम् ॥
 
-`[p. 343]`
+सपिच्छिलास्रावसमुद्भवः कफा--। द्भवन्त्यभिष्यंदविकारनामनि ॥ १४७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफजाभिष्यंद की चिकित्सा.
 
-तमप्यभीक्ष्णं शिरसो विरेचनैः । सिराविमोक्षैरतिरूक्षतापनैः ॥  
+तमप्यभीक्ष्णं शिरसो विरेचनैः । सिराविमोक्षैरतिरूक्षतापनैः ॥
+
 फलत्रिकत्र्यूषणसार्द्रकद्रवैः । प्रलेपयेत्सोष्णगवांबुपेषितैः ॥ १४८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफाभिष्यंदमें आश्चोतन व सेक.
 
-ससैंधवैस्सोष्णतरैर्मुहुर्मुहु--। र्भवेत्सदाश्चोतनमेव शोभनम् ॥  
+ससैंधवैस्सोष्णतरैर्मुहुर्मुहु--। र्भवेत्सदाश्चोतनमेव शोभनम् ॥
+
 पुनर्नवांघ्रिप्रभवैः ससैंधवै । रसैर्निषिंचेत्कफरुद्धलोचनम् ॥ १४९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10328,37 +10096,40 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कफाभिष्यंद में पुटपाक.
 
-पुटप्रपाकैरातितक्ष्णिरूक्षजैः । कषायसक्षारगणैर्गवांबुभिः ॥  
+पुटप्रपाकैरातितक्ष्णिरूक्षजैः । कषायसक्षारगणैर्गवांबुभिः ॥
+
 निशाद्वयत्र्यूषणकुष्ठसर्षप । प्रपिष्टकल्कैर्लुलितैः सुगालितैः ॥ १५१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 344]`
-
 ### मातुलुंगाद्यंजन.
 
-समातुलुंगाम्लकसैंधवान्वितं । निशाभयानागरपिप्पलीत्रयम् ॥  
+समातुलुंगाम्लकसैंधवान्वितं । निशाभयानागरपिप्पलीत्रयम् ॥
+
 विघट्टयेदुज्ज्वलताम्रभाजने । हरीतकीतेलसुधूपितं मुहुः ॥ १५२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मुरुंग्यांजन.
 
-तथा मुरुंगी सुरसार्द्रकद्रवै--। र्मणिच्छिला मागधिका महौषधम् ॥  
+तथा मुरुंगी सुरसार्द्रकद्रवै--। र्मणिच्छिला मागधिका महौषधम् ॥
+
 विमर्दयेत्तद्वदिहप्रधूपितं । सदांजनं श्लेष्मकृताक्षिरोगिणां ॥ १५३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफज सर्वनेत्ररोगोंके चिकित्सा संग्रह.
 
-कफोद्भवानक्षिगताखिलामया--। नुपाचरेदुक्तसमस्तभेषजैः ॥  
+कफोद्भवानक्षिगताखिलामया--। नुपाचरेदुक्तसमस्तभेषजैः ॥
+
 विशेषतः कोमलशिग्रुपल्लव--। प्रधानजातीपुटपाकसद्रसैः ॥ १५४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफाभिष्यंद में पथ्थ भोजन.
 
-कफातियुक्तेतिकटुप्रयोगै--। र्विशुष्कशाकैरहिमैर्विरूक्षितैः ॥  
+कफातियुक्तेतिकटुप्रयोगै--। र्विशुष्कशाकैरहिमैर्विरूक्षितैः ॥
+
 त्र्यहात्त्र्यहात् प्रातरुपोषितं नरं । घृतान्नमल्पं लघुभोजयेत्सकृत् ॥ १५५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10367,8 +10138,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 पिवेदसौ कुष्टहरीतकीघनैः । श्रृतोष्णमल्पं जलमक्षिरोगवान् ।  
 कटूष्णसद्भषजसिद्धमेव वा । हितं मनोहारिणमाढकीरसम् ॥ १५६ ॥
-
-`[p. 345]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -10381,37 +10150,40 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### अधिमंथका सामान्य लक्षण.
 
-भृशं समुत्पाठ्य त एव लोचनं । मुहु मुहुर्मथ्यत एव सांप्रतम् ॥  
+भृशं समुत्पाठ्य त एव लोचनं । मुहु मुहुर्मथ्यत एव सांप्रतम् ॥
+
 शिरोऽर्धमप्युग्रतरातिवेदनम् । भवेदधीमन्थविशेषलक्षणम् ॥ १५८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अधिमंथोमें दृष्टिनाश की अवधि.
 
-कफात्मको वातिकरक्तजौ क्रमात् । ससप्तषट्पंचभिरेव वा त्रिभिः ॥  
+कफात्मको वातिकरक्तजौ क्रमात् । ससप्तषट्पंचभिरेव वा त्रिभिः ॥
+
 क्रियाविहीनाः क्षपयंति ते दृशं । प्रतापवान् पैत्तिक एव तत्क्षणात् ॥ १५९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अधिंमथचिकित्सा.
 
-अतस्तु दृष्टिक्षयकारणामयान् । सतो ह्यधीमन्थगुणान्विचार्य तान् ॥  
-चिकित्सितैश्शीघ्रमिह प्रसाधये--। द्भयंकरान् स्यंदविशेषभेषजैः ॥ १६० ॥
+अतस्तु दृष्टिक्षयकारणामयान् । सतो ह्यधीमन्थगुणान्विचार्य तान् ॥
 
-`[p. 346]`
+चिकित्सितैश्शीघ्रमिह प्रसाधये--। द्भयंकरान् स्यंदविशेषभेषजैः ॥ १६० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### हताधिमंथ लक्षण.
 
-भवेदधीमन्थ उपेक्षितोऽनिल--। प्रभूतरोगोऽक्षिनिपातयत्यलं ॥  
+भवेदधीमन्थ उपेक्षितोऽनिल--। प्रभूतरोगोऽक्षिनिपातयत्यलं ॥
+
 असाध्य एषोऽधिक वेदनाकुलो । हताधिमन्थो भुवि विश्रुतो गदः ॥ १६१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शोफयुक्त, शोफरहित नेत्रपाक लक्षण.
 
-प्रदेहकण्ड्वास्रवदाहसंयुतः । प्रपक्वबिंबीफलसन्निभो महान् ॥  
+प्रदेहकण्ड्वास्रवदाहसंयुतः । प्रपक्वबिंबीफलसन्निभो महान् ॥
+
 सशोफकः स्यादखिलाक्षिपाक+इ--। त्यथापरः शोफविहीनलक्षणः ॥ १६२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10428,8 +10200,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 यदाक्षि संकुंचितवर्त्मदारुणं । निरीक्षितुं रूक्षतराविलात्मकं ।  
 न चैव शक्नोत्यनिलप्रकोपतो । विशुष्कपाकप्रहतं तदादिशेत् ॥ १६४ ॥
 
-`[p. 347]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अन्यतो वात लक्षण.
@@ -10441,63 +10211,68 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### आम्लाध्युषित लक्षण.
 
-विदाहिनाम्लेन निषेवितेन त--। द्विपच्यते लोचनमेव सर्वतः ॥  
+विदाहिनाम्लेन निषेवितेन त--। द्विपच्यते लोचनमेव सर्वतः ॥
+
 सलोहितं शोफयुतं विदाहव--। द्भवेत्तदाम्लाध्युषितस्तु रक्ततः ॥ १६६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शिरोत्पात लक्षण.
 
-यदक्षिराज्यो हि भवंति लोहिताः । सवेदना वाष्यथवा विवेदनाः ॥  
+यदक्षिराज्यो हि भवंति लोहिताः । सवेदना वाष्यथवा विवेदनाः ॥
+
 मुहुर्विसृज्यन्त्यसृजः प्रकोपतो । भवेच्छिरोत्पात इतीरितो गदः ॥ १६७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शिराप्रहर्ष लक्षण.
 
-यदा शिरोत्पात उपेक्षितो नृणां । शिराप्रहर्षो भवतीह नामतः ॥  
-ततः स्रवत्यच्छमजस्रमास्रबो । नरो न शक्नोत्यभिलक्षितुं क्षणम् ॥ १६८ ॥
+यदा शिरोत्पात उपेक्षितो नृणां । शिराप्रहर्षो भवतीह नामतः ॥
 
-`[p. 348]`
+ततः स्रवत्यच्छमजस्रमास्रबो । नरो न शक्नोत्यभिलक्षितुं क्षणम् ॥ १६८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नेत्ररोगोंका उपसंहार.
 
-इति प्रयत्नाद्दशसप्तसंख्यया । प्रतीतरोगान्नयनाखिलाश्रयान् ॥  
+इति प्रयत्नाद्दशसप्तसंख्यया । प्रतीतरोगान्नयनाखिलाश्रयान् ॥
+
 विचार्य तत्साधनसाध्यभेदवि--। द्विशेषतस्स्यंदचिकित्सितैर्जयेत् ॥ १६९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### संध्यादिगत नेत्ररोग वर्णन प्रतिज्ञा.
 
-अतोत्र नेत्रामयमाश्रितामया--। नसाध्यसाध्यक्रमतश्चिकित्सितैः ॥  
+अतोत्र नेत्रामयमाश्रितामया--। नसाध्यसाध्यक्रमतश्चिकित्सितैः ॥
+
 ब्रवीमि तल्लक्षणतः पृथक् पृथक् । विचार्य संध्यादिगतान्स्वसंख्यया ॥ १७० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### संधिगतनवविध रोग व पर्वणी लक्षण ।
 
-नवैब नेत्राखिलसंधिजामया । यथाक्रमात्तान् सचिकित्सितान् ब्रुवे ॥  
+नवैब नेत्राखिलसंधिजामया । यथाक्रमात्तान् सचिकित्सितान् ब्रुवे ॥
+
 चलातिमृद्वी निरुजातिलोहिता । मतात्र संधौ पिटका तु पर्वणी ॥ १७१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अलजी लक्षण,
 
-कफादतिस्रावयुतोऽतिवेदनः । सकृष्णवर्णः कठिनश्च संधिजः ॥  
-भवेदतिग्रंथिरिहालजी गदः । स एव शोफः परिपाकमागतः ॥ १७२ ॥
+कफादतिस्रावयुतोऽतिवेदनः । सकृष्णवर्णः कठिनश्च संधिजः ॥
 
-`[p. 349]`
+भवेदतिग्रंथिरिहालजी गदः । स एव शोफः परिपाकमागतः ॥ १७२ ॥
 
 ### पूयालस, कफोपनाह लक्षण.
 
-सतोदभेदो बहुपूयसंस्रवी । भवेत्स पूयालस इत्यथापरः ॥  
+सतोदभेदो बहुपूयसंस्रवी । भवेत्स पूयालस इत्यथापरः ॥
+
 स्वदृष्टिसंधौ न विपक्ववान् महा--। नुदीरितो ग्रंथिरिहाल्पवेदनः ॥ १७३ ॥
 
 ### कफजस्राव लक्षण.
 
-कफोपनाहो भवतीह संज्ञया । स एव पक्वो बहुपूयसंस्त्रवात् ॥  
+कफोपनाहो भवतीह संज्ञया । स एव पक्वो बहुपूयसंस्त्रवात् ॥
+
 सपूयसंस्त्रावविशेषनामकः । सितं विशुष्कं बहुलातिपिच्छिलम् ॥ १७४ ॥
 
 ### पित्तजस्राव व रक्तजस्रावलक्षण.
@@ -10507,215 +10282,230 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कृमिग्रंथि लक्षण.
 
-स्ववर्त्मजाताः क्रिमयोऽथ शुक्लजाः । प्रकुर्वते ग्रंथिमतीव कण्डुरम् ॥  
+स्ववर्त्मजाताः क्रिमयोऽथ शुक्लजाः । प्रकुर्वते ग्रंथिमतीव कण्डुरम् ॥
+
 स्वसंधिदेशे निजनामलक्षणैः । समस्तसंधिप्रभवाः प्रकीर्तिताः ॥ १७६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वर्त्मगतरोगवर्णनप्रतिज्ञा.
 
-अतःपरं वर्त्मगतामयान्ब्रुवे । स्वदोषभेदाकृतिनामसंख्यया ॥  
-विशेषतस्तैः सह साध्यसाधन--। प्रधानसिद्धांतसमुद्धतौषधैः ॥ १७७ ॥
+अतःपरं वर्त्मगतामयान्ब्रुवे । स्वदोषभेदाकृतिनामसंख्यया ॥
 
-`[p. 350]`
+विशेषतस्तैः सह साध्यसाधन--। प्रधानसिद्धांतसमुद्धतौषधैः ॥ १७७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उत्संगिनी लक्षण.
 
-त्रिदोषजेयं पिटकांतरानना । बंहिर्गतैका वरसंश्रिता घना ॥  
+त्रिदोषजेयं पिटकांतरानना । बंहिर्गतैका वरसंश्रिता घना ॥
+
 स्ववर्त्मजोत्संगिनिकात्मनामतो । भवेद्विकारो बहुवेदनाकुलः ॥ १७८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कुंभीकलक्षण.
 
-स्ववर्त्मजा स्यात्पिटका विवेदना । स्वयं च कुंभीकफलास्थिसन्निभा ॥  
+स्ववर्त्मजा स्यात्पिटका विवेदना । स्वयं च कुंभीकफलास्थिसन्निभा ॥
+
 मुहुस्सदाध्माति पुनश्च भिद्यते । कफात्स कुंभीक इतीरतो गदः ॥ १७९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पोथकी लक्षण.
 
-सकण्डुरस्त्रावगुरुत्ववेदना भवंति बह्व्यः पिटकाः स्ववर्त्मजाः ॥  
+सकण्डुरस्त्रावगुरुत्ववेदना भवंति बह्व्यः पिटकाः स्ववर्त्मजाः ॥
+
 सुरक्तवर्णास्समसर्षपोपमा--। स्सदैव पोथवय इति प्रकीर्तिताः ॥ १८० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वर्त्मशर्करा लक्षण.
 
-खरा महास्थूलतरा प्रदूषणा । स्ववर्त्मकेरे पिटकावृतापरैः ॥  
-ससूक्ष्मकण्डूपिटकागणैर्भवेत् । कफानिलाभ्यामिह वर्त्मशर्करा ॥ १८१ ॥
+खरा महास्थूलतरा प्रदूषणा । स्ववर्त्मकेरे पिटकावृतापरैः ॥
 
-`[p. 351]`
+ससूक्ष्मकण्डूपिटकागणैर्भवेत् । कफानिलाभ्यामिह वर्त्मशर्करा ॥ १८१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्शवर्त्मका लक्षण.
 
-तथा च उर्वारुकबीजसन्निभाः । खरांकुराः श्लक्ष्णतराः विवेदनाः ॥  
+तथा च उर्वारुकबीजसन्निभाः । खरांकुराः श्लक्ष्णतराः विवेदनाः ॥
+
 भवंति वर्त्मन्यवलोकनक्षयाः । सदा तदर्शोऽधिकवर्त्मदेहिनाम् ॥ १८२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शुष्कार्श व अंजननामिकालक्षण.
 
-खरांकुरो दीर्घतरोऽतिदारुणो । विशुष्कदुर्नामगदः स्ववर्त्मनि ॥  
+खरांकुरो दीर्घतरोऽतिदारुणो । विशुष्कदुर्नामगदः स्ववर्त्मनि ॥
+
 सदाहताम्रा पिटकातिकोमला । विवेदना सांजननामिका भवेत् ॥ १८३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बहलवर्त्म लक्षण.
 
-कफोल्वणाभिः पिटकाभिरंचितं । स१वर्णयुक्ताभि समाभि संततः ॥  
+कफोल्वणाभिः पिटकाभिरंचितं । स१वर्णयुक्ताभि समाभि संततः ॥
+
 समंततः स्यात् बहलाख्यवर्त्मता । स्वयं गुरुत्वान्न ददाति वीक्षितुम् ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वर्त्मबंध लक्षण.
 
-सशोफकण्डूयुततुच्छवेदना । समेतवर्त्माक्षिनिरीक्षणावहात् ॥  
+सशोफकण्डूयुततुच्छवेदना । समेतवर्त्माक्षिनिरीक्षणावहात् ॥
+
 युतस्तदा वर्त्मगतावबन्धको । नरो न सम्यक्सकलान्निरीक्षते ॥ १८५ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^49] `[p. 352]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^49]
 
 ### क्लिष्टबर्त्म लक्षण.
 
-समं सवर्णं मृदुवेदनान्वितं । सताम्रवर्णाधिकमेव वा सदा ॥  
+समं सवर्णं मृदुवेदनान्वितं । सताम्रवर्णाधिकमेव वा सदा ॥
+
 स्रवेदकस्माद्रुधिरं स्ववर्त्मतो । भवेदिदं क्लिष्टविशिष्टवर्त्मकम् ॥ १८६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कृष्णकर्दम लक्षण.
 
-उपेक्षणात्क्लिष्टमिहात्मशोणितं । दहेत्ततः क्लेदमथापि कृष्णताम् ॥  
+उपेक्षणात्क्लिष्टमिहात्मशोणितं । दहेत्ततः क्लेदमथापि कृष्णताम् ॥
+
 व्रजेत्ततः प्राहुरिहाक्षिभिन्नकाः । स्ववेदकाः कृष्णयुतं च कर्दमम् ॥ १८७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### श्यामलवर्त्म लक्षण.
 
-सबाह्यमंतश्च यदाशु वर्त्मनः । प्रसूनकं श्यामलवर्णकान्वितम् ॥  
+सबाह्यमंतश्च यदाशु वर्त्मनः । प्रसूनकं श्यामलवर्णकान्वितम् ॥
+
 वदंति तच्छ्यामलवर्त्मनामकम् । विशेषतः शोणितपित्तसंभवम् ॥ १८८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### क्लिन्नवर्त्म लक्षण.
 
-यदा रुजं शूनमिहाक्षिबाह्यतः । सदैवमंतः परिपिच्छिलद्रवम् ॥  
+यदा रुजं शूनमिहाक्षिबाह्यतः । सदैवमंतः परिपिच्छिलद्रवम् ॥
+
 स्रवेदिह क्लिन्नविशिष्टवर्त्मकम् । कफास्रगुत्थं प्रवदति तद्विदः ॥ १८९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 353]`
-
 ### अपरिक्लिन्नवर्त्मलक्षण.
 
-मुहुर्मुहुर्धौतमपीह वर्त्म यत् । प्रदिह्यते तत्सहसैव सांप्रतम् ॥  
+मुहुर्मुहुर्धौतमपीह वर्त्म यत् । प्रदिह्यते तत्सहसैव सांप्रतम् ॥
+
 अपाकवत्स्यादपरिप्रयोजितं । कफोद्भवं क्लिन्नकवर्त्मनामकम् ॥ १९० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातहतवर्त्म लक्षण.
 
-विमुक्तसंधिप्रविनष्टचेष्टितं । निमील्यते यस्य च वर्त्म निर्भरम् ॥  
+विमुक्तसंधिप्रविनष्टचेष्टितं । निमील्यते यस्य च वर्त्म निर्भरम् ॥
+
 भवेदिदं वातहताख्यवर्त्मकं । वदंति संतः सुविचार्य वातजम् ॥ १९१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्बुद लक्षण.
 
-सुरक्तकल्पं विषमं विलंबितं । सवर्त्मतोंऽतस्थमवेदनं घनम् ॥  
+सुरक्तकल्पं विषमं विलंबितं । सवर्त्मतोंऽतस्थमवेदनं घनम् ॥
+
 भवेदिदं ग्रंथिनिभं तदर्बुदं । ब्रवंति दोषागमवेदिनो बुधाः ॥ १९२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### निमेषलक्षण
 
-सिरां स्वसंधिप्रभवां समाश्रितः । स चालयत्याश्वनिलश्च वर्त्मनि ॥  
+सिरां स्वसंधिप्रभवां समाश्रितः । स चालयत्याश्वनिलश्च वर्त्मनि ॥
+
 निमेषनामामयमामनंति तं । प्रभंजनोत्थं स्फुरसन्मुहुर्मुहुः ॥ १९३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### रक्तार्शक्षण
 
-स्ववर्त्म संश्रित्य विवर्धते मृदु--। स्सलोहितो दीर्घतरांकुरोऽतिरुक् ॥  
-स लोहितार्शो भवतीह नामतः । प्ररोहति छिन्नमपीह तत्पुनः ॥ १९४ ॥
+स्ववर्त्म संश्रित्य विवर्धते मृदु--। स्सलोहितो दीर्घतरांकुरोऽतिरुक् ॥
 
-`[p. 354]`
+स लोहितार्शो भवतीह नामतः । प्ररोहति छिन्नमपीह तत्पुनः ॥ १९४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### लगणलक्षण
 
-अवेदनो ग्रंथिरपाकवान्पुनः । स वर्त्मनि स्थूलतरः कफात्मकः ॥  
+अवेदनो ग्रंथिरपाकवान्पुनः । स वर्त्मनि स्थूलतरः कफात्मकः ॥
+
 स्वलिंगभेदो लगणोऽथ नामतः । प्रकीर्तितो दोषविशेषवेदिभिः ॥ १९५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बिसवर्त्मलक्षण
 
-सुसूक्ष्मगंभीरगतांकुरो जले । यथा बिसं तद्वदिहापि वर्त्मनि ॥  
+सुसूक्ष्मगंभीरगतांकुरो जले । यथा बिसं तद्वदिहापि वर्त्मनि ॥
+
 स्रवत्यजस्रं बिसवज्जलं मुहुः । स नामतस्तद्बिसवर्त्म निर्दिशेत् ॥ १९६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पक्ष्मकोपलक्षण
 
-यदैव पक्ष्माण्यतिवातकोपतः । प्रचालितान्यक्षि विशंति संततम् ॥  
+यदैव पक्ष्माण्यतिवातकोपतः । प्रचालितान्यक्षि विशंति संततम् ॥
+
 ततस्तु संरंभविकारसंभवः । स पक्ष्मकोपो भवतीह दारुणः ॥ १९७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वर्त्मरोगोंके उपसंहार
 
-इतीह वर्त्माश्रयरोगसंकथा । स्वदोषभेदाकृतिनामलक्षणैः ॥  
-अथैकविंशत्युदितात्मसंख्यया । प्रकीर्तिताः शुक्लगतामयान्ब्रुवे ॥ १९८ ॥
+इतीह वर्त्माश्रयरोगसंकथा । स्वदोषभेदाकृतिनामलक्षणैः ॥
 
-`[p. 355]`
+अथैकविंशत्युदितात्मसंख्यया । प्रकीर्तिताः शुक्लगतामयान्ब्रुवे ॥ १९८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### विस्तार्यर्म व शुक्लार्म के लक्षण
 
-अथार्म विस्तारि सनीललोहितं । स्वशुक्लभागे तनुविस्तृतं भवेत् ॥  
+अथार्म विस्तारि सनीललोहितं । स्वशुक्लभागे तनुविस्तृतं भवेत् ॥
+
 तथैव शुक्लार्म चिराच्च वर्धते । सितं मृदु श्वेतगतं तथापरं ॥ १९९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### लोहितार्म व अधिमांसार्मलक्षण
 
-यदा तु मांसं प्रचयं प्रयात्यलं । स्वलोहितार्माबुजपत्रसन्निभम् ॥  
+यदा तु मांसं प्रचयं प्रयात्यलं । स्वलोहितार्माबुजपत्रसन्निभम् ॥
+
 यकृत्सकाशं बहलातिविस्तृतं । सिताश्रयोऽसावधिमांसनामकम् ॥ २०० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### स्नायु+अर्म व कृश शुक्तिके लक्षण.
 
-स्थिरं बहुस्नायुकृतार्म विस्तृतं । सिरावृतं स्यात्पिशितं सिताश्रयं ॥  
+स्थिरं बहुस्नायुकृतार्म विस्तृतं । सिरावृतं स्यात्पिशितं सिताश्रयं ॥
+
 सलोहिता श्लक्ष्णतराश्च विंदवो । भवंति शुक्ले कृशशुक्तिनामकम् ॥ २०१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अर्जुन व पिष्टकलक्षण.
 
-एकः शश१स्य क्षतजोपमाकृति--। र्व्यवस्थितो बिंदुरिहार्जुनामयः ॥  
+एकः शश१स्य क्षतजोपमाकृति--। र्व्यवस्थितो बिंदुरिहार्जुनामयः ॥
+
 सितोन्नतः पिष्टनिभः सिताश्रयः । सुपिष्टकाख्यो विदितो विवेदनः ॥ २०२ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^50] `[p. 356]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^50]
 
 ### शिराजाल व शिराजप्रिडिका लक्षण.
 
-महत्सरक्तं कठिनं सिराततं । शिरादिजालं भवतीह शुक्लजम् ॥  
+महत्सरक्तं कठिनं सिराततं । शिरादिजालं भवतीह शुक्लजम् ॥
+
 शिरावृता या पिटका शिराश्रिता । सिता सिरोक्तान् सनरान् सिरोद्भवान् ॥ २०३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-मृदुस्वकोशप्रतिमोरुबिंबिका--फलोपमो वा निजशुक्लभागजः ॥  
+मृदुस्वकोशप्रतिमोरुबिंबिका--फलोपमो वा निजशुक्लभागजः ॥
+
 भवेद्बलासग्रथितो दशैकजः । अतः परं कृष्णगतामयान् ब्रुवे ॥ २०४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10731,16 +10521,16 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### अक्षिपाकात्यय लक्षण.
 
-यदत्र दोषेण सितेन सर्वतो--। ऽसितं तु संछाद्यत एव मण्डलम् ॥  
+यदत्र दोषेण सितेन सर्वतो--। ऽसितं तु संछाद्यत एव मण्डलम् ॥
+
 तमक्षिपाकात्ययमक्षयामयं । त्रिदोषजं दोषविशेषवित्त्यजेत् ॥ २०६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 357]`
-
 ### अजक लक्षण.
 
-वराटपृष्ठप्रतिमोऽतितोदनः । सरक्तवर्णो रुधिरोपमद्रवः ॥  
+वराटपृष्ठप्रतिमोऽतितोदनः । सरक्तवर्णो रुधिरोपमद्रवः ॥
+
 स कृष्णदेशं प्रविदार्य वर्द्धते । स चा१जकाख्योऽक्षिभयंकरो गदः ॥ २०७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10754,67 +10544,72 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### दृष्टि लक्षण.
 
-स्वकर्मणामौपशमप्रदेशजां । मसूरमात्रामतिशीतसाधनीं ॥  
+स्वकर्मणामौपशमप्रदेशजां । मसूरमात्रामतिशीतसाधनीं ॥
+
 प्रयत्नरक्ष्यामतिशीघ्रनाशिनीम् । वदंति दृष्टिं विदिंताखिलागदाः ॥ २०९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दृष्टिगतरोगवर्णनप्रतिज्ञा.
 
-दृगाश्रयान् दोषकृतामयान् ब्रुवे । द्विषट्प्रकारा{??} {??}लप्रभेदनान् ॥  
-यथाक्रमान्नामविशेषलक्षण--। प्रधानसाध्यादिविचारसत्क्रियाम् ॥ २१० ॥
+दृगाश्रयान् दोषकृतामयान् ब्रुवे । द्विषट्प्रकारा{??} {??}लप्रभेदनान् ॥
 
-[^51] [^52] `[p. 358]`
+यथाक्रमान्नामविशेषलक्षण--। प्रधानसाध्यादिविचारसत्क्रियाम् ॥ २१० ॥[^51] [^52]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रथमपटलगतंदोषलक्षण ।
 
-यदा तु दोषाः प्रथमे व्यवस्थिताः । भवंति दृष्ट्याः पटले तदा नरः ॥  
+यदा तु दोषाः प्रथमे व्यवस्थिताः । भवंति दृष्ट्याः पटले तदा नरः ॥
+
 न पश्यतीहाखिलवस्तु विरतृतं । विशिष्टमस्पष्टरं स्वकष्टतः ॥ २११ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### द्वितीयपटलगतदोषलक्षण.
 
-नरस्य दृष्टिः परिविह्वला भवेत् । सदैव सुखीसुषिरं न पश्यति ॥  
+नरस्य दृष्टिः परिविह्वला भवेत् । सदैव सुखीसुषिरं न पश्यति ॥
+
 प्रयत्नतो वाप्यथ दोषसंचये । द्वितीयमेवं पटलं गते सति ॥ २१२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तृतीयपटलगतदोषलक्षण.
 
-अधो न पश्यत्यथ चोर्ध्वमीक्षते । तृतीयमेवं पटलं गतेऽखिलान् ॥  
+अधो न पश्यत्यथ चोर्ध्वमीक्षते । तृतीयमेवं पटलं गतेऽखिलान् ॥
+
 स केशपाशान्मशकान्समक्षिकान् । सजालकान् पश्यति दोषसंचये ॥ २१३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नक्तांध्य लक्षण.
 
-त्रिषु--स्थितोऽल्पः पटलेषु दोषो । नरस्य नक्तांध्यमिहावहत्यलम् ॥  
+त्रिषु--स्थितोऽल्पः पटलेषु दोषो । नरस्य नक्तांध्यमिहावहत्यलम् ॥
+
 दिवाकरेणानुगृहीतलोचनो । दिवा स पश्येत् कफतुच्छभावतः ॥ २१४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 359]`
-
 ### चतुर्थपटलगतदोषलक्षण.
 
-यदा चतुर्थं पटलं गतस्सदा । रुणद्धि दृष्टिं तिमिराख्यदोषतः ॥  
+यदा चतुर्थं पटलं गतस्सदा । रुणद्धि दृष्टिं तिमिराख्यदोषतः ॥
+
 स सर्वतः स्यादिह लिंगनाश इ--। त्यथापरः षड्विधलक्षणान्वितः ॥ २१५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### लिंगनाश का नामांतर व वातजलिमनाशलक्षण.
 
-स लिंगनाशो भवतीह नीलिका । विशेषकाचाख्य इति प्रकीर्तितः ॥  
+स लिंगनाशो भवतीह नीलिका । विशेषकाचाख्य इति प्रकीर्तितः ॥
+
 समस्तरूपाण्यरुणानि वातजा--द्भवंति रूक्षाण्यनिशं स पश्यति ॥ २१६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पित्तकफरक्तज लिंगनाश लक्षण.
 
-शतथदेंद्रायुधवन्हिभास्कर--। प्रकाशखद्योतगणान्स पित्तजात् ॥  
+शतथदेंद्रायुधवन्हिभास्कर--। प्रकाशखद्योतगणान्स पित्तजात् ॥
+
 सितानि रूपाणि कफाच्च शोणिता--। दतीव रक्तानि तमांसि पश्यति ॥ २१७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10826,11 +10621,10 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 360]`
-
 ### पित्त कफज वर्ण.
 
-तथैव पित्तादतिनीलनामकं । भवेत् परिम्लायि च पिंगलात्मकं ॥  
+तथैव पित्तादतिनीलनामकं । भवेत् परिम्लायि च पिंगलात्मकं ॥
+
 कफात्सितं स्यात् इह दृष्टिमण्डलं । विमृद्यमाने विलयं प्रयात्यलं ॥ २१९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10847,13 +10641,12 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्वदृष्टिरोगानथ षड्ब्रवीम्यहं । प्रदुष्टपित्तेन कलंकितान्स्वयं ।  
 सुपीतलं पित्तविदग्धदृष्टिरप्यतीव पीतानखिलान्प्रपश्यति ॥ २२१ ॥
 
-`[p. 361]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफविदग्धदृष्टि लक्षण.
 
-तथैव स श्लेष्मविदग्धदृष्टिर--। प्यतीव शुक्लान्स्वयमग्रतः स्थितान् ॥  
+तथैव स श्लेष्मविदग्धदृष्टिर--। प्यतीव शुक्लान्स्वयमग्रतः स्थितान् ॥
+
 शशांकशंखस्पटिकामलद्युतीन् । प्रपश्यति स्थावरजंगमान् भृशं ॥ २२२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10867,7 +10660,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### हृस्वजाति लक्षण.
 
-भवेद्यदाह्रस्वयुता विजातिको । गदो नृणां दृष्टिगतः सतेन ते ॥  
+भवेद्यदाह्रस्वयुता विजातिको । गदो नृणां दृष्टिगतः सतेन ते ॥
+
 भृशं प्रपश्यंति पुरो व्यवस्थितान् । तदोन्नतान्ह्रस्वनिभान्सदोषतः ॥ २२४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -10878,8 +10672,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दिवा विचित्राणि स पश्यति ध्रुवं । भवेद्विकारो नकुलांध्यनामकम् ॥ २२५ ॥
 
 **अर्थ**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 362]`
 
 ### गम्भीरदृष्टिलक्षण.
 
@@ -10911,8 +10703,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 र्भैषज्यैरपि विधिनात्र साधयेत्तान् ॥ २२९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 363]`
 
 ### छहत्तर नेत्ररोगों की गणना.
 
@@ -10948,8 +10738,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ह्रस्वादिः पुनरपि जातिकोऽथवारि--।  
 स्रावश्चेत्यभिहितपित्तजावसाध्यौ ॥
-
-`[p. 364]`
 
 काचाख्योप्यधिकृतनीलिसंज्ञिको ।  
 यो म्लायी परिसहितश्च यापनीयः ॥ २३३ ॥
@@ -10987,8 +10775,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 रक्तार्शो व्रणयुतशुक्लमीरितोऽ ।  
 सृक्स्रावोऽजकजातमसाध्यरूपरोगाः ॥
 
-`[p. 365]`
-
 याप्यस्स्या{??}रपि तज्ज१ एव काचः ।  
 स्यंदाख्योप्यधियुतमन्थनामरोगः ॥ २३७ ॥
 
@@ -11022,9 +10808,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रक्लिन्नं यदपि च ? पिल्लिकाक्षि साक्षात् ॥
 
 या प्रोक्ता निजपिडिका सिरासु जाता ।  
-स्नाय्वर्माप्यधियुतमांसकार्म सम्यक् ॥ २४१ ॥
-
-[^53] `[p. 366]`
+स्नाय्वर्माप्यधियुतमांसकार्म सम्यक् ॥ २४१ ॥[^53]
 
 प्रस्तादिप्रथितमथार्म पाकयुग्मः ।  
 श्यावाख्यं बहलसुकर्दमार्शसाम् ॥
@@ -11061,8 +10845,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पंचादशैव भिषजा परिवर्जनीयाः ।  
 बाह्यौ कदाचिदिह याप्यतरावसाध्यौ ॥
 
-`[p. 367]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### छेद्य रोगोंके नाम.
@@ -11091,8 +10873,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 लेख्या भवंति कथिता मुनिभिः पुराणैः ॥ २४८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 368]`
 
 ### व्यघ्य रोगोंके नाम.
 
@@ -11130,8 +10910,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्लेष्मोत्थमेकमपि पित्तकृतौ तथा द्वौ ।  
 द्वावेव बाह्यजनितौ च विववर्जयेत्तान् ॥
 
-`[p. 369]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अभिन्ननेत्राभिघातचिकित्सा.
@@ -11159,8 +10937,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 वातादिदोषजनितानखिलाक्षिरोगाम् ।  
 संक्षेपतः शमयितुं सुविधिं विधास्थे ॥
-
-`[p. 370]`
 
 तत्रादितोऽनिलविपर्ययमन्यतश्च ।  
 वा१तं स वातविधिना समुपक्रमेत ॥ २५५ ॥
@@ -11192,9 +10968,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### सर्वपित्तजनेत्ररोगचिकित्सा.
 
 पित्तोत्थितानखिलशीतलसंविधानैः ।  
-सर्वामयानुपचरेदुपचारवेदी ॥
-
-[^54] `[p. 371]`
+सर्वामयानुपचरेदुपचारवेदी ॥[^54]
 
 निर्यासमेव नरकिंशुकवृक्षजातं ।  
 क्षीरेण पिष्टमिह शर्करया विमिश्रम् ॥ २५८ ॥
@@ -11229,8 +11003,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्लेष्मामयानपि च रूक्षकटुप्रयोगैः ।  
 शीघ्रं जयेदधिकतीक्ष्णशिरोविरेकैः ॥ २६१ ॥
 
-`[p. 372]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बलासग्रथितमें क्षारांजन.
@@ -11262,8 +11034,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 क्षारेण कल्कितमिदं विनिहंति पिल्लं ॥ २६४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 373]`
 
 ### कण्डूनाशक+अंजन.
 
@@ -11297,8 +11067,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 374]`
-
 ### शिरोत्पातशिरोहर्षकी चिकित्सा.
 
 सर्पिः पिबेदिह सिराप्रभवे जलूका--।  
@@ -11327,8 +11095,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 र्लेख्यांजनं नयनरोगविलेखनं स्यात् ॥ २७० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 375]`
 
 ### नेत्रपाकचिकित्सा.
 
@@ -11365,8 +11131,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शस्त्र प्रसाध्य बहुनेत्रगतामयान--।  
 प्युष्णांबुवस्त्रशकलेन घृतप्रलिप्तान् ॥
 
-`[p. 376]`
-
 संस्वेदिताग्निशितशस्त्रमुखेन यत्नात् ।  
 तान्साधयेदभिहिताखिलतप्तयोगैः ॥ २७४ ॥
 
@@ -11397,8 +11161,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 आमोचयेदखिलनालकृतप्रबंधान् ॥ २७७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 377]`
 
 ### पक्षप्रकोप में लेखन आदिकर्म.
 
@@ -11432,8 +11194,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 378]`
-
 छागांबुना कतकनक्तफलद्वयं वा ।  
 पिष्टं तदिष्टमिह दृष्टिकरांजनं स्यात् ॥
 
@@ -11462,8 +11222,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 379]`
-
 पक्वैश्चामलकीफलैरपि शतावर्याश्च मूलैश्शुभैः ।  
 सम्यक्पायसमेव गव्यघृतसंयुक्तं सदा सेवितं ॥
 
@@ -11484,14 +11242,15 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### हिमशीतलांजन.
 
-कर्पूरचंदनलतालवलीलवंग--। कक्कोलजातिफलकुंकुमयष्टिचूर्णैः ॥  
+कर्पूरचंदनलतालवलीलवंग--। कक्कोलजातिफलकुंकुमयष्टिचूर्णैः ॥
+
 वर्तीकृतैः सुरभिगव्यघृतप्रदीप्तं । शीतांजनं नयनयोर्हिमर्शातलाख्यम् ॥ २८७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सौवर्णादिगुटिका.
 
-सौवर्णं ताम्रचूर्णं रजतसमधृतं मौक्तिकं विद्रुमं वा । `[p. 380]`  
+सौवर्णं ताम्रचूर्णं रजतसमधृतं मौक्तिकं विद्रुमं वा ।  
 धात्र्याक्ष्याख्याभयानामुदधिकफनिशाशंखतुत्थामृतानाम् ॥
 
 यष्ट्याह्वापिप्पलीनागरवरमरिचानां विचूर्णं समांशं ।  
@@ -11511,17 +11270,17 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### प्रसिद्ध योग.
 
-पादाभ्यंगः पादपूज्यार्चितोयं । नस्यं शीतं चांजनं सिद्धसेनैः ॥  
+पादाभ्यंगः पादपूज्यार्चितोयं । नस्यं शीतं चांजनं सिद्धसेनैः ॥
+
 अक्ष्णोर्मूर्ध्नस्तर्पणं श्रीजटाख्यै । र्विख्याता ये दृष्टिसंहारकाले ॥ २९० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-सूक्ष्माक्षराभीक्ष्णनिरीक्षणोद्य--। द्दीपप्रभादर्शनतो निवृत्तिः ॥  
+सूक्ष्माक्षराभीक्ष्णनिरीक्षणोद्य--। द्दीपप्रभादर्शनतो निवृत्तिः ॥
+
 शश्वद्विनश्यत्प्रवरात्मदृष्टे--। र्दृष्टातिरक्षेति समंतभद्रैः ॥ २९१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 381]`
 
 ### अंतिम कथन ।
 
@@ -11533,20 +11292,20 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 382]`
-
 ## अथ षोडशः परिच्छेदः
 
 ### मंगलाचरण.
 
-सुंदरांगमभिवंद्य जिनेंद्रं । वंद्यमिंद्रमहितं प्रणिपत्य ॥  
+सुंदरांगमभिवंद्य जिनेंद्रं । वंद्यमिंद्रमहितं प्रणिपत्य ॥
+
 बंधुरानननिबंधनरोगान् । सन्दधाम्यखिललक्षणयुक्तान् ॥ १ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रतिज्ञा.
 
-श्वासकासविरसातिपिपासा । छर्द्यरोचकखरस्वरभेदो--॥  
+श्वासकासविरसातिपिपासा । छर्द्यरोचकखरस्वरभेदो--॥
+
 दातिवर्तनिजनिष्टुरहिक्का--। पीनसाद्यतिविरूपविकारान् ॥ २ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -11560,92 +11319,98 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### श्वासलक्षण.
 
-श्वास इत्यभिहितो विपरीतः । प्राणवायुरुपरि प्रतिपन्नः ॥  
+श्वास इत्यभिहितो विपरीतः । प्राणवायुरुपरि प्रतिपन्नः ॥
+
 श्लेष्मणा सह निपीड्यतरं तं । श्वास इत्यपि स पंचविधोऽयम् ॥ ४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 383]`
-
 ### क्षुद्रतमकलक्षण.
 
-क्षुद्रको भवति कर्मणि जातः । तन्निवृत्तिरपि तस्य निवृत्तौ ॥  
+क्षुद्रको भवति कर्मणि जातः । तन्निवृत्तिरपि तस्य निवृत्तौ ॥
+
 घोषवान् स कफकाससमेतो । दुर्बलस्य तमकोऽन्नविरोधी ॥ ५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### छिन्न व महाश्वास लक्षण.
 
-छिन्न इत्युदरपूरणयुक्तः । सोष्णबस्तिरखिलांगरुगुग्रः ॥  
+छिन्न इत्युदरपूरणयुक्तः । सोष्णबस्तिरखिलांगरुगुग्रः ॥
+
 स्तब्धदृष्टिरिह शुष्कगलोऽति--। ध्वानशूलसहितस्तु महान् स्यात् ॥ ६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### ऊर्ध्व श्वासलक्षण.
 
-मर्मपीडितसमुद्भवदुःखो । बाढमुच्छ्वसिति नष्टनिनादः ॥  
+मर्मपीडितसमुद्भवदुःखो । बाढमुच्छ्वसिति नष्टनिनादः ॥
+
 ऊर्ध्वदृष्टिरत एव महोर्ध्व--। श्वास इत्यभिहितो जिननाथैः ॥ ७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### साध्यासाध्य विचार.
 
-क्षुद्रकस्तमक एव च साध्यो । दुर्बलस्य तमकोऽप्यतिकृच्छ्रः ॥  
+क्षुद्रकस्तमक एव च साध्यो । दुर्बलस्य तमकोऽप्यतिकृच्छ्रः ॥
+
 वर्जिता मुनिगणैरवशिष्टाः । श्वासिनामुपरि चारुचिकित्सा ॥ ८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### श्वासचिकित्सा.
 
-छर्दनं प्रतिविधाय पुरस्तात् । स्नेहबस्तिविगतां च विशुद्धिम् ॥  
-योजयेद्बलवतामबलानाम् । श्वासिनामुपशमौषधयोगान् ॥ ९ ॥
+छर्दनं प्रतिविधाय पुरस्तात् । स्नेहबस्तिविगतां च विशुद्धिम् ॥
 
-`[p. 384]`
+योजयेद्बलवतामबलानाम् । श्वासिनामुपशमौषधयोगान् ॥ ९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पिप्पल्यादि घृत व भाङूर्यादि चूर्ण.
 
-पिप्पलीलवणवर्गविपक्वं । सर्पिरेव शमयत्यतिजीर्णं ॥  
+पिप्पलीलवणवर्गविपक्वं । सर्पिरेव शमयत्यतिजीर्णं ॥
+
 शृंगवेरलवणान्वितभार्ङी--। चूर्णमप्यमलतैलविमिश्रम् ॥ १० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भृंगराज तैल व त्रिफला योग.
 
-भृंगराजरसविंशतिभागैः । पक्वतैलमथवा प्रतिवापम् ॥  
+भृंगराजरसविंशतिभागैः । पक्वतैलमथवा प्रतिवापम् ॥
+
 श्वासकासमुपहंत्यतिशीघ्रं । त्रैफलाजलमिवाज्यसमेतम् ॥ ११ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### त्वगादि चूर्ण.
 
-त्वक्कटुत्रिकफलत्रयभार्ङी--। नृत्यकाण्डकफलानि विचूर्ण्य ॥  
+त्वक्कटुत्रिकफलत्रयभार्ङी--। नृत्यकाण्डकफलानि विचूर्ण्य ॥
+
 शर्कराज्यसहितान्यवलिह्य । श्वासमाशु जयतीद्धमपिं प्राक् ॥ १२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तलपोटक योग.
 
-पिप्पली१लवणतैलघृताक्तं । मूलमेव तलपोटकजातम् ॥  
+पिप्पली१लवणतैलघृताक्तं । मूलमेव तलपोटकजातम् ॥
+
 उत्तरीकृतमिदं क्षपयेत्तम् । श्वासमाश्वसुहरं क्षणमात्रात् ॥ १३ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^55] `[p. 385]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^55]
 
 ### अथ कासाधिकारः ।
 
 ### कास लक्षण.
 
-प्राणमारुत उदानसमेतो । भिन्नकांस्यरवसंन्निभघोषः ॥  
+प्राणमारुत उदानसमेतो । भिन्नकांस्यरवसंन्निभघोषः ॥
+
 दुष्टताप्तुपगतः कुरुतेऽतः । कासरोगमपि पंचविकल्पम् ॥ १४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कासका भेद व लक्षण.
 
-दोषजक्षतहृतक्षयकासा--। स्तेषु दोषजनिता निजलक्षाः ॥  
+दोषजक्षतहृतक्षयकासा--। स्तेषु दोषजनिता निजलक्षाः ॥
+
 वक्षसि प्रतिहतेऽध्ययनाद्यैः । सांद्ररक्तसहितः क्षतकासः ॥ १५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -11657,68 +11422,74 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### वातजकासचिकित्सा.
 
-वातजं प्रशमयत्यतिकासं । छर्दनं घृतविरेचनमाशु ॥  
+वातजं प्रशमयत्यतिकासं । छर्दनं घृतविरेचनमाशु ॥
+
 स्नेहबस्तिरपि साधुविपक्वं । षट्पलं प्रथितसर्पिरुदारम् ॥ १७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-सैंधवं त्रिकटुहिंगुविडंगै--। श्चूर्णितैर्घृततिलोद्भवमिश्रैः ॥  
-स्नेहधूममपहंत्यनिलोत्थम् । कासमर्कपयसेव {??} ॥ १८ ॥
+सैंधवं त्रिकटुहिंगुविडंगै--। श्चूर्णितैर्घृततिलोद्भवमिश्रैः ॥
 
-`[p. 386]`
+स्नेहधूममपहंत्यनिलोत्थम् । कासमर्कपयसेव {??} ॥ १८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातजकासमें योगांतर.
 
-कोष्णगव्यघृतमेव पिबेद्वा । तैलमेव लवणोषणमिश्रम् ॥  
+कोष्णगव्यघृतमेव पिबेद्वा । तैलमेव लवणोषणमिश्रम् ॥
+
 ऊषणत्रयकृताम्लयवागूं । क्षीरिकामपि पयोऽनिलकासी ॥ १९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातजकासघ्न योगांतर.
 
-व्याघ्रिकास्वरससिद्धघृतं वा । कासमर्दवृषभृंगरसैर्वा ॥  
+व्याघ्रिकास्वरससिद्धघृतं वा । कासमर्दवृषभृंगरसैर्वा ॥
+
 पक्वतैलमनिलोद्भवकासं । नाशयत्यभयया लवणं वा ॥ २० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पैत्तिककास चिकित्सा.
 
-पुण्डरीककुमुदोत्पलयष्टी--। सारिवाक्वथिततोयविपक्वम् ॥  
+पुण्डरीककुमुदोत्पलयष्टी--। सारिवाक्वथिततोयविपक्वम् ॥
+
 सर्पिरेव सितया शमयेत्तं । पित्तकासमसकृत्परिलीढम् ॥ २१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पैत्तिककासघ्न योग.
 
-पिप्पलीघृतगुडान्यपि पीत्वा । माहिषेण पयसा सहितानि ॥  
+पिप्पलीघृतगुडान्यपि पीत्वा । माहिषेण पयसा सहितानि ॥
+
 पिष्टय१ष्टिमधुरेक्षुरसैर्वा । पित्तकासमपहंत्यतिशीघ्रं ॥ २२ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^56] `[p. 387]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^56]
 
 ### कफजकास चिकित्सा.
 
-श्लेष्मकासमभयाघनशुण्ठी--। चूर्णमाशु विनिहंति गुडेन ॥  
+श्लेष्मकासमभयाघनशुण्ठी--। चूर्णमाशु विनिहंति गुडेन ॥
+
 छर्दनं तनुशिरोऽतिविरेकाः । तीक्ष्णधूमकबलाः कटुलेहाः ॥ २३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### क्षतज, क्षयजकासचिकित्सा.
 
-यःक्षतक्षयकृतश्च भवेत्तं । कासमामलकगोक्षुरखर्जू--॥  
+यःक्षतक्षयकृतश्च भवेत्तं । कासमामलकगोक्षुरखर्जू--॥
+
 रप्रियालमधुकोत्पलभार्ङी--। पिप्पलीकृतसमांशविचूर्णम् ॥ २४ ॥
 
-शर्कराघृतसमेतमिदं मं--। क्ष्वक्षमात्रमवभक्ष्य समक्षम् ॥  
+शर्कराघृतसमेतमिदं मं--। क्ष्वक्षमात्रमवभक्ष्य समक्षम् ॥
+
 क्षीरभुक् क्षपयतीह समस्तं । दीक्षितो जिनमते दुरितं वा ॥ २५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सक्तुपयोग.
 
-शालिमाषयवषष्टिकगोधू--। मप्रभृष्टवरपिष्टसमेतम् ॥  
+शालिमाषयवषष्टिकगोधू--। मप्रभृष्टवरपिष्टसमेतम् ॥
+
 माहिषं पय इहाज्यगुडाभ्याम् । पाययेत् क्षयकृतक्षयकासे ॥ २६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -11727,10 +11498,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### विरसनिदान व चिकित्सा.
 
-दोषभेदविरसं च मुखं प्र--। क्षालयेत्तदनुरूपकषायैः ॥  
-दंतकाष्टकबलग्रहगण्डू--। षौषधैरपि शिरोऽतिविरेकैः ॥ २७ ॥
+दोषभेदविरसं च मुखं प्र--। क्षालयेत्तदनुरूपकषायैः ॥
 
-`[p. 388]`
+दंतकाष्टकबलग्रहगण्डू--। षौषधैरपि शिरोऽतिविरेकैः ॥ २७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -11738,56 +11508,59 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### तृष्णानिदान.
 
-दोषदूषितयकृत्प्लिहया सं--। पीडितस्य गलतालुविशोषात् ॥  
+दोषदूषितयकृत्प्लिहया सं--। पीडितस्य गलतालुविशोषात् ॥
+
 जायते बलवती हृदि तृष्णा । सा च कास इव पंचविकल्पा ॥ २८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दोषजतृष्णा लक्षण.
 
-सर्वदोषनिजलक्षणवेदी । वेदनाभिरुपलक्षितरूपाम् ॥  
+सर्वदोषनिजलक्षणवेदी । वेदनाभिरुपलक्षितरूपाम् ॥
+
 साधयेदिह तृषामभिवृद्धां । त्रिप्रकारबहुभेषजपानैः ॥ २९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### क्षतजक्षयजतृष्णा लक्षण.
 
-या क्षतात् क्षतजसंक्षयतो वा । वेदनाभिरथवापि तृषा स्यात् ॥  
+या क्षतात् क्षतजसंक्षयतो वा । वेदनाभिरथवापि तृषा स्यात् ॥
+
 पंचमी हृदि रसक्षयजाता--। नैव शाम्यति दिवा च निशायाम् ॥ ३० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 389]`
-
 ### तृष्णाचिकित्सा.
 
-तृष्णकापि न विमुंचति कायं । वारिणोदरपुटे परिपूर्णे ॥  
+तृष्णकापि न विमुंचति कायं । वारिणोदरपुटे परिपूर्णे ॥
+
 छर्दयेद्धिमजलेन विधिज्ञः । पिप्पलीमधुककल्कयुतेन ॥ ३१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तृष्णानिवारणार्थ उपायांतर.
 
-लेप१येदपि तथाम्लफलैर्वा । तप्तलोहसिकतादिविशुद्धम् ॥  
+लेप१येदपि तथाम्लफलैर्वा । तप्तलोहसिकतादिविशुद्धम् ॥
+
 पाययेन्मधुरशीतलवर्गैः । पक्वतोयमथवातिसुगंधम् ॥ ३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातादिजतृष्णाचिकित्सा.
 
-वातिकीमहिमवारिभिरुद्य--। त्पैत्तिकीमपि च शीतलतोयैः ॥  
+वातिकीमहिमवारिभिरुद्य--। त्पैत्तिकीमपि च शीतलतोयैः ॥
+
 श्लैष्मिकीं कटुकतिक्तकषौय--। र्वामयन्निह जयेदुरुतृष्णाम् ॥ ३३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### आमजतृष्णाचिकित्सा.
 
-दोषभेदविहितामवितृष्णां । साधयेदखिलपित्तचिकित्सा--॥  
+दोषभेदविहितामवितृष्णां । साधयेदखिलपित्तचिकित्सा--॥
+
 मार्गतो न हि भवंति यतस्ताः । पित्तदोषरहितास्तत एव ॥ ३४ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^57] `[p. 390]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^57]
 
 ### तृष्णानाशकपान.
 
@@ -11798,17 +11571,20 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### उत्पलादि कषाय.
 
-उत्पलांबुजकशेरुकश्रृंगा--। टांघ्रिभिः क्वथितगालिततोयम् ॥  
+उत्पलांबुजकशेरुकश्रृंगा--। टांघ्रिभिः क्वथितगालिततोयम् ॥
+
 चंदनांबुघनवालकमिश्रं । स्थापयेन्निशि नभस्थलदेशे ॥ ३६ ॥
 
-गंधतोयमतिशीतलमेव । द्राक्षया सह सितासहितं तत् ॥  
+गंधतोयमतिशीतलमेव । द्राक्षया सह सितासहितं तत् ॥
+
 पाययेदधिकदाहतृषांर्तं । मर्त्यमाशु सुखिनं विदधाति ॥ ३७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सारिबादि क्वाथ.
 
-शारिबाकुशकशेरुककाशो--। शीरवारिदमधूकसपिष्टैः ॥  
+शारिबाकुशकशेरुककाशो--। शीरवारिदमधूकसपिष्टैः ॥
+
 पक्वतोयमतिशीतसिताढ्यम् । पीतमेतदपहंत्यतितृष्णाम् ॥ ३८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -11817,88 +11593,94 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### छर्दि वमन निदान, व चिकित्सा.
 
-छर्दिमप्यनिलपित्तकफोत्थं । साधयेदधिकृतौषधभेदैः ॥  
-सर्वदोषजनितामपि सर्वै--। र्भेषजैर्भिषगशेषविधिज्ञः ॥ ३९ ॥
+छर्दिमप्यनिलपित्तकफोत्थं । साधयेदधिकृतौषधभेदैः ॥
 
-`[p. 391]`
+सर्वदोषजनितामपि सर्वै--। र्भेषजैर्भिषगशेषविधिज्ञः ॥ ३९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### आगतुंजछर्दिंचिकित्सा.
 
-दौहृदोत्कटमलक्रिमिभभि--। भत्साद्यपथ्यतरभोजनजाताम् ॥  
+दौहृदोत्कटमलक्रिमिभभि--। भत्साद्यपथ्यतरभोजनजाताम् ॥
+
 छर्दिमुद्धतनिजाखिलदोष । प्रक्रमैरुपचरेदुपगम्य ॥ ४० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### छर्दिका असाध्यलक्षण.
 
-सास्रपूयकफमिश्रितरूपो--। पद्रवाधिकनिरंतरसक्ताम् ॥  
+सास्रपूयकफमिश्रितरूपो--। पद्रवाधिकनिरंतरसक्ताम् ॥
+
 वर्जयेदिह भिषग्विदितार्थः । छर्दिमर्दिततनुं बहुमूर्च्छां ॥ ४१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### छर्दिमें ऊर्ध्वाधःशोधन.
 
-छर्दिषु प्रबलदोषयुतासु । छर्दनं हितमधःपरिशुद्धिम् ॥  
+छर्दिषु प्रबलदोषयुतासु । छर्दनं हितमधःपरिशुद्धिम् ॥
+
 प्रोक्तदोषविहितौषधयुक्तम् । योजयेज्जिनमतक्रमवेदी ॥ ४२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 392]`
-
 ### छर्दिरोगीको पथ्यभोजन व वातजछर्दिचिकित्सा.
 
-शुष्कसात्म्यलघुभोजनमिष्टम् । साम्लसैंधवयुता च यवागूः ॥  
+शुष्कसात्म्यलघुभोजनमिष्टम् । साम्लसैंधवयुता च यवागूः ॥
+
 क्षीरतोयमहिमं परिपीतं । छर्दिमाशु शमयत्यनिलोत्थम् ॥ ४३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातजछर्दिमें सिद्धदुग्धपान.
 
-विल्वमंथबृहतीद्वयटंटू--। कांघ्रिपक्वजलसाधितदुग्धम् ॥  
+विल्वमंथबृहतीद्वयटंटू--। कांघ्रिपक्वजलसाधितदुग्धम् ॥
+
 पाययेदहिममाज्यसमेतम् । छर्दिषु प्रबलवातयुतासु ॥ ४४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पित्तजछर्दिचिकित्सा.
 
-आज्यमिश्रममलामलकानां । क्वाथमिक्षुरसदुग्धसमेतम् ॥  
+आज्यमिश्रममलामलकानां । क्वाथमिक्षुरसदुग्धसमेतम् ॥
+
 पाययेदधिकशीतलवर्गैः । छर्दिषु प्रबलपित्तयुतासु ॥ ४५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफजछर्दिचिकित्सा.
 
-पाठया सह नृपांघ्रिपमुस्ता । निंबसिद्धमहिमं कटुकाढ्यम् ॥  
+पाठया सह नृपांघ्रिपमुस्ता । निंबसिद्धमहिमं कटुकाढ्यम् ॥
+
 पाययेत्सलिलमत्र बलास--। छर्दिमेतदपहंत्यचिरेण ॥ ४६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सन्निपातजछर्दिचिकित्सा.
 
-सर्वदोषजनितामपि साक्षा--। च्छर्दिम{??}तिहतामृतवल्ली ॥  
+सर्वदोषजनितामपि साक्षा--। च्छर्दिम{??}तिहतामृतवल्ली ॥
+
 क्वाथमेव शमयेच्च भिताढ्यं । पाययेन्नरमरं परमार्थम् ॥ ४७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 393]`
-
 ### वमन में सक्तुप्रयोग.
 
-शर्कराबहुलनागलवंगै--। स्संस्कृतं मगधजान्वितलाजा ॥  
+शर्कराबहुलनागलवंगै--। स्संस्कृतं मगधजान्वितलाजा ॥
+
 तर्पणं सततमेव यथाव--। द्भक्षयेत्तृषि हितं वमनेषु ॥ ४८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-कोलमज्जसहितामलकाना--। मस्थिचूर्णमथवा सितमिश्रम् ॥  
+कोलमज्जसहितामलकाना--। मस्थिचूर्णमथवा सितमिश्रम् ॥
+
 भक्षयेत्सकलगंधसिताभिः । नस्यमप्यतिहितं वमनेषु ॥ ४९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### छर्दि में पथ्यभोजन ।
 
-भक्ष्यभोज्यबहुपानकलेहान् । स्वादुगंधपरिपाकविचित्रान् ॥  
+भक्ष्यभोज्यबहुपानकलेहान् । स्वादुगंधपरिपाकविचित्रान् ॥
+
 योजयेदिह भिषग्वमनार्ते--। ष्वातुरेषु विधिवद्विधियुक्तान् ॥ ५० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -11912,27 +11694,28 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 394]`
-
 ### अरोचक चिकित्सा.
 
 ### अरोचक चिकित्सा.
 
-देशकालकुलजातिविशेषान् । सात्म्यभोजनरसानधिगम्या--॥  
+देशकालकुलजातिविशेषान् । सात्म्यभोजनरसानधिगम्या--॥
+
 रोचकेषु विदधीत विचित्रा--। नन्नपानबहुलक्षणलेहान् ॥ ५२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वमन आदि प्रयोग.
 
-छर्दनैरपि विरेकनिरूहै--। रग्निदीपनकरौषधयोगैः ॥  
+छर्दनैरपि विरेकनिरूहै--। रग्निदीपनकरौषधयोगैः ॥
+
 नस्यतीक्ष्णकबलग्रहगण्डू--। षैररोचकिनमाशु नियुंज्यात् ॥ ५३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मातुलुगंरस प्रयोग.
 
-यावशूकमणिमन्थजपथ्या--। त्र्यूषणामलकचूर्णविमिश्रम् ॥  
+यावशूकमणिमन्थजपथ्या--। त्र्यूषणामलकचूर्णविमिश्रम् ॥
+
 मातुलुंगरसमत्र पिबेत्तै--। दंतकाष्टमरुचिष्वपि दद्यात् ॥ ५४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -11941,8 +11724,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 मूत्रवर्गरजनीत्रिफलाम्ल--। क्षारतिक्तकटुकोष्णकषायैः ।  
 क्षालयेन्मुखमरोचकिनं तै--। र्दंतकाष्टसहितैरवलेहैः ॥ ५५ ॥
-
-`[p. 395]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -11975,8 +11756,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 396]`
-
 ### त्रिदोषज, रक्तज स्वरभेद लक्षण.
 
 प्रोक्ताखिलप्रकटदोषकृतस्त्रिदोष--।  
@@ -12006,8 +11785,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्वासप्रशांतिकरभेषजमुख्यवर्गैः ॥ ६१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 397]`
 
 ### वातपित्तकफज स्वरभेदचिकित्सा.
 
@@ -12041,8 +11818,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मेदोविकारकृतदुस्स्वरभेदमत्र ।  
 विद्वान् जयेत्कफविधिं विधिवद्विधाय ॥
 
-`[p. 398]`
-
 दोषत्रयास्रजनितं परिहृत्य तस्याऽ ।  
 साध्यत्वमप्यनुविचार्य भिषग्यतेत ॥ ६५ ॥
 
@@ -12069,30 +11844,32 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### उदावर्त संप्राप्ति.
 
-वातादीनां वेगसंधारणाद्यः । सर्पेंद्राशन्यग्निशस्त्रोपमानः ॥  
+वातादीनां वेगसंधारणाद्यः । सर्पेंद्राशन्यग्निशस्त्रोपमानः ॥
+
 क्रुद्धोऽपानोप्यूर्ध्वमुत्पद्य तीव्रो--। दानव्याप्तः स्यादुदावर्तरोगः ॥ ६८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 399]`
-
 ### अपानवातरोधज उदावर्त.
 
-तस्माद्वेगो नैव संधारणीयो । दीर्घायुष्यं वांछतस्तत्तथैव ॥  
+तस्माद्वेगो नैव संधारणीयो । दीर्घायुष्यं वांछतस्तत्तथैव ॥
+
 शूलाध्मानश्वासहृद्रोगहिक्का । रूद्धोऽपानस्तत्क्षणादेव कुर्यात् ॥ ६९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मूत्रावरोधज उदावर्त.
 
-मार्गात् भ्रष्टोऽपानवायुः पुरीषं । गाढं रुध्वा वक्त्रतो निक्षिपेद्वा ॥  
+मार्गात् भ्रष्टोऽपानवायुः पुरीषं । गाढं रुध्वा वक्त्रतो निक्षिपेद्वा ॥
+
 मूत्रे रुद्धे मूत्रमल्पं सृजेद्वा--। ध्मातो बस्तिस्तत्र शूला भवंति ॥ ७० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मलावरोधज उदावर्त.
 
-शूलाटोपः श्वासवर्चो विबंधो । हिक्का वक्त्राद्वा पुरीषप्रवृत्तिः ॥  
+शूलाटोपः श्वासवर्चो विबंधो । हिक्का वक्त्राद्वा पुरीषप्रवृत्तिः ॥
+
 अज्ञानाद्रुद्धे पुरीषे नराणम् । जायेदुद्यत्कर्तिकावात्र तीव्रा ॥ ७१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12104,8 +11881,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 400]`
-
 ### वमनावरोधज अश्रुरोधज उदावर्त.
 
 छर्द्या वेगे सन्निरुध्दे तु कुष्ठं । यैरेव्रान्नं दोषजालैर्विदग्ध१म् ।  
@@ -12115,14 +11890,16 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### क्षुतनिरोधज उदावर्त.
 
-नासा वक्त्राक्ष्युत्तमांगोद्भवास्ते । रोगास्स्युर्वेगे निरुद्धे क्षुतस्य ॥  
+नासा वक्त्राक्ष्युत्तमांगोद्भवास्ते । रोगास्स्युर्वेगे निरुद्धे क्षुतस्य ॥
+
 सप्तोदावर्तेषु तेषु क्रिया विद्वातव्याधेः सच्चिकित्सां प्रकुर्यात् ॥ ७४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शुक्रोदावर्त व अन्योदावर्त की चिकित्सा.
 
-शुक्रोदावर्तार्तमत्यंतरूपा । मर्त्यं स्पर्शैर्हर्षयेत् कामिनी प्राक् ॥  
+शुक्रोदावर्तार्तमत्यंतरूपा । मर्त्यं स्पर्शैर्हर्षयेत् कामिनी प्राक् ॥
+
 सर्वोदावर्तेषु यद्यच्च योग्यं । तत्तत्कुर्यात्तत्र तत्रौषधिज्ञः ॥ ७५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12138,8 +11915,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वदंति जिनवल्लभा विषमरूपहिक्कामयं ॥ ७६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 401]`
 
 ### हिक्काके पांच भेद.
 
@@ -12171,8 +11946,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 402]`
-
 ### महाप्रलय व गंभीरिका हिक्कालक्षण.
 
 स्ववेगपरिपीडितात्मबहुमर्मनिर्मूलिका ।  
@@ -12195,37 +11968,40 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### हिक्का चिचित्सा.
 
-हिक्कोद्गारस्थापनार्थं च वेगा--। न्नोध्दुं धीमान् योजयेद्योजनीयैः ॥  
+हिक्कोद्गारस्थापनार्थं च वेगा--। न्नोध्दुं धीमान् योजयेद्योजनीयैः ॥
+
 प्राणायामैस्तर्जनैस्ताडनैर्वा । मर्त्यं शीघ्रं त्रासयेद्वा जलाद्यैः ॥ ८२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 403]`
-
 ### हिक्कानाशक योग.
 
-शर्करामधुकमागधिकानां । चूर्णमेव शमयत्यतिहिक्कां ॥  
+शर्करामधुकमागधिकानां । चूर्णमेव शमयत्यतिहिक्कां ॥
+
 हैमगैरिकमथाज्यसमेतं । लेहयेन्मणिशिलामथवापि ॥ ८३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### हिक्कानाश योगद्वय.
 
-सैंधवाढ्यमाहिमाम्लरसं वा । सोष्णदुग्धमथवा धृतमिश्रम् ॥  
+सैंधवाढ्यमाहिमाम्लरसं वा । सोष्णदुग्धमथवा धृतमिश्रम् ॥
+
 क्षारचूर्णपरिकीर्णमनल्पम् । प्रातरेव स पिवेदिह हिक्की ॥ ८४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### हिक्काघ्न अन्यान्य योग.
 
-अंजनामलककोलसलाजा--। तर्पणं घृतगुडप्लुतमिष्टं ॥  
+अंजनामलककोलसलाजा--। तर्पणं घृतगुडप्लुतमिष्टं ॥
+
 हिक्किनां कटुकरोहिणिको वा । पाटलीकुसुमतत्फलकल्कः ॥ ८५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अधिक+ऊर्ध्ववातयुक्त हिक्काचिकित्सा.
 
-ऊर्ध्ववातबहुलास्वथ हिक्का--। स्वादिशेदधिकबस्तिविधानम् ॥  
+ऊर्ध्ववातबहुलास्वथ हिक्का--। स्वादिशेदधिकबस्तिविधानम् ॥
+
 सैंधवाम्लसहितं च विरेकम् । योजयेदहिमभोजनवर्गम् ॥ ८६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12236,8 +12012,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 हिक्वास्सम्यग्विधिवदभिधाय प्रतिश्यायवर्गान् ।  
 वक्ष्ये साक्षाद्विहितसकलैः लक्षणैर्भैषजाद्यैः ॥
-
-`[p. 404]`
 
 मूर्ध्नि व्याप्ताः पवनकफपित्तासृजस्ते पृथग्वा ।  
 क्रुद्वा कुर्युर्निजगुणयुतान् तान् प्रतिश्यायरोगान् ॥ ८७ ॥
@@ -12256,10 +12030,12 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### वातज प्रतिश्यायके लक्षण.
 
-नासास्वच्छस्रुतिपिहितविरूपातिनद्धेव कण्ठे ॥  
+नासास्वच्छस्रुतिपिहितविरूपातिनद्धेव कण्ठे ॥
+
 शोषस्तालुन्यधरपुटयोश्शंखयोश्चातितोदः ।
 
-निद्राभंगः क्षवथुरतिकष्टस्वरातिप्रभेदो ॥  
+निद्राभंगः क्षवथुरतिकष्टस्वरातिप्रभेदो ॥
+
 वातोभ्दूते निजगुणगणः स्यात्प्रतिश्यायरोगे ॥ ८९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12268,8 +12044,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 पीतस्सोष्णस्स्रवति सहसा स्रावदुष्टोत्तमांगाद् ।  
 घ्राणाधूमज्वलनसदृशो याति निश्वासवर्गः ॥
-
-`[p. 405]`
 
 तृष्णादाहप्रकटगुणयुक् सत्प्रतिश्यायमेनम् ।  
 पित्तोभ्दूतं विदितनिजचिन्हैर्वदेद्वेदवेदी ॥ ९० ॥
@@ -12291,7 +12065,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 रक्तस्रावो भवति सततघ्राणतस्ताम्रचक्षु--।  
 र्वक्षोघातैः प्रतिदिनमतः पीडितस्स्यान्मनुष्यः ॥
 
-सर्वं गंधं स्वयमिह महापूतिनिश्वासयुक्तो ॥  
+सर्वं गंधं स्वयमिह महापूतिनिश्वासयुक्तो ॥
+
 नैवं बेत्ति प्रबलरुधिरोत्थप्रतिश्यायरोगी ॥ ९२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12303,8 +12078,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 पक्वो वा स्यादथ च सहसापक्व एवात्र साक्षात् ।  
 सोयं रोगो भवति विषमस्सर्वजस्सर्वलिंगः ॥ ९३ ॥
-
-`[p. 406]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -12334,9 +12107,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सर्पिःपानाच्छमयति नवोत्थं प्रतिश्यायरोगं ॥
 
 स्वेदाभ्यंगत्रिकटुबहुगण्डूषणैः शोधनाद्यैः ।  
-पक्वं कालाद्घनतरकफं स्रावयेन्नस्यवर्गैः ॥ ९६ ॥
-
-[^58] `[p. 407]`
+पक्वं कालाद्घनतरकफं स्रावयेन्नस्यवर्गैः ॥ ९६ ॥[^58]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -12344,7 +12115,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 वाते पंचप्रकटलवणैर्युक्तसर्पिः प्रशस्तं ।  
 पित्ते तिक्तामलकमधुरैः पक्वतमेतच्च रक्ते ।  
-श्लेष्मण्युष्णैरतिकटुकतिक्तातिरूक्षैः कषायैः ॥  
+श्लेष्मण्युष्णैरतिकटुकतिक्तातिरूक्षैः कषायैः ॥
+
 पेयं विद्वद्विहितविधिना तत्प्रतिश्यायशांत्यै ॥ ९७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12366,8 +12138,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 गण्डूषैर्वा कवलबहुधूमप्रयोगानुलेपैः ।  
 सद्यः शाम्यत्यखिलकृतदुष्टप्रतिश्यायरोगः ॥ ९९ ॥
-
-`[p. 408]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -12391,20 +12161,20 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 409]`
-
 ## अथ सप्तदशः परिच्छेदः ।
 
 ### मंगलाचरण व प्रतिज्ञा.
 
-जिनपतिं प्रणिपत्य जगत्रय--। प्रभुगणार्चितपादसरोरुहम् ॥  
+जिनपतिं प्रणिपत्य जगत्रय--। प्रभुगणार्चितपादसरोरुहम् ॥
+
 हृदयकोष्ठसमस्तशरीरजा--। मयचिकित्सितमत्र निरूप्यते ॥ १ ॥
 
 **अर्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सर्वरोगों की त्रिदोषों से उत्पत्ति.
 
-निखिलदोषकृतामयलक्षण--। प्रतिविधानविशेषविचारणं ॥  
+निखिलदोषकृतामयलक्षण--। प्रतिविधानविशेषविचारणं ॥
+
 क्रमयुतागमतत्वविदां पुनः । पुनरिह प्रसभं किमु वर्ण्यते ॥ २ ॥
 
 **अर्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12423,27 +12193,28 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 410]`
-
 ### अथ हृद्रोगाधिकारः ।
 
 ### वातज हृद्रोग चिकित्सा.
 
-पवनदोषकृताधिकवेदना--। हृदयरोगनिपीडितमातुरम् ॥  
+पवनदोषकृताधिकवेदना--। हृदयरोगनिपीडितमातुरम् ॥
+
 मगधजान्वितसर्षपमिश्रितै--। रहिमवारिभिरेव च वामयेत् ॥ ५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातज हृद्रोगनाशक योग.
 
-लवणवर्गयवोद्भवमिश्रितं । घृतमतः प्रपिबेध्दृदयामयी ॥  
+लवणवर्गयवोद्भवमिश्रितं । घृतमतः प्रपिबेध्दृदयामयी ॥
+
 त्रिकटुहिंग्वजमोदकसैंधवा--। नपि फलाम्लगणैः पयासाथवा ॥ ६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पित्तज हृद्रोगचिक्रित्सा.
 
-अधिकपित्तकृते हृदयामये । घृतगुडाप्लुतदुग्धयुतौषधैः ॥  
+अधिकपित्तकृते हृदयामये । घृतगुडाप्लुतदुग्धयुतौषधैः ॥
+
 वमनमत्र हितं सविरेचनम् । कथितपित्तचिकित्सितमेव वा ॥ ७ ॥
 
 **अर्थ**--⟨The Hindi commentary was not digitized.⟩
@@ -12457,10 +12228,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### हृद्रोग में बस्तिप्रयोग.
 
-तदनुरूपविशेषगुणौषधै--। रखिलबस्तिविधानमपीष्यते ॥  
-हृदयरोगगणप्रशमाय तत् । क्रिमिकृतस्य विधिश्च विधीयते ॥ ९ ॥
+तदनुरूपविशेषगुणौषधै--। रखिलबस्तिविधानमपीष्यते ॥
 
-`[p. 411]`
+हृदयरोगगणप्रशमाय तत् । क्रिमिकृतस्य विधिश्च विधीयते ॥ ९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -12468,44 +12238,48 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कृमिरोग लक्षण.
 
-शिरसि चापि रुजो हृदये भृशं । वमथुसक्षवथुज्वरसंभवैः ॥  
+शिरसि चापि रुजो हृदये भृशं । वमथुसक्षवथुज्वरसंभवैः ॥
+
 क्रिमिकृताश्च मुहुर्मुहुरामयाः । प्रतिदिनं प्रभवंति तदुद्गमे ॥ १० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कफपुरीषरक्तज कृमियां.
 
-असितरक्तसिताः क्रिमयस्सदा । कफपुरीषकृता बहुधा नृणां ॥  
+असितरक्तसिताः क्रिमयस्सदा । कफपुरीषकृता बहुधा नृणां ॥
+
 नखशिरोंगरुहक्षतदंतभ--। क्षकगणाः रुधिरप्रभवाः स्मृताः ॥ ११ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कृमिरोग चिकित्सा.
 
-क्रिमिगणप्रशमाय चिकीर्षुणा । विविधभेषजचारुचिकित्सितं ॥  
+क्रिमिगणप्रशमाय चिकीर्षुणा । विविधभेषजचारुचिकित्सितं ॥
+
 सुरसयुग्मवरार्जफणिज्जक । स्वरससिद्धघृतं प्रतिपाययेत् ॥ १२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कृमिरोग शमनार्थ शुद्धिविधान.
 
-कटुकतिक्तकषायगणौषधै--। रुभयतश्च विशुद्धिमुशंत्यलम् ॥  
+कटुकतिक्तकषायगणौषधै--। रुभयतश्च विशुद्धिमुशंत्यलम् ॥
+
 लवणतीक्ष्णतरैश्च निरूहणं । क्रिमिकुलप्रशमार्थमुदाहृतम् ॥ १३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 412]`
-
 ### कृमिघ्न स्वरस.
 
-अपि शिरीषरसं किणिहीरसं । प्रवरकेंबुककिंशुकसद्रसम् ॥  
+अपि शिरीषरसं किणिहीरसं । प्रवरकेंबुककिंशुकसद्रसम् ॥
+
 तिलजमिश्रितमेव पिबेन्नरः । क्रिमिकुलानि विनाशयितुं ध्रुवं ॥ १४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### विडंग चूर्ण.
 
-कृतविडंगविचूर्णमनेकशः । पुनरिहाश्वशकृद्रसभावितम् ॥  
+कृतविडंगविचूर्णमनेकशः । पुनरिहाश्वशकृद्रसभावितम् ॥
+
 तिलजशर्करया च विमिश्रितं । क्रिमिकुलप्रलयावहकारणम् ॥ १५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12519,37 +12293,40 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कृमिनाशक तैल.
 
-वितुषसारविडंगकषायभाविततिलोद्भवमेव विरेचनौ--॥  
+वितुषसारविडंगकषायभाविततिलोद्भवमेव विरेचनौ--॥
+
 षधगणैः परिपक्वमिदं पिबन् । क्रिमिकुलक्षयमाशु करोत्यसौ ॥ १७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सुरसादि योग.
 
-सुरसबंधुरकंदलकंदकैः । परिविपक्वसुतक्रमयम्लिकाम् ॥  
+सुरसबंधुरकंदलकंदकैः । परिविपक्वसुतक्रमयम्लिकाम् ॥
+
 अशिशिरां सघृतां त्रिदिनं पिबे--। दुदरसर्पविनाशनकारिकाम् ॥ १८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 413]`
-
 ### कृमिघ्न योग.
 
-त्रपुषघृष्टमिहाष्टदिनांतरम् । दधिरसेन पिबेत्क्रिमिनाशनम् ॥  
+त्रपुषघृष्टमिहाष्टदिनांतरम् । दधिरसेन पिबेत्क्रिमिनाशनम् ॥
+
 अथ कुलत्थरसं सतिलोद्भवं । त्रिकटुहिंगुविडंगविमिश्रितम् ॥ १९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पिप्पलीमूल कल्क.
 
-सुरसजातिरसेन च पेशितं । प्रवरपिप्पलिमूलमजांबुना ॥  
+सुरसजातिरसेन च पेशितं । प्रवरपिप्पलिमूलमजांबुना ॥
+
 प्रतिदिनं प्रपिबेत्परिसर्पवान् । कटुकतिक्तगणैरशनं हितम् ॥ २० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### रक्तज कृमिरोग चिकित्सा.
 
-कफपुरीषकृतानखिलान् जये--। द्बहुविधैः प्रकटीकृतभेषजैः ॥  
+कफपुरीषकृतानखिलान् जये--। द्बहुविधैः प्रकटीकृतभेषजैः ॥
+
 रुधिरसंजनितान्क्रिमिसंचयान् । कथितकुष्ठचिकित्सितमार्गतः ॥ २१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12565,35 +12342,35 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### आम, विदग्ध, विष्टब्धाजीर्ण लक्षण.
 
-पुनरजीर्णविकल्पमपीष्यते । मधुरमन्नमिहाममथाम्लताम् ॥  
-उपगतं तु विदग्धमतीव रुग् । मलनिरोधनमन्यदुदीरितम् ॥ २३ ॥
+पुनरजीर्णविकल्पमपीष्यते । मधुरमन्नमिहाममथाम्लताम् ॥
 
-`[p. 414]`
+उपगतं तु विदग्धमतीव रुग् । मलनिरोधनमन्यदुदीरितम् ॥ २३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अजीर्ण से अलसक विलम्बिका विशूचिका की उत्पत्ति.
 
-अलसकं च विलंविकया सह । प्रवरतीव्ररुजा तु विषूचिका ॥  
+अलसकं च विलंविकया सह । प्रवरतीव्ररुजा तु विषूचिका ॥
+
 भवति गौरिव योऽत्ति निरंतरं । बहुतरान्नमर्जार्णमतोऽस्य तत् ॥ २४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अलसक लक्षण.
 
-उदरपूरणतातिनिरुत्सहो । वमथुतृड्मरुदुद्धमकूजनम् ॥  
+उदरपूरणतातिनिरुत्सहो । वमथुतृड्मरुदुद्धमकूजनम् ॥
+
 मलनिरोधनतीव्ररुजारुचि--। स्त्वलसकस्य विशेषितलक्षणम् ॥ २५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### विलम्बिका लक्षण.
 
-कफमरुत्प्रबलातिनिरोधतो । ह्युपगतं च निरुद्धमिहाशनं ॥  
+कफमरुत्प्रबलातिनिरोधतो । ह्युपगतं च निरुद्धमिहाशनं ॥
+
 इह भवेदतिगाढविलंबिका । मनुजजन्मविनाशनकारिका ॥ २६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 415]`
 
 ### विषूचिका लक्षण.
 
@@ -12604,21 +12381,24 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### अजीर्ण चिकित्सा.
 
-वमनतापनवर्तियुताग्निदीपनकरौषधपानविधानतः ॥  
+वमनतापनवर्तियुताग्निदीपनकरौषधपानविधानतः ॥
+
 प्रशमयेद्गतमन्नमजीर्णतामनशनाहिमवार्युपयोगतः ॥ २८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अजीर्ण में लंघन.
 
-अनशनं त्विह कार्यमजीर्णजि--। त्तुषित एव पिबेदहिमोदकम् ॥  
+अनशनं त्विह कार्यमजीर्णजि--। त्तुषित एव पिबेदहिमोदकम् ॥
+
 अशनभेषजदोषगणान्स्वयं । न सहते जठराग्निरभावतः ॥ २९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अजीर्ण नाशक योग.
 
-सततमेव पिबेल्लवणोदकं । गुडयुतानपि सर्षपकानपि ॥  
+सततमेव पिबेल्लवणोदकं । गुडयुतानपि सर्षपकानपि ॥
+
 त्रिकटुसैंधवहिंगुविचूर्णमि--। श्रितफलाम्लमिहोष्णमजीर्णवान् ॥ ३० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12628,13 +12408,12 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मगधजामहिमांबुयुतां पृथक् । {??}रनागरकल्कमथाभया--  
 लवणचूर्णमिति त्रितयं पिवे--। दुदरवन्हिविवर्द्धन कारणम् ॥ ३१ ॥
 
-`[p. 416]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कुलत्थ क्वाथ.
 
-क्वथितमुष्ककभस्मविगालितो । दकविपक्वकुलत्थरसं सदा ॥  
+क्वथितमुष्ककभस्मविगालितो । दकविपक्वकुलत्थरसं सदा ॥
+
 लवणितं त्रिकटूत्कटमातुरः सततमग्निकर प्रपिबेन्नरः ॥ ३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12648,17 +12427,17 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### त्रिकटुकाद्यंजन.
 
-त्रिकटुकत्रिफलारजनीद्वयोत्पलकरंजसुबीजगणं शुभम् ॥  
+त्रिकटुकत्रिफलारजनीद्वयोत्पलकरंजसुबीजगणं शुभम् ॥
+
 फलरसेन विशोष्यकृतांजनं प्रशमयत्यधिकोग्रविषूचिकाम् ॥ ३४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-अलसकोऽप्यतिकृछ्र इतीरितः । परिहरेदविलंबिविलंबिकां ॥  
+अलसकोऽप्यतिकृछ्र इतीरितः । परिहरेदविलंबिविलंबिकां ॥
+
 अपि विषूचिकया परिपीडिता--। निह जयेदतिसारचिकित्सितैः ॥ ३५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 417]`
 
 ### विशूचिकामें दहन व अन्य चिकित्सा.
 
@@ -12691,9 +12470,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सृजति मूत्रमसौ सरुजं चिरान्नरवरोल्पमतोल्पमतिव्यथः ।  
 पवनकुण्डलिकाख्यमहामयो भवति घोरतरोऽनिलकोपतः ॥ ४० ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^59] `[p. 418]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^59]
 
 ### मूत्राष्ठीलिका लक्षण.
 
@@ -12723,8 +12500,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 419]`
-
 ### मूत्रोत्संग लक्षण.
 
 अपि मनोहरमेहनमध्यमे । प्रवरबस्तिमुखेति विषज्यते ।  
@@ -12753,8 +12528,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 420]`
-
 ### उष्णवात लक्षण.
 
 श्रमयुतोष्णनिरूक्षनिषेवया । कुपितपित्तयुतो मरुदुद्धतः ।  
@@ -12778,7 +12551,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### मूत्ररोग निदानका उपसंहार.
 
-इति यथाक्रमतो गुणसंख्याया, निगदिताः सजलोद्भवदुर्गदाः ॥  
+इति यथाक्रमतो गुणसंख्याया, निगदिताः सजलोद्भवदुर्गदाः ॥
+
 अथ तदौषधमार्गमतः परं, परहितार्थपरं रचयाम्यहम् ॥ ५२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -12788,31 +12562,31 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 विधिवदत्र विधाय विरेचनं, प्रकटितोत्तरवस्तिरपीष्यते ।  
 अधिकमैथुनतो रुधिरं स्रवेत्, यदि ततो विधिमस्य च बृंहणम् ॥ ५३ ॥
 
-`[p. 421]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कपिकच्छ्वादि चूर्ण.
 
-कपिफलेक्षुरबीजकपिप्पली--। मधुकचूर्णमिहालुलितं शनैः ॥  
+कपिफलेक्षुरबीजकपिप्पली--। मधुकचूर्णमिहालुलितं शनैः ॥
+
 घृतसितैः प्रविलिह्य पिबन्पय--। स्तदनु मूत्रगदानखिलान् जयेत् ॥ ५४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मूत्रामयघ्न घृत.
 
-कपिबलातिबला मधुकेक्षुर । प्रकटगोक्षुरभूरिशतावरी--॥  
+कपिबलातिबला मधुकेक्षुर । प्रकटगोक्षुरभूरिशतावरी--॥
+
 प्रभुमृणालकशेरुकसोत्पलां--। बुजफलांशुमतीं सह विन्नया ॥ ५५ ॥
 
-समधृतानि विचूर्ण्य विभावितो--। दकचतुष्कमिदं पयसा चतु--॥  
+समधृतानि विचूर्ण्य विभावितो--। दकचतुष्कमिदं पयसा चतु--॥
+
 र्गुणयुतेन तुला गुडसाधितं । घृतवराढकमुत्कटगंधवत् ॥ ५६ ॥
 
-घृतमिदं सततं पिबतां नृणां । अधिकवृष्यबलायुररोगता ॥  
+घृतमिदं सततं पिबतां नृणां । अधिकवृष्यबलायुररोगता ॥
+
 भवति गर्भवती वनिता प्रजा । प्रतिदिनं पयसैव सुभोजनं ॥ ५७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 422]`
 
 ### अथ मूत्रकृछ्राधिकारः ।
 
@@ -12830,15 +12604,15 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### अष्टविध मूत्र कृच्छ्रोंक्वे पृथक् लक्षण.
 
-तदनु दोषगुणैरिह मेहन । प्रवरशल्यजकं पवनामयैः ॥  
+तदनु दोषगुणैरिह मेहन । प्रवरशल्यजकं पवनामयैः ॥
+
 अधिकशूलयुतोदरपूरणैः । मलनिरोधजमश्मरिकोदिता ॥ ६० ॥
 
-कथितशर्करयाप्युदितक्रमात् । हृदयपीडनवेपथुशूलदु--॥  
+कथितशर्करयाप्युदितक्रमात् । हृदयपीडनवेपथुशूलदु--॥
+
 र्बलतरग्निनिपातविमोहनैः । सृजति मूत्रमिहाहतमारुतात् ॥ ६१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 423]`
 
 ### मूत्रकृच्छ्रचिकित्सा.
 
@@ -12863,43 +12637,45 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### दाडिमदि चूर्ण.
 
-सरसदाडिमबीजसुजीरनागरकणं लवणेन सुचूर्णितं ॥  
-प्रतिदिनं वरकांजिकया पिबे--। दधिकमूत्रविकाररुजावहम् ॥ ६५ ॥
+सरसदाडिमबीजसुजीरनागरकणं लवणेन सुचूर्णितं ॥
 
-`[p. 424]`
+प्रतिदिनं वरकांजिकया पिबे--। दधिकमूत्रविकाररुजावहम् ॥ ६५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### कपोतकादि योग.
 
-अपि कपोतकमूलयुतत्रिकंटकसुगृध्रनखांघ्रिगणैः श्रितम् ॥  
+अपि कपोतकमूलयुतत्रिकंटकसुगृध्रनखांघ्रिगणैः श्रितम् ॥
+
 कुडुबयुग्मपयोंबुचतुर्गुणं प्रतिपिबेत्सपयः परिपेषितम् ॥ ६६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तुरगादिस्वरस.
 
-तुरगगदर्भगोर१टजं रसं कुडुबमात्रमिह प्रपिबेन्नरः ॥  
+तुरगगदर्भगोर१टजं रसं कुडुबमात्रमिह प्रपिबेन्नरः ॥
+
 लवणवर्गयुतां त्रिफलां सदा । हिमजलेन च मूत्रकृतामयम् ॥ ६७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मधुकादि योग.
 
-अथ पिबेन्मधुकं च तथा निशा--। ममरदारुनिदिग्धिकया सह ॥  
+अथ पिबेन्मधुकं च तथा निशा--। ममरदारुनिदिग्धिकया सह ॥
+
 त्रुटिघनामलकानि जलामयी । पृथगिहाम्लपयोऽक्षतधावनैः ॥ ६८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-स्वरसमामलकोद्भवमेव वा । कुडुबसम्मितमिक्षुरसान्वितम् ॥  
+स्वरसमामलकोद्भवमेव वा । कुडुबसम्मितमिक्षुरसान्वितम् ॥
+
 त्रुटिशिलाजतुमागाधिकाधिकं गुडजलं प्रपिबेत्स जलामयी ॥ ६९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-सत्रुटिरामठचूर्णयुतं पयो । घृतगुडान्वितमत्र पिबेन्नरः ॥  
-विविधमूत्रविघातकृतामया--। नधिकशुक्रमयानपि नाशयेत् ॥ ७० ॥
+सत्रुटिरामठचूर्णयुतं पयो । घृतगुडान्वितमत्र पिबेन्नरः ॥
 
-`[p. 425]`
+विविधमूत्रविघातकृतामया--। नधिकशुक्रमयानपि नाशयेत् ॥ ७० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -12929,8 +12705,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 426]`
-
 **विशेष**--⟨The Hindi commentary was not digitized.⟩
 
 ### वातज योनिरोग.
@@ -12938,8 +12712,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### पित्तजयोनि रोग ।
 
 ### कफज योनिरोग ।
-
-`[p. 427]`
 
 ### सन्निपातज योनिरोग ।
 
@@ -12949,8 +12721,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 उपचरेद्घृपानविरेचनैर्विधिकृतोत्तरबस्तिभिरप्यलम् ॥ ७५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 428]`
 
 ### वातलायोनिचिकित्सा.
 
@@ -12978,9 +12748,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 नृपतरुत्रिफलाधिकधातकीकुसुमचूर्णवरैरवचूर्ण्य धा--  
 वनमपीह कषायकषायितैः कुरु कफोत्थितपिच्छिलयोनिषु ॥ ७९ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^60] [^61] `[p. 429]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^60] [^61]
 
 ### कफजयोनिरोग चिकित्सा.
 
@@ -13010,8 +12778,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 430]`
-
 ### अथ गुल्मंरोगाधिकारः ।
 
 ### गुल्म निदान.
@@ -13032,8 +12798,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 अखिलभोजनभक्षणपानका--। न्यनिलरोगिषु यानि हितानि च ।  
 अधिकगुल्मिषु तापनबंधना--। न्यनुदिनं विदधीत विधानवित् ॥ ८६ ॥
-
-`[p. 431]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13065,8 +12829,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 432]`
-
 ### अथ पांडुरोगाधिकारः
 
 ### पांडुरोग निदान.
@@ -13078,7 +12840,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### वातज पांडुरोग लक्षण.
 
-असितमूत्रसिराननलोचनं । मलनखान्यसितानि च यस्य वै ॥  
+असितमूत्रसिराननलोचनं । मलनखान्यसितानि च यस्य वै ॥
+
 मरुदुपद्रवपीडितमातुरं । मरुदुदीरितपाण्डुगदं वदेत् ॥ ९२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -13092,26 +12855,28 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### कामलानिदान.
 
-प्रशमितज्वरदाहनरोऽचिरादधिकमम्लमपथ्यमिहाचरेत् ॥  
-कुपितपित्तमतोस्य च कामला मधिकशोफयुतां कुरुते सितां ॥ ९४ ॥
+प्रशमितज्वरदाहनरोऽचिरादधिकमम्लमपथ्यमिहाचरेत् ॥
 
-[^62] `[p. 433]`
+कुपितपित्तमतोस्य च कामला मधिकशोफयुतां कुरुते सितां ॥ ९४ ॥[^62]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पांडुरोग चिकित्सा.
 
-अभिहितक्रमपाण्डुगदातुरो । विदितशुद्धतनुर्घृतशर्करा--॥  
+अभिहितक्रमपाण्डुगदातुरो । विदितशुद्धतनुर्घृतशर्करा--॥
+
 विलुलितत्रि१फलामथवा निशा--। द्वयमयस्त्रिकटुं सततं लिहेत् ॥ ९५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पांण्डुरोगघ्न योग.
 
-अपि विडंगयुतत्रिफलांबुदान् । त्रिकटुचित्रकधात्र्यजमोदकान् ॥  
+अपि विडंगयुतत्रिफलांबुदान् । त्रिकटुचित्रकधात्र्यजमोदकान् ॥
+
 अति विचूर्ण्य गुडान् सघृताप्लुतान् । निखिलसारंतरूदकसाधितान् ॥ ९६ ॥
 
-इति विपक्वमिदं बहलं लिहन् । जयति पाण्डुगदानथ कामलाम् ॥  
+इति विपक्वमिदं बहलं लिहन् । जयति पाण्डुगदानथ कामलाम् ॥
+
 अपि च शर्करया त्रिकटुं तथा । गुडयुतं च गवां पय एव वा ॥ ९७ ॥
 
 ### कामलाकी चिकित्सा.
@@ -13120,8 +12885,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 गुडहरीतकमूत्रसुभस्मनिसृतजलं यवशालिगणौदनम् ॥ ९८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 434]`
 
 ### पाण्डुरोग का उपसंहार.
 
@@ -13148,10 +12911,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दोषव्याप्तस्मृतिपथयुतस्याशु मोहस्तमोरू--  
 पेण प्राप्नोत्यनिशमिह भूमौ पतत्येव तस्मात् ।
 
-मूर्च्छामाहुः क्षतजविषमद्यैस्सदा षड्विधास्ताः ॥  
-षद्स्वप्येवं भिषगिह महान् पिक्षशांतिं प्रकुर्यात् ॥ १०१ ॥
+मूर्च्छामाहुः क्षतजविषमद्यैस्सदा षड्विधास्ताः ॥
 
-`[p. 435]`
+षद्स्वप्येवं भिषगिह महान् पिक्षशांतिं प्रकुर्यात् ॥ १०१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13174,8 +12936,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्ते मानसाः कथितदोषगुणा भवंति ॥ १०३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 436]`
 
 ### वातिक उन्मादके लक्षण.
 
@@ -13207,8 +12967,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 437]`
-
 ### सन्निपातज, शोकज उन्मादलक्षण.
 
 स्यात्सन्निपातजनितस्त्रिविधैः त्रिदोष--।  
@@ -13238,8 +12996,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्चांरैर्गजैरपि सुशिक्षितसर्वकार्यैः ॥ १०९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 438]`
 
 ### उन्मादनाशक अन्यबिधि.
 
@@ -13275,8 +13031,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मरणगुणयुक्तापस्मारोऽयमंतकसन्निभ--।  
 स्तत इह नरो मृत्बा मृत्वात्र जीवति कृच्छ्रतः ॥ ११३ ॥
 
-`[p. 439]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अपस्मार की उत्पत्ति में भ्रम.
@@ -13296,8 +13050,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 सकलगुणसामग्त्या युक्तोऽपि बीजगणो यथा ।  
 प्रभवति भुवि प्रत्यात्मानं चिराचिरभेदतः ॥ ११५ ॥
-
-`[p. 440]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13324,8 +13076,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पुराणघृतमस्य नस्यनयनांजनालेपनै--।  
 र्विधेयमधिकोन्मदादिबहुमानसव्याधिषु ॥
 
-`[p. 441]`
-
 निरंतरमिहातितीव्रकटुभेषजैश्चूर्णितै--।  
 स्सदा क्षवथुमत्र सूत्रविधिना समुत्पादयेत् ॥ ११८ ॥
 
@@ -13351,11 +13101,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 442]`
-
 इत्युग्रादित्याचार्यविरचित कल्याणकारके चिकित्साधिकारे क्षुद्ररोगचिकित्सितं नामादितः सप्तदशः परिच्छेदः ।
-
-`[p. 443]`
 
 ## + अथाष्टदशः परिच्छेदः
 
@@ -13379,9 +13125,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निजगुणरचितैस्तैर्दोषभेदानुभेदैः ।  
 प्रथमतरसुरूपैरात्मरूपैस्सुरिष्टैः ॥ २ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^63] `[p. 444]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^63]
 
 ### शोषराज की सार्थकता.
 
@@ -13411,8 +13155,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सकलगुणनिधानादेकरूपक्रियाया--।  
 स्स भवति सविशेषस्संनिपातात्मकोऽयम् ॥ ५ ॥
 
-`[p. 445]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### राजयक्ष्माकारण.
@@ -13439,8 +13181,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 बहुबहलकफातिश्वासविश्वांगसादः ।  
 वमनगलविशोषात्यग्निमांद्योन्मदाश्च ।
-
-`[p. 446]`
 
 धवलनयनता निद्राति तत्पीनसत्वं ।  
 भवति हि खलु शोषे पूर्वरूपाणि तानि ॥ ८ ॥
@@ -13470,8 +13210,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 447]`
-
 ### राजयक्ष्मका असाध्यलक्षण.
 
 बहुतरमशनं यः क्षीयमाणोऽतिभुंक्ते ।  
@@ -13496,8 +13234,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 बहुविधकृतभक्षालक्ष्यगोधूमसिद्धान् ।  
 घृतगुडबहुदुग्धैर्भोजयेन्मुद्गयूषैः ।  
 फलगणयुतमृष्टैरिष्ठशाकैस्सुपुष्टैः ॥ १४ ॥
-
-`[p. 448]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13529,8 +13265,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दहनतुरग{??}माषवज्रीलतागो--।  
 क्षुरयुतशतमूलैर्भक्षयेत्पक्वभक्षान् ॥ १७ ॥
 
-`[p. 449]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### क्षयनाशक घृत.
@@ -13559,8 +13293,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 450]`
-
 ### महाक्षयरोगांतक.
 
 त्रिकटुकत्रुटिनिंबारग्वधग्रंथिभल्ला--।  
@@ -13587,9 +13319,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 भवति न परिहारोस्त्येतदेवोपयुज्य ।  
 प्रतिदिनमथ मर्त्यः तीर्थकृद्वा वयस्थः ॥ २४ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^64] `[p. 451]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^64]
 
 ### भल्लातकादिघृत.
 
@@ -13620,8 +13350,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 452]`
-
 ### क्षयरोगीको अन्नपान.
 
 तदति लघुविपाकी द्रव्यमग्निप्रदं य--।  
@@ -13649,9 +13377,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्वदोषभेदात्सिकता ससर्षपा मसूरसंस्थानयुता मसूरिकाः ।  
 समस्तधान्याखिलवैदलोपमाः२ सकालपीताः फलसन्निभास्तथा ॥ ३१ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^65] [^66] `[p. 453]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^65] [^66]
 
 ### विस्फोट लक्षण.
 
@@ -13676,8 +13402,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सशोफकण्डूगुरुगात्रता भृशं विषातुरस्येव भवंति संततम् ॥ ३५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 454]`
 
 ### मसूरिका असाध्यलक्षण.
 
@@ -13706,8 +13430,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सुशीघ्रपाकाबहुपित्तसंभवा भवंति मृद्व्यो बहुला मसूरिकाः ॥ ३९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 455]`
 
 ### कफजरक्तजसन्निपातजमसूरिकालक्षण.
 
@@ -13738,8 +13460,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 समुद्गयूषैरपि षष्ठिकोदनं सतिक्तशाकैर्मधुरैश्च भोजयेत् ।  
 सुशीतलद्रव्यविपक्वशीतलां पिबेद्यवागूमथवा घृतप्लुताम् ॥ ४४ ॥
 
-`[p. 456]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### तृष्णाचिकित्सा व शयनविधान.
@@ -13766,9 +13486,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### शैवलादि लेप व मसूरिकाचिकित्सा.
 
 सशैवलोशीरकशेरुकाशसत्कुशांघ्रिभिस्सेक्षुरसैश्च लेपयेत् ।  
-मसूरिकास्तैर्विषजाश्च या यथाविषघ्नभैषज्यगणौर्विशेषकृत् ॥ ४८ ॥
-
-[^67] `[p. 457]`
+मसूरिकास्तैर्विषजाश्च या यथाविषघ्नभैषज्यगणौर्विशेषकृत् ॥ ४८ ॥[^67]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13795,8 +13513,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 विभिद्य तीक्ष्णैरिह कंटकैश्शुभैः सुचक्रतैलेन निषेचयेद्भिषक् ॥ ५२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 458]`
 
 ### व्रणावस्थापन्न मसूरिका चिकित्सा.
 
@@ -13831,8 +13547,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मसूरमुद्गप्रवराढकीगणैर्घृतान्वितैर्यूषखलैः फलाम्लकैः ।  
 स एकवारं लघुभोजनक्रमक्रमेण संभोजनमेव भोजयेत् ॥ ५७ ॥
 
-`[p. 459]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 व्रणक्रियां साधु नियुज्य साधयेदुपद्रवानप्यनुरूपसाधनैः ।  
@@ -13856,8 +13570,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 कपित्थशाल्यक्षतबालकांबुभिः कलायकालेयकमल्लिकादलैः ।  
 पयोनिघृष्टैस्तिलचंदनैरपि प्रलेपयेद्गव्यघृतानुमिश्रितैः ॥ ६१ ॥
-
-`[p. 460]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13885,8 +13597,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 भूततंत्रविषतंत्रमंत्रविद्योजयेत् तदनुरूपभेषजैः ।  
 भूतपीडितनरान्विषातुरान् वेषलक्षणविशेषतो भिषक् ॥ ६५ ॥
 
-`[p. 461]`
-
 ### भूतादि देवतायें मनुष्योंको कष्ट देने का कारण.
 
 व्यंतरा भुवि वसंति संततं पीडयंत्यपि नरान्समायया ।  
@@ -13908,8 +13618,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 बालकानिह बहुप्रकारतस्तर्जितानपि च ताडितान्मुहुः ।  
 त्रासितानशुचिशून्यगेहसंवर्धितानभिभवंति ते ग्रहाः ॥ ६९ ॥
-
-`[p. 462]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13936,8 +13644,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 वातसेगशमनौषधैस्सुगंधैस्सुसिद्धतिलजैर्जलैस्तथा--।  
 भ्यंगधावनमिह प्रशस्यते किन्नरग्रहग्रहीत पुत्रके ॥ ७३ ॥
-
-`[p. 463]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -13967,8 +13673,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वेदनाभिरिहमूर्छितश्शिशुः चेतयत्यपि मुहुः करांव्रिभिः ।  
 नृत्यतीव विसृजत्यलं मलं मूत्रमप्यतिविनम्य जृंभयन् ॥ ७७ ॥
 
-`[p. 464]`
-
 फेनमुद्वमति भीषणोह्यपस्मारकिंपुरषनामको ग्रहः ।  
 तं शिरीषसुरसैस्सबिल्वकैः स्नापयेदिह विपक्ववारिभिः ॥ ७८ ॥
 
@@ -13994,8 +13698,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मर्कटीमपि सकुक्कुटीमनं तां च बिंवलतया स धारयेत् ॥ ८१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 465]`
 
 ### गरुडग्रहगृहीत लक्षण.
 
@@ -14024,8 +13726,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्यामदेहमथवान्यरोगिणं घ्राणकर्णमसकृत्प्रमाथिनम् ॥ ८५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 466]`
 
 ### रेवतीग्रहघ्न स्नान, अभ्यंग, घृत.
 
@@ -14056,8 +13756,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्वस्थ एव दिवसे स्वापित्यसौ नैव रात्रिषु तमिद्धभूतजित्--  
 पारिभद्रवरणार्कनीलिकास्फोतपक्वसलिलैर्निषेचयेत् ॥ ९० ॥
 
-`[p. 467]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पूतनाग्रहघ्न तैल व धूप.
@@ -14086,8 +13784,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 चित्रबीजसितसर्षपेंङ्गुदीं धारयेदपि च काकवल्लिकां ।  
 स्थापयेद्बलिमिहोत्कुरूटमध्ये सदा कृशरमर्चितं शिशोः ॥ ९४ ॥
 
-`[p. 468]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अनुपूतना यक्ष ग्रहगृहीत लक्षण.
@@ -14115,8 +13811,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 धारयेदपि सकुक्कुटीमनतां च बिंबलतया शिशुं सदा ॥ ९८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 469]`
 
 ### बलिदान.
 
@@ -14151,8 +13845,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निंबपत्रफणिचर्मसर्जनिर्यासभल्लशशविट्सवाजिगं--।  
 धैस्सुधूप्य शिशुमत्र बिंवगुंजासकाकलतया स धारयेत् ॥ १०३ ॥
 
-`[p. 470]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शीतपूतनाघ्न बलि स्नानका स्थान.
@@ -14180,8 +13872,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 अष्टमृष्टगणयष्टिकातुगाक्षीरदुग्धपरिपक्वसद्घृतम् ।  
 पाययेदपि वचस्सकुष्टसर्जैः शिशुं सततमेव धूपयेत् ॥ १०७ ॥
-
-`[p. 471]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14213,8 +13903,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 धारयेदपि शिशुं हरीतकीगौरसर्षपवचा जटान्विता ।  
 माल्यभक्ष्यतिलतण्डुलैश्शुभैरर्चयेदिह शिशुं वनस्पतौ ॥ ११२ ॥
-
-`[p. 472]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14248,8 +13936,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मानुषैस्सह वसंति संततं व्यंतरोरगगणा विकुर्वणैः ।  
 ते भवंति निजलक्षणेक्षिता अष्टभेददशभेदभेदिताः ॥ ११६ ॥
 
-`[p. 473]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### ग्रहपीडाके योग्य मनुष्य.
@@ -14277,8 +13963,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 निंदतीह गुरुदेवताः स्वयं वक्रदृष्टिरभयोऽभिमानवान् ।  
 स्वेदनातिपरुषो न तृप्तिमानीदृगेष पुरुषोऽसुरार्दितः ॥ १२० ॥
-
-`[p. 474]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14308,13 +13992,12 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मांसमद्यरुधिरप्रियोऽतिशूरोऽतिनिष्ठुरंतरः स्वलज्जया ।  
 वर्जितोऽतिबलवान्निशाचरः शोफरुग्भवति राक्षसो नरः ॥ १२४ ॥
 
-`[p. 475]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पिशाचपीडित का लक्षण.
 
-धूसरोऽतिपरुषः खरस्वरः शौचहीनचरितः प्रलापवान् ॥  
+धूसरोऽतिपरुषः खरस्वरः शौचहीनचरितः प्रलापवान् ॥
+
 भिन्नशून्यगृहवासलोलुपः स्यात्पिशाचपरिवारितो नरः ॥ १२५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -14340,8 +14023,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 साध्यान्साधयतु स्वमंत्रबलवद्भैषज्ययोगैर्भिषक् ।  
 क्नूराः कष्टतरा ग्रहा निगदिताः कृच्छ्रास्तु बालग्रहाः ॥ १२८ ॥
 
-`[p. 476]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शरीर में ग्रहोंके प्रभुत्व.
@@ -14366,8 +14047,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 अपि बहुविधभूपाशेषरत्नानुलेप--।  
 सृतमलबलिधूपैः साधयेत्तान् ग्रहाख्यान् ॥ १३१ ॥
 
-`[p. 477]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### ग्रहामयघ्न घृततैल.
@@ -14390,9 +14069,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 अष्टप्रकारवरमूत्रसुपिष्टकल्कैः  
 क्वाथैर्विपक्वघृततैलमिह प्रयोज्यम् ॥ १३४ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^68] `[p. 478]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^68]
 
 ### ग्रहामयघ्न घृत, स्नान धूप, लेप.
 
@@ -14422,11 +14099,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 उभयभवार्थसाधनतटद्वयभासुरतो ।  
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ १३७ ॥
 
-`[p. 479]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 480]`
 
 ## अथ एकोनविंशः परिच्छेदः
 
@@ -14452,8 +14125,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 481]`
-
 ### वैद्यको पास रखनेका फल.
 
 स च कुरुते स्वराज्यमाधिकं सुखभाक्सुचिरं ।  
@@ -14468,7 +14139,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 भिषगपि बुद्धिमान् विशदतद्विषलक्षणवित् ।  
 सुकृतमहानसादिषु परीक्षितसर्वजनः ।  
-सततमिहाप्रमादचरितः स्वयमन्यमनो--॥  
+सततमिहाप्रमादचरितः स्वयमन्यमनो--॥
+
 वचनकृतेंगितैः समभिवीक्ष्य चरेदचिरात् ॥ ४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -14483,8 +14155,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 इति विपरीतचेष्टितगणैरपरैश्च भिष--।  
 ग्बिषदमपोह्य सान्नमखिलं विषजुष्टमपि ॥
-
-`[p. 482]`
 
 जिनमुखनिर्गतागमविचारपराभिहितै--।  
 रवितथलक्षणैः समवबुध्य यतेत चिरम् ॥ ६ ॥
@@ -14506,10 +14176,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 बलिकृतभोजनेन सह मक्षिकसंहतिभि--।  
 र्मरणमिह प्रयांति बहुवायसपद्धतयः ॥
 
-हुतभुजि तभ्दृशं नटनटायति दत्तमरं ॥  
-शिखिगलनीलवर्णमतिदुस्सहधूमयुतं ॥ ८ ॥
+हुतभुजि तभ्दृशं नटनटायति दत्तमरं ॥
 
-`[p. 483]`
+शिखिगलनीलवर्णमतिदुस्सहधूमयुतं ॥ ८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14532,8 +14201,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 द्रवगतलक्षणानि कथयामि यथागमतः ॥ १० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 484]`
 
 ### द्रवपदार्थगतविषलक्षण.
 
@@ -14563,8 +14230,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 अशनविशेषशाकबहुसूपगणोऽत्र विषा--।  
 द्विरसविकीर्णपर्युषितवच्च भवेदचिरात् ॥ १३ ॥
 
-`[p. 485]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दंतकाष्ठ, अवलेख, मुखवास व लेपगतविषलक्षण.
@@ -14592,8 +14257,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मुकुटशिरोबलेखनगणेष्वपि माल्यमिव ।  
 प्रविदितलक्षणैः समुपलक्षयितव्यमिह ॥
 
-`[p. 486]`
-
 अवदरणातिशोफबहुपादगुरुत्वरुजा ।  
 विषयुतपादुकाद्यपकृताश्च भवेयुः ॥ १६ ॥
 
@@ -14617,9 +14280,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 विषनिहतप्रभाणि न विभांत्यखिलाभरणा--।  
 न्यतिविदहन्त्यरूंष्यपि भवंति तदाश्रयतः ॥ १८ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^69] `[p. 487]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^69]
 
 विषमभिवीक्ष्य तत्क्षणविरागविलोचनता ।  
 भवति चकोरना१मविहगश्च तथा म्रियते ॥
@@ -14643,9 +14304,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 क्षपयति मूषिका२जरुहामपि चान्न३गतं ॥
 
 हृदयमिहाभिरक्षितुमनास्सपिबत्प्रथमं ।  
-घृतगुडमिश्रितातिहिमशिंबरसं सततम् ॥ २१ ॥
-
-[^70] [^71] [^72] `[p. 488]`
+घृतगुडमिश्रितातिहिमशिंबरसं सततम् ॥ २१ ॥[^70] [^71] [^72]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14668,8 +14327,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कतिपयसत्पथैर्निगदितं प्रवदामि विदाम् ॥ २३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 489]`
 
 ### त्रिविधपदार्थ व पोषकलक्षण.
 
@@ -14705,8 +14362,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 परिहृतमुत्तमैरखिलधर्मधनैः पुरुषै--।  
 रुभयभवार्थघातकमनर्थनिमित्तमिति ॥ २७ ॥
 
-`[p. 490]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### विष का तीन भेद.
@@ -14729,8 +14384,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 491]`
-
 ### मूलपत्रफलपुष्पविषवर्णन.
 
 अथ कृतकारकाश्ववरमारकगुंजलता--।  
@@ -14749,9 +14402,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 जलहरितालगंधकशिलाद्युरुधातुविषं ।  
 पृथगथ वक्ष्यते तदनु कंदविषं विषमम् ॥ ३१ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^73] `[p. 492]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^73]
 
 ### मूलादिविषजन्य लक्षण.
 
@@ -14783,8 +14434,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 493]`
-
 ### त्रयोदशविधकंदजविष व कालकूटलक्षण.
 
 कंदजानि विषमाणि विषाणि ज्ञापयामि निजलक्षणभेदैः ।  
@@ -14810,10 +14459,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### सर्षप वत्सनाभ विषजन्य लक्षण.
 
-सर्षपेण बहुवातविकाराध्मानशूलपिटकाः प्रभवः स्यात् ॥  
-पीतनेत्रमलमूत्रकरं तद्वत्सनाभमतिनिश्चलकंठम् ॥ ४० ॥
+सर्षपेण बहुवातविकाराध्मानशूलपिटकाः प्रभवः स्यात् ॥
 
-`[p. 494]`
+पीतनेत्रमलमूत्रकरं तद्वत्सनाभमतिनिश्चलकंठम् ॥ ४० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14843,8 +14491,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 495]`
-
 ### कंदजविषकी विशेषता.
 
 प्रोक्तलक्षणविषाण्यतितीव्राण्युग्रवीर्यसहितान्यहितानि ।  
@@ -14871,8 +14517,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 496]`
-
 लंघनादिह निवर्तयितुं तन्नैव शक्यमतिपाकिगुणत्वात् ।  
 क्लेशयत्यपि न शोधितमेतद्विश्वमाशु शमयेद्विषमुग्रम् ॥ ४९ ॥
 
@@ -14894,8 +14538,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ध्मानमन्यदपि तत्कुरुते शुक्लक्षयं बहुविधोग्रविकारान् ॥ ५२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 497]`
 
 ### स्थावरविष के सप्तवेग.
 
@@ -14924,8 +14566,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 सांत्रकूजनमथोदरशूला हिक्कया च शिरसोऽतिगुरुत्वम् ।  
 तच्चतुर्थविषवेगविकाराः प्राणिनामतिविषप्रभवास्ते ॥ ५६ ॥
-
-`[p. 498]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14956,8 +14596,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 नस्यमंजनमथागदपानं तत्तृतीयविषवेगविशेषे ।  
 सर्वमुक्तमगदं घृतहीनं योजयेत्कथितवेगचतुर्थे ॥ ६० ॥
-
-`[p. 499]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -14990,8 +14628,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पक्वसर्पिरखिलोग्रविषारि तं निषेव्य जयतीह विषाणि ।  
 पाननस्यनयनांजनलेपान्योजययेदघृतवरेण नराणाम् ॥ ६५ ॥
 
-`[p. 500]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### दूषीविषारि+अगद.
@@ -15016,9 +14652,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वातपित्तगुदभागनिजास्थिस्पर्शदंशमु१खशूकशवानि ।  
 षोडशप्रकटितानि विषाणि प्राणिनामसुहराण्यशुभानि ॥ ६९ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^74] `[p. 501]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^74]
 
 ### दृष्टिनिश्वासदंष्ट्रविष.
 
@@ -15045,8 +14679,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ये विचित्रतनबो बहुपादाः स्पर्शदंशपवनात्मगुदोग्राः ।  
 दंशतः कुणभवर्गजलूका मारयंति मुखतीव्रविषेण ॥ ७३ ॥
-
-`[p. 502]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -15079,8 +14711,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तत्र ये व्यतिकरप्रभवास्ते वैकरंजनिजनामविशेषाः ।  
 निर्विषाः शुकशशिप्रतिमाभास्तोयतत्समयजाजगराद्याः ॥ ७८ ॥
 
-`[p. 503]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सर्पविषचिकित्सा.
@@ -15098,9 +14728,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पुत्ररक्षणपरा मदमत्ता ग्रासलोभवशतः पदघातात् ।  
 स्पर्शतोऽपि भ१यतोऽपि च सर्पास्ते दशंति बहुधाधिंकरोषात् ॥ ८१ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^75] `[p. 504]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^75]
 
 ### त्रिविधदंश व स्वार्पितलक्षण.
 
@@ -15125,8 +14753,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 यत्क्षतं श्वयथुना परिहीनं निर्विषं भवति तद्विहिताख्यम् ॥ ८५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 505]`
 
 ### सर्पांगाभिहतलक्षण.
 
@@ -15155,8 +14781,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वारुणाः कफकृता वरराजीमंत इत्यभिहिताः भुवि सर्पाः ॥ ८९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 506]`
 
 ### सर्पजविषोंसे दोषों का प्रकोप.
 
@@ -15192,8 +14816,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 507]`
-
 ### मंडलीसर्पविषजन्य सप्तवेगों के लक्षण.
 
 तद्वच्च मण्डलिविषेऽपि विषप्रदुष्टं रक्तं भवेत्प्रथमवेगत एव पीतम् ।  
@@ -15215,8 +14837,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मन्यास्थिरत्वशिरसोतिरुजां चतुर्थे ।  
 वाक्संगमाशु कुरुतेऽधिकपंचमेऽस्मिन् ॥
 
-`[p. 508]`
-
 वेगे विषं गलनिपातमपीह षष्टे ।  
 प्राणक्षयं बहुकफादपि सप्तमे तत् ॥ ९९ ॥
 
@@ -15236,8 +14856,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तस्माह्रवीम्यगदतंत्रमथात्मशक्त्या ॥ १०१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 509]`
 
 ### सर्पदष्टचिसित्सा.
 
@@ -15259,8 +14877,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कुर्यात्सर्वंगाश्रितोग्रे विषेऽस्मिन् तद्वद्धीमान् पंचपंचांगसंस्थाः ॥ १०४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 510]`
 
 ### रक्तमोक्षण का फल.
 
@@ -15290,8 +14906,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तद्वद्वाव्यस्तत्तृतीये तु वेगे शेषेष्वन्यत्पूर्ववत्सर्वमेव ।  
 राजीमद्भिर्दष्टवेगेऽपि पूर्वे सम्यक्शस्त्रेणातिगाढं विदार्य ॥ ११० ॥
 
-`[p. 511]`
-
 सांतर्दीपालाबुना तत्र दुष्टं रक्तं संशोध्यं भवेन्निर्विषार्थम् ।  
 छर्दिं कृत्वा तद्वितीयेऽगदं वा तत्सिद्धं वा पाययेत्सद्यवागूम् ॥ १११ ॥
 
@@ -15314,8 +14928,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 512]`
-
 ### विषसंयुक्तव्रणचिकित्सा.
 
 उत्क्लिन्नं तत्पूतिमांसं व्यपोह्य रक्तं संस्राव्यं जलूकाप्रपातैः ।  
@@ -15335,8 +14947,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 र्हन्यात्सर्वविषाणि सर्परिपुवत्येषोऽगदःप्रस्तुतः ॥ ११७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 513]`
 
 ### सर्वविषारि अगद.
 
@@ -15368,8 +14978,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 514]`
-
 ### संजीवन अगद.
 
 मंजिष्ठामधुशिग्रुशिग्रुरजनीलाक्षाशिलालेंगुदी ।  
@@ -15399,9 +15007,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्यामासोमरसादवाकुरवका बिल्वाम्लिका दाडिमाः ॥ १२३ ॥
 
 श्वेताश्मंतकतालपत्रमधुकं सत्कुंडलीचंदनं ।  
-कुंदेंदीवरसिंधुवारककपित्थेंद्राह्वपुर्ष्पीयुतां ॥
-
-[^76] `[p. 515]`
+कुंदेंदीवरसिंधुवारककपित्थेंद्राह्वपुर्ष्पीयुतां ॥[^76]
 
 सर्वक्षीरघृतप्लुताः समसिताः सर्वात्मना योजिताः ।  
 क्षिप्रं ते शमयंति मण्डलविषं कर्मेव धर्मा दश ॥ १२४ ॥
@@ -15422,8 +15028,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 सर्पाणामंगसंस्थं विषमधिकुरुते शीघ्रमागम्य दंष्ट्रा--।  
 ग्रेषु व्याप्तस्थितं स्यात् सुजनमिव सुखस्पर्शतःशुक्रवद्वा ॥
-
-`[p. 516]`
 
 तेषां दंष्ट्रा यतस्ताबडिशवद्दतिवक्रास्ततस्ते भुजंगाः ।  
 मुंचत्युध्दृत्य ताभ्यो विषमतिविषमं विश्वदोषप्रकोपम् ॥ १२६ ॥
@@ -15450,8 +15054,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 517]`
-
 ### सर्पदष्टके असाध्यलक्षण.
 
 वल्मीकेषूग्रदेवायतनपितृवनक्षीरवृक्षेषु संध्या--।  
@@ -15473,12 +15075,11 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 राज्यो नैवाहतेषु प्रकटतरलताभिः क्षतेनैव रक्तं ।  
 शीतांभोभिर्निषिक्ते न भवति सततं रोमहर्षो नरस्य ॥
 
-वर्तिर्वक्त्रादजस्रं प्रसरति कफजा रक्तमूर्ध्वं तथाधः ॥  
+वर्तिर्वक्त्रादजस्रं प्रसरति कफजा रक्तमूर्ध्वं तथाधः ॥
+
 सुप्तिर्मुक्तं विदार्य प्रविदितविधिना वर्जयेत् सर्पदष्टान् ॥ १३१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 518]`
 
 अस्मादूर्ध्वं द्विपादप्रवलतरचतुःपादषट्पादपाद--।  
 व्याकीर्णापादकीटप्रभवबहुविषध्वंसनायौषधानि ॥
@@ -15504,8 +15105,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शद्वस्पर्शावलोकादधिकतरजलत्रासतो नित्रसंति ।  
 प्रस्पष्टादष्टदेहानपि परिहरतां दृष्टरिष्टान्विशिष्टान् ॥ १३४ ॥
 
-`[p. 519]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मूषिकाविषलक्षण.
@@ -15525,8 +15124,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 व्याघ्रीश्वेतापुनर्भूस्त्रिकटुकबृहतीसिंधुवारार्कचूर्णं ।  
 पेयं स्यात्तैःशिरीषांबुदरवकिणिही किंशुकक्षारतोयैः ॥ १३६ ॥
-
-`[p. 520]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -15549,8 +15146,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 व्याधीन्प्रत्यौषधाद्यैरखिलविषहरैरद्वितीयैरमोघैः ॥ १३८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 521]`
 
 ### कीटदष्टलक्षण.
 
@@ -15586,8 +15181,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 उष्णीकारंजकारुष्करवरसरलोद्यत्पलाशद्वयानाम् ।  
 नक्ताहानां च भस्माखिलमिह विपचेत् षड्गुणैर्मूत्रभागैः ॥ १४२ ॥
 
-`[p. 522]`
-
 तन्मूत्राशुद्धशुक्लाम्बरपरिगलितं क्षारकल्पेन पक्त्वा ।  
 तस्मिन् दद्यादिमानि त्रिकटुकरजनीकुष्ठमंजिष्ठकोग्रा--॥
 
@@ -15605,8 +15198,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 हन्यान्नस्यांजनालेपनबहुविधपानप्रयोगैः प्रयुक्तम् ॥ १४४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 523]`
 
 ### विषरहितका लक्षण व उपचार.
 
@@ -15638,8 +15229,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 524]`
-
 ### अंतिम कथन.
 
 इति जिनवक्त्रनिर्गतसुशास्त्रमहांबुनिधेः ।  
@@ -15649,8 +15238,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ १४८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 525]`
 
 ## अथ विंशः परिच्छेदः
 
@@ -15678,8 +15265,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 षड्विधकारणान्यनिलपित्तकफासृगशेषतोभिघा--।  
 तक्रमतोऽभिघातरहितानि पंच सुलक्षणान्यपि ॥
-
-`[p. 526]`
 
 त्वक्च्छिरोऽस्थिसंधिधमनीजठरादिकर्मनिर्मल--।  
 स्नायुयुताष्टभेदनिजवासगणाः कथिता रुजामिह ॥ ३ ॥
@@ -15714,8 +15299,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 527]`
-
 ### स्नेहनादिकर्मकृतमर्त्योंको पथ्यापथ्य.
 
 स्नेहनतापनोक्तवमनातिविरेचनसानुवासना--।  
@@ -15723,8 +15306,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ग्धाम्यतिरोषमैथुनचिरासनचंक्रमणस्थितिप्रया ।  
 सोच्चवचःसशोकगुरुभोजनभक्षणवाहनान्यपि ॥ ८ ॥
-
-`[p. 528]`
 
 आतपशीततोयबहुवातनिषेवणतद्दिवातिनि--।  
 द्राद्यखिलान्यसात्म्यवहुदोषकराण्यपहृत्यमा ॥
@@ -15752,8 +15333,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्वल्पघृतं घृताधिकसुभोजनमित्यथाखिलं ।  
 नियोजयेत्त्रिद्वियुतैकभेदगणनादिवसेष्वनलत्रिकक्रमात् ॥ ११ ॥
 
-`[p. 529]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### भोजन के बारह भेद.
@@ -15777,8 +15356,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 रूक्षतरैर्निरंतरमरं पुरुषानशनैः समाचरेत् ॥ १३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 530]`
 
 ### द्रव, शुष्कं, एककाल, द्विकाल भोजन.
 
@@ -15808,8 +15385,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 531]`
-
 ### दश+औषधकाल.
 
 संशमनाग्निदीपनरसायनबृंहणलेखनोक्तसां--।  
@@ -15832,8 +15407,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 532]`
-
 ### अंतरभक्तसभक्तलक्षण.
 
 अंतरभक्तमौषधमथाग्निकरं परिपीयते तथा ।  
@@ -15853,8 +15426,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 द्गारिषु भेषजान्यसकृदत्र मुहुर्नुहुरित्युदीरितं ॥ २० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 533]`
 
 ### ग्रासग्रासांतर लक्षण.
 
@@ -15886,8 +15457,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 534]`
-
 ### स्नेहपाकविधि.
 
 द्रव्याच्चतुर्गुणांभसि विपक्वकषायविशेष--।  
@@ -15916,8 +15485,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कल्कमिहांगुलिद्वय विमर्दनतः सहसैव वर्तुली--।  
 भूतमवेक्ष्य तं खरसुचिक्कणमाहुरतोतिदग्धता ॥ २६ ॥
 
-`[p. 535]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### स्नेह आदिकों के सेवन का प्रमाण.
@@ -15942,11 +15509,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **रसभेदों का खुलासा इस प्रकार हैं**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 536]`
-
 ⟨The Hindi commentary was not digitized.⟩
-
-`[p. 537]`
 
 ### अयोगातियोगसुयोगलक्षण.
 
@@ -15972,8 +15535,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 मेघसमुन्नतैरधिकवृष्टिरिवेष्टविशिष्टरिष्टस--।  
 न्दर्शनतो नृणां मरणमप्यचिराद्भवतीति तान्यशे--॥
-
-`[p. 538]`
 
 षागमपारगस्वमनसैव विचार्य निश्चितं वदेत् ।  
 स्वप्नविकारचेष्टितविरुद्धविलक्षणतो विचक्षणः ॥ ३१ ॥
@@ -16002,8 +15563,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 त्यंतविरूपिणीभिरवगृह्य नरो यदि नीयतेऽत्र ।  
 कार्पासतिलोत्थकल्कखललोहचयानपि यः प्रपश्यति ॥ ३४ ॥
 
-`[p. 539]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### विशिष्ट रोगों में विशिष्टस्वप्न व निष्फलस्वप्न.
@@ -16025,8 +15584,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्वप्नगणान्ब्रवीम्युरुतरामयसंहतिभेदवेदिनम् ॥ ३६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 540]`
 
 ### शुभस्वप्न.
 
@@ -16054,8 +15611,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सर्वरसानपि स्वयमपेतरसो विरसान्ब्रवीति यः ।  
 स्पर्शमरं न वेत्ति विलपत्यबलस्तमपि त्यजेद्भिषक् ॥ ३९ ॥
 
-`[p. 541]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 आननसंभृतश्वयथुरंघ्रिगतः पुरुषं--।  
@@ -16082,8 +15637,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 यश्च मलं बृहत्सृजति भुक्तिविहीनतनु--।  
 र्यःप्रलपनात्पतत्यपि सचेतन एव नरः ॥ ४२ ॥
 
-`[p. 542]`
-
 यश्च समस्तलोकमपि धूमहिमांबुवृतं ।  
 यश्च धरातलं लिखति तद्विवराकुलितं ॥
 
@@ -16094,11 +15647,13 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 यश्च निषेठयते कनकमाक्षिकपद्धतिभिः ॥
 
 यश्च दिवाकरं निशिशशिद्युतिवन्ह्यनिलं ।  
-यश्च शरीरिणं समुपलक्षयति प्रकटम् ॥ ४४ ॥  
+यश्च शरीरिणं समुपलक्षयति प्रकटम् ॥ ४४ ॥
+
 यस्य ललाटपट्टमुपयंति च यूकगणा ।  
 यस्य शिरस्यकारणविकीर्णरजोनिचयः ॥
 
-यस्य निमग्नमेव हनुविलंबबृहद्वृषणं ॥  
+यस्य निमग्नमेव हनुविलंबबृहद्वृषणं ॥
+
 यस्य विनष्टहीनविकृतस्वरता च भवेत् ॥ ४५ ॥
 
 यस्य सितं तदप्यसितवच्छुषिरं घनव--।  
@@ -16114,8 +15669,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 साध्यतमामयान्सततमेव स साधयतु ॥ ४७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 543]`
 
 ### रिष्टलक्षणका उपसंहार और मर्मवर्णन प्रतिज्ञा.
 
@@ -16138,8 +15691,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्राहुर्मध्ये दुःखमृत्युं हृदाख्यम् ॥ ४९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 544]`
 
 ### कूर्चकूर्च शिरगुन्फ मर्म.
 
@@ -16171,8 +15722,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 545]`
-
 ### रोहिताक्ष मर्म.
 
 ऊर्व्योस्तूर्ध्वं वंक्षणस्याप्यधस्तादूरोर्मूले रोहिताक्षेऽपि तद्वत् ।  
@@ -16200,8 +15749,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 अथ प्रवक्षाम्युदरोरसस्थितानशेषमर्माणि विशेषलक्षणैः ।  
 गुदे च वस्तौ बरनाभिमण्डले क्षते च सद्यो मरणं भवेन्नृणाम् ॥ ५६ ॥
 
-`[p. 546]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### हृदय, स्तनमूल, स्तनरोहितमर्मलक्षण.
@@ -16222,16 +15769,15 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रधाननाड्यारुभयत्र वक्षसो मतेस्त्वपस्तंभविशेषमर्मणी ।  
 ततश्च मृत्युर्भवतीह देहिनां स्ववातपूर्णोदरकासनिस्वनैः ॥ ६० ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^77] `[p. 547]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^77]
 
 ### कटीकतरुण.
 
 प्रोक्ता द्वादशमर्मलक्षणगुणाः कुक्षौ तथा वक्षसि ।  
 प्रायः पृष्ठगतान्यपि प्रतिपदं वक्षामि मर्माण्यहम् ।
 
-बंशस्योभयतः कटीकतरुणे पृष्ठस्य मूले प्रति ॥  
+बंशस्योभयतः कटीकतरुणे पृष्ठस्य मूले प्रति ॥
+
 श्रोण्यस्थ्याश्रितमर्मणीह कुरुतः श्रुक्रक्षयः क्लीबताम् ॥ ६१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -16257,8 +15803,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वंशस्योभयभागतस्तनयुगस्यामूलतोप्यार्जवं ।  
 पृष्ठेऽस्मिन् बृहतीद्वयभिहितमर्मण्यत्र रक्तस्रुते ॥
 
-`[p. 548]`
-
 मृत्युः पृष्टतलोपरि त्रिकगते मर्मण्यथासाटके ?  
 स्यातां तत्फलके क्षतेऽपि करयोः स्वापातिशोषो नृणाम् ॥ ६४ ॥
 
@@ -16269,7 +15813,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ग्रीवांसद्वयमध्यभागनियतौ स्यातां क्रकन्यांसकौ ।  
 तत्र स्तब्धशिरोंसबाहुनिजपृष्टे स्यान्नरो वक्षिते ॥
 
-तान्येतानि चतुर्दश प्रतिपदं पृष्ठे च मर्माण्यनु--॥  
+तान्येतानि चतुर्दश प्रतिपदं पृष्ठे च मर्माण्यनु--॥
+
 व्याख्यातान्यत ऊर्ध्वजतृ विहिताशेषाणि वक्ष्यामहे ॥ ६५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -16283,8 +15828,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्चाष्टौ ग्रीवाशिरामातृका मृत्युरूपाः ॥ ६६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 549]`
 
 ### कृकाटिका विधुर मर्मलक्षण.
 
@@ -16320,8 +15863,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पंचान्ये च प्रविदितमहासंधयश्चोत्तमांगे ।  
 सीमंताख्यो मरणमपि दुश्चित्तनाशोन्मदैश्च ॥ ७० ॥
 
-`[p. 550]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### श्रृंगाटक अधिमर्मलक्षण.
@@ -16340,8 +15881,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ण्युक्तानि पंच प्रकराण्यथास्थिस्नायूरु संध्युग्रशिरास्स्वमांसैः ॥ ७२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 551]`
 
 कटीकतरुणान्वितांसफलके तथा शंखका ।  
 नितंबसहितानि तान्यमलिनास्थिमर्माण्यलं ॥
@@ -16371,8 +15910,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रोद्यत्कंठशिरागुदोहृदयबस्त्युक्तोरुनाभ्यां सदा ।  
 सद्यः प्राणहराणि तान्यधिपतिः शंखौ च श्रृंगाटकैः ॥
 
-`[p. 552]`
-
 वक्षो मर्मतलेंद्रबस्तिसहितं क्षिप्राणि सीमंतकैः ।  
 पार्श्वे संधियुगं बृहत्यपि तथा घ्नंत्येव कालांतरात् ॥ ७८ ॥
 
@@ -16401,8 +15938,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 553]`
-
 पक्षान्मर्माभिघातक्षतयुतमनुजा वेदनाभिर्भ्रियंते ।  
 सद्वैद्यप्रोक्तयुक्ताचरणविविधभैषज्यवर्गैः कदाचित् ॥
 
@@ -16421,8 +15956,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 554]`
-
 ### उग्रादित्याचार्य का गुरुपरिचय.
 
 श्रीनंद्याचार्यादशेषागमज्ञाद्ज्ञात्वा दोषान् दोषजानुग्ररोगान् ।  
@@ -16438,9 +15971,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 काये या सा चिकित्सा दशरथगुरुभिर्मेघनादैः शिशूनां ।  
 वैद्यं वृष्यं च दिव्यामृतमपि कथितं सिंह२नादैर्मुनींद्रैः ॥ ८५ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^78] `[p. 555]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^78]
 
 ### अष्टांग के प्रातिपादक स्वामी समंतभद्र.
 
@@ -16469,8 +16000,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 556]`
-
 ### मुनियों को आयुर्वेद शास्त्र की आवश्यकता.
 
 आरोग्यशास्त्रमधिगम्य मुनिर्विपश्चित् ।  
@@ -16492,8 +16021,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ज्ञात्वा मर्त्यैस्सर्वकर्मप्रवीणैः लभ्यंतैके धर्मकामार्थमोक्षाः ॥ ९१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 557]`
 
 ### शुभकामना.
 
@@ -16525,11 +16052,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 558]`
-
 इत्युग्रादित्याचार्यविरचिते कल्याणकारके चिकित्साधिकारे शास्त्रसंग्रहतंत्रयुक्तिरिति नाम विंशः परिच्छेदः ।
-
-`[p. 559]`
 
 ## अथैकविंशः परिच्छेदः
 
@@ -16555,8 +16078,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 560]`
-
 ### शास्त्र की परंपरा.
 
 स्थानं रामगिरिर्गिरींद्रसदृशः सर्वार्थसिद्धिप्रदं ।  
@@ -16570,7 +16091,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शास्त्रेऽस्मिन्पदशास्त्रवस्तुविषया ये ते गृहीतं तत--।  
 स्तेषां तेषु विशेषतोऽर्थकथनं श्रोतव्यमेवान्यथा ॥
 
-शास्त्रस्यातिमहत्वमर्थवशतः श्रोतुर्मनोमोहनं ॥  
+शास्त्रस्यातिमहत्वमर्थवशतः श्रोतुर्मनोमोहनं ॥
+
 व्याख्यातुं च भवेदशेषवचनस्यादर्थतः संकरः ॥ ४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -16580,8 +16102,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 व्याख्यानादवगम्यतेऽर्थकथनं संदेहवद्वस्तु तत् ।  
 सामान्येषु विशेषितस्स्थितमतः पद्मं यथा पंकजम् ॥ ५ ॥
-
-`[p. 561]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -16604,8 +16124,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कल्यादत्र भवंति संततमहासंतापकृद्व्यापदः ॥ ७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 562]`
 
 ### प्रतिज्ञा.
 
@@ -16632,9 +16150,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### क्षार का भेद.
 
 क्षारोयं प्रविसारणात्मविषयः पानीय इत्येव वा ।  
-क्षारस्य द्विविधो विपाकवशतः स्वल्पद्रवोऽतिद्रवः ॥
-
-[^79] `[p. 563]`
+क्षारस्य द्विविधो विपाकवशतः स्वल्पद्रवोऽतिद्रवः ॥[^79]
 
 क्षारस्यापि विनष्टवीर्यसमये क्षारोदकैरप्यति--।  
 क्षारद्रव्यगणैश्च तद्दहनतः शक्तिः समाप्याययेत् ॥ १० ॥
@@ -16665,8 +16181,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मर्मस्नायुसिरातिकोमलनखास्थ्यक्ष्याल्पमांसप्रंदः ।  
 तस्त्रोतस्वपि मर्मरोगसहितेष्वाहारविद्वेषिषु ॥ १३ ॥
 
-`[p. 564]`
-
 सीवन्यामुदरेषु संधिषु गले नाभौ तथा मेहने ।  
 हृच्छूले च विवर्जयेन्निशितसक्षारं महाक्षारवित् ॥
 
@@ -16695,8 +16209,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रोद्यद्भासिषु चाप्यजीर्णिषु मतः क्षारोयमस्मादपि ।  
 क्षारादग्निरतीव तीक्ष्णगुणबत्तद्दग्धनिर्मूलनात् ॥ १७ ॥
 
-`[p. 565]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अथाग्निकर्मवर्णन.
@@ -16712,8 +16224,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 द्रव्याण्यस्थिसमस्तलोहशरकांडस्नेहपिण्डादयः ॥ १८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 566]`
 
 ### अग्निकर्मवर्ज्यकाल व उनका भेद.
 
@@ -16743,8 +16253,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वाथावुग्रतरे व्रणेषु कठिनप्रोद्भूतमांसेषु च ।  
 ग्रंथावर्बुदचर्मकीलतिलकालाख्यापचेष्वप्यलं ॥ २१ ॥
 
-`[p. 567]`
-
 नाड्यच्छिन्नसिरासु संधिषु तथा छिन्नेषु रक्तप्रवृ--।  
 त्तौ सत्यां दहनक्रिया प्रकटिता नष्टाष्टकर्मारिभिः ।  
 सम्यग्दग्धमवेक्ष्य साधुनिपुणः कुर्याद्घृताभ्यंजनं ।  
@@ -16768,9 +16276,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ग्धं चेत्तत्र चतुर्विधं ह्यभिहितं तेषां यथानुक्रमात् ॥
 
 वक्ष्ये लक्षणमप्यनूनवरभैषज्वक्रियां चातुर ।  
-स्याहारादिविधानमप्यनुमतं मान्यैर्जिनेंद्रैस्सदा ॥ २४ ॥
-
-[^80] `[p. 568]`
+स्याहारादिविधानमप्यनुमतं मान्यैर्जिनेंद्रैस्सदा ॥ २४ ॥[^80]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -16796,9 +16302,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तत्रैवाधिकवेदनाविविधविस्फोटादयः स्युस्सदा ॥
 
 ज्ञात्वा स्पृष्टमिहाग्निना तु सहसा तेनैव संतापनं ।  
-सोष्णैरुष्णगुणौषधैरिह मुहुः सम्यक्प्रदेहः शुभः ॥ २७ ॥
-
-[^81] `[p. 569]`
+सोष्णैरुष्णगुणौषधैरिह मुहुः सम्यक्प्रदेहः शुभः ॥ २७ ॥[^81]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -16826,8 +16330,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ज्ञात्वा शीतलसंविधानमधिकं कृत्वातिदग्धे भिष ।  
 ग्मांसान्यप्यवलंवितानपहरेत्स्नाय्वादिकान्यप्यलम् ॥
-
-`[p. 570]`
 
 दुष्टादुष्टमपोह्यमेवमखिलं क्षीरेण वा क्षालयेत् ।  
 पत्रैर्वा वृणुयाद्व्रणं वनरुहैः कुर्यादव्रणोक्तक्रियाम् ॥ ३० ॥
@@ -16859,8 +16361,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तत्रादावनुशस्त्रभेदमखिलं वक्ष्यामि संक्षेपतः ।  
 क्षाराग्निस्फटिकोरसारनखकाचत्वग्जलूकादिभिः ॥
 
-`[p. 571]`
-
 तेष्वप्यौषधभीरुराजवनितावालातिवृद्धादिकान् ।  
 द्रव्यप्रायगुणा महासुखकरी प्रोक्ता जलूकाक्रिया ॥ ३३ ॥
 
@@ -16882,9 +16382,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रोक्ता तत्र जला३युका इति तथा सम्यग्जलूका अपि ॥
 
 शद्वज्ञैस्तु पृषोदरादिविधिना तद्द्वादशैवात्र षट्--।  
-कष्टा दुष्टविषाः स्वदेहविविषास्तल्लक्षणं लक्ष्यताम् ॥ ३५ ॥
-
-[^82] [^83] `[p. 572]`
+कष्टा दुष्टविषाः स्वदेहविविषास्तल्लक्षणं लक्ष्यताम् ॥ ३५ ॥[^82] [^83]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -16909,8 +16407,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पुष्पैश्चित्रविधैर्विचित्रितवपुः कष्टा हि सामुद्रिका ॥ ३७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 573]`
 
 ### गोचंदनालक्षण व सविषजूलूकादष्टलक्षण.
 
@@ -16939,8 +16435,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 इत्येवं सविषा मया निगदिता सम्यग्जलूकास्ततः ।  
 संक्षेपादविषाश्च षट्स्वपि तथा वक्ष्यामि तल्लक्षणैः ॥
 
-`[p. 574]`
-
 लाक्षासद्रसपिष्टहिंगुलविलिप्तेवात्मपार्श्वोदरैः ।  
 वक्त्रे या कपिला स्वयं च कपिला नाम्ना तु मुद्गोप१मा ॥ ४० ॥
 
@@ -16964,9 +16458,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 या अष्टादशभिस्तथांगुलिभिरित्येवायता संमिता ।  
 श्यामा सावरिकेति विश्रुतगुणा सा स्यात्तिरश्चामिह ॥ ४२ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^84] `[p. 575]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^84]
 
 ### जौकोंके रहने का स्थान.
 
@@ -16993,8 +16485,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 यस्स्यादस्रविमोक्षसाध्यविविधव्याध्यातुरस्तं मिषक् ।  
 संवीक्ष्योपनिवेश्य शीतसमये शीतद्रवाहारिणः ॥
 
-`[p. 576]`
-
 तस्यांगं परिरूक्ष्य यत्र च रुजा मृद्गोमयैश्चूर्णितैः ।  
 पिष्टैर्वातिहिमांबुधौ तमसकृत् पश्चाज्जलूका अपि ॥ ४५ ॥
 
@@ -17015,8 +16505,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 लिप्तं सैंधवतैललेपितमुखीमापीडयेद्वामयेत् ॥ ४७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 577]`
 
 ### शुद्धरक्ताहरण में प्रतिक्रिया.
 
@@ -17046,8 +16534,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 राचूर्ण्य व्रणमाशु बंधनबलैस्संस्तंभयेच्छोणितं ॥ ५० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 578]`
 
 ### अयोग्यजलायुकालक्षण.
 
@@ -17079,8 +16565,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 579]`
-
 ### शल्याहरणविधि.
 
 आहार्येषु विचार्य यंत्रितनरस्याहारयेच्छल्यमा--।  
@@ -17111,8 +16595,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 580]`
-
 ### अर्शविदारण.
 
 तत्राभुक्तवतां मुखामयगणैर्मूढोरुगर्भोदरेऽ--।  
@@ -17136,9 +16618,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### अधिक रक्तस्रावसे हानि.
 
 दोषैर्दुष्टमपीह शोणितमलं नैवातिसंशोधये--।  
-च्छेषं संशमनैः जयेदतितरां रक्तं सिरानिर्गतम् ॥
-
-[^85] `[p. 581]`
+च्छेषं संशमनैः जयेदतितरां रक्तं सिरानिर्गतम् ॥[^85]
 
 कुर्याद्वातरुजं क्षयश्वसनसत्कासाद्यहिक्कादिकान् ।  
 पाण्डून्मादशिरोभितापमचिरान्मृत्युं समापादयेत् ॥ ५९ ॥
@@ -17164,8 +16644,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मारोग्यं लघुतां तनोश्च मनसः सौम्यं दृढात्मेंद्रियम् ॥ ६१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 582]`
 
 ### वातादिसे दुष्ट व शुद्धशोणितका लक्षण.
 
@@ -17193,8 +16671,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 583]`
-
 ### शिराव्यध के अयोग्य व्याक्ति.
 
 वर्ज्यास्तेऽसृक्प्रमोक्षैः श्वसनकसनशोषज्वराध्वश्रमार्ताः ।  
@@ -17215,11 +16691,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 584]`
-
 इत्युग्रादित्याचार्यविरचिते कल्याणकारके उत्तरतंत्राधिकारे कर्मचिकित्सितं नाम प्रथम आदित एकविंशोऽध्यायः ।
-
-`[p. 585]`
 
 ## अथ द्वाविंशः परिच्छेदः
 
@@ -17243,8 +16715,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तदेव दोषावहकारणं नृणामयोगतो वाप्यथवातियोगतः ॥ ३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 586]`
 
 ### घृतके अजीर्णजन्यरोग व उसकी चिकित्सा.
 
@@ -17274,96 +16744,101 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 587]`
-
 ### वातादिदोषों में घृत पानविधि.
 
-पिवेद्घृतं शर्करया च पैत्तिके ससैंधवं सोष्णजलं च वातिके ॥  
+पिवेद्घृतं शर्करया च पैत्तिके ससैंधवं सोष्णजलं च वातिके ॥
+
 कटुत्रिकक्षारयुतं कफात्मिके क्रमेण रोगे प्रभवंति तद्विदः ॥ ८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अच्छपान के योग्य रोगी व गुण.
 
-नरो यदि क्लेशपरो बलाधिकः स्थिरस्स्वयं स्नेहपरोऽतिशीतले ॥  
+नरो यदि क्लेशपरो बलाधिकः स्थिरस्स्वयं स्नेहपरोऽतिशीतले ॥
+
 पिवेदृतौ केवलमेव तद्घृतं सदाच्छपानं हि हितं हितैषिणाम् ॥ ९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### घृतपान की मात्रा.
 
-कियत्प्रमाणं परिमाणमेति तद्घृंत तु पीतं दिवसस्य मध्यतः ॥  
+कियत्प्रमाणं परिमाणमेति तद्घृंत तु पीतं दिवसस्य मध्यतः ॥
+
 मदक्लमग्लानिविदाहमूर्च्छनात्यरोचकाभावत एव शोभनम् ॥ १० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### सभक्तघृतपान.
 
-मृदुं शिशुं स्थूलमतीवदुर्बलं पिपासुमाज्यद्विषमत्यरोचकम् ॥  
+मृदुं शिशुं स्थूलमतीवदुर्बलं पिपासुमाज्यद्विषमत्यरोचकम् ॥
+
 सुदाहदेहं सुविधानतादृशं सभक्तमेवात्र घृतं प्रपाययेत् ॥ ११ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 588]`
-
 ### सद्यस्नेहनप्रयोग.
 
-सपिप्पलीसैंधवमस्तुकान्वितं घृतं पिबेद्रौक्ष्यनिवारणं परम् ॥  
+सपिप्पलीसैंधवमस्तुकान्वितं घृतं पिबेद्रौक्ष्यनिवारणं परम् ॥
+
 सशर्कराज्यं पयसैव वा सुखम् पयो यवागूमथवाल्पतण्डुलाम् ॥ १२ ॥
 
-सितासिताज्यैः परिदुह्य दोहनं प्रपाय रौक्ष्यात्परिमुच्यते नरः ॥  
+सितासिताज्यैः परिदुह्य दोहनं प्रपाय रौक्ष्यात्परिमुच्यते नरः ॥
+
 कुलत्थकोलाम्लपयोदधिद्रवैः विपक्वमप्याशु घृतं घृतोत्तमम् ॥ १३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### स्नेहनयोग्यरोगी.
 
-नृ१पेषु वृद्धेष्वबलाबलेषु च प्रभूततापाग्निषु चाल्पदोषिषु ॥  
+नृ१पेषु वृद्धेष्वबलाबलेषु च प्रभूततापाग्निषु चाल्पदोषिषु ॥
+
 भिषग्विदध्यादिह संप्रकीर्तितान् क्षणादपि स्नेहनयोगसत्तमान् ॥ १४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### रूक्षमनुष्यका लक्षण.
 
-पुरीषमत्यंतनिरूक्षितं घनं निरेति कृच्छ्रान्न च भुक्तमप्यलम् ॥  
+पुरीषमत्यंतनिरूक्षितं घनं निरेति कृच्छ्रान्न च भुक्तमप्यलम् ॥
+
 विपाकमायाति विदह्यते ह्युरो विवर्णगात्रेऽनिलपूरितोदरः ॥ १५ ॥
 
-सुदुर्बलस्स्यादतिदुर्बलाग्निमान्विरूक्षितांगो भवतीह मानवः ॥  
+सुदुर्बलस्स्यादतिदुर्बलाग्निमान्विरूक्षितांगो भवतीह मानवः ॥
+
 ततः परं स्निग्धतनोस्सुलक्षणम् ब्रवीमि संक्षेपत एव तण्छ्रुणु ॥ १६ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^86] `[p. 589]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^86]
 
 ### सम्यग्स्निग्ध के लक्षण.
 
-अवश्यसस्नेहमलप्रवर्तनं घृतेतिविद्वेष इहांगसादनम् ॥  
+अवश्यसस्नेहमलप्रवर्तनं घृतेतिविद्वेष इहांगसादनम् ॥
+
 भवेच्च सुनिग्धविशेषलक्षणम् तथाधिकस्नेहनलक्षणं ब्रुवे ॥ १७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अतिस्निग्ध के लक्षण.
 
-गुदे विदाहोऽतिमलप्रवृत्तिरप्यरोचकैर्ह्याननतः कफोद्गमः ॥  
+गुदे विदाहोऽतिमलप्रवृत्तिरप्यरोचकैर्ह्याननतः कफोद्गमः ॥
+
 प्रवाहिकात्यंगविदाहमोहनं भवेदतिस्निग्धनरस्य लक्षणम् ॥ १८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अतिस्निग्धकी चिकित्सा.
 
-सनागरं सोष्णजलं पिबेदसौ समुद्गयूषौदनमाशु दापयेत् ॥  
+सनागरं सोष्णजलं पिबेदसौ समुद्गयूषौदनमाशु दापयेत् ॥
+
 सहाजमोदाग्निकसैंधवान्वितामलां यवागूमथवा प्रयोजयेत् ॥ १९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### घृतस्नेहपान में पथ्य.
 
-घृतं मनोहारि रसायनं नृणामिति प्रयत्नादिह तत्पिबंति ये ॥  
+घृतं मनोहारि रसायनं नृणामिति प्रयत्नादिह तत्पिबंति ये ॥
+
 सदैव तेषामहिमोदकं हितम् हिता यवागूरहिमाल्पतण्डुला ॥ २० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 590]`
 
 ### स्वेदविधिवर्णनप्रतिज्ञा.
 
@@ -17388,8 +16863,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वस्त्राग्निपाणितलतापनमेव तापः सोष्णेष्टकोपलकुधान्यगणैस्तथोष्मा ॥ २३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 591]`
 
 ### बंधन, द्रव, स्वेदलक्षण.
 
@@ -17417,8 +16890,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 स्वेदैरिहाग्निरभिवृद्धिमुपैति नित्यं स्वेदः कफानिलमहामयनाशहेतुः ।  
 प्रस्वेवदमाशु जनयत्यतिरूक्षदेहे शीतार्थितामपि च साधुनियोजितोऽसौ ॥
 
-`[p. 592]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### स्वेद के अतियोग का लक्षण.
@@ -17430,30 +16901,32 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### स्वेदका गुण.
 
-पा१नातिपातमददाहपरीतदेहं शीतांबुबिंदुभिरजस्रमिहार्दितांगम् ॥  
+पा१नातिपातमददाहपरीतदेहं शीतांबुबिंदुभिरजस्रमिहार्दितांगम् ॥
+
 उष्णांबुना स्नपितमुज्वलितोदराग्निम् संभोजयेदगुरुमग्निकरं द्रवान्नम् ॥ २९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### बमनविरेचनविधिवर्णनप्रतिज्ञा.
 
-स्वेदक्रियामभिविधाय यथाक्रमेण संशोधनोद्भवमहामयसच्चिकित्सा ॥  
+स्वेदक्रियामभिविधाय यथाक्रमेण संशोधनोद्भवमहामयसच्चिकित्सा ॥
+
 सम्यग्विधानविधिनात्र विधास्यते तत्संबंधिभेषजनिबंधनसिद्धयोगैः ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^87] `[p. 593]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^87]
 
 ### दोषों के बृंहण आदि चिकित्सा.
 
-क्षीणास्तु दोषाः परिबृंहणीयाः सम्यक्प्रशम्याश्चलिताश्च सर्वे ॥  
+क्षीणास्तु दोषाः परिबृंहणीयाः सम्यक्प्रशम्याश्चलिताश्च सर्वे ॥
+
 स्वस्थाः सुरक्ष्याः सततं प्रवृद्धाः सद्यो विशोध्या इति सिद्धसेनैः ॥ ३१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### संशोधन में वमन व विरेचन की प्रधानता.
 
-संशोधने तद्वमनं विरेकः सम्यक्प्रसिद्धाविति साधुसिद्धैः ॥  
+संशोधने तद्वमनं विरेकः सम्यक्प्रसिद्धाविति साधुसिद्धैः ॥
+
 सिद्धांतमार्गभिहितौ तयोस्तद्वक्ष्यामहे यद्वमनं विशेषात् ॥ ३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -17469,8 +16942,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ये तूत्कटोद्यद्बहुदोषदुष्टास्तीक्ष्णाग्नयः सत्वबलप्रधानाः ।  
 ये ते महाव्याधिगृहीतदेहाः संमोजनीया भुवनप्रवीणैः ॥ ३४ ॥
-
-`[p. 594]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -17493,9 +16964,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 बालातिवृद्धौषधभीरुनारी दौर्बल्ययुक्तानपि सद्रवैस्तैः ।  
 क्षीरादिभिर्भेषजमंगलाढय्म् तान्पाययित्वा परिता२पयेत्तान् ॥ ३७ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^88] `[p. 595]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^88]
 
 ### वमन विधि.
 
@@ -17526,8 +16995,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 याते सेतुविभेदनेन नियतं तद्योगविद्वामये--।  
 द्वाम्यप्राप्तिनिषेधशास्त्रमखिलं ज्ञात्वा भिषग्भेपजैः ॥ ४१ ॥
 
-`[p. 596]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वमन के बाद विरेचनविधान.
@@ -17550,8 +17017,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 597]`
-
 ### विरेचक औषधदानविधि.
 
 अन्येद्युस्सुविचार्य जीर्णमशनं सूर्ये च निर्लोहिते ।  
@@ -17567,7 +17032,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मृद्वी स्यादिह सन्मृदावतितरां क्रूरे च तीष्णा मता ।  
 मध्याख्येऽपि तथैव साधुनिपुणैर्मध्या तु मात्रा कृता ॥
 
-अप्राप्तं बलतो मलंगमयुतं नेच्छेत्सपित्तौषधम् ॥  
+अप्राप्तं बलतो मलंगमयुतं नेच्छेत्सपित्तौषधम् ॥
+
 प्राप्तं वापि न वारयेदतितरां वेगं विघातावहम् ॥ ४५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -17579,8 +17045,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 सोयं शुद्धतनुः श्रमक्लमयुतो लघ्वी तनुं चोद्वहन् ।  
 संतुष्टोऽतिपिपासुरग्निबलवान् क्षीणो यवागूं पिबेत् ॥ ४६ ॥
-
-`[p. 598]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -17599,12 +17063,11 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 यस्संशोधनभेषजं तदधिकं तैक्ष्णोष्णसौक्ष्म्यात्मकं ।  
 साक्षात्सारतमं विकाशिगुणयुक्श्चोर्ध्वं ह्यधश्शोधय--॥
 
-त्यूर्ध्वं यात्यविपक्वमेव वमनं सम्यग्गुणोद्रेकतः ॥  
+त्यूर्ध्वं यात्यविपक्वमेव वमनं सम्यग्गुणोद्रेकतः ॥
+
 पीतं तच्च विपच्यमानमसकृद्यायादधोभागितम् ॥ ४८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 599]`
 
 ### विरेचन के प्रकर्णि विषय.
 
@@ -17630,8 +17093,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 यःस्निग्धोऽतिपिबेद्विरेचनघृतं स्थानच्युतांःसंचलाः ।  
 दोषाःस्नेहवशात्पुनर्नियमिताः स्वस्था भवंति स्थिराः ॥
-
-`[p. 600]`
 
 तस्मात्स्निग्धतरं विरूक्ष्य नितरां सुस्नेहतः शोधये--।  
 दुध्दूतस्वनिबंधनाच्छिथिलिताः सर्वेऽपि सौख्यावहाः ॥ ५१ ॥
@@ -17659,8 +17120,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 जीवादानमंयोगमित्यतितरां योगः परिस्राव इ--।  
 त्यन्या या परिवर्तिका हृदयसंचारो विबंधस्तथा ॥
 
-`[p. 601]`
-
 यच्चाध्मानमतिप्रवाहणमिति व्यापच्च तासां यथा--।  
 संख्यं लक्षणतच्चिकित्सितमतो वक्ष्यामि संक्षेपतः ॥ ५४ ॥
 
@@ -17680,8 +17139,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 यस्यात्यंतबुभुक्षितस्य मृदुकोष्ठस्यातितीक्ष्णानल--।  
 स्यात्यंते बमनौषधं स्थितिमतोपेतं ह्यधो गच्छति ॥
-
-`[p. 602]`
 
 तत्रानिष्टफलप्रसिद्धमधिकं दोषोल्वणं तं पुनः ।  
 सुस्नेहोग्रतरौषधैरतितरां भूयस्तथा वामयेत् ॥ ५६ ॥
@@ -17708,8 +17165,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 603]`
-
 ### सावशेष+औषध, व जीर्ण+औषध का लक्षण व उसकी चिकित्सा.
 
 यत्स्यादौषधशेषमप्यतितरां तत्पाचनैः पाचये--।  
@@ -17735,8 +17190,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कुर्यात्तत्कुरुतेऽतिशूलमथवा विभ्रांतमूर्च्छादिकम् ॥ ६१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 604]`
 
 ### अयोग का लक्षण व उसकी चिकित्सा.
 
@@ -17767,9 +17220,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 मात्रां तत्र यथाक्रमादवितथां दद्यात्पुनःशोधने ॥
 
 एवं चेन्न च गच्छति प्रतिदिनं संस्कृत्य देहक्रिया--।  
-मास्थाप्याप्यनुवास्य वाप्यतिहितं कुर्याद्विरेकक्रियाम् ॥ ६६ ॥
-
-[^89] `[p. 605]`
+मास्थाप्याप्यनुवास्य वाप्यतिहितं कुर्याद्विरेकक्रियाम् ॥ ६६ ॥[^89]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -17782,8 +17233,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दुश्शोध्यास्तु भवेयुरेत इति तान् सुस्नेह्य संशोधयेत् ॥ ६७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 606]`
 
 ### अतियोगका लक्षण व उसकी चिकित्सा.
 
@@ -17823,8 +17272,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वैरेकातिविधौ सचंद्रकमतिस्वच्छं जलं संस्रवे--।  
 त्मांसान् धौतजलोपमं तदनु तत् पश्चाच्च सच्छोणितं ॥ ७३ ॥
 
-`[p. 607]`
-
 पश्चात्तद्गुदसर्पणांगचलनप्रच्छर्दनोपद्रवा--।  
 स्तेषां चाभिहितक्रमात्प्रतिविधिं कुर्याद्भिषग्भेषजैः ॥
 
@@ -17841,8 +17288,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 608]`
-
 **जीवशोणित लक्षण**--⟨The Hindi commentary was not digitized.⟩
 
 ### जीवादान, आध्मान, परिकर्तिका लक्षण व उनकी चिकित्सा.
@@ -17852,8 +17297,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 यच्चाजीर्णवशान्मरुत्प्रबलतो रौक्ष्यं च पीतौषधं ।  
 तच्चाध्मापयतीह वातमलम्त्रात्यंतसंरोधकृत् ॥ ७६ ॥
-
-`[p. 609]`
 
 यस्मिन्बस्तिगुदेऽतितोदमपि तं स्नेह्यातिसंस्वेदयन् ।  
 नाना ह्यौषधवर्तिमग्निकरसद्बस्तिं च संयोजयेत् ॥
@@ -17877,8 +17320,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दौर्बल्यारुचिगात्रसादनमहाविष्ठंभमापाद्य सं--।  
 स्त्रावःपित्तकफौ च संततमरं संस्रावयेन्नीरुजः ॥ ७९ ॥
 
-`[p. 610]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### परिस्रावव्यापत्तिचिकित्सा.
@@ -17900,8 +17341,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 श्लेष्मा गच्छति सा प्रकारसहिता साक्षाद्भवेद्वाहिका ॥ ८१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 611]`
 
 ### प्रवाहिका, हृदयोपसरण, व विबंध की चिकित्सा.
 
@@ -17931,8 +17370,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 612]`
-
 ### कुछ व्यापत्तियोंका नामांतर.
 
 विरेचने या परिकर्तिरुक्ता गलाक्षतिः सा वमने प्रदिष्टा ।  
@@ -17942,8 +17379,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 इति क्रमात्पंचदश प्रणीताः सहौषधैर्व्यापद एव साक्षात् ॥ ८७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 613]`
 
 ### बस्तिके गुण और दोष.
 
@@ -17973,8 +17408,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 614]`
-
 ### अवसन्नव्यापच्चिकित्सा.
 
 इहावसन्ने त्वधिकं ह्यधोमुखं । पतद्रवं चाशु दहत्यथाशयम् ।  
@@ -17984,18 +17417,18 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### नेत्रदोषजव्यापत्ति व उसकी चिकित्सा.
 
-तथैव तिर्यक्प्रणिधानदोषतो । द्रवं न गच्छेदृजुसंप्रयोजयेत् ॥  
+तथैव तिर्यक्प्रणिधानदोषतो । द्रवं न गच्छेदृजुसंप्रयोजयेत् ॥
+
 अतीव च स्थूलमिहातिकर्कशं । रुजाकरं स्यादभिघातकृत्ततः ॥ ९३ ॥
 
-सुभिन्ननेत्रेऽप्यनुसंन्नकर्णिके । द्रवं स्रवेत्तच्च विवर्जयेद्भिषक् ॥  
+सुभिन्ननेत्रेऽप्यनुसंन्नकर्णिके । द्रवं स्रवेत्तच्च विवर्जयेद्भिषक् ॥
+
 प्रवेशनाद्यत्प्रतिदीर्घिका सती । गुदे क्षते स्रावयतीह शोणितम् ॥ ९४ ॥
 
 अतिप्रवृत्तेऽसृजि शोणिताधिका--। प्रवृत्तिनिर्वृत्तिविधिर्विधीयते ।  
 सुसूक्ष्मदुश्चिद्रयुतेन पीडितं । द्रवं न गच्छेदपि तद्विवर्जयेत् ॥ ९५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 615]`
 
 अतीव दैर्घ्येप्यतिदीर्घदोषत--। स्तथाल्पके चाल्पनिपीडितोपमः ।  
 अतः परं बस्तिविकारलक्षणं । प्रवक्ष्यते तत्परिवर्जयेदपि ॥ ९६ ॥
@@ -18024,8 +17457,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 616]`
-
 ### औषधदोषजव्यापत्ति और उसकी चिकित्सा.
 
 प्रयोजितस्नेहगणोऽल्पमात्रिका । भवेदकिंचित्कर एव संततम् ।  
@@ -18046,8 +17477,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 पीतश्च सस्नेहमिहातिमेहय--त्यतश्च तत्रोत्तरबस्तिरौषधम् ॥ १०५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 617]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18077,8 +17506,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सुशीतलो वाल्पतरौषधोपि वा तथाल्पमात्रापि करोत्ययोगताम् ।  
 तथा नभो गच्छति बस्तिरुद्धतं भवत्यथाध्मानमतीववेदना ॥ १०९ ॥
 
-`[p. 618]`
-
 सुतीक्ष्णबस्तिं वितरेद्यथोचितं विरेचनं चात्र विधीयते बुद्धैः ।  
 अजीर्णकालेऽत्यशने मलाधिके प्रभूतबस्तिर्हिमशीतलोपि वा ॥ ११० ॥
 
@@ -18103,25 +17530,26 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 619]`
-
 ### पारिस्रावका लक्षण.
 
-तथातितीक्ष्णाम्लपटुप्रयोगतो । भवेत्परिस्रावमहामयो नृणाम् ॥  
+तथातितीक्ष्णाम्लपटुप्रयोगतो । भवेत्परिस्रावमहामयो नृणाम् ॥
+
 स चापि दौर्बल्यमिहांगसादनं । विधाय संस्रावयतीह पैत्तिकम् ॥ ११४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### प्रवाहिका लक्षण.
 
-सुतीक्ष्णबस्तेरनुवासतोपि वा । प्रवाहिका स्यादतियोगमापदः ॥  
+सुतीक्ष्णबस्तेरनुवासतोपि वा । प्रवाहिका स्यादतियोगमापदः ॥
+
 प्रवाहमाणस्य विदाहशूलवत् । सरक्तकृष्णातिकफागमो भवेत् ॥ ११५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### इन दोनोंकी चिकित्सा.
 
-ततस्तु सर्पिर्मधुरौषधद्रवै--। र्निरूहयेदप्यनुवासयेत्ततः ॥  
+ततस्तु सर्पिर्मधुरौषधद्रवै--। र्निरूहयेदप्यनुवासयेत्ततः ॥
+
 सुपिच्छिलैः शीतलभेषजान्वितैः । घृतैः सुतैलैः पयसैव भोजयेत् ॥ ११६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -18132,8 +17560,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तदेव मूर्च्छोन्मददाहगौरवप्रसेकनानाविधवेदनावहम् ॥ ११७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 620]`
 
 ### हृदयोपसरण चिकित्सा.
 
@@ -18154,11 +17580,10 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 621]`
-
 ### जीवादान व उस की चिकित्सा.
 
-इहातियोगेऽप्यतिजीवशोणितं । प्रवर्तते यत्खलु जीवपूर्वकम् ॥  
+इहातियोगेऽप्यतिजीवशोणितं । प्रवर्तते यत्खलु जीवपूर्वकम् ॥
+
 तदेवमादानमुदाहृतं जिनै--। र्विरेचनाक्तें सचिकित्सितं भवेत् ॥ १२२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -18181,8 +17606,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तं कुर्यात्पुरुषवयो बलानुरूपम् ॥ १२४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 622]`
 
 ### अनुवासनबस्तिकी मात्रा व खालीपेट में वस्तिका निषेध.
 
@@ -18210,11 +17633,10 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 623]`
-
 ### भोजन विधि.
 
-आहारक्रममवलोक्य रोगमत्ता । क्षीरेणाप्यधिकखलैस्सुयोगवर्गैः ॥  
+आहारक्रममवलोक्य रोगमत्ता । क्षीरेणाप्यधिकखलैस्सुयोगवर्गैः ॥
+
 पादोनं विदितयथोचितान्नतस्तं । संभोज्यातुरमनुवासयेद्यथावत् ॥ १२८ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -18238,10 +17660,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### रात्रिंदिन बस्ति का प्रयोग.
 
-तं चाति प्रबलमलैरशुद्धदेहं । ज्ञात्वेह प्रकटमरुत्प्रपीडितांगम् ॥  
-रात्रावप्यहनि सदानुवासयेद्य--। द्दोषाणां प्रशमनमेव सर्वथेष्टम् ॥ १३१ ॥
+तं चाति प्रबलमलैरशुद्धदेहं । ज्ञात्वेह प्रकटमरुत्प्रपीडितांगम् ॥
 
-`[p. 624]`
+रात्रावप्यहनि सदानुवासयेद्य--। द्दोषाणां प्रशमनमेव सर्वथेष्टम् ॥ १३१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18273,8 +17694,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 625]`
-
 ### बस्तिके गुण.
 
 एवं दत्तः सुबस्तिः प्रथमतरमिह स्नेहयेद्वंक्षणे त--।  
@@ -18295,8 +17714,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 एवं सुस्नेहबस्तित्रिशतमपि चतुर्विशतिं चोपयुक्तान् ।  
 मर्त्योऽमर्त्यस्वरूपो भवति निजगुणैस्तु द्वितीयोऽद्वितीयः ॥
-
-`[p. 626]`
 
 कामस्साक्षादपूर्वः सकलतनुभृतां हृन्मनोनेत्रहारी ।  
 जीवेद्दिव्यात्मदेहः प्रबलबलयुतो वत्सराणां सहस्रम् ॥ १३८ ॥
@@ -18323,8 +17740,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 627]`
-
 ### अन्नाभिभूतस्नेह के उपद्रव.
 
 संपूर्णाहारयुक्ते सुविहितहितकृत् स्नेहबस्तिप्रयुक्तो ।  
@@ -18350,8 +17765,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वेगेनोत्पीडितासावधिकतरमिह स्नेह उत्पद्यतोर्ध्वं ।  
 व्याप्तं श्वासोरुकासारुचिवमंथुशिरोगौरवात्यंतनिद्राः ॥
 
-`[p. 628]`
-
 संपाद्य स्नेहगंधं मुखमखिलतनोश्चेंद्रियाणां प्रलेपं ।  
 कुर्यादार्योऽतिपीडाक्रममिह विधिनास्थापयेत्तं विदित्वा ॥ १४३ ॥
 
@@ -18376,8 +17789,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दार्यो वीर्योरुवीर्यौषधवृतमखिलाकार्यकार्यैकवेदी ॥ १४५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 629]`
 
 ### स्नेहका शीघ्र आना और न आना.
 
@@ -18406,8 +17817,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 630]`
-
 ### सुनिरूढलक्षण.
 
 यस्य च द्रवपुरीषसुपित्तश्लेष्मवायुगतिरत्र सुदृष्टा ।  
@@ -18427,9 +17836,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तत्र वातहरभेषजकल्कक्वाथतैलघृतसैंधवयुक्ताः ।  
 साम्लिकाः प्रकुपितानिलकाये बस्तयस्सुखकरास्तु सुखोष्णाः ॥ १५२ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^90] `[p. 631]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^90]
 
 ### पित्तघ्ननिरूहवस्ति.
 
@@ -18458,8 +17865,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ऊषकादिलवणैरपि युक्ता बस्तयस्तनुविलेखनकाः स्युः ॥ १५६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 632]`
 
 ### बृंहण बस्ति
 
@@ -18494,8 +17899,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सत्प्रियगुघनवारिसमंगापिष्टकाकृतकषायसुकल्कैः ।  
 छागदुग्धयुतबस्तिगणास्सांग्राहिकास्सततमेव निरुक्ताः ॥ १६१ ॥
 
-`[p. 633]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### वंध्यात्वनाशक बस्ति.
@@ -18523,8 +17926,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 गौडतैलिकमितीह गुडं तैलं समं भवति यत्र निरूहे ।  
 चित्रबीजतरुमूलकषायैः संयुतो विषमदोषहरस्स्यात् ॥ १६५ ॥
-
-`[p. 634]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18554,9 +17955,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 इति पुराणगुडैस्सतिलोद्भवैस्समधृतैः कथितद्रवसंयुतैः ।  
 सुविहितं कुरु बस्तिमनेकदा विविधदोषहरं विविधौषधैः ॥ १६९ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^91] `[p. 635]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^91]
 
 कथितबस्तिगणानिह बस्तिषु प्रवरयानगणेष्वपि केषुचित् ।  
 कुरुत निष्परिहारतया नरा । नरवरेषु निरंतरमादरात् ॥ १७० ॥
@@ -18574,8 +17973,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 उभयभवार्थसाधनतटद्वयभासुरतो ।  
 निसृतमिदं हि शीकारनिभं जगदेकहितम् ॥ १७२ ॥
 
-`[p. 636]`
-
 ## अथ त्रयोविंशः परिच्छेदः
 
 ### मंगलाचरण व प्रतिज्ञा.
@@ -18587,7 +17984,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ### नेत्रबस्ति का स्वरूप.
 
-यन्मालतीकुसुमवृंतनिदर्शनेन प्रोक्तं सुनेत्रमथ बस्तिरपि प्रणीतः ॥  
+यन्मालतीकुसुमवृंतनिदर्शनेन प्रोक्तं सुनेत्रमथ बस्तिरपि प्रणीतः ॥
+
 संक्षेपतः पुरुषयोषिदशेषदोषशुक्रार्तवप्रतिविधानविधिं प्रवक्ष्ये ॥ २ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -18606,8 +18004,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 नेत्रं प्रवेश्य शनकैर्घृतलिप्तमुद्य--।  
 द्बस्तिं प्रपीडय सुखं क्रमतो विदित्वा ॥ ४ ॥
 
-`[p. 637]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### उत्तरबस्तिके द्रवका प्रमाण.
@@ -18624,8 +18020,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 एवं प्रमाणविहितद्रवसंप्रवेशं ज्ञात्वा शनैरपहरेदथ नेत्रनालीम् ।  
 प्रत्यागतं च सुनिरीक्ष्य तथापराण्हे तंभोजयेत्पयसि यूषगणैरिहान्नम् ॥ ६ ॥
-
-`[p. 638]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18657,8 +18051,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तेषु त्रिदोषजनिताः खलु बीजरोगाः ।  
 साध्यास्तथा कुणपपूयसमस्तकृच्छ्राः ॥
 
-`[p. 639]`
-
 साक्षादसाध्यतर एव पुरीषगंधः ।  
 स्नेहादिभिस्त्रिविधदोषकृतास्सुसाध्याः ॥ १० ॥
 
@@ -18684,8 +18076,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 रेतः क्षये कथितवृष्यमहाप्रयोगैः संवर्द्धयेद्रसरसायनसंविधानैः ॥ १३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 640]`
 
 ### शुक्र व आर्तव विकार की चिकित्सा.
 
@@ -18716,8 +18106,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शुद्धार्तवं मणिशिलाद्रवहंसपादिपंङ्कोपमं शशशरीरजरक्तवच्च ।  
 लाक्षारसप्रतिममुज्वलकुंकुमाभं प्रक्षालितं न च विरज्यत तत्सुवीजम् ॥
 
-`[p. 641]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### स्त्री पुरुष व नपुंसक की उत्पत्ति.
@@ -18737,9 +18125,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### ऋतुकाल व सद्योगृहीतगर्भलक्षण.
 
 दृष्टार्तवं दशदिनं प्रवदंति तद्ज्ञाः साक्षाददृष्टमपि षोडशरात्रमाहुः ।  
-सद्यो गृहीतवरगर्भसुलक्षणत्वं ग्लानिश्रमक्लमतृषोदरसंचलस्स्यात् ॥ २१ ॥
-
-[^92] `[p. 642]`
+सद्यो गृहीतवरगर्भसुलक्षणत्वं ग्लानिश्रमक्लमतृषोदरसंचलस्स्यात् ॥ २१ ॥[^92]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18759,8 +18145,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 आस्थापयेदथ बलाविहितेन तैलेनाज्यान्वितेन दधिदुग्धविमिश्रितेन ।  
 तैलेन चाष्टमधुरौषधसाधितेनपक्वंदत्तं हितं भवति चाप्यनुबासनं तु ॥ २५ ॥
 
-`[p. 643]`
-
 तेनैव बस्तिमथ चोत्तरबस्तिमुद्यत्तैलेन संप्रति कुरु प्रमदाहिताय ।  
 निश्शेषदोषशमनं नवमेऽपि मासेऽप्येवं कृते विधिवदत्र सुखं प्रसूते ॥ २६ ॥
 
@@ -18779,9 +18163,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### जन्मोत्तर विधि.
 
 जातस्य चांबुकसुसैंधवसर्पिषा तां संशोध्य ना१भिनियतामपि शुद्धितांगां ।  
-अष्टांगुलीमृदुतरायतसूत्रबद्धां छित्वा गले नियमितां कुरु तैललिप्तां ॥ २९ ॥
-
-[^93] `[p. 644]`
+अष्टांगुलीमृदुतरायतसूत्रबद्धां छित्वा गले नियमितां कुरु तैललिप्तां ॥ २९ ॥[^93]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18805,8 +18187,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 अभ्यंगयोनिबहुतर्पणपानकादीन् मासं कुरु प्रबलवातनिवारणार्थम् ॥ ३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 645]`
 
 ### मार्कलमक्कलशूल और उसकी चिकित्सा.
 
@@ -18835,9 +18215,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### स्नेहनधूमलक्षण.
 
 अष्टांगुलायतशरं परिवेष्ट्य व२स्त्रेणालेपयेदमलगुग्गुलसर्जनाम्ना ।  
-स्नेहान्वितेन बहुरूक्षतरः शरीरे स स्नेहिको भवति धूम इति प्रयुक्तः ॥ ३६ ॥
-
-[^94] [^95] `[p. 646]`
+स्नेहान्वितेन बहुरूक्षतरः शरीरे स स्नेहिको भवति धूम इति प्रयुक्तः ॥ ३६ ॥[^94] [^95]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -18862,8 +18240,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 647]`
-
 ### धूम निर्गमन विधि.
 
 यो नासिकापुटगृहीतमहातिधूमस्तं छर्दयेन्मुखत एव मुखाद्गृहीतं ।  
@@ -18887,8 +18263,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 क्षुत्वाथ वांतमनुजेन च दंतशुद्धौ प्रायोगिकः प्रतिदिनं मनुजैर्नियोज्यः ॥ ४३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 648]`
 
 अष्टासु चाप्यवसरेषु हि दोषकोपः साक्षाद्भवेदिति च तन्प्रशमैकहैतुः ।  
 धूमो निषेव्य इति जैनमते निरुक्तो वाक्यश्च तेन विषदाहरुजाप्रशांतिः ॥ ४४ ॥
@@ -18921,8 +18295,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 योग्यौषधैरतिविधानमिहातियोगः ।  
 सर्वौषधप्रकटकर्मसु संविचिंत्यः ॥ ४७ ॥
 
-`[p. 649]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### धूम के अतियोगजन्य उपद्रव.
@@ -18945,8 +18317,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 गण्डूषमित्यभिहितं द्रवधारणं तच्छुष्कौषधैरपि भवेत्कवलग्रहाख्यः ॥ ५० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 650]`
 
 ### गंडूष धारणविधि.
 
@@ -18974,8 +18344,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 धार्या भवंति निजदोषविशेषभेदात् क्षाराम्लतैलघृतमूत्रकषायवर्गाः ॥ ५४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 651]`
 
 ### गंडूष के द्रव का प्रमाण और कवलविधि.
 
@@ -19008,8 +18376,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कर्णामयेषु तिमिरे स्वरभेदवक्त्रशोषेऽप्यकालपलिते वयबोधनेऽपि ।  
 पित्तानिलप्रभववक्त्रगतामयेषु सुस्नेहनाख्यमधिकं हितकृन्नराणाम् ॥ ५९ ॥
 
-`[p. 652]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### विरेचननस्य का उपयोग व काल.
@@ -19028,8 +18394,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 अन्या ततो द्विगुणिता द्विगुणक्रमेण मात्रत्रयं त्रिविधचारुपुटेषु दद्यात् ॥ ६२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 653]`
 
 ### प्रतिमर्शनस्य.
 
@@ -19050,8 +18414,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निद्रावशेषमथ तच्छिरसो गुरुत्वं संहृत्य दोषमपि तं सुखिनं करोति ॥ ६६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 654]`
 
 पंथश्रमाकुलनरेण नियोजितस्तु पंथश्रमं व्यपथ इत्यखिलांगदुःखम् ।  
 नित्यं सुमूत्रितवताप्यभिषेचितोऽयं सद्यः प्रसादयति नीरदमंगसंस्थम् ॥ ६७ ॥
@@ -19082,8 +18444,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 एवं मया निगदितं प्रतिमर्शनं तं वक्ष्याम्यतः परमरं शिरसो विरेकम् ।  
 नासागतं वदति नस्यमिति प्रसिद्धम् रूक्षौषधैरपि तथैव शिरोविरेकम् ॥ ७१ ॥
 
-`[p. 655]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### शिरोविरेचन द्रव की मात्रा.
@@ -19101,9 +18461,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 दोषोच्छ्रयेण विदधीत भिष२क् च मात्रां ।  
 मात्रा भवेदिह यतः खलु दोषशुद्धिः ॥ ७३ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^96] `[p. 656]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^96]
 
 ### शिरोविरेचन के सम्यग्योग का लक्षण.
 
@@ -19129,8 +18487,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रोक्तं तथैव रसनस्य विधौ च सर्वं ।  
 धूमातियोगदुरुपद्रवसच्चिकित्सां ।  
 नस्यातियोगविषयेऽपि च तां प्रकुर्यात् ॥ ७६ ॥
-
-`[p. 657]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -19159,8 +18515,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तेभ्यो दोषविशेषलक्षणगुणादोषोद्भवा शोफकाः ।  
 पित्तोभ्दूतवदत्र रक्तजनितः शोफातिकृष्णस्तथा ॥
 
-`[p. 658]`
-
 रक्तात्पित्तसमुद्भवोपमगुणोप्यागंतुजो लोहित--।  
 स्तेषामामविदग्धपक्वविलसत् सल्लक्षणं वक्ष्यते ॥ ७९ ॥
 
@@ -19179,9 +18533,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### विदग्धशोथ लक्षण.
 
 यश्चानेकविधोऽतिरुग्बहुतरोष्मात्याकुलः सत्वरो ।  
-यश्च स्यादधिको विवर्णविकटः प्राध्मातबस्तिस्समः ॥
-
-[^97] `[p. 659]`
+यश्च स्यादधिको विवर्णविकटः प्राध्मातबस्तिस्समः ॥[^97]
 
 स्थाने चंक्रमणासने च शयने दुःखप्रदो वृश्चिका--।  
 विद्धस्येव भवेत्तृषात्यरुचिकृच्छ्राभो विदग्धः स्मृतः ॥ ८१ ॥
@@ -19207,8 +18559,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शोफस्तत्र विनीय मोहमखिलं हित्वाशु संशौधयेत् ॥ ८३ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 660]`
 
 ### शोथोपशमनविधि.
 
@@ -19238,8 +18588,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तौ चाज्ञानपुरस्सरौ परिहरेद्विद्वान्महापातकौ ।  
 यो जानाति विदग्धपक्वविधिवत्सोऽयं भिषग्वल्लभः ॥ ८६ ॥
 
-`[p. 661]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 एवं कर्मचतुष्टयप्रतिविधिं सम्यग्विधायाधुना ।  
@@ -19266,8 +18614,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 662]`
-
 ### केशकृष्णीकरणपर लेप.
 
 मृद्वस्थीनि फलानि चूततरुसंभूतानि संगृह्य सं ।  
@@ -19286,9 +18632,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रातस्तज्जलनस्यपानविधिना संमर्द्य संलेपनैः ।  
 केशाः काशसमा भ्रमद्भ्रमरसंकाशा भवेयुः क्षणात् ॥ ९१ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^98] `[p. 663]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^98]
 
 ### केशकृष्णीकरण तैल.
 
@@ -19320,9 +18664,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 षण्मासं ह्यथवा त्रिमासमपि तन्मासद्वयं मासकम् ॥
 
 एकं तच्च समुध्दृतं समुचितैस्सत्पूजनैः पूजितं ।  
-लिम्पेत्सांप्रतमेतदंजननिभान् केशान् प्रकुर्यात्सितान् ॥ ९५ ॥
-
-[^99] [^100] `[p. 664]`
+लिम्पेत्सांप्रतमेतदंजननिभान् केशान् प्रकुर्यात्सितान् ॥ ९५ ॥[^99] [^100]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -19348,8 +18690,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 665]`
-
 नीलीभृंगरसं फलत्रयरसं प्रत्येकमेकं तथा ।  
 तैलं प्रस्थमितं प्रगृह्य निखिलं संलोड्य संस्थापितम् ॥
 
@@ -19368,9 +18708,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 व२क्त्रे न्यस्य सुकांतवृत्तमसकृत्संचारयेत्संततं ।  
 साक्षादंजनपुंजमेचकनिभः संजायते मूर्धजः ॥ १०१ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^101] `[p. 666]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^101]
 
 ### महा अक्ष तैल
 
@@ -19400,8 +18738,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 667]`
-
 ### वयस्तम्भक नस्य.
 
 शिरीषकोरण्टकभृंगनीलीरसैः पुटं त्रिस्त्रिरनुक्रमेण ।  
@@ -19422,8 +18758,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 668]`
-
 ### अंतिम कथन.
 
 इति जिनवक्त्रनिर्गतसुशास्त्रमहाबुनिधेः ।  
@@ -19433,8 +18767,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिभे जगदेकहितम् ॥ १०९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 669]`
 
 ## अथ चतुर्विंशः परिच्छेदः
 
@@ -19466,8 +18798,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 रसस्य परिमूर्च्छनं मरणमुध्दृतोद्बंधनं ।  
 त्रिधेति विधिरुच्यते त्रिविधमेव वै तत्फलम् ॥ ३ ॥
 
-`[p. 670]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### त्रिविध संस्कार के भिन्न २ फल
@@ -19497,8 +18827,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 कनत्कनकघृष्टमिष्टवनितापयो नस्यम--।  
 प्यनंतरमथांगनाकरविनर्दनं योजयेत् ॥ ६ ॥
-
-`[p. 671]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -19530,8 +18858,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 672]`
-
 ### रसशालानिर्माणविधि.
 
 अथ प्रथममुत्तरायणदिने तु पक्षे शुचौ ।  
@@ -19557,8 +18883,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 नवग्रहयुतां प्रगृह्य रससिद्धये बुद्धिमान् ॥ १२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 673]`
 
 रसेंद्रमथ शोधयेत्सुरुचिरेष्टकेणान्वितं ।  
 स्तनोद्भवरसेन सम्यगवमर्द्य खल्वोपले ॥
@@ -19590,9 +18914,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 र्बद्धं चतुर्गुणितजीरकया च दोलां ॥
 
 संस्वेदयेद्विपुलभाजनकांजिकायां ।  
-रात्रौ तथा प्रतिदिनं विदधीत विद्वान् ॥ १७ ॥
-
-[^102] `[p. 674]`
+रात्रौ तथा प्रतिदिनं विदधीत विद्वान् ॥ १७ ॥[^102]
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -19606,8 +18928,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 ताम्रं सुबीजसदृशं परिगृह्य ताम्रं ।  
 पत्रीकृतं द्विगुणमाक्षिककल्कलिप्तं ॥
-
-`[p. 675]`
 
 अभ्यंतरे स्थिरसुबीजवरं प्रकृत्य ।  
 बाह्ये कुरु प्रबलगंधककल्कलेपम् ॥ १९ ॥
@@ -19634,7 +18954,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सार्धं पुनर्नवरसेन निबंधवेणी--।  
 नाद्यान्निधाय विपचेद्वरकांजिकायाम् ॥ २२ ॥
 
-नाले प्रचोद्य सकलद्रवतां गतां त--।[^103][^104][^105] `[p. 676]`  
+नाले प्रचोद्य सकलद्रवतां गतां त--। [^103] [^104] [^105]  
 द्विज्ञाय खल्वदृषदी प्रणिधाय धीमान् ॥
 
 सौवर्णचूर्णसहितां परिमर्द्य सम्य--।  
@@ -19658,9 +18978,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 माक्षीकचूर्णमपि षड्गुणमत्र दद्यात् ॥
 
 भास्वद्रसेंद्रवरभोजनमल्पमल्पं ।  
-गर्भद्रु३तिक्रमत एव सुजीर्णयेच्च ॥ २६ ॥
-
-[^106] [^107] `[p. 677]`
+गर्भद्रु३तिक्रमत एव सुजीर्णयेच्च ॥ २६ ॥[^106] [^107]
 
 मध्ये सुवर्णवरमाक्षिकधातुचूर्णं ।  
 दद्यात्समं रसवरस्य सुवर्णमेव ॥
@@ -19680,9 +18998,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 संशुद्धताम्रवरतारदलं प्रलिंपे--।  
 न्मेघेरुनादरसमर्दितसद्रसेंद्रम् ॥ २९ ॥
 
-**भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-[^108] `[p. 678]`
+**भावार्थः**--⟨The Hindi commentary was not digitized.⟩[^108]
 
 ### रस प्रयोगफल
 
@@ -19722,8 +19038,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 विहितंसारणतैलयुतैः रसैः ।  
 क्षिप समं कनकद्रवतां गतम् ॥ ३५ ॥
 
-`[p. 679]`
-
 अपि च सारितसद्गुलिकां पुरः ।  
 क्रमत एव चतुर्गुणसारता ॥
 
@@ -19744,8 +19058,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 680]`
-
 ### सारणाफल.
 
 प्रथमसारणया शतरंजिका दशशतं प्रतिसारणया रसः ।  
@@ -19753,12 +19065,14 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-मणिभिरप्यतिरंजितसद्रसः । स्पृशति भेदति वेधकरः परः ॥  
+मणिभिरप्यतिरंजितसद्रसः । स्पृशति भेदति वेधकरः परः ॥
+
 तदधिकं परिकर्मविधानमाश्वखिलमत्र यथाक्रमतो ब्रुवे ॥ ४० ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-स्तनरसेन विषाणमुराग्रजं । परिविमर्द्य सुकल्कविलेपनैः ॥  
+स्तनरसेन विषाणमुराग्रजं । परिविमर्द्य सुकल्कविलेपनैः ॥
+
 कठिनवज्रमपि स्फुटति स्फुटं । स्फुटविपाकवशान्मणयोऽथ किम् ॥ ४१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
@@ -19772,8 +19086,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सम्यक्सारणया प्रयोगवशतो व्याप्नोति संक्रामति ॥ ४२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 681]`
 
 ### सिद्धरस माहात्म्य.
 
@@ -19804,8 +19116,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 संतः पत्रदलप्रलेपवशतो व्याप्नोति बिंवेष्वपि ॥ ४५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 682]`
 
 ### पारद प्रयोजन.
 
@@ -19841,8 +19151,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 683]`
-
 ### सिद्धघृतामृत.
 
 अथ घृतपलमेकं द्वे रसस्यादये द्वे ।  
@@ -19867,8 +19175,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 दीपांस्तावदलक्तकानि पटलान्याहृत्य रक्तोज्वलान् ।  
 वगैर्गन्धकसद्विषैस्तनरसेनामर्दनैर्लेपयेत् ॥
-
-`[p. 684]`
 
 तत्रास्थाप्य रसं गृहीतकनकं बध्वा च सूक्ष्मांवरो--।  
 त्खण्डैः पुट्टालिकां करंजतिलजैरादीपयेद्दीपिकाम् ॥ ५२ ॥
@@ -19899,8 +19205,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 उग्रादित्यैर्मुनींद्रैरनवरतमहादानशीलैस्सुशीलैः ।  
 कृत्वा युक्त्यात्र दत्वा पुनरपि च धनं दातुकामैरकामैः ॥ ५५ ॥
 
-`[p. 685]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अंतिम कथन.
@@ -19912,8 +19216,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ ५६ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 686]`
 
 ## अथ पंचविंशतितमः परिच्छेदः
 
@@ -19945,8 +19247,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 687]`
-
 ### हरीतक्यामलक भेद.
 
 अभयानलमित्युदीरितं विमलं ह्यामलकं फलोत्तमं ।  
@@ -19975,8 +19275,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 त्रिगुणं च भवेदपि वालुवकं पयसेदमृतं पिव कुष्ठहरम् ॥ ९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 688]`
 
 त्रिफलां पिब गव्यघृतेन युतां त्रिफलां सितया सहितामथवा ।  
 त्रिफलां ललितातिबलालुलितां त्रिफलां क्वथितां तु शिलाजतुना ॥ १० ॥
@@ -20009,8 +19307,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 यदि शिलाजतुनापि शिलोदकं पिब सदैव शिलोद्भववल्कलैः ।  
 अपि च निंबकुनिंबसुवृक्षकैर्निखिलकुष्ठविनाशकरं परम् ॥ १४ ॥
-
-`[p. 689]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -20047,8 +19343,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 690]`
-
 ### शिलाजतुकल्प.
 
 इति यथोपलबल्कलकल्कसंविहितकल्पमनल्पमुदाहृतम् ।  
@@ -20076,8 +19370,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 691]`
-
 ### कृष्ण शिलाजतुकल्प.
 
 ऊषाप्येषा विशेषा जतुवदिहभवेत्पंचवर्णा सुवर्णा ।  
@@ -20097,8 +19389,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वर्ज्या निर्जितशत्रुरूर्जितगुणो वीर्याधिकस्स्यान्नरः ॥ २४ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 692]`
 
 ### पाषाणभेद कल्प.
 
@@ -20132,8 +19422,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 693]`
-
 ### भल्लातपाषाणकल्प के विशेष गुण.
 
 तद्रोणं कथितौषधं सुचरितश्शुद्धात्मदेहस्स्वयं ।  
@@ -20151,8 +19439,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 क्षीराज्येक्षुविकारमिश्रितमलं पीत्वात्र सद्भेषजै--।  
 र्जीर्णे चारुरसायनाहृतियुतः साक्षाद्भवेद्देववत् ॥ ३० ॥
-
-`[p. 694]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -20175,8 +19461,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 जीवेद्वर्षसहस्रबंधुरंतरो भूत्वातिगः सर्वदा ॥ ३२ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 695]`
 
 ### वज्रकल्प.
 
@@ -20203,8 +19487,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रोद्यद्यौवनदर्पदर्पितबलः सद्वज्रकायो नरः ॥ ३५ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 696]`
 
 ### मृत्तिकाकल्प.
 
@@ -20234,8 +19516,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 वीर्यं प्राज्यवलं विलासविलसत् सद्यौवनं प्राप्य तत् ।  
 षश्चादायुरवाप्यति त्रिशतमब्दानां निरुद्धामयः ॥ ३८ ॥
 
-`[p. 697]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### नाग्यादिकल्प.
@@ -20261,9 +19541,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### क्षारकल्पविधान.
 
 क्षारैरिक्षुरकेक्षुतालितिलजापामार्गनिर्गुंडिका ।  
-रंभार्काम्बुजचित्रचित्रकतिलख्यातोरुमृष्टोद्भवैः ॥
-
-[^109] `[p. 698]`
+रंभार्काम्बुजचित्रचित्रकतिलख्यातोरुमृष्टोद्भवैः ॥[^109]
 
 पक्वैर्भस्मचतुर्गुणांभसि ततः पादावशेषीकृतैः ।  
 तत्पादामलसद्गुडैः परिपचेन्नातिद्रवं फाणितम् ॥ ४१ ॥
@@ -20290,8 +19568,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 एवं चित्रकसद्रसायनवरं पीत्वा नरस्संततं ।  
 यक्ष्माणं क्षपयेदनूनबलमत्यर्शांसि सर्वान्गदान् ॥ ४४ ॥
 
-`[p. 699]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### त्रिफलादिकाप.
@@ -20314,8 +19590,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रत्यक्षप्रकटफलप्रसिद्धयोगान् सिद्धांतोध्दृतनिजबुद्धिभिः प्रणीतान् ।  
 बुध्वैवं विधिवदिह प्रयुज्य यत्नाद्दुर्वार्याखिलरिपवो भवंति मर्त्याः ॥ ४७ ॥
 
-`[p. 700]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 इति तद्धितं रसरसायनकं परमौषधान्यलं ।  
@@ -20333,8 +19607,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 धर्मसुखनिलयदेहगणः प्रलयं प्रयाति बहुदोषदूषितः ॥ ४९ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 701]`
 
 इत्येवं विविधौषधान्यलं ।  
 सत्वमतो मनुजा निषेव्य सं--॥
@@ -20365,8 +19637,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 इत्येतदुत्तरमनुत्तरमुत्तमज्ञैः विस्तीर्णवस्तुयुतमस्तसमस्तदोषं ।  
 प्राग्भाषितं जिनवरैरधुना मुनींद्रोग्रादित्यपण्डितमहागुरुभिः प्रणीतम् ॥ ५३ ॥
 
-`[p. 702]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 सर्वार्धाधिकमागधीयविलसद्भाषाविशेषोज्ज्वलात् ।  
@@ -20391,8 +19661,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 प्रोक्तं शास्त्रमिदं प्रमाणनयनिक्षेपैर्विचार्यार्थव--।  
 ज्जीयात्तद्रविचंद्रतारकमलं सौख्यास्पदं प्राणिनाम् ॥ ५६ ॥
 
-`[p. 703]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अंतिम कथन.
@@ -20404,8 +19672,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 निसृतमिदं हि शीकरनिभं जगदेकहितम् ॥ ५७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 704]`
 
 ### अथ परिशिष्टरिष्टाध्यायः
 
@@ -20433,8 +19699,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 अथ प्रयत्नादिह रिष्टलक्षणं सुभावितानां प्रवदे महात्मनां ।  
 कटंकटीभूतवयोधिकेष्वपि प्रतीतमृत्योर्भयमेव सर्वदा ॥ ४ ॥
 
-`[p. 705]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### मृत्युं को व्यक्त करने का निषेध.
@@ -20457,8 +19721,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 तदेव रिष्टं प्रतिपादितं जिनैरतःपरं स्पष्टतरं प्रवक्ष्यते ॥ ७ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 706]`
 
 ### द्विवार्षिकमरणलक्षण.
 
@@ -20493,8 +19755,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सुवर्णवृक्षं सुरलोकमागतं मृतान्पिशाचानथ बांबरे पुरे ।  
 प्रदृश्य जीवेन्नवमासमद्भुतान् प्रलंबमा नानधिकान्नतान्नरान् ॥ १२ ॥
 
-`[p. 707]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### अष्टमासिकमरणलक्षण.
@@ -20522,8 +19782,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 स पांशुतोयेन सुपांशुनाप्यरं शिरस्यसाक्षादवमृद्यते स्वयं ।  
 सधूमनीद्दारमिहाभिवीक्ष्यते नरो विनश्यत्यथ पंचमासतः ॥ १६ ॥
-
-`[p. 708]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -20553,8 +19811,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 यदालकादर्शनचंद्रभास्करप्रदीप्ततेजस्सुनरो न पश्यति ।  
 समक्षमात्रं प्रतिबिंबमन्यथा विलोकयेद्वा स च मासमात्रतः ॥ २० ॥
 
-`[p. 709]`
-
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
 ### पाक्षिकमरणचिन्ह.
@@ -20582,8 +19838,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 तुदं शरीरे प्रतिपीडयत्यप्यनूनमर्माणि च मारुतो यदा ।  
 तथोग्रदुर्वृश्चिकविद्धवन्नरस्सदैव दुःखी त्रिदिनं स जीवति ॥ २४ ॥
-
-`[p. 710]`
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
@@ -20614,8 +19868,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
 
-`[p. 711]`
-
 ### नवान्हिकादिमरणचिन्ह.
 
 भ्रूयुग्मं नववासरं श्रवणयोः घोषं च सप्तान्हिकं ।  
@@ -20635,8 +19887,6 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 रोधश्च प्रभवेन्नरस्य सहसा मृत्यूरुसल्लक्षणम् ॥ ३१ ॥
 
 **भावार्थः**--⟨The Hindi commentary was not digitized.⟩
-
-`[p. 712]`
 
 ### रिष्टप्रकट होने पर मुमुक्षु+आत्माका कर्तव्य.
 
@@ -20660,9 +19910,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 ### रिष्टर्वणनका उपसंहार.
 
 उग्रादित्यमुनींद्रवाक्प्रकटितं स्वस्थेषु रिष्टं विदि--।  
-त्वा तत्सन्मुनयो मनस्यनुदिनं संधार्य धैर्यादिकान् ॥
-
-[^110] `[p. 713]`
+त्वा तत्सन्मुनयो मनस्यनुदिनं संधार्य धैर्यादिकान् ॥[^110]
 
 संसारस्य निरूपितानपि जराजन्मोरुमृत्युक्रमान् ।  
 देहस्याध्रुवतां विचिंत्य तपसा ज्येष्ठा भवेयुस्सदा ॥
@@ -20685,7 +19933,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 [^6]: --इन प्राणोके रहनेपर जीव जिन्दा कहलाता है ।
 [^7]: --विशित विशालताच बलिकृतकाश्च हि पंचमासतः इति पाठातरं ।
 [^8]: यहां तीनसौ हड्डी, और तीन सौ संधि बतलायी गयी हैं । लेकिन जितनी हड्डी हैं उतनी ही संधि कैसे हो सकती हैं ? क्योंकि दो हड्डियों के जुडने पर एक संधि होती है । इसलिये अस्थि संख्या से, संधियोंकी संख्या कम होना स्वाभाविक है । सुश्रुत में भी ३०० अस्थि २१० संधि बतलायी ग+ई हैं । यद्यपि हमें प्राप्त तीन प्रतियोंमे भी **त्रि त्रि नवप्रतीतं** यही पाठ मिलता है । तो भी यह पाठ अशुद्ध मालूम होता है । यह लिपिकारोंका दोष मालूम होता है ।
-[^9]: --सुश्रुतसंहिता में **नाभिप्रभवाणां धमनीनमूर्ध्वगा दश दश चाधोगामिन्यश्चत- स्रःस्तिर्यग्गाः** इस प्रकार चव्वीस धमनियोंका वर्णन हैं । इसलिये **समंतात्** शब्द का अर्थ चारों तरफ, ऐसा होनेपर भी यहां ऊपर और नीचे इतना ही ग्रहण करना चाहिये । इसी आशय को आचार्य प्रवरने स्वयं, **तिर्यक्चतस्त्रश्च धमन्य उक्ताः** यह लिखकर व्यक्त किया है । अन्यथा **समंतात्** से तिर्यक् भी ग्रहण हो जाता है ।
+[^9]: --सुश्रुतसंहिता में **नाभिप्रभवाणां धमनीनमूर्ध्वगा दश दश चाधोगामिन्यश्चतस्रःस्तिर्यग्गाः** इस प्रकार चव्वीस धमनियोंका वर्णन हैं । इसलिये **समंतात्** शब्द का अर्थ चारों तरफ, ऐसा होनेपर भी यहां ऊपर और नीचे इतना ही ग्रहण करना चाहिये । इसी आशय को आचार्य प्रवरने स्वयं, **तिर्यक्चतस्त्रश्च धमन्य उक्ताः** यह लिखकर व्यक्त किया है । अन्यथा **समंतात्** से तिर्यक् भी ग्रहण हो जाता है ।
 [^10]: --प्रसृति--८ तोले.
 [^11]: आढक--२५६ तोले.
 [^12]: --प्रस्थ--६४ तोले.
@@ -20694,7 +19942,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 [^15]: --पंचादशैवात्र, इति पाठांतरं ।
 [^16]: --इस श्लोक में परमार्थ कालका वर्णन है ।
 [^17]: --एक पुद्गल परमाणु एक आकाश प्रदेश से दूसरे प्रदेशको मंदगति से गमन करने के लिये जितना समय लेता है उतने कालको एक समय कहते हैं ।
-[^18]: मधुगंगा अनेक कोषों में देखने पर भी इसका उल्लेख नहीं मिलता । अतः इस के स्थानमें मधुकं- द ऐसा होवें तो ठीक मालूम होता है, ऐसा करने पर, आलुका भेद यह अर्थ होता हैं ।
+[^18]: मधुगंगा अनेक कोषों में देखने पर भी इसका उल्लेख नहीं मिलता । अतः इस के स्थानमें मधुकंद ऐसा होवें तो ठीक मालूम होता है, ऐसा करने पर, आलुका भेद यह अर्थ होता हैं ।
 [^19]: वग्वाषाटमधुस्रवाटितरलीकावंसती सण्णिगुडा । इति पाठातंरं ॥
 [^20]: पुन्नागवृक्षे रोहिष तृणे.
 [^21]: बुद्धिप्रबोधनम् ।
@@ -20702,12 +19950,12 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 [^23]: द्विदल मूंग मटर आदि धान्यों को अठारह गुण जल डालकर सिद्ध कियां गया दाल को यूष कहते हैं । कहा भी है--स्निग्धं पदार्थो यूष स्मृतो वैदलानामष्टादशगुणेऽम्भसि ।
 [^24]: --कटुस्यात्कटुतिक्तयोः ।
 [^25]: --भुक्ते राजवत् आसीत ।
-[^26]: यद्यपि इस श्लोकमें आंवला, और बहेडे की संख्या निदेशं ठीक तौरसे नहीं की ग+ई है । तथापि अन्य अनेक वैद्यक ग्रंथोंमें प्रायः इसी प्रकारका उल्लेख मिलता है कि जहांपर त्रिफलाका साधा- रण कथन हो वहां उपरोक्त प्रकारसे ग्रहण किया जाता है । इसी आधारसे ऊपर स्पष्टतया संख्या नि- देश की ग+ई है । दूसरी बात यह है कि श्लोकमें बहेडा सेवन करनेका समय नहीं बतलाया है । हरडके साथ ही खार्वे तो मात्रा बढती है, आंवले की मात्रा कमती होती है । इस कारणसे हम यह समशते है कि एक हरड, दो बहेडा, तीन आंवला इस क्रमसे लेकर तीनोंको एक साथ चूर्ण करके योग्य मात्रामें शाम सुबह सेवन करना चाहिये । यही आचार्यका अभिप्राय होगा ।
+[^26]: यद्यपि इस श्लोकमें आंवला, और बहेडे की संख्या निदेशं ठीक तौरसे नहीं की ग+ई है । तथापि अन्य अनेक वैद्यक ग्रंथोंमें प्रायः इसी प्रकारका उल्लेख मिलता है कि जहांपर त्रिफलाका साधारण कथन हो वहां उपरोक्त प्रकारसे ग्रहण किया जाता है । इसी आधारसे ऊपर स्पष्टतया संख्या निदेश की ग+ई है । दूसरी बात यह है कि श्लोकमें बहेडा सेवन करनेका समय नहीं बतलाया है । हरडके साथ ही खार्वे तो मात्रा बढती है, आंवले की मात्रा कमती होती है । इस कारणसे हम यह समशते है कि एक हरड, दो बहेडा, तीन आंवला इस क्रमसे लेकर तीनोंको एक साथ चूर्ण करके योग्य मात्रामें शाम सुबह सेवन करना चाहिये । यही आचार्यका अभिप्राय होगा ।
 [^27]: इस श्लोकके दो मूलप्रतियों को टटोलनेपर मी दो ही चरण उपलब्ध हु
 [^28]: द्विविध नय--द्रव्यार्थिक पर्यायार्थिक, द्रव्यकी विवक्षा करनेवाला नय द्रव्यार्थिक व पर्यायकी विवक्षा करनेवाला पर्यायार्थिक कहलाता है ।
-[^29]: रत्नत्रय--सम्यग्दर्शन, सम्यग्ज्ञान, सम्यक्चा- रित्र, तत्वोंपर यथार्थ विश्वास *(Good Conduct)* रखना सम्यग्वर्शन तत्वोंके यथार्थ शान *(Good Knowledge)* सम्यग्ज्ञान, व हेयोपादेय रूपसे तत्वोमे विवेक जागृति होकर आचरण करना *(Good Character)* सम्यक्चारित्र कहलाता है ।
+[^29]: रत्नत्रय--सम्यग्दर्शन, सम्यग्ज्ञान, सम्यक्चारित्र, तत्वोंपर यथार्थ विश्वास *(Good Conduct)* रखना सम्यग्वर्शन तत्वोंके यथार्थ शान *(Good Knowledge)* सम्यग्ज्ञान, व हेयोपादेय रूपसे तत्वोमे विवेक जागृति होकर आचरण करना *(Good Character)* सम्यक्चारित्र कहलाता है ।
 [^30]: कुपितं के स्थान में कुथित होवें तो अधिके अच्छा मालूम होता हैं ।
-[^31]: अम्लवर्गः--अम्लवेतसजम्बीरलुङ्गाम्ललवणाम्लकाः नगरंगं तिंतिडीच किंचा- फलसनिम्बुकं । चागेरी दाडिमं चैव करमर्दं तथैव च । एष चाम्लगणः प्रोक्तो वेतसाम्लसमायुतः ॥ रसेद्रसारसंग्रह । अम्लवेत, जम्बारीनिंबू बिजौरा निंबू, चनेका खार नारंगी तिंतिडीक, इमली के फल निंबू, चांगेरी, चुक्का खट्टा अनार और कमरख इन को अम्लवर्ग कहा है ।
+[^31]: अम्लवर्गः--अम्लवेतसजम्बीरलुङ्गाम्ललवणाम्लकाः नगरंगं तिंतिडीच किंचाफलसनिम्बुकं । चागेरी दाडिमं चैव करमर्दं तथैव च । एष चाम्लगणः प्रोक्तो वेतसाम्लसमायुतः ॥ रसेद्रसारसंग्रह । अम्लवेत, जम्बारीनिंबू बिजौरा निंबू, चनेका खार नारंगी तिंतिडीक, इमली के फल निंबू, चांगेरी, चुक्का खट्टा अनार और कमरख इन को अम्लवर्ग कहा है ।
 [^32]: तुगमवि बहुलां इति पाठांतरं । इसके अनुसार दालचीनी की जगह वंशलोचंन ग्रहण करना चाहिये । लेकिन वंशलोचन बोधक तुगा शब्द है । तुग नहीं है । तुगशब्द से अन्य किसी औषधका बोध नहीं होता है । तथा तालीसादि चूर्णमें वंशलोचन आता है । वह कफ नाशक भी हैं । इसलिये इस को ग्रहण कर सकते हैं ।
 [^33]: इसे व्यवहारमें सीतोपलादि चूर्णके नामसे कहते हैं ।
 [^34]: न्यात्मकै इति पाठांतरं ।

@@ -8,9 +8,13 @@ import click
 import yaml
 from lxml import etree
 
+from . import readable
 from .config import CORPUS_DIR, CORPUS_REPO, CORPUS_WEB, MANIFEST_PATH, RAW_DIR, TEXTS_DIR
 from .converter import TeiConverter, header_authors, header_metadata
-from .translit import capitalise, devanagari_to_iast, tool_version
+from .translit import devanagari_to_iast, tool_version
+
+# The folder of texts/ for each script.
+SCRIPT_DIRS = {"deva": "devanagari", "iast": "romanized"}
 
 # Languages of Devanāgarī texts in SARIT for which no IAST version is made.
 NOT_TRANSLITERATED = {"braj", "avadhi"}
@@ -68,12 +72,10 @@ def convert(only):
     for entry in entries:
         xml = CORPUS_DIR / f"{entry['id']}.xml"
         root = etree.parse(str(xml)).getroot()
-        conv = TeiConverter(root)
-        script = conv.script(root)
-        body = conv.to_markdown()
-        # Drop a heading that only repeats the title.
-        body = re.sub(r"^(\s*`\[p\. [^\]]*\]`\s*)?## " + re.escape(entry["title"]) + r"\n+", lambda m: m.group(1) or "", body, count=1)
         meta = header_metadata(root)
+        conv = TeiConverter(root, entry["id"])
+        script = conv.script_name
+        blocks = conv.to_blocks(entry["title"])
         author = entry.get("author") or header_authors(root)
 
         fm = {"title": entry["title"], "category": entry["category"], "buddhist": entry["buddhist"],
@@ -88,18 +90,17 @@ def convert(only):
             fm["note"] = entry["note"]
         fm["sarit_commit"] = commit
         fm["changes"] = (
-            "Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text is in ⟨⟩ "
-            "and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio and line "
-            "breaks are omitted."
+            "Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; "
+            "supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and "
+            "verse numbers are kept."
         )
-        head = yaml.dump(fm, allow_unicode=True, default_flow_style=False, sort_keys=False, width=100).strip()
 
-        out_dir = TEXTS_DIR / script
+        out_dir = TEXTS_DIR / SCRIPT_DIRS[script]
         out_dir.mkdir(parents=True, exist_ok=True)
         path = out_dir / f"{safe_name(entry['title'])}.md"
         if path.exists():
             raise click.ClickException(f"Two texts are called {entry['title']!r} ({path.name}); give one a different title in data/manifest.json")
-        path.write_text(f"---\n{head}\n---\n\n# {entry['title']}\n\n{body}", encoding="utf-8")
+        path.write_text(readable.document(fm, entry["title"], blocks), encoding="utf-8")
         written.append((entry, script, path, len(conv.notes), path.stat().st_size))
         click.echo(f"  {entry['id']:32} {script:11} {path.stat().st_size // 1024:5} KB  {len(conv.notes):5} notes → {path.relative_to(TEXTS_DIR.parent)}")
 
@@ -133,7 +134,7 @@ def make_romanized() -> int:
             if key == "sarit_id":
                 new[key] = f"{value}-iast"
             elif key == "script":
-                new[key] = "romanized"
+                new[key] = "iast"
                 new["transliterated_from"] = f"texts/devanagari/{path.name}"
                 new["transliteration"] = {
                     "tool": version,
@@ -146,8 +147,11 @@ def make_romanized() -> int:
                 new[key] = f"{value} Transliterated from Devanāgarī to IAST with {version}."
             else:
                 new[key] = value
-        head = yaml.dump(new, allow_unicode=True, default_flow_style=False, sort_keys=False, width=100).strip()
-        target.write_text(f"---\n{head}\n---\n{devanagari_to_iast(body)}", encoding="utf-8")
+        # Transliterated digits can open a numbered list ("1."), as Devanāgarī digits cannot: escape them.
+        body = re.sub(
+            r"(?m)^((?:> |- |\[\^\d+\]: )*)(\d{1,9})([.)])(?=\s|$)", r"\1\2\\\3", devanagari_to_iast(body)
+        )
+        target.write_text(readable.front_matter(new) + body, encoding="utf-8")
         count += 1
         click.echo(f"  IAST   {path.stem[:50]:50} {target.stat().st_size // 1024:5} KB")
     return count
@@ -182,7 +186,7 @@ def write_catalog(commit: str):
     ]
     for path, fm in rows:
         rel = path.relative_to(TEXTS_DIR)
-        script = fm["script"] + (" (transliterated)" if "transliterated_from" in fm else "")
+        script = SCRIPT_DIRS[fm["script"]] + (" (transliterated)" if "transliterated_from" in fm else "")
         lines.append(
             f"| {fm['title']} | {fm.get('author', '')} | {fm['category']} | {'yes' if fm.get('buddhist', True) else 'no'} | "
             f"{script} | {fm.get('licence', '')} | [{rel.stem}]({rel.as_posix().replace(' ', '%20')}) | [XML]({fm['source_url']}) |"

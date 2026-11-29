@@ -5,41 +5,37 @@ buddhist: true
 language: sa
 sarit_id: jitari-vedapramanyasiddhi
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/jitari-vedapramanyasiddhi.xml
-script: romanized
+script: iast
 author: Jitāri
-source_edition: 'Gudrun Bühnemann (ed.). Jitāri: Kleine Texte. Wien: Arbeitskreis für tibetische und buddhisitsche
-  Studien Universität Wien, 1982 (Wiener Studien zur Tibetologie und Buddhismskunde 8)'
+source_edition: 'Gudrun Bühnemann (ed.). Jitāri: Kleine Texte. Wien: Arbeitskreis für tibetische und buddhisitsche Studien Universität Wien, 1982 (Wiener Studien zur Tibetologie und Buddhismskunde 8)'
 contributors:
 - 'data entry by: Aurorachana, Auroville'
 - 'prepared for SARIT by: Liudmila Olalde'
-funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology"
-  (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017'
+funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology" (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017'
 copyright: Copyright 2016-2018 SARIT
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
 ---
 
 # Vedāprāmāṇyasiddhi
 
-`[p. IB.1.14.7]` yasya yatra pratiba `[p. IA.1.14]` ndho nāsti na tasya tatra prāmāṇyam | yathā dahane apratibaddhasya rāsabhasya | apratibaddhāś ca [^1]vaidikāḥ {|} śabdāḥ bahirartha iti vyāpakānupalabdhiḥ |
+yasya yatra pratibandho nāsti na tasya tatra prāmāṇyam | yathā dahane apratibaddhasya rāsabhasya | apratibaddhāś ca [^1]vaidikāḥ {|} śabdāḥ bahirartha iti vyāpakānupalabdhiḥ |
 
 na tāvad ayam asiddho hetuḥ | śabdānām artheṣu[^2] vastutaḥ pratibandhābhāvāt | pratibaddhasvabhāvatā hi pratibandho ⟨|⟩ na ca sā nirnibandhanā sarveṣāṃ sarvatra pratibaddhasvabhāvatāprasaṅgāt | nibandhanaṃ cāsyās tādātmyatadutpattibhyām anyan nopapadyate[^3] | atatsvabhāvasyātadutpatteś ca tatrāpratibaddhasvabhāvatvāt | na ca[^4] śabdānāṃ bahirarthasvabhāvatāsti bhinnapratibhāsāvabodhaviṣayatvāt | nāpi śabdā bahirarthād upajā[^5]yante ⟨|⟩ artham antareṇāpi puruṣasyecchāpratibaddhavṛtteḥ {|} śabdasyotpādadarśanāt |
 
-nanu yogyatayaiva kiṃcit kvacit[^6] pratibaddhasvabhāvam upalabhyate | ya `[p. IB.2.10]` thā cakṣurindriyaṃ rūpe ⟨|⟩ cakṣuḥ khalu vyāpāryamāṇaṃ rūpam evopalambhayati | tathaite[^7] vaidikāḥ śabdāḥ tādātmyatadutpattiviyuktā api yogyatāmātreṇātīndriyam artham avabodhayiṣyanti[^8] | tat kathaṃ tādātmyatadutpattivirahamātreṇāpratibandho[^9] yeneyaṃ[^10] vyāpakānupalabdhiḥ sidhyed iti[^11] |
+nanu yogyatayaiva kiṃcit kvacit[^6] pratibaddhasvabhāvam upalabhyate | ya thā cakṣurindriyaṃ rūpe ⟨|⟩ cakṣuḥ khalu vyāpāryamāṇaṃ rūpam evopalambhayati | tathaite[^7] vaidikāḥ śabdāḥ tādātmyatadutpattiviyuktā api yogyatāmātreṇātīndriyam artham avabodhayiṣyanti[^8] | tat kathaṃ tādātmyatadutpattivirahamātreṇāpratibandho[^9] yeneyaṃ[^10] vyāpakānupalabdhiḥ sidhyed iti[^11] |
 
-naiṣa[^12] doṣaḥ | yataś cakṣurindriyam api rasādiparihāreṇa rūpa eva prakāśakatvena pratiniyataṃ tatkāryatvāt ⟨|⟩ rūpaṃ hi cakṣur upakaroti | na hi[^13] sattāmātreṇa cakṣū rūpaṃ prakāśayati | vyavahitasyāpi rūpopalabdhiprasaṅgāt | tasmād rūpād yogyadeśasaṃnihitāt tajjñānajananayogyatām āsādya cakṣū rūpavijñānam[^14] utpādayat tatkāryam iti vyaktam avasīyate | anyathā tadupakārānapekṣasya tasyāpi tatprakāśananiyamo nopapadya`[p. IA.2.10]` te | na hy anupakāryatvāviśeṣe[^15] cakṣū rūpasyaiva prakāśakaṃ na rasāder iti [^16]niyamo ghaṭām upaiti | ayam eva tarhi niyamaḥ kuto[^17] yad[^18] rūpeṇaiva cakṣur upakartavyaṃ na rasādineti |
+naiṣa[^12] doṣaḥ | yataś cakṣurindriyam api rasādiparihāreṇa rūpa eva prakāśakatvena pratiniyataṃ tatkāryatvāt ⟨|⟩ rūpaṃ hi cakṣur upakaroti | na hi[^13] sattāmātreṇa cakṣū rūpaṃ prakāśayati | vyavahitasyāpi rūpopalabdhiprasaṅgāt | tasmād rūpād yogyadeśasaṃnihitāt tajjñānajananayogyatām āsādya cakṣū rūpavijñānam[^14] utpādayat tatkāryam iti vyaktam avasīyate | anyathā tadupakārānapekṣasya tasyāpi tatprakāśananiyamo nopapadyate | na hy anupakāryatvāviśeṣe[^15] cakṣū rūpasyaiva prakāśakaṃ na rasāder iti [^16]niyamo ghaṭām upaiti | ayam eva tarhi niyamaḥ kuto[^17] yad[^18] rūpeṇaiva cakṣur upakartavyaṃ na rasādineti |
 
 yadi vastuvaśād eva rūpam upakaroti na rasādikaṃ hanta tarhi yathopakāryatvapratiniyamaḥ[^19] {|} svābhāvikaś[^20] cakṣuṣo[^21] rūpeṇa tathā śabdānām api svābhāvika evāstu bahirarthapratyāyananiyama iti |
 
-atrocyate | na cakṣuṣaḥ svābhāviko rūpopakāryatāpratiniyamaḥ[^22] | kasyacid vastunaḥ svābhāvikatvānupapatteḥ | tathā hi svābhāvikatvaṃ vastudharmasyābhyanujānānāḥ[^23] paryanuyoktavyaḥ[^24] | kiṃ svābhāvika iti svato bhavati | āhosvit parato bhavati[^25] | [^26]kiṃ vāhetuka eva | yadi tāvat[^27] svato bhavati tad asaṅgataṃ svātmani kriyāvirodhāt | athāhetukaḥ[^28] {|} tad ayu `[p. IB.2.11]` ktam | ahetor deśādiniyamāyogāt | tasmān na svābhāviko rūpopakāryatāpratiniyamaḥ cakṣuṣaḥ ⟨|⟩ kiṃnibandhanas tarhi ⟨|⟩ svahetupratibaddha iti brūmaḥ | cakṣuḥ khalu svahetunā janyamānaṃ tādṛśam eva janitaṃ yad rūpopakartavyam eva bhavati | rūpam api tādṛśam eva svahetunā janitaṃ yat tadupakārakasvabhāvam |
+atrocyate | na cakṣuṣaḥ svābhāviko rūpopakāryatāpratiniyamaḥ[^22] | kasyacid vastunaḥ svābhāvikatvānupapatteḥ | tathā hi svābhāvikatvaṃ vastudharmasyābhyanujānānāḥ[^23] paryanuyoktavyaḥ[^24] | kiṃ svābhāvika iti svato bhavati | āhosvit parato bhavati[^25] | [^26]kiṃ vāhetuka eva | yadi tāvat[^27] svato bhavati tad asaṅgataṃ svātmani kriyāvirodhāt | athāhetukaḥ[^28] {|} tad ayuktam | ahetor deśādiniyamāyogāt | tasmān na svābhāviko rūpopakāryatāpratiniyamaḥ cakṣuṣaḥ ⟨|⟩ kiṃnibandhanas tarhi ⟨|⟩ svahetupratibaddha iti brūmaḥ | cakṣuḥ khalu svahetunā janyamānaṃ tādṛśam eva janitaṃ yad rūpopakartavyam eva bhavati | rūpam api tādṛśam eva svahetunā janitaṃ yat tadupakārakasvabhāvam |
 
 śabdānām api sa svabhāvaḥ svahetupratibaddha eva[^29] yenaite bāhyārthāvyabhicāriṇa iti cet |
 
-na śakyam[^30] abhidātuṃ nityatvābhyupagamād vedavākyānām | athānityatvam[^31] abhyupagamyāyam ākṣepaḥ parihartum iṣyate {|} tad api duṣkaraṃ doṣāntaraprasaṅgāt | yadi svahetunaiva te niyatārthopadarśanaśaktimanto[^32] janitās tadāvyutpannasamayasyāpi svārtham avabodhayeyuḥ | yathā cakṣuḥ svaheto[^33] rūpaprakāśakam utpannaṃ sat prakāśayaty eva rūpam asaṅketa `[p. IA.2.11]`vido 'pi | na ca śabdād uccaritād api[^34] prāgapratītasamayasyāpy[^35] arthaviśeṣāvagamaḥ[^36] samasti | tasmān na svahetupratibaddhaś cakṣurāder[^37] iva śabdānām arthapratipādananiyama iti niścayaḥ |
+na śakyam[^30] abhidātuṃ nityatvābhyupagamād vedavākyānām | athānityatvam[^31] abhyupagamyāyam ākṣepaḥ parihartum iṣyate {|} tad api duṣkaraṃ doṣāntaraprasaṅgāt | yadi svahetunaiva te niyatārthopadarśanaśaktimanto[^32] janitās tadāvyutpannasamayasyāpi svārtham avabodhayeyuḥ | yathā cakṣuḥ svaheto[^33] rūpaprakāśakam utpannaṃ sat prakāśayaty eva rūpam asaṅketavido 'pi | na ca śabdād uccaritād api[^34] prāgapratītasamayasyāpy[^35] arthaviśeṣāvagamaḥ[^36] samasti | tasmān na svahetupratibaddhaś cakṣurāder[^37] iva śabdānām arthapratipādananiyama iti niścayaḥ |
 
 atha svahetubhir evāyam īdṛśas teṣāṃ datto[^38] niyogaḥ[^39] {|} yena te saṅketaviśeṣasahāyā eva kam apy artham avabodhayanti |
 
@@ -47,7 +43,7 @@ na tarhi saṅketaparāvṛttau[^40] padārthāntaravṛttayo bhaveyuḥ | yadi 
 
 atha tattatsaṅketāpekṣas tattadarthapratyāyanayogya evāyaṃ jāta iti ucyate |
 
-tad api na prastutopayogi | na hy evam asya prāmāṇyam avatiṣṭhate | yadā hi saṅketād[^43] anyapuruṣārthapratipādanam[^44] api saṃbhāvyata eva {|} tadā na `[p. IB.2.13]` śakyam upakalpayituṃ kim ayam abhimatasyaivārthasya dyotako na veti |
+tad api na prastutopayogi | na hy evam asya prāmāṇyam avatiṣṭhate | yadā hi saṅketād[^43] anyapuruṣārthapratipādanam[^44] api saṃbhāvyata eva {|} tadā na śakyam upakalpayituṃ kim ayam abhimatasyaivārthasya dyotako na veti |
 
 tarhi vācyavācakalakṣaṇaḥ arthaśabdayoḥ saṃbandho bhavisyati | tathā cāha
 
@@ -59,7 +55,7 @@ nanu tasya vāstavatve asaṅketavido 'py[^46] arthapratipattir[^47] bhaved ity 
 
 tataś ca nāsiddho hetuḥ |
 
-nāpi viruddho viparyayavyāptyabhāvāt[^53] | tadabhāvaś ca sapakṣe vṛttyupadarśanāt | na hi viruddhasya sādhyadharmavati[^54] dharmiṇi sadbhāvo yuktaḥ | sādhyaviparyayasya tatrābhāvāt[^55] | na ca vyāpakam antareṇa vyāpyasya saṃbhavaḥ | tatpracyutiprasaṅgat[^56] |{|} `[p. IA.2.13]` nāpy anaikāntiko 'yaṃ[^57] hetur viparyaye bādhakasadbhāvāt[^58] | prāmāṇyapratiṣedhe[^59] sādhye[^60] prāmāṇyam eva vipakṣaḥ | na ca tasmin pratibandhābhāvalakṣaṇo hetur asti | svaviruddhena pratibandhena vyāptatvāt | na khalv ayaṃ prādeśikaḥ pramāṇaśabdaḥ jñāneṣu nirnibandhana eva | sarvajñāneṣu pramāṇavyapadeśaprasaṅgāt[^61] | nibandhanaṃ ca svaviṣayapratibandhād anyan nopapadyate | tasmāt pramāṇasya pramāṇavyapadeśaviṣayatvaṃ svaviṣayapratibandhasadbhāvena[^62] vyāptam⟨|⟩ ato viruddhavyāptopalambhena[^63] vipakṣavyavacchedasiddher nānaikāntiko hetuḥ | na cānyo doṣaḥ saṃbhavī | tasmān nirastāśeṣadoṣeṇa hetunā yat prasiddhaṃ tad upādeyam eva satām iti |
+nāpi viruddho viparyayavyāptyabhāvāt[^53] | tadabhāvaś ca sapakṣe vṛttyupadarśanāt | na hi viruddhasya sādhyadharmavati[^54] dharmiṇi sadbhāvo yuktaḥ | sādhyaviparyayasya tatrābhāvāt[^55] | na ca vyāpakam antareṇa vyāpyasya saṃbhavaḥ | tatpracyutiprasaṅgat[^56] |{|} nāpy anaikāntiko 'yaṃ[^57] hetur viparyaye bādhakasadbhāvāt[^58] | prāmāṇyapratiṣedhe[^59] sādhye[^60] prāmāṇyam eva vipakṣaḥ | na ca tasmin pratibandhābhāvalakṣaṇo hetur asti | svaviruddhena pratibandhena vyāptatvāt | na khalv ayaṃ prādeśikaḥ pramāṇaśabdaḥ jñāneṣu nirnibandhana eva | sarvajñāneṣu pramāṇavyapadeśaprasaṅgāt[^61] | nibandhanaṃ ca svaviṣayapratibandhād anyan nopapadyate | tasmāt pramāṇasya pramāṇavyapadeśaviṣayatvaṃ svaviṣayapratibandhasadbhāvena[^62] vyāptam⟨|⟩ ato viruddhavyāptopalambhena[^63] vipakṣavyavacchedasiddher nānaikāntiko hetuḥ | na cānyo doṣaḥ saṃbhavī | tasmān nirastāśeṣadoṣeṇa hetunā yat prasiddhaṃ tad upādeyam eva satām iti |
 
 *vedāprāmāṇyasiddhiḥ kṛtiḥ paṇḍitajitāreḥ ||*
 

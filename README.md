@@ -57,7 +57,8 @@ texts/
 ├── devanagari/         texts in Devanāgarī (41)
 └── romanized/          texts in IAST: 42 as edited, and 31 transliterated from the Devanāgarī texts
 data/manifest.json      the texts converted: SARIT file, title, category, buddhist, language
-src/sarit/              the converter (Python, run with uv)
+src/sarit/              the converter (Python, run with uv); readable.py holds the layout rules shared with
+                        the other MEOBTIS source repositories
 ```
 
 Each Markdown file begins with YAML front matter:
@@ -69,7 +70,7 @@ buddhist: true                            # false for texts on other subjects
 language: sa                              # sa, pra (Prakrit), braj or avadhi
 sarit_id: jitari-nairatmyasiddhi          # file name in SARIT-corpus, without .xml
 source_url: https://github.com/sarit/SARIT-corpus/blob/<commit>/jitari-nairatmyasiddhi.xml
-script: romanized                         # or devanagari
+script: iast                              # or deva
 author: Jitāri
 source_edition: …                         # the printed edition the text was keyed from
 contributors: […]                         # data entry and encoding, from the SARIT header
@@ -87,7 +88,7 @@ file says so in its front matter:
 
 ```yaml
 sarit_id: jitari-jatinirakrti-iast        # the Devanāgarī text's id, with -iast
-script: romanized
+script: iast
 transliterated_from: texts/devanagari/Tarkabhāṣā.md
 transliteration:
   tool: Aksharamukha 2.3
@@ -95,8 +96,10 @@ transliteration:
   to: IAST
 ```
 
-Only Devanāgarī characters are transliterated. Markdown, editorial marks, page numbers, numbers and Latin text (for example
-the German or English notes) are unchanged, and the structure of the file stays the same, line for line. Three conventions:
+Only Devanāgarī characters are transliterated. Markdown, editorial marks, Latin digits and Latin text (for example the
+German or English notes) are unchanged, and the structure of the file stays the same, line for line (a number that would
+open a Markdown list once in Latin digits is escaped). A vowel sign that an editorial mark separates from its consonant is
+written as the vowel (`क⟨ा⟩` is *k⟨ā⟩*). Three conventions:
 the dandas `।` and `॥` are written `|` and `||` (as in GRETIL and DSBC; Aksharamukha's own output would be `.` and `..`); the
 abbreviation sign `॰` is written `°` (as in SARIT's own IAST texts); and a nukta is dropped, because in Sanskrit texts it is a
 typing artefact (`गौड़` is *gauḍa*, `गाढ़` *gāḍha*).
@@ -110,30 +113,56 @@ To check that Aksharamukha follows the usual IAST conventions, I compared it wit
 edition, the transliterated Devanāgarī agrees with the romanised edition word for word in the median case (0.999, ignoring
 spelling of nasals and punctuation). Differences come from the two editions being keyed independently.
 
-## Conversion conventions
+## Markdown layout
 
-TEI is richer than Markdown. The conversion keeps the text readable and keeps what a reader needs to cite it:
+The files are written to be read as they stand, in the same way in every MEOBTIS source repository:
 
-- **Verses** (`lg`, `l`) keep their lines, using Markdown hard breaks; a caesura is a space.
+- A title, headings for chapters and sections, one paragraph per line, and one verse line per line with a blank line
+  between stanzas.
+- Section and verse numbers are kept. Line numbers, printed page numbers and manuscript folio numbers are left out;
+  cite from the printed edition or the source.
+- Words divided at a line end are joined.
+- Ordinary Markdown: signs in the text that Markdown would read as markup are escaped with a backslash.
+
+## Conversion
+
+```bash
+uv run sarit convert
+```
+
+converts every text in `data/manifest.json` from the SARIT TEI XML in `data/raw/` to `texts/`, writes the IAST versions and
+the catalogue (see Usage below for fetching the corpus). Specific to SARIT:
+
+- **Verses** (`lg`, `l`) keep their lines; a caesura is a space. Verses that the TEI marks only as paragraphs or line breaks
+  are set as verse when their syllables scan (`src/sarit/meter.py`); a paragraph that merely ends in a verse number, as
+  commentary does, stays prose.
 - **Base-text quotations** (`quote`), such as the root verses of a commentary, are blockquotes (`>`).
 - **Speeches** in plays (`sp`) have the speaker in bold and stage directions in italics.
-- **Notes** (`note`: variant readings, parallels, the editor's remarks) are Markdown footnotes (`[^1]`). The same goes for
-  critical apparatus (`app`, `rdg`): the lemma stays in the text and the other readings are a footnote. When the editor
-  corrected a reading (`choice` with `sic` and `corr`, or `subst`), the corrected reading is shown and the original is a
-  footnote starting `sic:` or `del.:`.
+- **Footnotes** (`[^1]`) hold notes, the readings and notes of the critical apparatus (the lemma stays in the text), and
+  alternative spellings: when the editor corrected a reading (`choice`, `subst`), the corrected one is shown and the other is
+  a footnote starting `sic:`, `orig.:`, `abbr.:` or `del.:`. References printed as superscripts are footnotes too. A note
+  inside a note is given in parentheses. An apparatus printed apart from the text stays where it is, one entry per paragraph.
 - **Editorial marks**: text supplied by the editor is in ⟨angle brackets⟩ and text the editor considers surplus is in
   {braces}. `[…]` marks a gap.
-- **Page breaks** of the base edition (the one with most page breaks in the file) are marked `[p. n]`. Folio breaks of
-  manuscripts, and line breaks, are omitted; a word split across a line break is joined.
-- **Headings** follow the `div`/`head` structure. Tables become Markdown tables.
-- The text's own characters are kept as they are, except that Markdown and HTML control characters are escaped.
-- Whether a text is `devanagari` or `romanized` is decided from its characters, not from its `xml:lang`: some Devanāgarī
-  texts in SARIT carry no language tag.
+- **Numbers**: where SARIT's reference code (`Ca.1.1.3ab`, `CMP02.080/`, `[YS 1.2]`, a sūtra label) is the only carrier of a
+  verse or section number, the number is written once at the end of the verse or section, in the text's own danda
+  (`// 1.1.3 //`); a verse spread over two numbers gets a range (`|| 7.7–8 ||`). Where the number is already printed there,
+  the code is dropped. A second numbering is kept after it (`[M 61]` in the Manusmṛti for Medhātithi's verse, `(5-3-2)` in the
+  Siddhāntakaumudī for the Aṣṭādhyāyī sūtra). The rules for each text are in `PROFILES` in `src/sarit/converter.py`.
+- **Left out**: page and folio breaks, folio marks printed in the text, margin notes giving the pages of an edition or
+  translation, electronic line labels, and the code that opens a variant note.
+- **Divided words** are joined where the TEI says so (`break="no"`, `type="hyphen"`, or a manuscript line mark typed
+  without spaces, in the texts listed in `INSIDE_WORD_MARKS`). A hyphen at a line end is removed unless the text writes that
+  compound with a hyphen. Any other line break is a space, unless the second part cannot begin a word (a vowel sign; in
+  Devanāgarī also *-ti*, *-tyādi* and the like). Many manuscript line marks in the *Vādanyāyaṭīkā* have spaces round them
+  although they fall inside words, and most of those words stay divided.
+- **Headings** follow the `div`/`head` structure. Tables and lists stay tables and lists.
+- Very long paragraphs are broken after a sentence.
+- Whether a text is `deva` or `iast` is decided from its characters, not from its `xml:lang`: some Devanāgarī texts in
+  SARIT carry no language tag.
 
-For every text, the letters in the Markdown file agree with the letters in the TEI text to within about 1%, which is a check
-that nothing was lost (the difference is mainly manuscript folio markers and ignored elements). What is **not** carried over:
-manuscript descriptions and other header material beyond the fields above (see the TEI XML), and the precise layout of the
-printed edition.
+What is **not** carried over: manuscript descriptions and other header material beyond the front-matter fields, and the layout
+of the printed edition (see the TEI XML).
 
 ## Usage
 

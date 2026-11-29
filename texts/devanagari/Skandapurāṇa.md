@@ -5,18 +5,15 @@ buddhist: false
 language: sa
 sarit_id: skandapurana
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/skandapurana.xml
-script: devanagari
-source_edition: 'Adriaensen, R., H.T. Bakker and H. Isaacson (ed.). The Skandapurāṇa. Vol. I. Adhyāyas
-  1-25. Critically Edited with Prolegomena and English Synopsis. Groningen: Egbert Forsten, 1998'
+script: deva
+source_edition: 'Adriaensen, R., H.T. Bakker and H. Isaacson (ed.). The Skandapurāṇa. Vol. I. Adhyāyas 1-25. Critically Edited with Prolegomena and English Synopsis. Groningen: Egbert Forsten, 1998'
 contributors:
 - 'Conversion from the original TeX-files: Peter Pasedach'
 funder: NWO
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
 ---
 
 # Skandapurāṇa
@@ -6158,7 +6155,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 भद्रकाल्या सहाशु त्वमेतत्कृत्यं गणेश्वर || १९ ||
 
 ततो ऽस्य भगवान्देवो गणेशान्कामरूपिणः |  
-- - - - - - - - - - - - - - - - || २० ||
+\- - - - - - - - - - - - - - - - || २० ||
 
 पस्पर्श बाहुं सम्यक्तु तस्मिञ्जाता महाबलाः |  
 कोट्यस्ता नवतिश्चैव शतं चैव तदा प्रभोः |  
@@ -6786,8 +6783,8 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 सापि तत्कार्यकरणे नियुक्ता ब्रह्मणा स्वयम् |  
 † उद्ववाह सदेवेशा सदोद्युक्ता त्वया मया† || १९९ ||
 
-- - - - - - - - - - - - - - - - |  
-- - - - - - - - - - - - - - - - || २०० ||
+\- - - - - - - - - - - - - - - - |  
+\- - - - - - - - - - - - - - - - || २०० ||
 
 य इमं दक्षयज्ञस्य विध्वंसनमनुत्तमम् |  
 भद्रेश्वरप्रतिष्ठां च दक्षानुग्रहमेव च || २०१ ||
@@ -7297,7 +7294,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 देव्युवाच |
 
 त्वं गुरुः सर्वलोकस्य पूज्यो भर्ता ममैव च |  
-- - - - - - - - - - - - - - - - || ९ ||
+\- - - - - - - - - - - - - - - - || ९ ||
 
 इति तेनेष्टवचसा तुष्टो देव्याः पिनाकधृक् |  
 वरेण च्छन्दयामास तयैषो ऽभ्यर्थितो वरः || १० ||
@@ -10196,7 +10193,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 शुश्रूषितः पुरा विप्रैर्युष्माभिरहमादरात् |  
 कर्मणा तेन चेदानीम् - - - - - - - - || ३८ ||
 
-- - - - - - - - गोवध्याकृतशापिताः |  
+\- - - - - - - - गोवध्याकृतशापिताः |  
 व्याधत्वमिह सम्प्राप्ताः कुत्सितं हिंस्रवृत्तिमत् || ३९ ||
 
 सा च गौः पितृकार्येण भक्षिता वो न हिंसया |  
@@ -10297,7 +10294,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 
 प्रोवाच न भयं ते ऽस्ति ब्रह्मवध्या कुतस्तव |  
 जात्यन्तरशतं गत्वा - - - - - - - - |  
-- - - - - - - - दृष्टमेतत्स्वयम्भुवा || ७१ ||
+\- - - - - - - - दृष्टमेतत्स्वयम्भुवा || ७१ ||
 
 ततो ऽहं परया भक्त्या पितृशुश्रूषणे रतः |  
 अनया भार्यया सार्धं स्थितो वै बहुलाः समाः || ७२ ||
@@ -10596,7 +10593,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 कथयन्ति हि तां देवाः सिद्धाश्च सह चारणैः |  
 असमा रूपतो ऽन्याभिस्त्रिषु लोकेषु भामिनी || ५४ ||
 
-- - - - - - - - - - - - - - - - |  
+\- - - - - - - - - - - - - - - - |  
 न च तस्याः शुभापाङ्ग्या अन्तरं स बुबोध ह |  
 यस्मिन्काले भवेत्तस्या विरहः पतिना सह || ५५ ||
 
@@ -12685,7 +12682,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are fo
 विचरिष्यसि लोकांस्त्वं सर्वत्राप्रतिघातिनी || ३४ ||
 
 इमाश्च देवताः सर्वास्त्वत्प्रसादादनिन्दिते |  
-- - - - - - - - - - - - - - - - || ३५ ||
+\- - - - - - - - - - - - - - - - || ३५ ||
 
 भक्त्या बल्युपहारैश्च पूजयिष्यन्ति मानवाः |  
 वरदा चापि भक्तानां भविष्यसि सदानघे || ३६ ||

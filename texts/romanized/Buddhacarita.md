@@ -5,21 +5,17 @@ buddhist: true
 language: sa
 sarit_id: asvaghosa-buddhacarita
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/asvaghosa-buddhacarita.xml
-script: romanized
+script: iast
 author: Aśvaghoṣa
-source_edition: 'E. H. Johnston (ed.). The Buddhacarita: Or, Acts of the Buddha. Part I -- Sanskrit Text.
-  Calcutta: Baptist Mission Press, 1935 (Panjab University Oriental Publications No. 31)'
+source_edition: 'E. H. Johnston (ed.). The Buddhacarita: Or, Acts of the Buddha. Part I -- Sanskrit Text. Calcutta: Baptist Mission Press, 1935 (Panjab University Oriental Publications No. 31)'
 contributors:
 - 'Creation of machine-readable version.: Peter Schreiner'
 copyright: Copyright 2017-2018 SARIT and Peter Schreiner
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
-note: 'Peter Schreiner''s machine-readable version of Johnston''s edition, coded for linguistic analysis:
-  markers inside the words (`X(C … C)`, `*`, `+`) are kept as they are in SARIT.'
+note: 'Peter Schreiner''s machine-readable version of Johnston''s edition, coded for linguistic analysis: markers inside the words (`X(C … C)`, `*`, `+`) are kept as they are in SARIT.'
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
 ---
 
 # Buddhacarita
@@ -110,7 +106,7 @@ vaiḍūrya+pāde śayane śayānam |
 yad+gauravāt kāñcana+padma+hastā\* |  
 yakṣa+adhipāḥ saṃparivārya tasthuḥ ||1.17|
 
-(\[\[xxxxxś\*\] ca Cmāyā+tanū+jasya )diva+okasaḥ khe |  
+([[xxxxxś\*] ca Cmāyā+tanū+jasya )diva+okasaḥ khe |  
 yasya prabhāvāt praṇataiḥ śirobhiḥ |  
 ādhārayan pāṇdaram ātapa+traṃ\* |  
 bodhāya jepuḥ parama+āśiṣaś\* ca ||1.18|
@@ -143,9 +139,9 @@ yasmin kriyās\* tīrthae\* iva pracakruḥ ||1.23|
 dharma+arthibhir\* bhūta+gaṇaiś\* ca divyais\* |  
 tad+darśana+arthaṃ\* (vanam āpupūre Cbalam āpa pūraḥ )|  
 kautūhalena\*eva ca pāda+(pebhyaḥ Cpaiś\* ca )|  
-(puṣpāṇy\* a+kāle \*api \[\[xxxxx\]\] Cprapūjayām āsa sa+gandha+puṣ.paiḥ )||1.24|
+(puṣpāṇy\* a+kāle \*api [[xxxxx]] Cprapūjayām āsa sa+gandha+puṣ.paiḥ )||1.24|
 
-\[\[xxxx\]\] |  
+[[xxxx]] |  
 nidarśanāny\* atra ca no\* nibodha ||1.40|
 
 yad\* rāja+śāstraṃ\* bhṛgur\* aṅgirā\* vā |  
@@ -393,7 +389,7 @@ sa+jana+padaṃ\* kapila+āhvayaṃ\* puraṃ\* tat |
 dhana+da+puram iva\*apsaraso\* \*avakīrṇaṃ\* |  
 muditam abhūn\* nala+(kūbara+Ckūvara+)prasūtau ||1.89|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye bhagavat+prasūtir\* nāma prathamaḥ sargaḥ |1|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye bhagavat+prasūtir\* nāma prathamaḥ sargaḥ |1|]]*
 
 ## ⟨dvitīyaḥ sargaḥ |2|⟩
 
@@ -677,7 +673,7 @@ viṣaya+sukha+rasa+jñā\* jagmur\* utpanna+putrāḥ |
 ata\* upacita+karmā rūḍha+mūle \*api hetau |  
 sa\* ratim upasiṣeve bodhim (āpan\* na yāvat Cāpanna+yāvat )||2.56|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye \*antaḥ+pura+vihāro\* nāma dvitīyaḥ sargaḥ |2|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye \*antaḥ+pura+vihāro\* nāma dvitīyaḥ sargaḥ |2|]]*
 
 ## ⟨tṛtīyaḥ sargaḥ |3|⟩
 
@@ -954,7 +950,7 @@ sūtaḥ kumāraś\* ca dadarśa na\*anyaḥ ||3.54|
 atha\*abravīd\* rāja+sutaḥ sa sūtaṃ\* |  
 naraiś\* caturbhir\* hriyate ka\* eṣaḥ |  
 dīnair\* manuṣyair anugamyamāno\* |  
-(\[\[x\]\] bhūṣitaś\* ca\*apy\* Cyo\* bhūṣito\* \*a+śvāsy-\* )avarudyate ca ||3.55|
+([[x]] bhūṣitaś\* ca\*apy\* Cyo\* bhūṣito\* \*a+śvāsy-\* )avarudyate ca ||3.55|
 
 tataḥ sa\* śuddha+ātmabhir\* eva devaiḥ |  
 śuddha+adhivāsair\* abhibhūta+cetāḥ |  
@@ -1006,7 +1002,7 @@ tato\* balād\* vanam (atinīyate Cabhinīyate )sma tat |
 vara+apsaro+(vṛtam Cnṛtyam )alakā+adhipa+ālayaṃ\* |  
 nava+vrato\* munir\* iva vighna+kātaraḥ ||3.65|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye saṃvega+utpattir\* nāma tṛtīyaḥ sargaḥ |3|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye saṃvega+utpattir\* nāma tṛtīyaḥ sargaḥ |3|]]*
 
 ## ⟨caturthaḥ sargaḥ |4|⟩
 
@@ -1333,7 +1329,7 @@ na śiśye tāṃ\* rātriṃ\* hṛdaya+gata+śalyo\* gaja\* iva |
 atha śrānto\* mantre bahu+vi+vidha+mārge sa+sacivo\* |  
 na so\* \*anyat kāmebhyo\* niyamanam apaśyat suta+mateḥ ||4.103|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye strī+vighātano\* nāma caturthaḥ sargaḥ |4|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye strī+vighātano\* nāma caturthaḥ sargaḥ |4|]]*
 
 ## ⟨pañcamaḥ sargaḥ |5|⟩
 
@@ -1772,7 +1768,7 @@ sa\* tu vicaran\* manasi\*iva codyamānaḥ |
 aruṇa+paruṣa+(tāram antarikṣaṃ\* Cbhāram antarīkṣaṃ\* )|  
 (sa\* ca su+bahūni Csarasa+bahūni )jagāma yojanāni ||5.87|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye \*abhiniṣkramaṇo\* nāma pañcamaḥ sargaḥ |5|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye \*abhiniṣkramaṇo\* nāma pañcamaḥ sargaḥ |5|]]*
 
 ## ⟨ṣaṣṭhaḥ sargaḥ |6|⟩
 
@@ -2006,7 +2002,7 @@ kva+cit pracaskhāla papāta ca kva+cit |
 ato\* vrajan bhakti+vaśena duḥkhitaś\* |  
 cacāra bahvīr\* (avasaḥ Ca+vaśaḥ )pathi kriyāḥ ||6.68|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye chandaka+(nivartano\* Cnivartanaṃ\* )nāma ṣaṣṭhaḥ sargaḥ |6|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye chandaka+(nivartano\* Cnivartanaṃ\* )nāma ṣaṣṭhaḥ sargaḥ |6|]]*
 
 ## ⟨saptamaḥ sargaḥ |7|⟩
 
@@ -2300,7 +2296,7 @@ tam ṛṣi+janaṃ\* pratinandya niryayau |
 vidhivad\* anuvidhāya te \*api taṃ\* |  
 praviviśur\* āśramiṇas\* tapo+vanam ||7.58|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye tapo+vana+praveśo\* nāma saptamaḥ sargaḥ |7|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye tapo+vana+praveśo\* nāma saptamaḥ sargaḥ |7|]]*
 
 ## ⟨aṣṭamaḥ sargaḥ |8|⟩
 
@@ -2739,7 +2735,7 @@ yayatur\* amātya+puro+hitau vanaṃ\* tat |
 kṛtam iti sa+vadhū+janaḥ sa+dāro\* |  
 nṛ+patir\* api pracakāra śeṣa+kāryam ||8.87|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye \*antaḥ+pura+vilāpo\* nāma\*aṣṭamaḥ sargaḥ |8|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye \*antaḥ+pura+vilāpo\* nāma\*aṣṭamaḥ sargaḥ |8|]]*
 
 ## ⟨navamaḥ sargaḥ |9|⟩
 
@@ -2841,7 +2837,7 @@ prāpto\* gṛha+sthair\* api mokṣa+dharmaḥ ||9.19|
 dhruva+anujau yau bali+vajra+bāhū |  
 vaibhrājam āṣāḍham atha\*anti+devam |  
 videha+rājaṃ\* janakaṃ\* tathā\*eva |  
-(\[\[xx\]\] drumaṃ\* Cpāka+drumaṃ\* )sena+jitaś\* ca rājñaḥ ||9.20|
+([[xx]] drumaṃ\* Cpāka+drumaṃ\* )sena+jitaś\* ca rājñaḥ ||9.20|
 
 etān gṛha+sthān nṛ+patīn avehi |  
 naiḥśreyase dharma+vidhau vinītān |  
@@ -2879,7 +2875,7 @@ tyaktāṃ\* gajena\*iva vane kareṇum |
 trātuṃ\* vadhūm arhasi darśanena ||9.27|
 
 ekaṃ\* sutaṃ\* bālam an+arha+duḥkhaṃ\* |  
-(saṃtāpam antar+gatam udvahantam Csaṃtāpa+saṃtapta \[\[x x\]\])|  
+(saṃtāpam antar+gatam udvahantam Csaṃtāpa+saṃtapta [[x x]])|  
 taṃ\* rāhulaṃ\* mokṣaya bandhu+śokād\* |  
 rāhu+upasargād\* iva pūrṇa+candram ||9.28|
 
@@ -2924,7 +2920,7 @@ gatvā\*api tatra\*apy\* a+paratra gacchaty\* |
 evaṃ\* (jane tyāgini Cjano\* yogini )ko\* \*anurodhaḥ ||9.36|
 
 yadā ca garbhāt prabhṛti (pravṛttaḥ Cprajānāṃ\* )|  
-(sarvāsv\* avasthāsu vadhāya C\[\[xx\]\] nubadhāya )mṛtyuḥ |  
+(sarvāsv\* avasthāsu vadhāya C[[xx]] nubadhāya )mṛtyuḥ |  
 kasmād\* a+kāle vana+saṃśrayaṃ\* me |  
 putra+priyas\* (tatra+bhavān Ctatra bhavān )avocat ||9.37|
 
@@ -2945,7 +2941,7 @@ sa+udvegatā yatra madaḥ śramaś\* ca |
 
 jāmbūnadaṃ\* harmyam iva pradīptaṃ\* |  
 viṣeṇa saṃyuktam iva\*uttama+annam |  
-grāha+ākulaṃ\* (ca\*ambv\* iva sāra+vindaṃ\* Cca sthitaṃ\* \[\[xx\]\] )|  
+grāha+ākulaṃ\* (ca\*ambv\* iva sāra+vindaṃ\* Cca sthitaṃ\* [[xx]] )|  
 ((Crājyaṃ\* hi ramyaṃ\* vyasana+āśrayaṃ\* ca C))||9.41|
 
 ((Citthaṃ\* ca rājyaṃ\* na sukhaṃ\* na dharmaḥ C))|  
@@ -3153,7 +3149,7 @@ pracchannāṃś\* cara+puruṣāñ\* \*chucīn vidhāya |
 rājānaṃ\* priya+suta+lālasaṃ\* nu gatvā |  
 drakṣyāvaḥ katham iti jagmatuḥ kathaṃ+cit ||9.82|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye kumāra+anveṣaṇo\* nāma navamaḥ sargaḥ |9|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye kumāra+anveṣaṇo\* nāma navamaḥ sargaḥ |9|]]*
 
 ## ⟨daśamaḥ sargaḥ |10|⟩
 
@@ -3362,7 +3358,7 @@ yaḥ samyag\* vala+bhid\* iva (bruvan babhāse Cdhruvaṃ\* babhāṣe )|
 tac\* \*chrutvā na sa\* (vicacāla Cvicacāra )rāja+sūnuḥ |  
 kailāso\* girir\* iva na+eka+citra+sānuḥ ||10.41|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye \*aśva+ghoṣa+kṛte śreṇya+abhigamano\* nāma daśamaḥ sargaḥ |10|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye \*aśva+ghoṣa+kṛte śreṇya+abhigamano\* nāma daśamaḥ sargaḥ |10|]]*
 
 ## ⟨ekā+daśaḥ sargaḥ |11|⟩
 
@@ -3731,7 +3727,7 @@ tataḥ sa\* vaiśvaṃtaram āśramaṃ\* yayau |
 parivrajantaṃ\* (tam udīkṣya Csamudīkṣya )vismito\* |  
 nṛ+po\* \*api (vavrāja puriṃ\* giri+vrajam Cca prāpur\* imaṃ\* giriṃ\* vrajan )||11.73|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye (C\*aśva+ghoṣa+kṛte C)kāma+vigarhaṇo\*nāma\*ekā+daśaḥ sargaḥ |11|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye (C\*aśva+ghoṣa+kṛte C)kāma+vigarhaṇo\*nāma\*ekā+daśaḥ sargaḥ |11|]]*
 
 ## ⟨dvā+daśaḥ sargaḥ |12|⟩
 
@@ -3831,7 +3827,7 @@ viṣayeṣv\* an+abhiṣvaṅga |so\* \*abhiṣvaṅga\* iti smṛtaḥ ||12.31
 mama\*idam aham asya\*iti |yad\* duḥkham abhimanyate |  
 vijñeyo\* \*abhyavapātaḥ sa\* |saṃsāre yena pātyate ||12.32|
 
-ity\* a+(vidyāṃ\* Cvidyā )hi (vidvān sa\* Cvidvāṃsaḥ \[??\] )|pañca+(parvāṃ\* Cparvā )samīhate |  
+ity\* a+(vidyāṃ\* Cvidyā )hi (vidvān sa\* Cvidvāṃsaḥ [??] )|pañca+(parvāṃ\* Cparvā )samīhate |  
 tamo\* mohaṃ\* mahā+mohaṃ\* |tāmisra+dvayam eva ca ||12.33|
 
 tatra\*ālasyaṃ\* tamo\* viddhi |mohaṃ\* mṛtyuṃ\* ca janma ca |  
@@ -4005,8 +4001,8 @@ bheje gayasya rāja+ṛṣer\* |nagarī+saṃjñam āśramam ||12.89|
 atha nairañjanā+tīre |śucau śuci+parākramaḥ |  
 cakāra vāsam eka+anta+ |(vihāra+abhiratir\* C(vihāra+abhivratī )muniḥ ||12.90|
 
-((C\[\[xxx\]\] tat+pūrvaṃ\* |pañca+indriya+vaśa+uddhatān | C))  
-((Ctapaḥ \[\[xx\]\] vratino\* bhikṣūn pañca niraikṣata C))||12.91|
+((C[[xxx]] tat+pūrvaṃ\* |pañca+indriya+vaśa+uddhatān | C))  
+((Ctapaḥ [[xx]] vratino\* bhikṣūn pañca niraikṣata C))||12.91|
 
 (te ca\*upatasthur\* Cpañca\*upatasthur\* )dṛṣṭvā\*atra |bhikṣavas\* taṃ\* mumukṣavaḥ |  
 puṇya+arjita+dhana+ārogyam |indriya+arthā\* iva\*īśvaram ||12.92|
@@ -4110,7 +4106,7 @@ tato\* yayur\* mudam a+tulāṃ\* diva+okaso\* |
 na sasvanur\* vana+taravo\* \*anila+āhatāḥ |  
 kṛta+āsane bhagavati (niścita+ātmani Cniś+cala+ātmani )||12.121|
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye (C\*aśva+ghoṣa+kṛte C)\*arāḍa+darśano\* nāma dvā+daśaḥ sargaḥ |12|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye (C\*aśva+ghoṣa+kṛte C)\*arāḍa+darśano\* nāma dvā+daśaḥ sargaḥ |12|]]*
 
 ## ⟨trayo+daśaḥ sargaḥ |13|⟩
 
@@ -4156,7 +4152,7 @@ viṣajya savyaṃ\* karam āyudha+agre |
 
 uttiṣṭha bhoḥ kṣatriya mṛtyu+bhīta |  
 (cara sva+dharmaṃ\* Cvarasva dharmaṃ\* )tyaja mokṣa+dharmam |  
-(bāṇaiś\* Cvāṇaiś\* )ca (yajñaiś\* ca C\[\[xxx\]\] )vinīya (lokaṃ\* Clokān )|  
+(bāṇaiś\* Cvāṇaiś\* )ca (yajñaiś\* ca C[[xxx]] )vinīya (lokaṃ\* Clokān )|  
 (lokāt padaṃ\* Clokān parān )prāpnuhi vāsavasya ||13.9|
 
 panthā hi niryātum ayaṃ\* yaśasyo\* |  
@@ -4479,7 +4475,7 @@ Xdiśaḥ praseduḥ prababhau niśā+karaḥ |
 Xdivo\* nipetur\* bhuvi puṣpa+vṛṣṭayo\* |  
 Xrarāja yoṣā\*iva vi+kalmaṣā niśā | C)
 
-*\[\[iti (Cśrī+C)buddha+carite mahā+kāvye \*aśva+ghoṣa+kṛte māra+vijayo\* nāma trayo+daśaḥ sargaḥ |13|\]\]*
+*[[iti (Cśrī+C)buddha+carite mahā+kāvye \*aśva+ghoṣa+kṛte māra+vijayo\* nāma trayo+daśaḥ sargaḥ |13|]]*
 
 ## ⟨caturdaśaḥ sargaḥ |14|⟩
 
@@ -4578,7 +4574,7 @@ sarvathā (śibivad\* Cśivivad\* )dadyāc\* |\*charīra+avayavān api ||14.30|
 ime \*anye (naraka+prakhye Cnarakaṃ\* prāpya )|garbha+saṃjñe \*a+śuci+hrade |  
 upapannā\* manuṣyeṣu |duḥkham archanti jantavaḥ ||14.31|
 
-\[\[xxxxxx\]\] [^13]
+[[xxxxxx]] [^13]
 
 [^1]: Verse 1.9 corresponds to 1.25 in ed. Cowell.
 [^2]: sic; wrong sandhi in EHJ

@@ -5,18 +5,15 @@ buddhist: false
 language: sa
 sarit_id: astavakragita
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/astavakragita.xml
-script: romanized
-source_edition: Aṣṭāvakra-Gītā bhāṣā-ṭīkā sahita. Ṭīkākāra Rāyabahādura Bābū Jālimasimha. Tejakumāra-Pres,
-  Bukaḍipo, 1971
+script: iast
+source_edition: Aṣṭāvakra-Gītā bhāṣā-ṭīkā sahita. Ṭīkākāra Rāyabahādura Bābū Jālimasimha. Tejakumāra-Pres, Bukaḍipo, 1971
 contributors:
 - 'Creation of machine-readable version.: Suryansu Ray'
 copyright: Copyright Suryansu Ray 2012
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
 ---
 
 # Aṣṭāvakragītā
@@ -64,7 +61,8 @@ kiṃvadantīha satyeyaṃ yā matiḥ sā gatirbhavet||1|11||
 
 ātmā sākṣī vibhuḥ pūrṇa eko muktaścidakriyaḥ|
 
-asaṅgo niḥspṛhaḥ śānto bhramātsaṃsāravāniva||1|12||  
+asaṅgo niḥspṛhaḥ śānto bhramātsaṃsāravāniva||1|12||
+
 kūṭasthaṃ bodhamadvaitamātmānaṃ paribhāvaya|  
 ābhāso+ahaṃ bhramaṃ muktvā bhāvaṃ bāhyamathāntaram||1|13||
 
@@ -616,7 +614,7 @@ samādhānāsamādhānahitāhitavikalpanāḥ|
 śūnyacitto na jānāti kaivalyamiva saṃsthitaḥ||17|18||
 
 nirmamo nirahaṃkāro na kiñciditi niścitaḥ|  
-antargalitasarvāśaḥ kurvannapi na lipyate \[ karoti na \]||17|19||
+antargalitasarvāśaḥ kurvannapi na lipyate [ karoti na ]||17|19||
 
 manaḥprakāśasaṃmohasvapnajāḍyavivarjitaḥ|  
 daśāṃ kāmapi saṃprāpto bhavedgalitamānasaḥ||17|20||
@@ -908,7 +906,8 @@ supto+api na suṣuptau ca svapne+api śayito na ca|
 jāgare+api na jāgarti dhīrastṛptaḥ pade pade||18|94||
 
 jñaḥ sacinto+api niścintaḥ sendriyo+api nirindriyaḥ|  
-sabuddhirapi nirbuddhiḥ sāhaṃkāro+anahaṃkṛtiḥ||18|95|||  
+sabuddhirapi nirbuddhiḥ sāhaṃkāro+anahaṃkṛtiḥ||18|95|||
+
 na sukhī na ca vā duḥkhī na virakto na saṅgavān|  
 na mumukṣurna vā mukto na kiñcinna ca kiñcana||18|96||
 
@@ -998,4 +997,4 @@ kva cāsti puruṣārtho vā nirupādheḥ śivasya me||20|13||
 kva cāsti kva ca vā nāsti kvāsti caikaṃ kva ca dvayam|  
 bahunā+atra kimuktena kiñcinnottiṣṭhate mama||20|14||
 
-***||iti śrīmadaṣṭāvakragītā||***
+*|**|iti śrīmadaṣṭāvakragītā|**|*

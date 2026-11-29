@@ -5,10 +5,9 @@ buddhist: false
 language: pra
 sarit_id: pravarasena-setubandha
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pravarasena-setubandha.xml
-script: romanized
+script: iast
 author: Pravarasena
-source_edition: 'Siegfried Goldschmidt (ed.). Râvaṇavaha oder Setubandha. Strassburg / London: Karl J.
-  Trübner / Trübner & Co, 1880'
+source_edition: 'Siegfried Goldschmidt (ed.). Râvaṇavaha oder Setubandha. Strassburg / London: Karl J. Trübner / Trübner & Co, 1880'
 contributors:
 - 'Creation of machine-readable text up to verse 4.10: Eszter Berki'
 - 'Creation of machine-readable from verse 4.11, proofreading, markup: Dániel Balogh'
@@ -18,14 +17,10 @@ licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/
 note: Maharashtri Prakrit.
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
 ---
 
 # Setubandha (Rāvaṇavaha)
-
-`[p. 1]`
 
 ## paḍhumo āsāsao
 
@@ -56,8 +51,6 @@ joṇhā-kallolā via sasi-dhavalāsu raaṇīsu hasia-ccheā
 
 ṇaṭṭārambha-kkhuhiā jassa bhaübbhanta-maccha-pahaa-jala-raā  
 honti saliluddhumāia- dhūmāanta-vaḍavā-muhā maaraharā
-
-`[p. 2]`
 
 ahiṇava-rāāraddhā cukka-kkhaliesu vihaḍia-pariṭṭhaviā  
 metti vva pamuha-rasiā ṇivvoḍhuṃ hoi dukkaraṃ kavva-kahā
@@ -92,8 +85,6 @@ udu-maaṇa-bāṇa-vattaṃ ṇaha-mandāra-ṇava-kesaraṃ inda-dhaṇuṃ
 dhua-meha-mahuarāo ghaṇa-samaāaḍḍhioṇaa-vimukkāo  
 ṇaha-pāava-sāhāo ṇiaa-ṭṭhāṇaṃ va paḍigaāu disāo
 
-`[p. 3]`
-
 ahiṇava-ṇiddhāloā uddesāsāra-dīsamāṇa-jala-lavā  
 ṇimmāa-majjaṇa-suhā dara-vasuāa-cchaviṃ vahanti va diahā
 
@@ -126,8 +117,6 @@ suvvaï kalahaṃsa-rao mahuari-vāhitta-ṇaliṇi-paḍisaṃlāo
 
 khuḍiuppaïa-muṇālaṃ daṭṭhūṇa piaṃ va siḍhila-valaaṃ ṇaliṇiṃ  
 mahuari-mahurullāvaṃ mahumaa-ambaṃ muhaṃ va gheppaï kamalaṃ
-
-`[p. 4]`
 
 pajjatta-kamala-gandho mahu-taṇṇāosaranta-ṇava-kumua-rao  
 bhamira-bhamaroaïvvo sañcaraï sa-dāṇa-sībharo vaṇa-vāo
@@ -164,8 +153,6 @@ so kara-alañjali-gao bāha-tthavaa-pahaosihanta-maūho
 soaï a ṇaṃ rahuvaī viralaṅguli-galia-kiraṇa-dhārā-vaaraṃ  
 vaaṇe vimalujjoaṃ dara rottūṇa salilañjaliṃ va ṇimento
 
-`[p. 5]`
-
 taṃ daïāhiṇṇāṇaṃ jammi vi aṅgammi rāhaveṇa ṇa ṇimiaṃ  
 sīā-parimaṭṭheṇa va vūḍho teṇa vi ṇirantaraṃ romañco
 
@@ -199,8 +186,6 @@ vaḍḍhaï maggāṇugao laṅkā-vaṇa-rāi-vaṇa-dao kaï-loo
 vaccaï a caḍula-kesara- saḍujjalāloa-vāṇara-parikkhitto  
 savva-disā-āaḍḍhia- palaa-palitta-giri-saṃkulo vva samuddo
 
-`[p. 6]`
-
 gholanti ṇimmalāo phuranta-diasaara-pāaḍia-rūāo  
 dāvia-maggammi vi se hiae soandhaāriammi disāo
 
@@ -231,8 +216,6 @@ ramma-ttaṇa-dippa-vahe vaṇa-gaa-dāṇa-kaḍue giri-ṇaï-ppavahe
 to taruṇa-sippi-saṃpuḍa- dara-dāvia-jala-ṇihitta-muttā-vaaraṃ  
 pattā pattala-vaülaṃ gaa-dāṇa-sugandhi-raa-ṇavelaṃ velaṃ
 
-`[p. 7]`
-
 viasia-tamāla-ṇīlaṃ puṇo puṇo cala-taraṅga-kara-parimaṭṭhaṃ  
 phullelā-vaṇa-surahiṃ uahi-gaïndassa dāṇa-lehaṃ va ṭhiaṃ
 
@@ -243,8 +226,6 @@ sippi-uḍa-maüliacchiṃ laā-harabbhantaresu parivaḍḍhantaṃ
 aṇurāa-pariṭṭhaviaṃ āaṇṇantiṃ va kiṃṇaruggīa-ravaṃ
 
 *ia siri-pavaraseṇa-viraïe dahamuhavahe mahākavve paḍhumo āsāsao samatto*
-
-`[p. 8]`
 
 ## biio āsāsao
 
@@ -358,10 +339,6 @@ maragaa-sevālovari- ṇisaṇṇa-tuṇhikka-mīṇa-cakkāa-juaṃ
 puṇṇa-ṇaï-sotta-saṃṇiha- jala-majjha-muṇijjamāṇa-calia-timi-vahaṃ  
 valaā-muha-mūla-samosaranta-masi-rāsi-kajjalia-pāālaṃ
 
-`[p. 9]` `[p. 10]` `[p. 11]`
-
-`[p. 12]`
-
 to ugghāḍia-mūlo pavaa-balakkanta-mahi-aluddhucchalio  
 diṭṭhīa diṭṭha-sāro ṇajjaï tulio tti rāhaveṇa samuddo
 
@@ -394,8 +371,6 @@ galia-gamaṇāṇurāaṃ paḍivantha-ṇiatta-loaṇaṃ appāṇaṃ
 
 *ia siri-pavaraseṇa-viraïe kālidāsa-kae dahamuhavahe mahākavve biio āsāsao parisamatto*
 
-`[p. 13]`
-
 ## taïo āsāsao
 
 **juggaaṃ**
@@ -426,8 +401,6 @@ eso ṇavara avasaro asarisa-samasīsa-bandhaṇa-vimokkhāṇaṃ
 
 te viralā sappurisā je abhaṇantā ghaḍenti kajjālāve  
 thoa ccia te vi dumā je amuṇia-kusuma-ṇiggamā denti phalaṃ
-
-`[p. 14]`
 
 khiṇṇaṃ cāvammi karaṃ cira-ālukkaṇṭhiaṃ amarisammi maṇaṃ  
 mā dā deu rahuvaī bāṇāhimuhiṃ ca bāha-garuiṃ diṭṭhiṃ
@@ -462,8 +435,6 @@ aasa-kkantosario kaḍḍhijjaï dukkaraṃ bhaḍattaṇa-saddo
 āhia-samarāamaṇā vasaṇammi a ūsave a sama-rāa-maṇā  
 avasāaa-visamatthā dhīra ccia honti saṃsae vi samatthā
 
-`[p. 15]`
-
 vavasāa-sappivāsā kaha te hattha-ṭṭhiaṃ ṇa pāhenti jasaṃ  
 je jīvia-sandehe visaṃ bhuaṅga vva uvvamanti amarisaṃ
 
@@ -496,8 +467,6 @@ kamalammi samuppaṇṇā taṃ cia raaṇīsu kiṃ ṇa muñcaï lacchī
 
 saalujjoia-vasuhe samattha-jia-loa-vittharanta-paāve  
 ṭhāi ṇa ciraṃ ravimmi va vihāṇa-paḍiā vi maïladā sappurise
-
-`[p. 16]`
 
 sappurisa-pāaḍa-vahaṃ paḍhamaṃ jaṃ rāhaveṇa amhāsu-kaaṃ  
 hojja va ṇa hojja va samaṃ amhehi kaaṃ pi kiṃ uṇa akīrantaṃ
@@ -532,8 +501,6 @@ paḍivaṇṇa-raṇucchāhe paḍivakkhuddharaṇa-patthiammi suurise
 vaccantā aïbhūmiṃ kaḍḍhia-suhaḍāsi-vatta-vanthāvaḍiā  
 ṇavara ṇa calanti bīaṃ lua-vakkhā mahihara vva verāvandhā
 
-`[p. 17]`
-
 tā soaï rahu-taṇao tāva a sīā vi hattha-palhattha-muhī  
 tāva a dharaï dahamuho jāva visāeṇa vo tulijjaï dhīraṃ
 
@@ -553,8 +520,6 @@ duhie rāhava-hiae kāma-ilantaammi jīviammi ahilohiā kā maïlantaammi
 
 candaa vva meha-maïlie raaṇī-sāraammi kamalaammi va hima-ḍaḍḍhae raa-ṇīsāraammi  
 duhie rāhava-hiaae bhama-roattaammi kusumammi va pavvāae bhamaroattaammi
-
-`[p. 18]`
 
 **juggaaṃ**
 
@@ -590,7 +555,7 @@ ruhira-vasāmisa-vattaṃ hantūṇa va ṇivvuo vasāmi savattam
 ṇisuḍhijjanta-bhuaṅgaṃ mā mujjhaha maha sarosa-calaṇakkantam  
 jatto ṇamaï mahi-alaṃ tatto ṇāma saalo paaṭṭaü uahī
 
-o jamala-kkhambhehi va dharieṇa bhuehi maha mahoahi-majjhe `[p. 19]`  
+o jamala-kkhambhehi va dharieṇa bhuehi maha mahoahi-majjhe  
 ummūliāieṇaṃ samaïñchaü viñjha-saṃkameṇa kaï-balam
 
 vivalāanta-bhuaṅgaṃ uvvattia-jalaaraṃ vihiṇṇa-mahiharam  
@@ -606,8 +571,6 @@ o bhagga-rakkhasa-dumaṃ ṇihaa-dasāṇaṇa-maïnda-suha-saṃcāram
 rāmāṇurāa-matto malemi laṅkaṃ vaṇa-tthaliṃ va vaṇa-gao
 
 *ia siri-pavaraseṇa-viraïe kālidāsa-kae dahamuhavahe mahākavve taïo āsāsao parisamatto*
-
-`[p. 20]`
 
 ## caüttho āsāsao
 
@@ -641,8 +604,6 @@ muñcaï visaaṃ ṇāaṃ malei aṅgaṃ ca rosa-visa-aṇṇāaṃ
 aruṇāamba-cchāe takkhaṇa-metta-paḍivuddha-paṅkaa-sohe  
 phuraï ṇimaḍhassa vi phuḍaṃ diasassa muhammi diṇaaro vva amariso
 
-`[p. 21]`
-
 viaḍāharantarālaṃ kaaṃ suseṇassa rosa-hasieṇa phuḍaṃ  
 uppāa-ruhira-ambaṃ majjha-pphuḍia-raï-maṇḍalaṃ miva vaaṇaṃ
 
@@ -675,7 +636,7 @@ khalia-vali-bhaṅga-dāvia- vitthaa-bahala-vaṇa-kandaraṃ vaccha-aḍaṃ
 saggaṃ apārijāaṃ kotthuha-lacchi-rahiaṃ mahumahassa uraṃ  
 sumirāmi mahaṇa-purao a-muddha-andaṃ ca hara-aḍā pabbhāraṃ
 
-mahumaha-hatthammi mae ṇakkhukkhuḍia-sarasaṃ mahāsura-hiaaṃ `[p. 22]`  
+mahumaha-hatthammi mae ṇakkhukkhuḍia-sarasaṃ mahāsura-hiaaṃ  
 diṭṭhā aṇudhāvantī akkhittaṃ ṇiaa-hattha-kamalaṃ va sirī
 
 taṃ ca hiraṇṇakkhassa vi sumarāmi mahā-varāha-dāḍhā-bhiṇṇaṃ  
@@ -711,7 +672,7 @@ paharisa-paṇāmia-muhī gotta-kkhalaṇa-vimaṇa vva de jaa-lacchī
 mā rajjaha rahasa ccia candassa vi dāva kumua-vaṇa-ṇipphaṇṇo  
 dūraṃ ṇivvalia-guṇo ekka-rasassa kamalesu viddāi jaso
 
-kiṃ appaṇā pariaṇo parassa o pariaṇeṇa de paḍivakkho `[p. 23]`  
+kiṃ appaṇā pariaṇo parassa o pariaṇeṇa de paḍivakkho  
 sohaï patthijjanto jiāhimāṇassa kiṃ jaammi vi gahaṇaṃ
 
 haṇumantāisaeṇa haṇumanta-muhāṇa vāṇarāṇa a vaïṇā  
@@ -749,8 +710,6 @@ rāmo vi thiīa ṭhiiṃ bhaṇaï raveṇa a ravaṃ samupphundanto
 duttārammi samudde kaï-loe vimuhie mamammi visaṇṇe  
 hari-vaï tume ccia imā duvvojjhā vi avalambiā kajja-dhurā
 
-`[p. 24]`
-
 dhīrāhi sāra-garuaṃ alaṅghaṇijjāhi sāsaa-jasujjoaṃ  
 ricchāhivāhi vaaṇaṃ raaṇaṃ raaṇāarāhi va samucchaliaṃ
 
@@ -784,8 +743,6 @@ dīsaï bhamanta-vihaḍaṃ thāṇa-pphiḍia-siḍhilaṃ paḍantaṃ va ṇ
 ṇavari a laṅkā-diṭṭho diṭṭha-sahāo vihīsaṇo māruiṇā  
 ṇiameūṇa kaï-balaṃ bīodanto vva rāhavassa uvaṇio
 
-`[p. 25]`
-
 calaṇoṇaa-ṇihuassa a māṇeṇa va kara-aleṇa se rahuvaïṇā  
 uṇṇāmiaṃ ṇaṇu siraṃ jāaṃ rakkhasa-ulāhi dūrabbhahiaṃ
 
@@ -818,8 +775,6 @@ sīsammi a ahiseaṃ palhatthaï a hiaammi se aṇurāaṃ
 
 *ia siri-pavaraseṇa-viraïe dahamuhavahe mahākavve caüttho āsāsao*
 
-`[p. 26]`
-
 ## pañcamo āsāsao
 
 aha jalaṇihimmi ahiaṃ maaṇe a miaṅka-daṃsaṇa-viambhante  
@@ -848,8 +803,6 @@ dharaï pia tti dharijjaï vioa-taṇuetti āmuaï aṅgāiṃ
 
 ubbhaḍa-hariṇa-kalaṅko malaa-laā-pallavuvvamanta-maūho  
 aruṇāhaa-vicchāo jāo suha-daṃsaṇo ṇavara tassa sasī
-
-`[p. 27]`
 
 jaha jaha ṇisā samappaï taha taha vevira-taraṅga-paḍimā-vaḍiaṃ  
 kiṃkāavva-vimūḍhaṃ ghoḍaï hiaaṃ va uahiṇo sasi-bimbaṃ
@@ -884,7 +837,7 @@ paḍirava-paḍiuṇṇa-disaṃ rasaï rasanta-sihare dhaṇummi ṇaha-alaṃ
 bhijjaü mahi tti va phuḍaṃ ṇatthi samuddo tti dāruṇaṃ va païṇṇaṃ  
 ṇāsaü jaaṃ ti va maṇe ciraṃ tuleūṇa vilaïaṃ ṇeṇa dhaṇuṃ
 
-to cira-vioa-taṇuo saï-bāhomaṭṭha-maüa-jīāghāo `[p. 28]`  
+to cira-vioa-taṇuo saï-bāhomaṭṭha-maüa-jīāghāo  
 jāo aṇṇo ccia se vilaïa-dhaṇu-metta-vāvaḍo vāma-bhuo
 
 aha vāma-bhuapphālaṇa- paḍirava-paḍiuṇṇa-dasa-disā-vitthāraṃ  
@@ -920,8 +873,6 @@ paḍhamoiṇṇa-diṇaaro dīho diaho vva sāarammi ṇivaḍio
 gaaṇe vijju-ṇihāo khaanta-kālāṇalo samudducchaṅge  
 mahi-ampo pāāle hoi paḍanta-paḍia-ṭṭhio rāma-saro
 
-`[p. 29]`
-
 tassa a maggālaggā aïnti ṇiddhūma-jalaṇa-amba-cchāā  
 uahiṃ bāṇa-ṇihāā addhatthamiassa diṇaarassa va kiraṇā
 
@@ -952,7 +903,7 @@ honti pasaṇṇa-kkhuhiā mūallaïa-muhalā samuddāvattā
 valamāṇuvvattanto ekkaṃ cira-āla-pīḍiaṃ siḍhilento  
 bīeṇa va pāāle pāseṇa ṇisammiuṃ paütto uvahī
 
-sara-vea-galatthallia- suvela-rubbhanta-sāaraddha-tthaïaṃ `[p. 30]`  
+sara-vea-galatthallia- suvela-rubbhanta-sāaraddha-tthaïaṃ  
 osaria-dāhiṇa-disaṃ dīsaï ukkhaṇḍiekka-pāsaṃ va ṇahaṃ
 
 āi-varāheṇa vi je addiṭṭhā mandareṇa vi aṇāliddhā  
@@ -985,7 +936,7 @@ diṭṭhīhi bāṇa-ṇivahe ḍahiūṇa muanti jīviāi bhuaṃgā
 āūrei rasanto ukkhaḍia-bhuaṃga-bhoa-pabbhārāiṃ  
 sara-muha-galatthaṇukkhaa- sela-ṭṭhāṇa-vivaroarāi huavaho
 
-bhiṇṇuvvūḍha-jalaarā dara-diṇṇa-mahā-taraṅga-giri-aḍa-ghāā `[p. 31]`  
+bhiṇṇuvvūḍha-jalaarā dara-diṇṇa-mahā-taraṅga-giri-aḍa-ghāā  
 chiṇṇa-paḍiuddha-viddhā phuḍanti māaṅga-maara-danta-pphaḍihā
 
 jālāloa-vimuhiaṃ salila-taraṅga-parisakkaṇa-parikkhaliaṃ  
@@ -1015,7 +966,7 @@ tuṅga-taraṃga-kkhaliā visamuvvattoarā valanti bhuaṃgā
 vevanti ṇiṇṇaāṇaṃ sara-ṇivaha-cchiṇṇa-saṅkha-vihaḍia-valaā  
 hattha vva uahi-ṇimiā mukka-ravakkanda-ṇivaḍiāṇa taraṃgā
 
-huavaha-bharia-ṇiambā jalaara-saṃdaṭṭa-vakkha-uḍa-pabbhārā `[p. 32]`  
+huavaha-bharia-ṇiambā jalaara-saṃdaṭṭa-vakkha-uḍa-pabbhārā  
 cira-saṃṇiroha-masiṇā dukkheṇa ṇahaṃ samuppaanti mahiharā
 
 jalaï jalanta-jalaaraṃ bhamaï bhamanta-maṇi-vidduma-laā-jālaṃ  
@@ -1048,7 +999,7 @@ dīsaï osakkanto maggāhutto paaṃ paaṃ va samuddo
 jalaṇa-ṇivahammi salilaṃ sāṇala-ṇivahucchalanta-salilammi ṇahaṃ  
 salila-ṇivahotthaammi a atthāaï ṇaha-ale dasa-disā-akkaṃ
 
-sihiṇā paavijjante āaṭṭantammi vitthae jala-ṇivahe `[p. 33]`  
+sihiṇā paavijjante āaṭṭantammi vitthae jala-ṇivahe  
 jāā gimha-vilambia- ravi-raha-cakka-masiṇā samuddāvattā
 
 ṇivvaḍia-dhūma-ṇivaho uddhāia-maragaa-ppahā-milia-siho  
@@ -1089,11 +1040,7 @@ phuḍia-jala-majjha-ṇiggaa- phuḍa-raaṇujjoa-saṃdhiubbhaḍa-vivaraṃ
 huavaha-paḍitta-ṇūmia- ṇia-ṇaaṇumhā-visaṃṭhula-maha-ggāhaṃ  
 parivaḍḍhiekkamekkāṇurāa-sara-pahara-ṇivvalia-saṅkha-ulaṃ
 
-`[p. 34]`
-
 *ia pañcamo āsāsao parisamatto*
-
-`[p. 35]`
 
 ## chaṭṭhao āsāsao
 
@@ -1128,8 +1075,6 @@ paṇaaṃ pi dhīra-garuaṃ thui-saṃbaddhaṃ pi aṇaliaṃ salilaṇihī
 
 duttārattaṇa-garuiṃ thira-dhīra-pariggahaṃ tume ccia ṭhaviaṃ  
 aṇuvālanteṇa thiiṃ piaṃ ti tuha vippiaṃ mae kaha vi kaaṃ
-
-`[p. 36]`
 
 viasanta-raa-kkhaüraṃ maaranda-rasuddhumāa-muhala-mahuaraṃ  
 uduṇā dumāṇa dijjaï hīraï ṇa uṇo tamappaṇa ccia kusumaṃ
@@ -1166,8 +1111,6 @@ veukkhaa-sīmante pavaā dhuṇiūṇa kesara-saḍugghāe
 pavaa-kkhohia-mahi-ala- dhua-malaa-paḍanta-sihara-mukka-kalaalo  
 uddhāio aṇāgaa- ghaḍanta-dharaṇihara-saṃkamo vva samuddo
 
-`[p. 37]`
-
 kampaï mahenda-selo hari-saṃkhoheṇa dalaï meiṇi-veḍhaṃ  
 saï-duddiṇa-taṇṇāo ṇavara ṇa uddhāi malaa-vaṇa-kusuma-rao
 
@@ -1200,8 +1143,6 @@ selesu sela-garuā pavaā pavaesu mahiharā a pahuttā
 
 pavaa-bhua-ṇolliāṇia- mahihara-paḍipellaṇoṇaüṇṇaa-visamā  
 jāā paloṭṭioahi- vāraṃ-vāra-bhariā mahi-aladdhantā
-
-`[p. 38]`
 
 visahia-vajja-ppaharā ukkhammanti khaa-mārua-paḍikkhambhā  
 agaṇia-varāha-ṇihasā palaa-jalutthaṅgha-pabbalā dharaṇiharā
@@ -1236,8 +1177,6 @@ kaḍaāvaḍaṇutthaṅghia- visama-vivatta-vivaraṃ-muhā dharaṇihare
 hari-bhua-kaḍḍhia-mukkā bhuaṃga-daḍha-veḍhaṇāvalambaṇa-dhariā  
 bhijjantā vi mahi-ale oallanti ṇa paḍanti candaṇa-viḍavā
 
-`[p. 39]`
-
 paḍisamaï ṇaha-ṇibaddho cireṇa bhariabbha-ṇāa-gambhīraaro  
 hari-bhua-vikkama-pisuṇo aaṇḍa-bhajjanta-dharaṇihara-ṇigghoso
 
@@ -1265,8 +1204,6 @@ mahihara-mūlālaggā rasāaladdha-paḍigholirā bhuaïndā
 galaï sarasaṃ pi kusumaṃ vāi aṇāliddha-bandhaṇaṃ pi kisalaaṃ  
 rahasummūlia-mahihara- bhaa-vivalāa-vaṇa-devaāṇa laāṇaṃ
 
-`[p. 40]`
-
 ukkhippanti jaṃ disāsuṃ dharā samattā teṇa khaṇeṇa ṇajjaï vasuṃdharā samattā  
 kīraï mahiharehi gaaṇaṃ di-sāla-āṇaṃ vaḍḍhaï jalaa-sihara-paüṇaṃ disā-laāṇaṃ
 
@@ -1291,8 +1228,6 @@ viñjha-ṇiambāṇa kaī dappuṇṇāmāṇaṃ sajjha-aḍāṇa a bhariā d
 siharāṇa bhua-sirehiṃ kaḍaāṇa a māviaṃ urehi pamāṇaṃ  
 vaṇa-vivarehi darīṇaṃ tuliā pavaāṇa agga-hatthehi girī
 
-`[p. 41]`
-
 paḍisanta-kaṇṇa-ālaṃ ovatta-muhaṃ pasāriolugga-karaṃ  
 jhāï ṇu soa-ṇimillaṃ vīsamaï ṇu bhamia-ṇīsahaṃ hatthi-ulaṃ
 
@@ -1316,8 +1251,6 @@ so ccea visajjijjaï ukkhantūṇa vi apūramāṇammi bhare
 
 loaṇa-vattantarie kaṇe ruantīo dhārenti bāhamaïe kaṇeru-antīo  
 maṇṇenti a āsāaṃ visaṃ ṇava-aṇassa virahammi jūha-vaïṇo visaṇṇa-vaaṇassa
-
-`[p. 42]`
 
 seluddharaṇārosia- bhuaïnda-ṇirāaa-pphaṇa-ṇisammantī  
 jaha jaha saṃkhohijjaï taha taha kaï-deha-bhara-sahā hoi mahī
@@ -1352,8 +1285,6 @@ ekka-kkheveṇa ṇahaṃ pakkhehi va mahiharā kaīhi vilaïā
 pavaakkanta-vimukkaṃ visamuddha-pphuḍia-patthia-ṇiattantaṃ  
 ghaḍiaṃ ghaḍanta-ṇaï-muha- saṃdāṇia-sela-ṇiggamaṃ mahi-veḍhaṃ
 
-`[p. 43]`
-
 hīranta-mahiharāhiṃ maīhi bhaa-hittha-patthia-ṇiattāhiṃ  
 mohanti khaṇa-vivattia- sasaṃbhamummuha-paloiāi vaṇāiṃ
 
@@ -1387,8 +1318,6 @@ kusuma-raeṇa surahiṇā agghāeṇa va ṇimīliāi muhāiṃ
 pavaā kara-ala-dharie ṇaha-muha-ṇibbhiṇṇa-vevamāṇa-visahare  
 gaï-vasa-visaṭṭa-sihare biïa-karehi parisaṃṭhaventi mahihare
 
-`[p. 44]`
-
 ṇaha-ala-vea-pahāvia- pavaṃga-hīranta-sela-sihara-kkhaliā  
 maggāgaa-selāṇaṃ honti muhuttojjharā mahā-ṇaï-sottā
 
@@ -1408,8 +1337,6 @@ veeṇa gahia-selaṃ velā-bolenta-paḍiṇiattovaïaṃ
 jāaṃ rāmāhimuhaṃ aṇurāupphulla-loaṇaṃ kaï-seṇṇaṃ
 
 *ia siri-pavaraseṇa-viraïe dahamuhavahe mahākavve chaṭṭho āsāsao*
-
-`[p. 45]`
 
 ## sattamo āsāsao
 
@@ -1439,8 +1366,6 @@ ia tuṅgo vi mahiharo timiṅgilassa vaaṇe taṇaṃ va paṇaṭṭho
 
 pavvaa-siharucchittaṃ dhāvaï jaṃ jaṃ jalaṃ ṇahaṅgaṇa-huttaṃ  
 taṃ taṃ raaṇehi samaṃ dīsaï ṇakkhatta-maṇḍalaṃ va paḍantaṃ
-
-`[p. 46]`
 
 vāṇara-veāiddhā pihula-valanta-ṇiaojjhara-parikkhittā  
 appatta ccia uahiṃ bhamanti āvatta-maṇḍalesu va selā
@@ -1475,8 +1400,6 @@ sāhaï ṇavara paḍante pakkhuhia-samudda-paḍirao dharaṇihare
 dara-dhoa-kesara-saḍā pāālumha-giri-dhāu-kaddamia-muhā  
 paḍisakkanti pavaṃgā palhatthia-mahiharūsasanta-kkhandhā
 
-`[p. 47]`
-
 vialantojjhara-lahuā pavaṇa-vihuvvanta-pāavuddha-paallā  
 pavaehi uddha-mukkā siharehi paḍanti sāarammi mahiharā
 
@@ -1510,8 +1433,6 @@ ekkakkamāvaḍantā ṇiaa-bhua-kkheva-bhiṇṇa-seladdhantā
 dīsaï vāraṃ vāraṃ giri-ghāukkhitta-salila-reia-bhariaṃ  
 pāālaṃ va ṇaha-alaṃ ṇaha-vivaraṃ va viaḍoaraṃ pāālaṃ
 
-`[p. 48]`
-
 saṃkhoha-bhiṇṇa-mahi-ala- galia-jalolugga-paṅkaa-vaṇucchaṅgā  
 vihala-gaïndālambia- phuḍia-paḍanta-siharā paḍanti mahiharā
 
@@ -1542,8 +1463,6 @@ samaaṃ cia pamhaṭṭhaṃ saṃbhario mahaṇa-saṃbhamaṃ ca samuddo
 malaa-candaṇa-laā-hare saṃbharamāṇao ṇiaa-mahaṇa-dukkhaṃ miva saṃbharamāṇao  
 rasaï selā-siharāhihao sariā-vaī dahamuhassa doseṇa samosariāvaī
 
-`[p. 49]`
-
 jala-vaṭṭhatthamiesu a uddhāi girīsu malia-vidduma-ambo  
 āvalia-cuṇṇiesuṃ dhua-dhāu-rao vva sīhara-raügghāo
 
@@ -1564,8 +1483,6 @@ bahumāṇaṃ laā-harāiṃ saandalāiṃ kiṃ paḍiaṃ ṇa hoi siharaṃ 
 
 lakkhijjanti samudde giri-ghāuvvatta-maara-visamukkittā  
 chea-pasaranta-ruhirā pheṇa-milantā vi camari-vāladdhantā
-
-`[p. 50]`
 
 siddha-aṇo bhaeṇa muñcaï laā-harāiṃ suraa-visesa-jāa-seollaāharāiṃ  
 giri-sariā-muhāi ṇāsanti sāsaāiṃ bhamaï mahoahissa salilaṃ disā-saāiṃ
@@ -1594,8 +1511,6 @@ velā-sela-kkhaliā uddhaṃ bhijjanti uahi-jala-kallolā
 addhatthamia-visaṃṭhula- gaa-jūhārūḍha-sihara-vihalassa ṇahaṃ  
 jīaṃ va jhatti ṇajjaï girissa kuharāhi uggaaṃ sura-mihuṇaṃ
 
-`[p. 51]`
-
 dhariā bhuehi selā selehi dumā dumehi ghaṇa-saṃghāā  
 ṇa vi ṇajjaï kiṃ pavaā seuṃ bandhanti o miṇenti ṇaha-alaṃ
 
@@ -1609,7 +1524,7 @@ rasaï rasāalaṃ dalaï meiṇī ṇisubbhanti jalaa-ṇivahā parīi gaaṇa�
 kusuma-pasāhaṇaṃ miva sa-muddha-pallavaṃ sāarammi paḍiāṇa viḍava-laggaṃ dumāvalīṇaṃ jāaṃ bhiṇṇa-sippi-uḍa-majjha-ṇiggaa-tthora-dhavala-mottā-vihūsaṇaṃ viddumāvalīṇaṃ
 
 atthamiāṇa mahiharāṇa samaccharehiṃ parimaliāi vaṇa-gaehi samaccharehiṃ  
-`[p. 52]` sāhaï kusuma-reṇumaïo dhao vvaṇāiṃ aviraa-ṇimmahanta-mahu-gandha-ovvaṇāiṃ
+sāhaï kusuma-reṇumaïo dhao vvaṇāiṃ aviraa-ṇimmahanta-mahu-gandha-ovvaṇāiṃ
 
 vahaï pavaṃgama-loo pahuppaï ṇahaṅgaṇaṃ paḍicchaï uahī  
 dei mahī vi mahihare taha vi hu dūra-viaḍoaraṃ pāālaṃ
@@ -1639,8 +1554,6 @@ to gheppiuṃ paüttā thoa-tthoaṃ parissameṇa pavaṃgā
 aṇurāe vva virāe laṅkāṇattha-ghaḍaṇa-kkhame seu-vahe
 
 *ia sattamo āsāsao*
-
-`[p. 53]`
 
 ## aṭṭhamo āsāsao
 
@@ -1676,8 +1589,6 @@ jāāi ṇiṇṇaāṇaṃ utthala-valaṇa-raa-dhūsarāi muhāiṃ
 khuhioahi-vicchūḍhā mahinda-kaḍaesu malaa-bhitti-ccheā  
 ghaḍiā malia-gaa-ulā malaa-aḍesu a mahinda-seladdhantā
 
-`[p. 54]`
-
 dīsanti viaḍa-dhavalā thimia-ṇiattanta-jala-taraṃgia-vaṭṭhā  
 vāsui-ṇimmoa-ṇihā ṇirantarālagga-mottiā puliṇa-vahā
 
@@ -1707,8 +1618,6 @@ tuha seu-bandha-jaṇiā mamammi saṃbhāvaṇā ṇa hohiï aliā
 
 khavio pavvaa-ṇivaho daliaṃ va rasāalaṃ dhuo vva samuddo  
 jīaṃ va pariccattaṃ ajja va saṃbhāvaṇā tuhaṃ ṇivvūḍhā
-
-`[p. 55]`
 
 taṃ pekkhasu mahi-vialaṃ mahi-vaṭṭhammi va mahaṃ mahoahi-vaṭṭhe  
 ghaḍiaṃ ghaḍanta-mahihara- ghaḍia-suvela-malaantaraṃ seu-vahaṃ
@@ -1745,8 +1654,6 @@ jaha dīsiuṃ paüttaṃ laṅkāṇatthassa seu-bandhassa muhaṃ
 bhamio a taha dharāhara- paharucchitta-salilo ṇahammi samuddo  
 mahihara-raa-maïlāiṃ jaha dhoāi samaaṃ disāṇa muhāiṃ
 
-`[p. 56]`
-
 jala-taṇṇāa-ghaḍantā avibhāvijjanta-ghaḍaṇa-maggoāsā  
 ṇa muanti ekkamekkaṃ khuhia-samudda-visamāhaā vi mahiharā
 
@@ -1779,8 +1686,6 @@ paripelleï raei a samaaṃ ca ṇalo paḍicchiūṇa mahihare
 
 avalambaï ṇala-ghaḍie abhāa-valiāṇie ghaḍei mahihare  
 seu-vahassa samuddo uvvellanta-salilo pavaḍḍhaï purao
-
-`[p. 57]`
 
 jaṃ jaṃ āṇei giriṃ raï-raha-akka-parimaṭṭha-siharaṃ haṇumā  
 taṃ taṃ līlāï ṇalo vāma-karutthaṅghiaṃ raei samudde
@@ -1815,8 +1720,6 @@ addhovaïa-mahiharaṃ addhosāria-rasāalaṃ uahi-jalaṃ
 ṇimmāo tti muṇijjaï dūrāiddhammi sāare seu-vaho  
 so ccia salila-bharanto thoāraddho vva dīsaï ṇiattante
 
-`[p. 58]`
-
 avi pūraï pāālaṃ ṇa a kuvia-disā-gaïnda-gamaṇa-vihāā  
 uahi-viiṇṇoāsā pūrenti mahā-varāha-paa-ṇikkhevā
 
@@ -1845,7 +1748,7 @@ bharaï va dūrāiddho dhuvvaï va paḍanta-dharaṇihara-kaddamio
 rumbhaï va paḍiṇiatto bhiṇṇo ghaḍaï va maṇi-ppahāhi samuddo
 
 kari-maarāṇa khuhia-sāara-visāsiāṇaṃ seu-vahammi paḍia-giri-ṇivaha-visāsiāṇaṃ  
-`[p. 59]` samaaṃ vaṇa-gaāṇa ṇivahā dharosiāṇaṃ samuhaṃ āvaḍanti maa-gandha-rosiāṇaṃ
+samaaṃ vaṇa-gaāṇa ṇivahā dharosiāṇaṃ samuhaṃ āvaḍanti maa-gandha-rosiāṇaṃ
 
 utthaṅghia-duma-ṇivahā suiraṃ parimalia-seu-vaha-pāsallā  
 dhāu-kalaṅka-kkhaürā dūraṃ gantūṇa uvvamanti taraṃgā
@@ -1875,8 +1778,6 @@ diṭṭha-suvelucchaṅgaṃ rasaï disā-iṇṇa-paḍiravaṃ kaï-seṇṇa
 
 dīsanti bhiṇṇa-salile samudda-majjhammi seu-bandhakkantā  
 saṃbhama-kaḍḍhaṇa-luggā bhaa-cuṇṇa-palāa-sela-pakkhaddhantā
-
-`[p. 60]`
 
 mahihara-pahara-kkhohia- salila-parikkhaa-virāa-mūla-mahiharaṃ  
 thoa-tthoosariaṃ bandhenti pavaṃgamā puṇo vi ṇala-vahaṃ
@@ -1911,7 +1812,7 @@ hoi duhā a samatte so ccia aṇṇo puṇo puṇo vi samuddo
 malaücchaṅga-paütto calanta-vāṇara-bharoṇao seu-vaho  
 garuo tiūḍa-giriṇā palhatthanto dumo dumeṇa va dhario
 
-dīsaï seu-mahā-vaha- dohāia-puvva-pacchima-disā-bhāaṃ `[p. 61]`  
+dīsaï seu-mahā-vaha- dohāia-puvva-pacchima-disā-bhāaṃ  
 ovvattohaa-pāsaṃ majjhukkhitta-visamaṃ ṇamantaṃ va ṇahaṃ
 
 malaa-suvelālaggo paḍiṭṭhio ṇaha-ṇihammi sāara-salile  
@@ -1943,8 +1844,6 @@ pakkaggāha-samaggā seummi vi sāarassa velā-maggā
 
 selāiñchaṇa-paḍiā salilollia-garua-kesara-bharakkantā  
 dīsanti daruttiṇṇā saṃkama-pāsalla-saṃṭhiā kesariṇo
-
-`[p. 62]`
 
 puvvāvaroahi-gaā daṭṭhuṃ puvvāvaroahi-samuppaṇṇā  
 seu-paḍisiddha-pasarā puṇo ṇa pecchanti kula-harāi jalaarā
@@ -1981,8 +1880,6 @@ jāo rakkhasa-loo rakkhasa-ṇāhassa pelavāṇatti-aro
 jāva a mahoahi-aḍe āvāsa-ggahaṇa-vāvaḍaṃ kaï-seṇṇaṃ  
 tāva kaanteṇa kao rāvaṇa-sīsammi vāma-hattha-pphaṃso
 
-`[p. 63]`
-
 rāmassa rāvaṇassa a loāloantarāla-ṇīsāmaṇṇe  
 vaḍḍhanta-ṇiattante pāārantara-duhāiammi paāve
 
@@ -1990,8 +1887,6 @@ jāā lacchīa samaṃ sohā mahiassa sāarassa pasaṇṇā
 tiasa-jaṇiāṇurāe uttiṇṇammi maalañchaṇammi va rāme
 
 *ia siri-pavaraseṇa-viraïe dahamuhavahe aṭṭhamo āsāsao*
-
-`[p. 64]`
 
 ## ṇavamo āsāsao
 
@@ -2022,8 +1917,6 @@ pāsa-ṭṭhieṇa raïṇā karehi hariṇa vva mandaraṃ uvaūḍhaṃ
 sesa-sira-raaṇa-ghaṭṭia- maṇi-mūlujjoa-haa-rasāala-timiraṃ  
 visamuddha-sihara-saṃkaḍa- paṇaṭṭha-ravi-maṇḍalandhaāria-gaaṇaṃ
 
-`[p. 65]`
-
 sasi-bimba-pāsa-ṇihasaṇa- kasaṇa-silā-bhitti-pasariāmaa-lehaṃ  
 joṇhā-jala-pabbālia- visamumhāanta-muṇia-ravi-raha-maggaṃ
 
@@ -2050,8 +1943,6 @@ abbhantara-ṭṭhiāṇaṃ parilla-pāsa-parisaṃṭhiaṃ va disāṇaṃ
 
 raaṇiāsu dūruggaa-siha-raaṇaṃ taaṃ suha-ṇisaṇṇa-maa-khaṇḍia-sihara-aṇantaaṃ  
 kuvia-rāma-bhiṇṇoahi-daḍha-sara-ṇolliaṃ sihara-lagga-sasi-maṇḍala-ṇīsaraṇolliaṃ
-
-`[p. 66]`
 
 dūrovāhia-mūlaṃ ravi-ara-bolīṇa-sihara-ṇaṭṭhāloaṃ  
 addhatthamiāāmaṃ jahea uahi-salile tahea ṇaha-ale
@@ -2080,7 +1971,7 @@ kusuma-bharie vahantaṃ phaliha-aḍuttāṇa-patthie ṇaï-sotte
 ravi-raha-turaṃgamāṇaṃ vāāiddha-siharojjharehi dhuvantaṃ  
 thoolla-paggahāiṃ lālā-pheṇa-lava-gabbhiṇāi muhāiṃ
 
-dīhara-siharālaggaṃ pajjaliosahi-sihāhaaṃ vahamāṇaṃ `[p. 67]`  
+dīhara-siharālaggaṃ pajjaliosahi-sihāhaaṃ vahamāṇaṃ  
 pāaḍia-maa-kalaṅkaṃ ṇisāsu kajjalaïoaraṃ va miaṅkaṃ
 
 uddharia-dharaṇi-viaḍaṃ āi-varāha-hia-vaṅka-dūroāḍhaṃ  
@@ -2113,8 +2004,6 @@ vaṇa-dava-bhīa-pahāvia- gaa-ula-malia-ṇaï-saṃgamottāra-aṇaṃ
 kaḍaa-valanta-ravi-rahaṃ tala-vaṇa-rāi-paḍigholirubbhaḍa-tāraṃ  
 pāsalla-ṇisaṇṇassa vi uariṃ bīa-bhuaṇassa va ṇisammantaṃ
 
-`[p. 68]`
-
 addha-cchiṇṇa-ravi-are asamatta-pahutta-saala-canda-maūhe  
 chiṇṇa-kaḍae vahantaṃ uddhāa-ṇiatta-garuḍa-maggia-sihare
 
@@ -2138,8 +2027,6 @@ bolanta-visahara-pphaṇa- maṇi-ppahāhaa-virāïa-duma-cchāaṃ
 
 phaḍiha-kiraṇa-ṇivahehi dharaṇi-dhavalāaaṃ suvvamāṇa-sura-sundari-muddha-valāaaṃ  
 palaa-samaa-salileṇa vi asaala-dhoaaṃ vivara-ṇinta-ṇava-canda-sarisa-aladhoaaṃ
-
-`[p. 69]`
 
 ramma-anda-rāa-cchaaṃ ramma-andarā-acchaaṃ  
 sagga-ggaha-ṇisā-maggaaṃ sagga-ggahaṇi-sāmaggaaṃ
@@ -2170,8 +2057,6 @@ kañcaṇa-silā-alehiṃ chiṇṇāava-maṇḍalehi va parikkhittaṃ
 
 appatta-diṇaarāiṃ āava-bhaa-sihara-saṃṭhia-bhuaṃgāiṃ  
 kaḍaehi uvvahantaṃ vaṇāi uddha-parivaḍḍhia-cchāāiṃ
-
-`[p. 70]`
 
 tuṅgattaṇa-pajjatte vitthaa-vikkhambha-siṭṭha-muha-vitthāre  
 tiasa-gaāṇa vahantaṃ danta-pphaliha-jualaṅkie kaḍaa-aḍe
@@ -2206,8 +2091,6 @@ sahaari-viruāaṇṇaṇa- valanta-bhamara-parivattia-laā-kusumaṃ
 hima-sīale vahantaṃ pavaṇomāsa-visamosasia-seāle  
 diasāsāra-kkhuḍie dara-vasuāa-salile sasi-maṇi-ppavahe
 
-`[p. 71]`
-
 visamullalia-parimale kamaliṇi-vatta-parigholira-jala-cchāe  
 maragaa-silā-alovari- pavitta-pāraa-rase samuvvahamāṇaṃ
 
@@ -2234,8 +2117,6 @@ gahia-paḍhamuccaāi va pahāa-vocchiṇṇa-tāraāi vaṇāiṃ
 
 jattha a gamenti ṇiddaṃ ṇisāsu ṇīsāsa-vihua-pelava-jalaā  
 canda-parimāsa-paaḍia- sasi-maṇi-salilojjharāhaā vaṇa-mahisā
-
-`[p. 72]`
 
 jattha a siharāvaḍiaṃ valaï silā-bhitti-visama-pāsallaïaṃ  
 bhuaïnda-maṇi-ṇihaṃsaṇa- paṇaṭṭha-ujjoa-saṃcaaṃ sasi-bimbaṃ
@@ -2264,8 +2145,6 @@ savva-disā-vicchūḍhaṃ parivaḍḍhanteṇa vaḍḍhiaṃ va tihuaṇaṃ
 gandhāvaddha-mahuarā vasanti jattha samaaṃ sura-aṇāṇugaā  
 aṇṇoṇṇaṃ-paḍiūlā ekka-kkhambhalliā sura-gaa vva udū
 
-`[p. 73]`
-
 dīsaï vivalāanto jattha samāsaṇṇa-dahamuha-bhaāviggo  
 siharantarāla-paḍilagga-moiāṇikka-maṇḍalo diasaaro
 
@@ -2293,8 +2172,6 @@ akkhivaï jattha pavaṇo osukkhanta-surahiṃ tamāla-kisalaaṃ
 pavaṇāhaa-palhatthā darīsu jassa a puṇo vi lagganti ṇahaṃ  
 paḍisotta-patthiummuha- muhutta-pīa-salilojjharā salilaharā
 
-`[p. 74]`
-
 **juggaaṃ**
 
 addiṭṭha-gaa-paṇollia- paḍanta-taḍa-ghāa-mucchiuṭṭhia-sīhe  
@@ -2304,8 +2181,6 @@ tuṅga-aḍojjhara-muhale jassa a kasaṇa-maṇi-gaṇḍa-seladdhante
 sevantīṇa ṇa patto tiasa-vahūṇa siḍhilattaṇaṃ aṇurāo
 
 *ia siri-pavaraseṇa-viraïe dahamuhavahe mahākavve suvelavaṇṇaṇo ṇavamo āsāsao*
-
-`[p. 75]`
 
 ## dasamo āsāsao
 
@@ -2335,8 +2210,6 @@ mandara-dhāu-kalaṅkia- vāsuï-maṇḍala-ṇiakkalaṃ raï-bimbaṃ
 
 maülenti disāhoā chāā-sāmalaïoaraṃ mahi-veḍhaṃ  
 diaso kalāvaseso siharālagga-taṇuāavā dharaṇiharā
-
-`[p. 76]`
 
 attha-ṇiamba-pariṇae hiāava-raammi sura-gaammi va diase  
 dīsaï palhatthantaṃ vihaḍia-dhāu-siharaṃ va diṇaara-bimbaṃ
@@ -2368,8 +2241,6 @@ ucchaliāava-ambā saṃjhā-rāa-mihiā ṇahammi ṇihittā
 attha-siharammi dīsaï meru-aḍugghuṭṭha-kaṇaa-kaddama-ambo  
 valamāṇa-turia-ravi-raha- paḍiuṭṭhia-dhaa-vaḍo vva saṃjhā-rāo
 
-`[p. 77]`
-
 viasaï dhavalāambaṃ gaa-ruhirāliddha-kesari-saḍa-cchāaṃ  
 pavaṇandolaṇa-caḍulaṃ saṃjhā-rajjanta-kesaraṃ kumua-vaṇaṃ
 
@@ -2397,7 +2268,7 @@ kisalaa-ṇisaṇṇa-kusumā kusumāmoeṇa ṇavara ṇajjanti dumā
 melāvia-savva-disaṃ āsaṇṇammi vi paṇaṭṭha-ṇaaṇāloaṃ  
 sūeavva-mahi-alaṃ jāaṃ sūra-vaḍaṇāṇurūaṃ timiraṃ
 
-okkhaṇḍeavva-daḍho pasaraï ukkhammiavva-bahalugghāo `[p. 78]`  
+okkhaṇḍeavva-daḍho pasaraï ukkhammiavva-bahalugghāo  
 avalambiavva-joggo sasiṇā bhettavva-saṃghao tama-ṇivaho
 
 vahaï va mahi-ala-bhario ṇolleï va pacchao dharei va purao  
@@ -2430,8 +2301,6 @@ vialia-muddha-sahāaṃ jaraḍhāanta-dhavalaṃ ṇisāara-bimbaṃ
 taha-parisaṃṭhia-selaṃ vitthiṇṇa-disaṃ tahujjua-ṇaï-ppavahaṃ  
 khantūṇa va ukkiṇṇaṃ sasiṇā tama-saṃcaaṃ puṇo vi mahi-alaṃ
 
-`[p. 79]`
-
 bahalammi vi tama-ṇivahe ṇivvāleūṇa saccavia-rūvāo  
 aṇubandhanti sasi-arā ghettuṃ ṇa caanti pāava-cchāāo
 
@@ -2462,7 +2331,7 @@ bhiṇṇa-vivarandhaāro bhagga-cchāhi-pasaro vilaggaï cando
 vicchaḍḍia-cuṇṇa-ṇihā āvīaṃsua-visesiabbha-cchāā  
 viaḍa-gavakkhovaïā dīvujjoa-miliā kilimmaï joṇhā
 
-pariṇāma-darummillaṃ ovatteavva-bahala-joṇhā-bhariaṃ `[p. 80]`  
+pariṇāma-darummillaṃ ovatteavva-bahala-joṇhā-bhariaṃ  
 thoa-tthoa-maüliaṃ bhara-vitthāria-dalaṃ va vevaï kumuaṃ
 
 pavaṇāampia-siharā gaoṇiattanta-viḍava-vihua-cchāā  
@@ -2497,8 +2366,6 @@ vevaï sasaï kilimmaï saaṇe āmuaï ṇīsaho aṅgāiṃ
 piaama-vacchesu vaṇe ovaïa-disā-gaïnda-dantullihie  
 vevaï daṭṭhūṇa ciraṃ saṃbhāvia-samara-kāaro juaï-jaṇo
 
-`[p. 81]`
-
 suraa-suhaddha-maüliaṃ bhamara-darakkanta-mālaī-maüla-ṇihaṃ  
 sāhaï samaruppesaṃ uppitthummilla-tāraaṃ ṇaaṇa-juaṃ
 
@@ -2531,8 +2398,6 @@ hiae māṇavaīṇaṃ cireṇa paṇaa-garuo pasammaï roso
 alaaṃ chivaï vilakkho paḍisāreï valaaṃ jamei ṇiatthaṃ  
 mohaṃ ālavaï sahiṃ daïāloa-ṇaḍio vilāsiṇi-sattho
 
-`[p. 82]`
-
 abbhuṭṭhaṇa-turiāṇaṃ sohaï daïovaūhaṇa-virāāṇaṃ  
 asamatta-maṇḍaṇāṇaṃ tahea saaṇa-gamaṇaṃ vilāsavaīṇaṃ
 
@@ -2560,7 +2425,7 @@ kaha vi paḍivajjaï raaṃ paḍhama-samāgama-paraṃmuho juvaï-jaṇo
 avalambijjaü dhīraṃ ṇa a so ehii ihuggae vi paose  
 ia dūīhi tulijjaï paḍhamāṇia-piaamo vilāsiṇi-sattho
 
-dei vilāsavaīṇaṃ suhe a dukkhe a pāaḍia-sabbhāvā `[p. 83]`  
+dei vilāsavaīṇaṃ suhe a dukkhe a pāaḍia-sabbhāvā  
 aṇavekkhia-lajjāiṃ sahi vva vīsattha-jampiāi pasaṇṇā
 
 candujjoeṇa mao maeṇa candāavo ṇu vaḍḍhia-pasaro  
@@ -2570,8 +2435,6 @@ canda-areṇa paose ṇijjaï maaṇeṇa mahu-maeṇa a samaaṃ
 dūraṃ dūrārūḍho juvaīṇa piesu bahu-raso aṇurāo
 
 *ia dasamo āsāsao*
-
-`[p. 84]`
 
 ## eāraho āsāsao
 
@@ -2603,8 +2466,6 @@ visamuggāhia-mahuraṃ dūmia-danta-vvaṇāhara-parikkhaliaṃ
 
 pacchāantassa vi se bahuso hiaa-ṭṭhio piāṇa vi purao  
 samaaṃ muha-ṇivahammi vi sīāmaïo paaṭṭaï samullāvo
-
-`[p. 85]`
 
 taṃ pulaïammi pecchaï ullāvanto a tīa geṇhaï gottaṃ  
 ṭhāi a tassa samaaṇe aṇṇammi vi cintiammi sa ccia hiae
@@ -2639,7 +2500,7 @@ ahiṇandaï dahavaaṇo samatta-ṇivvelliāharoṭṭha-pulaïaṃ
 duccintiāvaesaṃ piāhi ummaccha-saṃbhama-kaāloaṃ  
 hasaï khaṇaṃ appāṇaṃ aṇahiaa-visajjiāsaṇa-ṇiattantaṃ
 
-taha sa gao aïbhūmiṃ jaha ṇa viṇijjantaṇaṃ piāhi ṇa ṇāo `[p. 86]`  
+taha sa gao aïbhūmiṃ jaha ṇa viṇijjantaṇaṃ piāhi ṇa ṇāo  
 ṇa a ṇāūṇa ṇa hasio ṇa a hasiūṇa aṇusoiuṃ ṇa a tiṇṇo
 
 cinteuṃ ca paütto avahovāsa-pasaranta-ṇīsāsa-haaṃ  
@@ -2671,8 +2532,6 @@ bhumaā-bhaṅgāṇatto samaaṃ pāsesu pariaṇo allīṇo
 
 to ekka-hiaa-guṇiaṃ dasahi vi samaaṃ muhehi appāheuṃ  
 ṇa pahuppaï dahavaaṇo cira-kaṅkhia-lambha-gabbhiṇakkhara-garuaṃ
-
-`[p. 87]`
 
 aṇṇeṇa samāraddhaṃ vaaṇaṃ aṇṇeṇa harisa-gahia-pphiḍiaṃ  
 aṇṇeṇa addha-bhaṇiaṃ muheṇa aṇṇeṇa se kaha vi ṇimmaviaṃ
@@ -2733,12 +2592,8 @@ hiaāvalia-dahamuhaṃ kiṃ maṇṇe hohii tti vimuhijjantiṃ
 samuhāloaṇa-viḍiaṃ viḍia-ṇimilla-pia-daṃsaṇūsua-hiaaṃ  
 ūsua-hiaümmillaṃ ummillosaria-paï-muha-kilimmantiṃ
 
-`[p. 88]`
-
 daṭṭhūṇa a ṇaṃ dūmia- hiaa-paholanta-saṃbharia-kāavvā  
 allīṇā māāmaa- rāma-sirullaaṇa-kāarā raaṇiarā
-
-`[p. 89]`
 
 aha tehi tīa purao chea-samuvvatta-māsa-diṇṇāveḍhaṃ  
 ṭhaviaṃ rāhava-vaaṇaṃ lua-majjha-vilagga-vāma-hatthaṃ ca dhaṇuṃ
@@ -2781,8 +2636,6 @@ saṃkhāa-soṇia-ppaṅka-paḍala-pūrenta-kasaṇa-kaṇṭha-ccheaṃ
 ṇisiara-kaa-ggahāṇia- ṇilāḍa-aḍa-ṇaṭṭha-bhiuḍi-bhumaā-bhaṅgaṃ  
 galia-ruhiraddha-lahuaṃ aṇahiaümmilla-tāraaṃ rāma-siraṃ
 
-`[p. 90]`
-
 taha ṇimia ccia diṭṭhī mukka-kavola-vihuro ura ccia hattho  
 gaa-jīvia-ṇicceṭṭhā ṇavaraṃ sā mahi-alaṃ thaṇa-bhareṇa gaā
 
@@ -2803,8 +2656,6 @@ mohaṃ gantūṇa ciraṃ samaaṃ bāheṇa āgaaṃ se hiaaṃ
 
 to kaha vi laddha-saṇṇā bāhovaggia-kavola-ala-saṃdaṭṭaṃ  
 maggaï saṃgoveuṃ alaaṃ tīa vihalo ṇa pāvaï hattho
-
-`[p. 91]`
 
 āvea-samukkhittaṃ to se kheāgamosiantovattaṃ  
 paḍiaṃ ṇiaücchaṅge appattaṃ cia paohare kara-jualaṃ
@@ -2836,8 +2687,6 @@ daṭṭhuṃ tumaṃ ti hontaṃ jaï ettāhe vi jīviaṃ vialantaṃ
 jāe para-loa-gae tumammi vavasāa-metta-suha-daṭṭhavve  
 harisa-ṭṭhāṇe vi mahaṃ ijjhaï addiṭṭha-dahamuha-vahaṃ hiaaṃ
 
-`[p. 92]`
-
 bāhaṃ ṇa dharei muhaṃ āsā-bandho vi me ṇa rumbhaï hiaaṃ  
 ṇavari a cintijjante ṇa viṇajjaï keṇa jīviaṃ saṃruddhaṃ
 
@@ -2868,8 +2717,6 @@ rāmassa chiṇṇa-paḍiaṃ kaha pattiasi dharaṇī dharei tti siraṃ
 mārua-moḍia-viḍavaṃ miaṅka-kiraṇa-paḍimāsa-maülia-kamalaṃ  
 kaha hoi rāma-vaḍaṇe ia ṇicchāaṃ dasāṇaṇa-dharujjāṇaṃ
 
-`[p. 93]`
-
 mā ruasu pusasu bāhaṃ uaūheūṇa aṃsa-pariatta-muhaṃ  
 saṃbharia viraha-dukkhaṃ rottavvaṃ de puṇo païssa vi aṅke
 
@@ -2897,7 +2744,7 @@ vutthaṃ suvela-sihare ajja vi kiṃ tujjha rāhave aggahaṇaṃ
 to agahiovaesā gaoṇiattanta-jīvia-muhijjantī  
 tiaḍāa jaṇaa-taṇaā sahi-sabbhāva-sarisaṃ urammi ṇisaṇṇā
 
-loaṇa-vaïara-laggaṃ taṃsa-ṇisaṇṇāa tīa tiaḍā-vacche `[p. 94]`  
+loaṇa-vaïara-laggaṃ taṃsa-ṇisaṇṇāa tīa tiaḍā-vacche  
 galiaṃ kaola-pellaṇa- pīḍijjantālaüggaaṃ bāha-jalaṃ
 
 to jampiuṃ paüttā puṇo vi atthekka-uṭṭhia-samūsasiā  
@@ -2929,8 +2776,6 @@ tāhe kaha kaha vi kaaṃ uhaa-karuppusia-loaṇaṃ tīa muhaṃ
 
 to sā bhamanta-mārua- visama-païṇṇālaüppusia-bāha-jalā  
 pecchaï rāhava-vaaṇaṃ ṇisāarocchuṇṇa-mahi-ala-paholantaṃ
-
-`[p. 95]`
 
 lakkhijjanta-visāā abbhahiummilla-ṇiccala-ṭṭhia-ṇaaṇā  
 rāma-sira-baddha-lakkhā dhuvvaï bāheṇa se ṇa rumbhaï diṭṭhī
@@ -2964,8 +2809,6 @@ aṇahe uṇa rahuṇāhe tuha me maraṇa-vihuraṃ kilammaï hiaaṃ
 cinteuṃ pi ṇa labbhaï jaha saṃbhāvesi taha imaṃ jaï hontaṃ  
 to dāṇi kiṃ jaṇammi va tumammi saṃṭhāvaṇā mahaṃ aṇurūvā
 
-`[p. 96]`
-
 saalā ṇisāara-purī ghara-parivāḍi-sama-ṇīharia-ruṇṇa-ravā  
 ekkeṇa kaā kaïṇā kaha hohii aṇaha-rakkhasaṃ rahu-vaḍaṇaṃ
 
@@ -2993,7 +2836,7 @@ khandhuṭṭhia-sura-gaa-kaṇṇa-āla-vihua-dhavalaṃsua-dasaddhantā
 diṭṭho a me dahamuho daha-muha-parivāḍi-viaḍa-kaḍḍhaṇa-maggo  
 kāla-daḍha-pāsa-kaḍḍhia- dara-ghaḍiugghaḍia-khalia-muha-saṃghāo
 
-taṃ avalambasu dhīraṃ ṇāsaü saṃpaï amaṅgalaṃ jāva imaṃ `[p. 97]`  
+taṃ avalambasu dhīraṃ ṇāsaü saṃpaï amaṅgalaṃ jāva imaṃ  
 muṇia-paramattha-lahuī avahīria-ṇipphalā ṇiattaü māā
 
 hontaṃ jaï rāma-siraṃ eāvatthaṃ pi to samūsasamāṇaṃ  
@@ -3015,8 +2858,6 @@ māā-mohammi gae sue a pavaāṇa samara-saṃṇāha-rave
 jaṇaa-taṇaāi diṭṭhaṃ tiaḍā-ṇehāṇurāa-bhaṇiassa phalaṃ
 
 *ia eāraho āsāsao parisamatto*
-
-`[p. 98]`
 
 ## bāraho āsāsao
 
@@ -3046,8 +2887,6 @@ attha-siharāhi paḍiaṃ ukkhaḍia-karāvalambaṇaṃ sasi-bimbaṃ
 
 piaama-vioa-dukkhaṃ kaha vi gameūṇa jāmiṇīa pahāe  
 aṇudhāi paḍiruantī abbhuṭṭhāuṃ va sahaarī cakkāaṃ
-
-`[p. 99]`
 
 jāaṃ samalliante abbhahiosahi-sihā-karālia-pāsaṃ  
 attha-siharaṃ miaṅke aṇṇamaa-paaṭṭa-canda-maṇi-ṇīsandaṃ
@@ -3081,8 +2920,6 @@ jaṇaṇiṃ va canda-paḍimaṃ alliaï vihāa-kāaraṃ saṅkha-ulaṃ
 
 hoi kamalāarāṇaṃ samūsasantāṇa cira-ṇirohekkamuho  
 saṃcālia-mahu-mahuro mārua-bhiṇṇo vi maṃsalo ccia gandho
-
-`[p. 100]`
 
 jaṃ cia kāmiṇi-satthaṃ āucchantāṇa mukka-bāha-tthavaaṃ  
 rakkhasa-bhaḍāṇa taṃ cia jāaṃ ṇippacchimovaūhaṇa-sokkhaṃ
@@ -3121,8 +2958,6 @@ dāhiṇa-hattheṇa kaaṃ valanta-deha-bhara-ṇāmiaṃ sajjīaṃ
 kāūṇa sasia-manthara- garua-siro-ampa-tajjiaṃ paḍivakkhaṃ  
 calio calanta-pavvaa- vilaïa-dhaṇu-metta-sāhaṇo rahuṇāho
 
-`[p. 101]`
-
 caliaṃ ca tulia-pavvaa- milanta-sihara-ṇaha-ṇimmiekka-mahiharaṃ  
 aṇurūa-bhua-pariṭṭhia- viḍava-muṇijjanta-pāavaṃ kaï-seṇṇaṃ
 
@@ -3153,8 +2988,6 @@ sāmarisa-vimbhiāṇaṇa- dahavaaṇāaṇṇio cireṇa pasanto
 tāva a rakkhasa-ṇāho pāārantaria-kaḍaïaṃ kaï-seṇṇaṃ  
 raṇa-mahiaṃ agaṇento ṇiae ṇiddā-parikkhaammi viuddho
 
-`[p. 102]`
-
 vahaï vivalāa-ṇiddaṃ biiovāsa-pariattaṇāvaddha-suhaṃ  
 visama-sua-maṅgala-ravaṃ ohīanta-paalāiaṃ dahavaaṇo
 
@@ -3184,8 +3017,6 @@ juaīṇa cira-parūḍho bhaa-hitthammi hiae ṇa laggaï māṇo
 
 jaha jaha piāi rubbhaï saṃbhāvia-sāmiāvamāṇabbhahiaṃ  
 taha taha bhaïssa vaḍḍhaï saṃmāṇia-macchareṇa samarucchāho
-
-`[p. 103]`
 
 daïā-karehi dhariā khaliā paṇaeṇa pemma-rāeṇa hiā  
 māṇeṇa vavaṭṭhaviā raṇa-parioseṇa ṇiggaā raaṇiarā
@@ -3220,8 +3051,6 @@ kavaa-vivarehi galiaṃ suiraṃ uppāa-jalaharassa va ruhiraṃ
 ukkhippanta-ṇirāā amarisa-vea-valie ṇiumbhassa ure  
 phuḍa-dāvia-sīmantā vialia-loha-valaā visaṭṭaï māḍhī
 
-`[p. 104]`
-
 sura-paharaṇa-ghāa-sahaṃ suo vi suparicchaaṃ ṇivandhaï kavaaṃ  
 samuha-ṭṭhiaṃ ṇa āṇaï purao duvvāra-rāma-sara-dujjāaṃ
 
@@ -3254,8 +3083,6 @@ pavaāṇa paḍhama-bhaggā paḍanti samaïñchiāṇa maggeṇa dumā
 
 ṇaha-ala-samuṭṭhiehiṃ pāārantaria-dhaa-vaḍehi pavaṃgā  
 sūenti guḍia-vāraṇa- raïa-ghaḍā-bandha-saṃṭhie raaṇiare
-
-`[p. 105]`
 
 bhamaï pavaṇāṇusārī pavaa-balassa khaliuṭṭhia-paücchalio  
 duma-bhaṅga-sadda-visamo mahi-ṇīharia-garuo samullavaṇa-rao
@@ -3290,8 +3117,6 @@ kaha vi paḍivaddha-kavao samarāsaṅghia-samattha-vāṇara-loo
 caḍula-vaḍāā-ṇivaho kañcaṇa-ghara-bhitti-viaḍa-kūvara-bandho  
 indaïṇo vi pasario ekkuddeso vva rakkhasa-urīa raho
 
-`[p. 106]`
-
 khaṇa-pariatta-maïndā khaṇa-lakkhia-kuñjarā khaṇantara-mahisā  
 tassa khaṇa-metta-mehā rahaṃ vahanti khaṇa-pavvaā a turaṃgā
 
@@ -3325,8 +3150,6 @@ rakkhasa-gharaṅgaṇāiṃ gaa-samarāhimuha-joha-païrikkāiṃ
 laṅkā-veḍhaṇa-turio āloia-dāra-ṇinta-rakkhasa-loo  
 rasiūṇa pavaa-ṇivaho khara-pavaṇāiddha-vaṇa-dao vva pacalio
 
-`[p. 107]`
-
 paharujjua-pāikkaṃ parivaḍḍhaï pakkha-pasariāsārohaṃ  
 mukkaṅkusa-māaṅgaṃ siḍhilia-raha-paggahaṃ ṇisāara-seṇṇaṃ
 
@@ -3337,8 +3160,6 @@ patthanti jāa-rosā patthijjanti a mahaggha-raṇa-soḍīrā
 ṇihaṇanti ṇihammanti a aṇurāeṇa ṇavaraṃ ṇa bhajjanti bhaḍā
 
 *ia siri-pavaraseṇa-viraïe dahamuhavahe mahākavve bāraho āsāsao*
-
-`[p. 108]`
 
 ## teraho āsāsao
 
@@ -3368,8 +3189,6 @@ paharaṇa-maggāiñcia- bhua-cuṇṇia-pavvaā bhamanti ṇisiarā
 
 bhāa-paḍio vi vitthaa- giri-pariṇāha-viaḍe pavaṃga-kkhandhe  
 apahuppantāveḍho ullalaï gaassa thora-kara-pabbhāro
-
-`[p. 109]`
 
 raaṇiarora-tthala-cuṇṇiassa-kaï-rosa-pesiassa sihariṇo  
 uddhaṃ uddhāi rao osaraï ahomuho silā-saṃghāo
@@ -3439,8 +3258,6 @@ gahia-sira-daṭṭha-vāṇara- ṇisāarora-tthaladdha-rovia-dāḍhaṃ
 sārahi-hattha-alāhaa- muha-paḍiuṭṭhia-turaṃga-ṇivvūḍha-rahaṃ  
 sara-ghāa-cuṇṇiovaïa-pavvaāvīa-ruhira-sariā-sottaṃ
 
-`[p. 110]` `[p. 111]`
-
 aṭṭanti asahaṇāiṃ khaṇḍijjanta-paḍisāriaddhantāiṃ  
 vocchijjanta-muhāiṃ bhijjantosaria-paḍibhaḍāi balāiṃ
 
@@ -3467,8 +3284,6 @@ teṇhāio vi suiraṃ saṃṇāha-cchea-gabbhiṇammi vaṇa-muhe
 
 vevaï paḍio vi bhuo osuddhammi vaaṇammi dharaï amariso  
 lua-sīsaṃ pi kavandhaṃ dhāvaï ukkhitta-kaṇṭha-lohia-dhāraṃ
-
-`[p. 112]`
 
 dei rasaṃ riu-paharo vahaï dhuraṃ vikkamassa verāvandho  
 āaḍḍhia-raṇa-rahaso dappaṃ vaḍḍhei āao aïbhāro
@@ -3503,8 +3318,6 @@ mūle bahalugghāo majjhoāse pasāriattaṇa-taḍiṇo
 muaï bharei ṇu vasuhaṃ ṇīi disāhiṃ thaei ṇu disā-akkaṃ  
 addiṭṭha-ṇiggama-vaho paḍaï ṇahāhi gaaṇaṃ vilaggaï ṇu rao
 
-`[p. 113]`
-
 dīsaï raaṇiara-balaṃ pavaṃga-johehi māsala-raantariaṃ  
 osāa-haassa ṭhiaṃ purao maṇi-pavvaassa va haa-cchāaṃ
 
@@ -3538,8 +3351,6 @@ gholaï dara-vocchiṇṇaṃ mārua-bhiṇṇa-taliṇa-ṭṭhiaṃ raa-sesa�
 rumbhantujjua-maggaṃ dharāharantara-valanta-ṇaï-sotta-ṇihaṃ  
 valaï valanta-dhaa-vaḍaṃ paḍia-gaïnda-ṇivahantarālesu balaṃ
 
-`[p. 114]`
-
 dūsaha-sahia-ppaharā duvvojjha-vilagga-samara-ṇivvūḍha-bharā  
 occhuṇṇa-duggama-pahā kaa-dukkara-pesaṇā paḍanti pavaṃgā
 
@@ -3569,8 +3380,6 @@ pāikkāvalia-gaaṃ gaa-bhajjanta-raha-saṃkulaṃ valaï balaṃ
 
 sasaï visamuddha-kampaṃ garuāanta-bhua-lambiobhagga-dumaṃ  
 vihalosaria-paḍibhaḍaṃ saṇṇovāhia-ṇisāaraṃ pavaa-balaṃ
-
-`[p. 115]`
 
 akkhaṇḍia-soḍīrā pavaāṇia-paḍhama-māṇa-bhaṅgāvasarā  
 bhaggā vi bhamanti puṇo ṇīsesaṃ rakkhasā ṇa geṇhanti bhaaṃ
@@ -3606,8 +3415,6 @@ asaṇippahassa jīaṃ agghāanta-suhioṇimillassa gaaṃ
 
 hantūṇa vajjamuṭṭhiṃ hasaï maïndo vi muṭṭhi-ghāa-ṇisuddhaṃ  
 āhittha-diṭṭhi-ṇiggaa- jalaṇa-sihāamba-phuḍia-loaṇa-jualaṃ
-
-`[p. 116]`
 
 kuvieṇa vijjumālī cira-jujjhia-harisio suseṇeṇa kao  
 calaṇa-jualāvalambia- ṇakkhukkhitta-khuḍiohaa-bhua-pphaḍiho
@@ -3656,14 +3463,10 @@ mandodari-sua-dūmia- vāṇara-pariosa-muhala-rakkhasa-loaṃ
 bhua-paḍia-ṇipphala-pphaliha-bhaṅga-helā-hasanta-vāṇara-johaṃ  
 ura-bhiṇṇa-silā-ala-mehaṇāa-mukkaṭṭahāsa-paṇḍuria-ṇahaṃ
 
-`[p. 117]`
-
 aha indaïmmi vāli-taṇaeṇa samarāṇurāa-bhaggucchāhe  
 ṇihao tti hasanti kaī māāi ṭhia tti harisiā raaṇiarā
 
 *ia teraho āsāsao parisamatto*
-
-`[p. 118]`
 
 ## caüddaho āsāsao
 
@@ -3693,8 +3496,6 @@ dīsanti bāṇa-maggā rakkhasa-dehesu se ṇa dīsanti sarā
 
 ukkarisantassa kare patthantassa hiae rasantassa muhe  
 dīsanti ṇavara paḍiā ṇivaddha-sira-paḍaṇa-sūiā rāma-sarā
-
-`[p. 119]`
 
 jo jattha ccia diṭṭho suo jahiṃ jassa vialio vi ṇiṇāo  
 calio a jo jahiṃ cia tassa tahiṃ cea ṇivaḍiā rāma-sarā
@@ -3729,8 +3530,6 @@ dhaṇu-saṃdhāṇa-vimukkā aüvva-ṇārāa-vibbhamā bhuaïndā
 ṇivaḍanti vijju-muhalā tāra-samabbhahia-loha-laṭṭhi-cchāā  
 kasaṇa-jalaoarāhi va rakkhasa-māandhaāria-ṇahāhi sarā
 
-`[p. 120]`
-
 paḍhumaṃ ravi-bimba-ṇihā palaükkā-saṃṇihā ṇahaddha-paḍantā  
 bhindantā honti sarā dara-ṇibbhiṇṇa-bhamiā bhuāsu bhuaṃgā
 
@@ -3760,8 +3559,6 @@ addiṭṭha-riu-visajjia- sara-paharaṅkusia-vāma-hatthāhi dhaṇuṃ
 
 uddhāio a sahasā vivalāa-vimāṇa-taḍima-pacchima-dese  
 sura-vahu-visamakkando ekkamuhāhaa-rasanta-tanti-cchāo
-
-`[p. 121]`
 
 to paḍio rahuṇāho bhañjanto tihuvaṇassa āsā-bandhaṃ  
 sīha-ṇahaṅkusa-pahao tuṅgaṃ āsaṇṇa-pāavaṃ va vaṇa-gao
@@ -3793,7 +3590,7 @@ laṅkaṃ bhaa-vivalāaṃ ahileūṇa ṇavaraṃ ṭhio raaṇiaraṃ
 indaïṇā viṇiveia- rāhava-ṇihaṇa-suhio ṇisāara-ṇāho  
 āsāia-jaṇaa-suā- samāgamovāa-ṇivvuo ūsasio
 
-aha ṇisiarīhi dahamuha- vaaṇāṇia-diṭṭha-sarasa-khaṇa-vehavvā `[p. 122]`  
+aha ṇisiarīhi dahamuha- vaaṇāṇia-diṭṭha-sarasa-khaṇa-vehavvā  
 mukkakkanda-visaṃṭhula- dara-vilavia-mucchiā kaā jaṇaa-suā
 
 to gaa-mohummillo pecchanto rāhavo sumittā-taṇaaṃ  
@@ -3837,8 +3634,6 @@ vajja-ṇiha-hattha-ṇivaḍanta-diṇṇa-daḍha-muṭṭhi-bhiṇṇa-vaccha
 bhua-ṇivvālia-kaḍḍhia- khuḍiakkekka-visaranta-pavviddha-siraṃ  
 ṇipphala-sīā-saṃdhia- ṇakkhukkhuḍia-hiaaṃ karemi dahamuhaṃ
 
-`[p. 123]`
-
 ia ajjaṃ cea mae ṇihaammi dasāṇaṇe ṇiā kikkindhaṃ  
 aṇumarihii va marantaṃ dacchihi va jianta-rāhavaṃ jaṇaa-suā
 
@@ -3858,8 +3653,6 @@ rāmo pāālañchia- kaṇṭha-valanta-ṭṭhioraa-dharaṃ garuḍaṃ
 
 to kaa-rāma-paṇāme garuḍe ovaïa-samuha-saṃṭhia-diṭṭhe  
 doṇha vi mukka-sarīrā ṇa viṇajjaï te kahiṃ gaā sara-ṇivahā
-
-`[p. 124]`
 
 aha sara-bandha-vimukko viṇaā-taṇaovaūhaṇa-kkhaa-rahio  
 appāhiattha-manto jāo gaa-garuḍa-dāruṇo rahuṇāho
@@ -3896,8 +3689,6 @@ dahamuha-samuhāṇattaṃ ṇintaṃ pecchaï akampaṇaṃ pavaṇa-suo
 taṃ pi viiṇṇora-tthala- vīsatthoharia-ṇiṭṭhiāuha-ṇivahaṃ  
 osumbhaï haṇumanto ekkekka-kkhuḍia-vippaïṇṇāvaavaṃ
 
-`[p. 125]`
-
 aha dahamuha-saṃdiṭṭho haṇumantāghāa-sama-tulagga-pphiḍio  
 paḍio ṇīlassa muhe aladdha-samara-suha-dūmiassa pahattho
 
@@ -3931,8 +3722,6 @@ majjhammi dharenta-ravaṃ samuhāgaa-turia-vañciaṃ paḍivaṇṇaṃ
 geṇhaï a jalaṇa-taṇao suvela-siharaddha-lagga-meha-cchāaṃ  
 viaḍa-pahatthora-tthala- sama-vitthāra-kaḍhiṇattaṇaṃ kasaṇa-silaṃ
 
-`[p. 126]`
-
 dūra-samuppaïeṇa a ṇīleṇa silā-alotthaammi diṇaare  
 jāo ṇahammi diaso takkhaṇa-baddha-timirā mahi-alammi ṇisā
 
@@ -3940,8 +3729,6 @@ aha ṇīlassa pahattho raṇāṇurāeṇa sahia-gāḍha-ppaharo
 ghāabbhantara-bhiṇṇo galanta-jīa-ruhiro gao dharaṇi-alaṃ
 
 *ia siri-pavaraseṇa-viraïe dahamuhavahe mahākavve caüddaho āsāsao*
-
-`[p. 127]`
 
 ## pañcaraho āsāsao
 
@@ -3971,8 +3758,6 @@ jassa kaeṇa paḍāaha taṃ cia vo haraï jīviaṃ pavaa-vaī
 
 sīāhia-hiaeṇa a aha so tti dasāṇaṇeṇa sārahi-siṭṭho  
 ṇa vi taha rāmo tti ciraṃ jaha tīa pio tti sabahumāṇaṃ diṭṭho
-
-`[p. 128]`
 
 aha rāma-sarāhihao pavaehi paraṃmuhohasijjanta-raho  
 chiṇṇa-paḍiāavatto laṅkāhimuho gao ṇisāara-ṇāho
@@ -4006,8 +3791,6 @@ sāara-laddhatthāmo bīo se bīa-seu-bandha vva ṭhio
 
 āaṇṇa-kaḍḍhieṇa a to se cakkalia-sihi-siheṇa raṇa-muhe  
 rahuvaï-sareṇa tuṅgaṃ cakkeṇa va rāhuṇo siraṃ ukkhuḍiaṃ
-
-`[p. 129]`
 
 gaaṇuṇṇaeṇa teṇa a pavaṇa-bharenta-muha-kandarā-muhaleṇaṃ  
 chiṇṇa-paḍieṇa vi kao caüttha-tuṅga-siharuggamo vva tiūḍo
@@ -4044,8 +3827,6 @@ ia viṇṇavia-dahamuho pacchima-sārahi-kara-ṭṭhavia-sīsakko
 dhaa-sihara-ṭṭhia-jalahara- muccantāsaṇi-paḍipphalia-sūra-karaṃ  
 samara-turio vilaggaï rahaṃ suāsaṇṇa-rāma-dhaṇu-ṇigghoso
 
-`[p. 130]`
-
 ia vāria-dahavaaṇo dahavaaṇāṇatti-vilaïukkhitta-bharo  
 ṇīi rahaṃ ārūḍho rakkhasa-parivārio dasāṇaṇa-taṇao
 
@@ -4080,8 +3861,6 @@ pariṇaa-matterāvaṇa- maa-pabbālia-turaṃga-kesara-bhāraṃ
 
 cakka-mala-maïlioara- dhaa-vaḍa-pusia-sasi-bimba-pacchima-bhāaṃ  
 dhaṇaa-gaā-bhaṅguggaa- sihi-jālāluṅkhiaṃ rahaṃ ārūḍho
-
-`[p. 131]`
 
 daṭṭhūṇa a taṃ ṇintaṃ pīā maṅgala-maṇāhi raaṇiarīhiṃ  
 jatto ccia uppaṇṇā tehiṃ cia loaṇehi bāha-tthavaā
@@ -4118,8 +3897,6 @@ kavaaṃ tihuaṇa-vaïṇo abbhantara-lagga-ṇimmahanta-parimalaṃ
 taṃ ca kavaaṃ surāhiva- savvaṅga-pahutta-loaṇa-suha-ppharisaṃ  
 sīā-viraholugge jāaṃ thoa-siḍhilaṃ rahuvaïssa ure
 
-`[p. 132]`
-
 mahi-alam oiṇṇeṇa a sura-vaï-hattha-parimāsa-saï-dullaliaṃ  
 ārūḍhassa rahaṃ se kavaaṃ savvaṅgiaṃ kaaṃ māaḍiṇā
 
@@ -4149,8 +3926,6 @@ ummūliuṃ paatto agga-kkhandhammi kaï-balaṃ sara-ṇivaho
 
 to doṇha vi sama-sāraṃ bāṇa-vaha-pphiḍia-tiasa-pekkhijjantaṃ  
 ekkaara-maraṇa-garuaṃ jāaṃ rāmassa dahamuhassa a jujjhaṃ
-
-`[p. 133]`
 
 to kaḍḍhiūṇa cāvaṃ kuṇḍala-maṇi-kiraṇa-ghaḍia-jīā-bandhaṃ  
 mukko rāmassa ure paḍhamaṃ haa-bandhuṇā dahamuheṇa saro
@@ -4185,8 +3960,6 @@ muaï sarosāaḍḍhia- biia-muhāvaṅga-milia-puṅkhaṃ bāṇaṃ
 to so khaāṇala-ṇiho kiraṇa-sahassehi ṇibbharenta-dasa-diso  
 rahuvaï-sara-rāhu-muhe panthaddhe sūra-maṇḍalo vva ṇiuḍḍo
 
-`[p. 134]`
-
 rahuṇāho vi sadhīraṃ ukkariseūṇa agga-hattheṇa saraṃ  
 āsaṇṇa-lāiavvaṃ pecchaï phulla-kamalāaraṃ va dahamuhaṃ
 
@@ -4220,7 +3993,7 @@ dāsarahiṇo vi purao mukko ccia loaṇehi bāha-tthavao
 ṇihaammi a dahavaaṇe vihīsaṇo ṇindiāmarattaṇa-saddo  
 parideviuṃ paütto maraṇa-samabbhahia-dukkha-diṇṇāāso
 
-jo ccia jeūṇa jamaṃ diṭṭho icchā-suhaṃ tume jama-loo `[p. 135]`  
+jo ccia jeūṇa jamaṃ diṭṭho icchā-suhaṃ tume jama-loo  
 dīsihisi kaha ṇu patthiva iṇhiṃ taṃ cea sesa-jaṇa-sāmaṇṇaṃ
 
 ekkeṇa rakkhasāhiva puvvaṃ avahīriovaeseṇa vi te  
@@ -4252,8 +4025,6 @@ rāvaṇavaha tti kavvaṃ aṇurāaṅkaṃ samattha-jaṇa-ṇivvesaṃ
 
 *ia siri-pavaraseṇa-viraïe kālidāsa-kae dahamuhavahe mahākavve pañcaraho āsāsao parisamatto*
 
-`[p. 136]`
-
 ## athādhikāni skandhakāni
 
 saṃjhā-paṇāma-ghaḍio giri-taṇaā-vihua-vāma-hattha-vihaḍio  
@@ -4282,8 +4053,6 @@ pāesu dāsarahiṇo pavaṇa-vasa-kkhitta-pāavo vva ṇivaḍio
 
 vāṇara-caraṇakkantaṃ uccalia-samudda-salila-gahioāsaṃ  
 calaï cala-pāava-laaṃ kampaï kampia-dharāharaṃ mahi-veḍhaṃ
-
-`[p. 137]`
 
 visama-visaṭṭanta-silā- ala-siharuppaïa-bhīa-kiṃṇara-mihuṇā  
 ojjhara-mukkakkandā ummūlijjanti vāṇarehi mahiharā

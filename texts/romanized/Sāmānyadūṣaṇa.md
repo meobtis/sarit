@@ -5,34 +5,27 @@ buddhist: true
 language: sa
 sarit_id: samanyadusana-iast
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/samanyadusana.xml
-script: romanized
+script: iast
 transliterated_from: texts/devanagari/Sāmānyadūṣaṇa.md
 transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
-  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are
-    written | and ||.
+  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 author: Aśoka
-source_edition: 'Anantalal Thakur (ed.). Aśokanibandhau Avayavinirākaraṇaṃ Samānyadūṣaṇaṃ ca. Patna: Kashi
-  Prasad Jayaswal Research Institute, 1974'
+source_edition: 'Anantalal Thakur (ed.). Aśokanibandhau Avayavinirākaraṇaṃ Samānyadūṣaṇaṃ ca. Patna: Kashi Prasad Jayaswal Research Institute, 1974'
 contributors:
 - 'data entry by: Aurorachana, Auroville'
 - 'prepared for SARIT by: Liudmila Olalde'
-funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology"
-  (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017'
+funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology" (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017'
 copyright: Copyright 2016-2018 SARIT
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
 ---
 
 # Sāmānyadūṣaṇa
-
-`[p. 11]`
 
 ## || sāmānyadūṣaṇam ||
 
@@ -49,8 +42,6 @@ asti ca parasparasaṃparkavikalakalāsu kāryādivyaktiṣvanugatākāraṃ vij
 
 kriyopakārāpekṣāṇāṃ svalakṣaṇānāṃ sāmānyavyanm̐jakatvādayamadoṣa iti cet ? naitadasti | nityānāmanādheyātiśayatayānupakāriṇi sahakāriṇyapekṣāyogāt | sātiśayatve vā pratikṣaṇaṃ viśarāruśarīratvāt kriyā kuta iti doṣo duṣpariharaḥ | kriyānibandhanatvāt pācakeṣvanugatākārapratyayasya nānaikāntikatādoṣa ityapi vārtam | pratibhedaṃ bhidyamānānāṃ karmaṇāṃ tannibandhanatvāyogāt | bhinnānāmapyabhinnākārajnm̐ānanibandhanatve vyaktīnāmapi tathābhāvo na rājadaṇḍanivāritaḥ | tataśca sāmānyameva nopeyaṃ syāditi mūlaharaṃ pakṣamāśrayatā devānāṃpriyeṇa suṣṭhu anukūlamācaritam | anenaiva nyāyena kriyākārakasaṃbandhamabhinnajnm̐ānanibandhanamupakalpayan pratikṣiptaḥ |
 
-`[p. 12]`
-
 pākakriyātvanibandhanaḥ pācakeṣvanugatākāraḥ pratyayaḥ | tatā nānaikāntikatādoṣa ityapi na mantavyam | na hyarthāntarasaṃbandhinī jātirarthāntarapratyayotpattihetuḥ, atiprasaṅgāt |
 
 syādetat | samavetasamavāyasaṃbandhabalāt pākakriyāsāmānyaṃ pācakeṣvabhinnākāraṃ parāmarśapratyayamupajanayati | tato na yathokto doṣaḥ |
@@ -63,7 +54,7 @@ athocyate | pratiniyataśaktayaḥ sarvabhāvāḥ | etacca sāmānyāpalāpibhi
 
 etaccottaramasmākamapi na vanaukaḥkulakavalitam | tathā hi vayamapyevaṃ śaktā eva vaktum | sāmānyamevopakartuṃ śaktirvyaktīnāṃ bhedāviśeṣe'pi na tadekaṃ vijnm̐ānamupajanayitumiti |
 
-anuttaraṃ bata doṣasaṅkaṭamatrabhavān dṛṣṭidoṣeṇa [^4]praveśyamāno'pi nātmānamātmanā saṃvedayate | tathā hi śālibījatadaṅkurayoradhyakṣānupalambhanibandhane kāryakāraṇabhāve'vagate śālibījaṃ śālyaṅkuraṃ janayituṃ śaktaṃ na kodravāṅkuramiti śakyamabhidhātum | naivaṃ sāmānyatadvatorupakāryopakārakabhāvaḥ kutaścana `[p. 13]` pramāṇāt niścitaḥ | tat kathamidamuttaramabhidhīyamānamādadhīta sādhimānamityalamalīkanirbandhanena ? na sādhakapramāṇavirahamātreṇa prekṣāvatām asadvyavahāraḥ | tatastadabhāvasādhakamanumānamabhidhīyamānamasmābhirākalpyatām[^5] |
+anuttaraṃ bata doṣasaṅkaṭamatrabhavān dṛṣṭidoṣeṇa [^4]praveśyamāno'pi nātmānamātmanā saṃvedayate | tathā hi śālibījatadaṅkurayoradhyakṣānupalambhanibandhane kāryakāraṇabhāve'vagate śālibījaṃ śālyaṅkuraṃ janayituṃ śaktaṃ na kodravāṅkuramiti śakyamabhidhātum | naivaṃ sāmānyatadvatorupakāryopakārakabhāvaḥ kutaścana pramāṇāt niścitaḥ | tat kathamidamuttaramabhidhīyamānamādadhīta sādhimānamityalamalīkanirbandhanena ? na sādhakapramāṇavirahamātreṇa prekṣāvatām asadvyavahāraḥ | tatastadabhāvasādhakamanumānamabhidhīyamānamasmābhirākalpyatām[^5] |
 
 yad yadupalabdhilakṣaṇaprāptaṃ sannopalabhyate, tattadasaditi prekṣāvadbhiḥ vyavahartavyam |
 
@@ -79,8 +70,6 @@ tathā hi kalasakaladhautakuvalayādibhyo vyāvṛttaṃ vijnm̐ānamupajāyate 
 
 tato'yaṃ paramārthaḥ | na jnm̐ānaṃ jnm̐ānāntarasaṃvedyamupapadyate, nāpyasaṃviditamucyate | yathā prakāre ca svasaṃvedanaśabdārthe vivakṣite na kinm̐cid [^8]vacanīyamasti kuto yathoktadoṣāvasaraḥ ?
 
-`[p. 14]`
-
 nāpi viśeṣaṇāsiddhyāsiddhirudbhāvanīyā | upalabdhilakṣaṇaprāptatayā sāmānyasya svayameva parairupagamāt | tathānabhyupagame vā na sāmānyabalena [^9]bāhuleyādiṣvanugatākārau dhīdhvanī syātām | na hi yato yatra jnm̐ānābhidhānapravṛttiḥ, [^10]tadanupalakṣaṇe tasya pratītirbhavati, daṇḍivat |
 
 yat punaridamuddyotitam udadyotakareṇa, kiṃ sāmānyaṃ pratipadyase na vā ? yadi pratipadyase, kathamapahnuṣe ? atha na pratipadyase, tadā tasyāsiddhatvādāśrayāsiddho hetuḥ |
@@ -95,8 +84,6 @@ idameva hi pratyakṣasya pratyakṣatvam, yat svarūpasya svabuddhau samarpaṇ
 
 nāpyanaikāntikatā śaṅkāviṣayamatipatati, vipakṣavṛttyadarśanāt | asapakṣe saṃbhavānupalambhāt sādhāraṇānaikāntikatā mā bhūt, sandigdhavipakṣavyāvṛttikatā tu pratibandhādarśanādanivāritaprasaraiva |
 
-`[p. 15]`
-
 [^15]tadetadanālocitatarkakarkaśadhiyāmabhidhānam, viparyaye bādhakapramāṇasāmarthyādapasāritasadbhāvatvāt tadāśaṅkāyāḥ | tathā hi asattve sādhye sattvaṃ vipakṣaḥ | tatra pratyakṣavṛttyā bhavitavyam, yato yad yadāvikalāpratihatasāmarthyam, tat tadā bhavatyeva | tad yathā avikalabalasakalakāraṇakalāpo'ṅkuraḥ | sati ca cakṣurādisākalye dṛśye vastunyavikalāpratibaddhaśaktikāraṇaṃ pratyakṣaṃ jnm̐ānamiti svabhāvahetuḥ | tato viruddhopalambhād vipakṣād vyāvartamāno heturasadvyavahārayogyatvena vyāpyata iti vyāptisiddhernānaikāntikaḥ |
 
 abhimatasādhyapratibandhasiddhestu viruddhatā dūratarasamutsāritarabhasaprasaraiva |
@@ -109,7 +96,7 @@ tasmād viśeṣyāsiddhyāpi nāyamasiddho hetuḥ |
 sapakṣe vartamāno viruddha ityapi na mantavyaḥ |  
 anaikāntikatāpyasya na saṃbhāvanāmarhati |
 
-asadvyavahārānapekṣatvena hi dṛśyānupalambho vyāptaḥ | yadi hi sannapi tatra na pravartayet, iha sāpekṣaḥ syāt | tato vipakṣād vyāpakaviruddhāvaruddhād `[p. 16]` vyāvartamāno'sadvyavahāre viśrāmyatīti | atastenāsadvyavahāreṇānupalambho [^18]vyāpta iti kuto'nekāntaḥ ? tataśca sa evārthaḥ samāyātaḥ |
+asadvyavahārānapekṣatvena hi dṛśyānupalambho vyāptaḥ | yadi hi sannapi tatra na pravartayet, iha sāpekṣaḥ syāt | tato vipakṣād vyāpakaviruddhāvaruddhād vyāvartamāno'sadvyavahāre viśrāmyatīti | atastenāsadvyavahāreṇānupalambho [^18]vyāpta iti kuto'nekāntaḥ ? tataśca sa evārthaḥ samāyātaḥ |
 
 etāsu panm̐casvavabhāsanīṣu  
 pratyakṣabodhe sphuṭamaṅgulīṣu |  
@@ -122,7 +109,8 @@ sarvasya ca pūrvoktasyāyaṃ paramārthaḥ |
 pratyakṣapratibhāsivarṣmasu na panm̐casvaṅgulīṣu sthitaṃ[^20]  
 sāmānyaṃ pratibhāsate na ca vikalpākārabuddhau tathā |  
 tā evāsphuṭamūrtayo'tra hi vibhāsante na jātistataḥ  
-sādṛśyabhramakāraṇau punarimāvekopalabdhidhvanī ||  
+sādṛśyabhramakāraṇau punarimāvekopalabdhidhvanī ||
+
 iti sāmānyasiddhidūṣaṇā dik prasādhitā[^21] ||
 
 *|| kṛtiriyaṃ paṇḍitāśokasya ||*

@@ -5,9471 +5,7129 @@ buddhist: false
 language: sa
 sarit_id: rasarnava
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/rasarnava.xml
-script: romanized
+script: iast
 author: Edition by Praphulla Chandra Ray and Hariśhchandra Kaviratna
-source_edition: 'Praphulla Chandra Ray and Hariśhchandra Kaviratna (ed.). The Rasārnavam or the Ocean
-  of Mercury and Other Metals and Minerals. Calcutta: The Asiatic Society of Bengal, 1910'
+source_edition: 'Praphulla Chandra Ray and Hariśhchandra Kaviratna (ed.). The Rasārnavam or the Ocean of Mercury and Other Metals and Minerals. Calcutta: The Asiatic Society of Bengal, 1910'
 contributors:
 - 'Creation of machine-readable version.: Oliver Hellwig'
 copyright: Copyright Oliver Hellwig and SARIT
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus are footnotes; supplied text
-  is in ⟨⟩ and surplus text in {}; page breaks of the base edition are marked [p. n]; manuscript folio
-  and line breaks are omitted.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
 ---
 
 # Rasārṇava
 
 ## Prathamaḥ paṭalaḥ
 
-yasmin sarvaṃ yataḥ sarvaṃ | yaḥ sarvaṃ sarvataś ca yaḥ |
+yasmin sarvaṃ yataḥ sarvaṃ | yaḥ sarvaṃ sarvataś ca yaḥ |  
+yaś ca sarvamayo nityaṃ | tasmai sarvātmane namaḥ || 1.1 ||
 
-yaś ca sarvamayo nityaṃ | tasmai sarvātmane namaḥ || (RA\_1.1)
+kailāsaśikhare ramye | nānāratnavibhūṣite |  
+nānādrumalatākīrṇe | guptasambandhavarjite || 1.2 ||
 
-kailāsaśikhare ramye | nānāratnavibhūṣite |
-
-nānādrumalatākīrṇe | guptasambandhavarjite || (RA\_1.2)
-
-devadevaṃ sukhāsīnaṃ | nīlakaṇṭhaṃ trilocanam |
-
-praṇamya śirasā devī | pārvatī paripṛcchati || (RA\_1.3)
+devadevaṃ sukhāsīnaṃ | nīlakaṇṭhaṃ trilocanam |  
+praṇamya śirasā devī | pārvatī paripṛcchati || 1.3 ||
 
 śrīdevyuvāca
 
-devadeva mahādeva | kāla kāmāṅgadāhaka |
+devadeva mahādeva | kāla kāmāṅgadāhaka |  
+kulakaulamahākaula- | siddhakaulādināśana || 1.4 ||
 
-kulakaulamahākaula- | siddhakaulādināśana || (RA\_1.4)
+tvatprasādāc chrutaṃ sarvam | aśeṣam avadhāritam |  
+yadi te 'ham anugrāhyā | yadyahaṃ tava vallabhā || 1.5 ||
 
-tvatprasādāc chrutaṃ sarvam | aśeṣam avadhāritam |
-
-yadi te 'ham anugrāhyā | yadyahaṃ tava vallabhā || (RA\_1.5)
-
-sūcitā sarvatantreṣu | yā punarna prakāśitā |
-
-jīvanmuktiriyaṃ nātha | kīdṛśī vaktumarhasi || (RA\_1.6)
+sūcitā sarvatantreṣu | yā punarna prakāśitā |  
+jīvanmuktiriyaṃ nātha | kīdṛśī vaktumarhasi || 1.6 ||
 
 śrībhairava uvāca
 
-sādhu sādhu mahābhāge | sādhu parvatanandini |
+sādhu sādhu mahābhāge | sādhu parvatanandini |  
+sādhu pṛṣṭaṃ tvayā devi | bhaktānāṃ hitakāmyayā || 1.7 ||
 
-sādhu pṛṣṭaṃ tvayā devi | bhaktānāṃ hitakāmyayā || (RA\_1.7)
+ajarāmaradehasya | śivatādātmyavedanam |  
+jīvanmuktir mahādevi | devānām api durlabhā || 1.8 ||
 
-ajarāmaradehasya | śivatādātmyavedanam |
+piṇḍapāte ca yo mokṣaḥ | sa ca mokṣo nirarthakaḥ |  
+piṇḍe tu patite devi | gardabho 'pi vimucyate || 1.9 ||
 
-jīvanmuktir mahādevi | devānām api durlabhā || (RA\_1.8)
+yadi muktirbhagakṣobhe | kiṃ na muñcanti gardabhāḥ |  
+ajāś ca vṛṣabhāścaiva | kiṃna muktā gaṇāmbike || 1.10 ||
 
-piṇḍapāte ca yo mokṣaḥ | sa ca mokṣo nirarthakaḥ |
+tasmāt saṃrakṣayet piṇḍaṃ | rasaiścaiva rasāyanaiḥ |  
+śukramūtrapurīṣāṇāṃ | yadi muktirniṣevaṇāt || 1.11 ||
 
-piṇḍe tu patite devi | gardabho 'pi vimucyate || (RA\_1.9)
+kiṃna muktā mahādevi | śvānaśūkarajātayaḥ |  
+ṣaḍdarśane 'pi muktistu | darśitā piṇḍapātane || 1.12 ||
 
-yadi muktirbhagakṣobhe | kiṃ na muñcanti gardabhāḥ |
+karāmalakavat sāpi | pratyakṣaṃ nopalabhyate |  
+akathyam api deveśi | sadbhāvaṃ kathayāmi te || 1.13 ||
 
-ajāś ca vṛṣabhāścaiva | kiṃna muktā gaṇāmbike || (RA\_1.10)
+śūnyapāpo mantrayājī | na piṇḍaṃ dhārayet kvacit |  
+devānām api deveśi | durlabhaṃ piṇḍadhāraṇam || 1.14 ||
 
-tasmāt saṃrakṣayet piṇḍaṃ | rasaiścaiva rasāyanaiḥ |
+kiṃ punarmānuṣāṇāṃ tu | dharaṇītalavāsinām |  
+dharme naṣṭe kuto dharmaḥ | dharme naṣṭe kutaḥ kriyā || 1.15 ||
 
-śukramūtrapurīṣāṇāṃ | yadi muktirniṣevaṇāt || (RA\_1.11)
-
-kiṃna muktā mahādevi | śvānaśūkarajātayaḥ |
-
-ṣaḍdarśane 'pi muktistu | darśitā piṇḍapātane || (RA\_1.12)
-
-karāmalakavat sāpi | pratyakṣaṃ nopalabhyate |
-
-akathyam api deveśi | sadbhāvaṃ kathayāmi te || (RA\_1.13)
-
-śūnyapāpo mantrayājī | na piṇḍaṃ dhārayet kvacit |
-
-devānām api deveśi | durlabhaṃ piṇḍadhāraṇam || (RA\_1.14)
-
-kiṃ punarmānuṣāṇāṃ tu | dharaṇītalavāsinām |
-
-dharme naṣṭe kuto dharmaḥ | dharme naṣṭe kutaḥ kriyā || (RA\_1.15)
-
-kriyānaṣṭe kuto yogaḥ | yoge naṣṭe kuto gatiḥ |
-
-gatinaṣṭe kuto mokṣo | mokṣe naṣṭe na kiṃcana || (RA\_1.16)
+kriyānaṣṭe kuto yogaḥ | yoge naṣṭe kuto gatiḥ |  
+gatinaṣṭe kuto mokṣo | mokṣe naṣṭe na kiṃcana || 1.16 ||
 
 śrīdevyuvāca
 
-jīvanmuktisvarūpaṃ tu | devadeva śrutaṃ mayā |
-
-tatpratyupāyaṃ me brūhi | yadyasti karuṇā mayi || (RA\_1.17)
+jīvanmuktisvarūpaṃ tu | devadeva śrutaṃ mayā |  
+tatpratyupāyaṃ me brūhi | yadyasti karuṇā mayi || 1.17 ||
 
 śrībhairava uvāca
 
-karmayogena deveśi | prāpyate piṇḍadhāraṇam |
+karmayogena deveśi | prāpyate piṇḍadhāraṇam |  
+rasaś ca pavanaśceti | karmayogo dvidhā mataḥ || 1.18 ||
 
-rasaś ca pavanaśceti | karmayogo dvidhā mataḥ || (RA\_1.18)
+mūrchito harati vyādhiṃ | mṛto jīvayati svayam |  
+baddhaḥ khecaratāṃ kuryāt | raso vāyuś ca bhairavi || 1.19 ||
 
-mūrchito harati vyādhiṃ | mṛto jīvayati svayam |
+jñānānmokṣaḥ sureśāni | jñānaṃ pavanadhāraṇāt |  
+tatra devi sthiraṃ piṇḍaṃ | yatra sthairye rasaḥ prabhuḥ || 1.20 ||
 
-baddhaḥ khecaratāṃ kuryāt | raso vāyuś ca bhairavi || (RA\_1.19)
+acirājjāyate devi | śarīram ajarāmaram |  
+manasaś ca yathā dhyānaṃ | rasayogādavāpyate || 1.21 ||
 
-jñānānmokṣaḥ sureśāni | jñānaṃ pavanadhāraṇāt |
+satyaṃ sa labhate devi | jñānaṃ vijñānapūrvakam |  
+tasya mantrāś ca sidhyanti | yo 'śnāti mṛtasūtakam || 1.22 ||
 
-tatra devi sthiraṃ piṇḍaṃ | yatra sthairye rasaḥ prabhuḥ || (RA\_1.20)
+yāvanna śaktipātas tu | na yāvat pāśakṛntanam |  
+tāvattasya kuto buddhiḥ | jāyate mṛtasūtake || 1.23 ||
 
-acirājjāyate devi | śarīram ajarāmaram |
+madyamāṃsaratā nityaṃ | bhagaliṅgeṣu ye ratāḥ |  
+teṣāṃ vinaṣṭabuddhīnāṃ | rasajñānaṃ sudurlabham || 1.24 ||
 
-manasaś ca yathā dhyānaṃ | rasayogādavāpyate || (RA\_1.21)
+kulaśāsanahīnānāṃ | saddarśanam akāṅkṣiṇām |  
+na sidhyati raso devi | pibanti mṛgatṛṣṇikām || 1.25 ||
 
-satyaṃ sa labhate devi | jñānaṃ vijñānapūrvakam |
+gomāṃsaṃ bhakṣayed yas tu | pibedamaravāruṇīm |  
+kulīnaṃ tamahaṃ manye | rasajñamapare 'dhamāḥ || 1.26 ||
 
-tasya mantrāś ca sidhyanti | yo 'śnāti mṛtasūtakam || (RA\_1.22)
+na garbhaḥ sampradāyārthe | raso garbho vidhīyate |  
+tenāyaṃ labhate siddhiṃ | na siddhiḥ sūtakaṃ vinā || 1.27 ||
 
-yāvanna śaktipātas tu | na yāvat pāśakṛntanam |
+yāvanna harabījaṃ tu | bhakṣayet pāradaṃ rasam |  
+tāvattasya kuto muktiḥ | kutaḥ piṇḍasya dhāraṇam || 1.28 ||
 
-tāvattasya kuto buddhiḥ | jāyate mṛtasūtake || (RA\_1.23)
+madyamāṃsaratāprajñā | mohitāḥ śivamāyayā |  
+jalpanti ca vayaṃ muktā | yāsyāmaḥ śivamandiram || 1.29 ||
 
-madyamāṃsaratā nityaṃ | bhagaliṅgeṣu ye ratāḥ |
+piṇḍadhāraṇayoge ca | nispṛhā mandabuddhayaḥ |  
+khaṇḍajñānena deveśi | rañjitaṃ sacarācaram || 1.30 ||
 
-teṣāṃ vinaṣṭabuddhīnāṃ | rasajñānaṃ sudurlabham || (RA\_1.24)
-
-kulaśāsanahīnānāṃ | saddarśanam akāṅkṣiṇām |
-
-na sidhyati raso devi | pibanti mṛgatṛṣṇikām || (RA\_1.25)
-
-gomāṃsaṃ bhakṣayed yas tu | pibedamaravāruṇīm |
-
-kulīnaṃ tamahaṃ manye | rasajñamapare 'dhamāḥ || (RA\_1.26)
-
-na garbhaḥ sampradāyārthe | raso garbho vidhīyate |
-
-tenāyaṃ labhate siddhiṃ | na siddhiḥ sūtakaṃ vinā || (RA\_1.27)
-
-yāvanna harabījaṃ tu | bhakṣayet pāradaṃ rasam |
-
-tāvattasya kuto muktiḥ | kutaḥ piṇḍasya dhāraṇam || (RA\_1.28)
-
-madyamāṃsaratāprajñā | mohitāḥ śivamāyayā |
-
-jalpanti ca vayaṃ muktā | yāsyāmaḥ śivamandiram || (RA\_1.29)
-
-piṇḍadhāraṇayoge ca | nispṛhā mandabuddhayaḥ |
-
-khaṇḍajñānena deveśi | rañjitaṃ sacarācaram || (RA\_1.30)
-
-svadehe khecaratvaṃ ca | śivatvaṃ yena labhyate |
-
-tādṛśe tu rasajñāne | nityābhyāsaṃ kuru priye || (RA\_1.31)
+svadehe khecaratvaṃ ca | śivatvaṃ yena labhyate |  
+tādṛśe tu rasajñāne | nityābhyāsaṃ kuru priye || 1.31 ||
 
 śrīdevyuvāca
 
-avatāraṃ rasendrasya | māhātmyaṃ tu sureśvara |
-
-śrotum icchāmi deveśa | vaktumarhasi tattvataḥ || (RA\_1.32)
+avatāraṃ rasendrasya | māhātmyaṃ tu sureśvara |  
+śrotum icchāmi deveśa | vaktumarhasi tattvataḥ || 1.32 ||
 
 śrībhairava uvāca
 
-sādhu pṛṣṭaṃ mahābhāge | guhyādguhyataraṃ tvayā |
+sādhu pṛṣṭaṃ mahābhāge | guhyādguhyataraṃ tvayā |  
+anugrahakaraṃ dhyānaṃ | lokānāmupakārakam || 1.33 ||
 
-anugrahakaraṃ dhyānaṃ | lokānāmupakārakam || (RA\_1.33)
+tvaṃ mātā sarvabhūtānāṃ | pitā cāhaṃ sanātanaḥ |  
+dvayoś ca yo raso devi | mahāmaithunasambhavaḥ || 1.34 ||
 
-tvaṃ mātā sarvabhūtānāṃ | pitā cāhaṃ sanātanaḥ |
+svairataḥ sambhavāddevi | pāradaḥ kīrtito mahaḥ |  
+pārado gadito yaś ca | parārthaṃ sādhakottamaiḥ || 1.35 ||
 
-dvayoś ca yo raso devi | mahāmaithunasambhavaḥ || (RA\_1.34)
+sūto 'yaṃ matsamo devi | mama pratyaṅgasambhavaḥ |  
+mama deharaso yasmāt | rasastenāyamucyate || 1.36 ||
 
-svairataḥ sambhavāddevi | pāradaḥ kīrtito mahaḥ |
+darśanāt sparśanāt tasya | bhakṣaṇāt smaraṇādapi |  
+pūjanāc ca pradānāc ca | dṛśyate ṣaḍvidhaṃ phalam || 1.37 ||
 
-pārado gadito yaś ca | parārthaṃ sādhakottamaiḥ || (RA\_1.35)
+kedārādīni liṅgāni | pṛthivyā yāni kāni ca |  
+tāni dṛṣṭvā tu yatpuṇyaṃ | tatpuṇyaṃ rasadarśanāt || 1.38 ||
 
-sūto 'yaṃ matsamo devi | mama pratyaṅgasambhavaḥ |
+candanāgurukarpūra- | kuṅkumāntargato rasaḥ |  
+mūrchitaḥ śivapūjāyāṃ | śivasāṃnidhyasiddhaye || 1.39 ||
 
-mama deharaso yasmāt | rasastenāyamucyate || (RA\_1.36)
+bhakṣaṇāt parameśāni | hanti pāpatrayaṃ rasaḥ |  
+tathā tāpatrayaṃ hanti | rogān doṣatrayodbhavān || 1.40 ||
 
-darśanāt sparśanāt tasya | bhakṣaṇāt smaraṇādapi |
+durlabhaṃ brahmaniṣṇātaiḥ | prāpyate paramaṃ padam |  
+hṛdvyomakarṇikāntaḥstha- | rasendrasya maheśvari || 1.41 ||
 
-pūjanāc ca pradānāc ca | dṛśyate ṣaḍvidhaṃ phalam || (RA\_1.37)
+smaraṇānmucyate pāpaiḥ | sadyo janmāntarārjitaiḥ || 1.42 ||
 
-kedārādīni liṅgāni | pṛthivyā yāni kāni ca |
+svayaṃbhūliṅgasāhasraiḥ | yatphalaṃ samyagarcanāt |  
+tatphalaṃ koṭiguṇitaṃ | rasaliṅgārcanādbhavet || 1.43 ||
 
-tāni dṛṣṭvā tu yatpuṇyaṃ | tatpuṇyaṃ rasadarśanāt || (RA\_1.38)
+adhamaḥ khagavādas tu | vilavādas tu madhyamaḥ |  
+uttamo mantravādas tu | rasavādo mahottamaḥ || 1.44 ||
 
-candanāgurukarpūra- | kuṅkumāntargato rasaḥ |
+mantratantraparijñāne | rasayogasya dūṣakāḥ |  
+prayānti narakaṃ sarve | chittvā sukṛtasaṃcayam || 1.45 ||
 
-mūrchitaḥ śivapūjāyāṃ | śivasāṃnidhyasiddhaye || (RA\_1.39)
+rasavidyā parā vidyā | trailokye 'pi sudurlabhā |  
+bhuktimuktikarī yasmāt | tasmāddeyā guṇānvitaiḥ || 1.46 ||
 
-bhakṣaṇāt parameśāni | hanti pāpatrayaṃ rasaḥ |
+astīti bhāṣate kaścit | kaścinnāstīti bhāṣate |  
+āstike tu bhavetsiddhiḥ | tasya sidhyati bhūtale || 1.47 ||
 
-tathā tāpatrayaṃ hanti | rogān doṣatrayodbhavān || (RA\_1.40)
+nāstikenānubhāvena | nāsti nāstīti yo vadet |  
+tasya nāsti priye siddhir | janmakoṭiśatair api || 1.48 ||
 
-durlabhaṃ brahmaniṣṇātaiḥ | prāpyate paramaṃ padam |
+brahmajñānena mukto 'sau | pāpī yo rasanindakaḥ |  
+nāhaṃ trātā bhave tasya | janmakoṭiśatair api || 1.49 ||
 
-hṛdvyomakarṇikāntaḥstha- | rasendrasya maheśvari || (RA\_1.41)
+śvāno 'yaṃ jāyate devi | yāvat janmasahasrakam |  
+trikoṭijanmalakṣāṇi | mārjāro jāyate rasāt |  
+rāsabho lakṣajanmāni | lakṣajanmāni vāyasaḥ || 1.50 ||
 
-smaraṇānmucyate pāpaiḥ | sadyo janmāntarārjitaiḥ || (RA\_1.42)
+kṛmiko lakṣajanmāni | kukkuṭo janmalakṣakam |  
+gṛdhrako lakṣajanmāni | yaḥ pāpī rasanindakaḥ || 1.51 ||
 
-svayaṃbhūliṅgasāhasraiḥ | yatphalaṃ samyagarcanāt |
+ālāpaṃ gātrasaṃsparśaṃ | yaḥ kuryād rasanindakaiḥ |  
+yāvajjanmasahasraṃ tu | sa bhavedduḥkhapīḍitaḥ || 1.52 ||
 
-tatphalaṃ koṭiguṇitaṃ | rasaliṅgārcanādbhavet || (RA\_1.43)
+rasavīryavipāke ca | sūtakastvamṛtopamaḥ |  
+tena janmajarāvyādhīn | harate sūtakaḥ priye || 1.53 ||
 
-adhamaḥ khagavādas tu | vilavādas tu madhyamaḥ |
+gurumārādhayet pūrvaṃ | viśuddhenāntarātmanā |  
+sampradāyaṃ prayacchanti | gurau tuṣṭe marīcayaḥ || 1.54 ||
 
-uttamo mantravādas tu | rasavādo mahottamaḥ || (RA\_1.44)
+gurusevāṃ vinā karma | yaḥ kuryān mūḍhacetanaḥ |  
+sa yāti niṣphalaṃ karma | svapnalabdhaṃ dhanaṃ yathā || 1.55 ||
 
-mantratantraparijñāne | rasayogasya dūṣakāḥ |
+yaḥ karma kurute dṛṣṭaṃ | tasya lābhaḥ pade pade |  
+kārayed rasavādaṃ tu | tuṣṭena guruṇā priye || 1.56 ||
 
-prayānti narakaṃ sarve | chittvā sukṛtasaṃcayam || (RA\_1.45)
+siddhyupāyopadeśo 'yam | ubhayorbhogamokṣadaḥ |  
+rasārṇavaṃ mahātantram | idaṃ paramadurlabham || 1.57 ||
 
-rasavidyā parā vidyā | trailokye 'pi sudurlabhā |
+gopyaṃ guruprasādena | labdhaṃ syāt phalasiddhaye |  
+labdhvātra rasakarmāṇi | nāhaṃkāraṃ samācaret || 1.58 ||
 
-bhuktimuktikarī yasmāt | tasmāddeyā guṇānvitaiḥ || (RA\_1.46)
+anujñātaś ca guruṇā | labdhvā cājñāṃ rasāṅkuśīm |  
+bhairavīṃ tanum āśritya | sādhayed rasabhairavam || 1.59 ||
 
-astīti bhāṣate kaścit | kaścinnāstīti bhāṣate |
+evamuktā rasotpattiḥ | māhātmyaṃ ca sureśvari |  
+tan mam ācakṣva deveśi | kim anyac chrotum icchasi || 1.60 ||
 
-āstike tu bhavetsiddhiḥ | tasya sidhyati bhūtale || (RA\_1.47)
-
-nāstikenānubhāvena | nāsti nāstīti yo vadet |
-
-tasya nāsti priye siddhir | janmakoṭiśatair api || (RA\_1.48)
-
-brahmajñānena mukto 'sau | pāpī yo rasanindakaḥ |
-
-nāhaṃ trātā bhave tasya | janmakoṭiśatair api || (RA\_1.49)
-
-śvāno 'yaṃ jāyate devi | yāvat janmasahasrakam |
-
-trikoṭijanmalakṣāṇi | mārjāro jāyate rasāt |
-
-rāsabho lakṣajanmāni | lakṣajanmāni vāyasaḥ || (RA\_1.50)
-
-kṛmiko lakṣajanmāni | kukkuṭo janmalakṣakam |
-
-gṛdhrako lakṣajanmāni | yaḥ pāpī rasanindakaḥ || (RA\_1.51)
-
-ālāpaṃ gātrasaṃsparśaṃ | yaḥ kuryād rasanindakaiḥ |
-
-yāvajjanmasahasraṃ tu | sa bhavedduḥkhapīḍitaḥ || (RA\_1.52)
-
-rasavīryavipāke ca | sūtakastvamṛtopamaḥ |
-
-tena janmajarāvyādhīn | harate sūtakaḥ priye || (RA\_1.53)
-
-gurumārādhayet pūrvaṃ | viśuddhenāntarātmanā |
-
-sampradāyaṃ prayacchanti | gurau tuṣṭe marīcayaḥ || (RA\_1.54)
-
-gurusevāṃ vinā karma | yaḥ kuryān mūḍhacetanaḥ |
-
-sa yāti niṣphalaṃ karma | svapnalabdhaṃ dhanaṃ yathā || (RA\_1.55)
-
-yaḥ karma kurute dṛṣṭaṃ | tasya lābhaḥ pade pade |
-
-kārayed rasavādaṃ tu | tuṣṭena guruṇā priye || (RA\_1.56)
-
-siddhyupāyopadeśo 'yam | ubhayorbhogamokṣadaḥ |
-
-rasārṇavaṃ mahātantram | idaṃ paramadurlabham || (RA\_1.57)
-
-gopyaṃ guruprasādena | labdhaṃ syāt phalasiddhaye |
-
-labdhvātra rasakarmāṇi | nāhaṃkāraṃ samācaret || (RA\_1.58)
-
-anujñātaś ca guruṇā | labdhvā cājñāṃ rasāṅkuśīm |
-
-bhairavīṃ tanum āśritya | sādhayed rasabhairavam || (RA\_1.59)
-
-evamuktā rasotpattiḥ | māhātmyaṃ ca sureśvari |
-
-tan mam ācakṣva deveśi | kim anyac chrotum icchasi || (RA\_1.60)
-
-Dvitīyaḥ paṭalaḥ \[Dīkṣāvidhāna\]
+Dvitīyaḥ paṭalaḥ [Dīkṣāvidhāna]
 
 śrīdevyuvāca
 
-rasopadeśadātā ca | kathaṃ syādvada me prabho |
-
-śiṣyaścaiva kathaṃ deva | rasānuṣṭhānatatparaḥ || (RA\_2.1)
+rasopadeśadātā ca | kathaṃ syādvada me prabho |  
+śiṣyaścaiva kathaṃ deva | rasānuṣṭhānatatparaḥ || 2.1 ||
 
 śrībhairava uvāca
 
-nispṛho nirahaṃkāro | lobhamāyāvivarjitaḥ |
+nispṛho nirahaṃkāro | lobhamāyāvivarjitaḥ |  
+kulamārgarato nityaṃ | gurupūjārataś ca yaḥ || 2.2 ||
 
-kulamārgarato nityaṃ | gurupūjārataś ca yaḥ || (RA\_2.2)
+dāntaḥ śiṣyopadeśajñaḥ | śaktimān gatamatsaraḥ |  
+dharmajñaḥ satyavāk dakṣaḥ | śīlavān guṇavān śuciḥ || 2.3 ||
 
-dāntaḥ śiṣyopadeśajñaḥ | śaktimān gatamatsaraḥ |
+anekarasaśāstrajño | rasamaṇḍapakovidaḥ |  
+rasadīkṣāvidhānajño | yantrauṣadhimahārasān || 2.4 ||
 
-dharmajñaḥ satyavāk dakṣaḥ | śīlavān guṇavān śuciḥ || (RA\_2.3)
+rāgasaṃkhyāṃ bījakalāṃ | dvaṃdvamelāpanaṃ viḍam |  
+rañjanaṃ sāraṇaṃ tailaṃ | dalāni krāmaṇāni ca || 2.5 ||
 
-anekarasaśāstrajño | rasamaṇḍapakovidaḥ |
+varṇotkarṣaṃ mṛdutvaṃ ca | jāraṇāṃ bālabaddhayoḥ |  
+khecarīṃ bhūcarīṃ caiva | yo vetti sa gururmataḥ || 2.6 ||
 
-rasadīkṣāvidhānajño | yantrauṣadhimahārasān || (RA\_2.4)
+deśakālakriyābhijño | dayādākṣiṇyasaṃyutaḥ |  
+lobhamāyāvinirmukto | mantrānuṣṭhānatatparaḥ || 2.7 ||
 
-rāgasaṃkhyāṃ bījakalāṃ | dvaṃdvamelāpanaṃ viḍam |
+sāmudralakṣaṇopeto | gambhīro guruvatsalaḥ |  
+devāgniyoginīcakra- | kulapūjārataḥ sadā |  
+śiṣyo vinītastantrajñaḥ | satyavādī dṛḍhavrataḥ || 2.8 ||
 
-rañjanaṃ sāraṇaṃ tailaṃ | dalāni krāmaṇāni ca || (RA\_2.5)
+ye narāḥ kumbhakuddāla- | dhvajaśaṅkhādilāñchitaiḥ |  
+karair adhiṣṭhitā devi | yojyās te nidhisādhane || 2.9 ||
 
-varṇotkarṣaṃ mṛdutvaṃ ca | jāraṇāṃ bālabaddhayoḥ |
+balavanto mahāsattvāḥ | kṛṣṇaraktavilocanāḥ |  
+vakraghoṇāḥ sadā krūrāḥ | praśastā bilasādhane || 2.10 ||
 
-khecarīṃ bhūcarīṃ caiva | yo vetti sa gururmataḥ || (RA\_2.6)
+nirmāṃsamūrdhapiṇḍīkān | raktakeśān gatālasān |  
+kaṭhinān uṣṇapādāṃś ca | dhātuvāde niyojayet || 2.11 ||
 
-deśakālakriyābhijño | dayādākṣiṇyasaṃyutaḥ |
+ādau parīkṣayed devi | sādhakān susamāhitān |  
+brāhmaṇān kṣatriyān vaiśyān | śūdrāṃścānukrameṇa tu || 2.12 ||
 
-lobhamāyāvinirmukto | mantrānuṣṭhānatatparaḥ || (RA\_2.7)
+jitendriyāḥ kleśasahā | nityodyamasamanvitāḥ |  
+śūrāś ca kṛtavidyāś ca | praśastāḥ sādhakāḥ priye || 2.13 ||
 
-sāmudralakṣaṇopeto | gambhīro guruvatsalaḥ |
+rasadīkṣāvihīnā ye | proktalakṣaṇavarjitāḥ |  
+viplāvakāḥ pāparatāḥ | varjayet tān prayatnataḥ || 2.14 ||
 
-devāgniyoginīcakra- | kulapūjārataḥ sadā |
+duścāriṇī durācārā | niṣṭhurā kalahapriyā |  
+bahvāśinī ca duścittā | koṭarākṣī ca nirdayā |  
+rasanindākarī yā ca | tāṃ nārīṃ parivarjayet || 2.15 ||
 
-śiṣyo vinītastantrajñaḥ | satyavādī dṛḍhavrataḥ || (RA\_2.8)
+īdṛśībhir varārohe | sampūrṇaṃ kṣitimaṇḍalam |  
+na tādṛśī bhavennārī | yādṛśī rasabandhakī || 2.16 ||
 
-ye narāḥ kumbhakuddāla- | dhvajaśaṅkhādilāñchitaiḥ |
+kākiṇī kīkaṇī nārī | tathaiva kāñcikācinī |  
+kṛṣṇapakṣe ṛtumatī | sā nārī kākiṇī smṛtā || 2.17 ||
 
-karair adhiṣṭhitā devi | yojyās te nidhisādhane || (RA\_2.9)
+ubhayapakṣe ṛtumatī | sā nārī kīkaṇī matā || 2.18 ||
 
-balavanto mahāsattvāḥ | kṛṣṇaraktavilocanāḥ |
+śuklapakṣe ṛtumatī | sā nārī kāñcikācinī || 2.19 ||
 
-vakraghoṇāḥ sadā krūrāḥ | praśastā bilasādhane || (RA\_2.10)
+navayauvanasampannā | surūpā cāruhāsinī |  
+sūkṣmakeśā tu yā nārī | kṣīrāhārapriyā sadā || 2.20 ||
 
-nirmāṃsamūrdhapiṇḍīkān | raktakeśān gatālasān |
+priyālāpakarī nityaṃ | śivaśāstrakathāpriyā |  
+padmākāraṃ mukhaṃ yasyā | dṛṣṭirindīvarākṛtiḥ || 2.21 ||
 
-kaṭhinān uṣṇapādāṃś ca | dhātuvāde niyojayet || (RA\_2.11)
+daśanā vajrasadṛśāḥ | pravālasadṛśo 'dharaḥ |  
+yasyāḥ payodharau devi | tuṅgapīnau samāv ubhau || 2.22 ||
 
-ādau parīkṣayed devi | sādhakān susamāhitān |
+aśvatthapattrasadṛśī | yonī yasyā bhagaḥ samaḥ |  
+yatpādau māṃsalau snigdhau | vartulāvartaromakau || 2.23 ||
 
-brāhmaṇān kṣatriyān vaiśyān | śūdrāṃścānukrameṇa tu || (RA\_2.12)
+śyāmā ca madhye kṣāmā ca | tanvī bhaktiparā śive |  
+padminī sā tu vijñeyā | prasannā mṛgalocanā || 2.24 ||
 
-jitendriyāḥ kleśasahā | nityodyamasamanvitāḥ |
+pūrṇimāyāmamāyāṃ vā | pakṣe pakṣe rajasvalā |  
+ṣaḍbhedā kākiṇī nāmnā | pūrvaproktā rasapradā || 2.25 ||
 
-śūrāś ca kṛtavidyāś ca | praśastāḥ sādhakāḥ priye || (RA\_2.13)
+yasya tuṣṭo mahādevas | tasya siddho rasāyane |  
+tayaiva devadeveśi | rasakarmāṇi kārayet || 2.26 ||
 
-rasadīkṣāvihīnā ye | proktalakṣaṇavarjitāḥ |
-
-viplāvakāḥ pāparatāḥ | varjayet tān prayatnataḥ || (RA\_2.14)
-
-duścāriṇī durācārā | niṣṭhurā kalahapriyā |
-
-bahvāśinī ca duścittā | koṭarākṣī ca nirdayā |
-
-rasanindākarī yā ca | tāṃ nārīṃ parivarjayet || (RA\_2.15)
-
-īdṛśībhir varārohe | sampūrṇaṃ kṣitimaṇḍalam |
-
-na tādṛśī bhavennārī | yādṛśī rasabandhakī || (RA\_2.16)
-
-kākiṇī kīkaṇī nārī | tathaiva kāñcikācinī |
-
-kṛṣṇapakṣe ṛtumatī | sā nārī kākiṇī smṛtā || (RA\_2.17)
-
-ubhayapakṣe ṛtumatī | sā nārī kīkaṇī matā || (RA\_2.18)
-
-śuklapakṣe ṛtumatī | sā nārī kāñcikācinī || (RA\_2.19)
-
-navayauvanasampannā | surūpā cāruhāsinī |
-
-sūkṣmakeśā tu yā nārī | kṣīrāhārapriyā sadā || (RA\_2.20)
-
-priyālāpakarī nityaṃ | śivaśāstrakathāpriyā |
-
-padmākāraṃ mukhaṃ yasyā | dṛṣṭirindīvarākṛtiḥ || (RA\_2.21)
-
-daśanā vajrasadṛśāḥ | pravālasadṛśo 'dharaḥ |
-
-yasyāḥ payodharau devi | tuṅgapīnau samāv ubhau || (RA\_2.22)
-
-aśvatthapattrasadṛśī | yonī yasyā bhagaḥ samaḥ |
-
-yatpādau māṃsalau snigdhau | vartulāvartaromakau || (RA\_2.23)
-
-śyāmā ca madhye kṣāmā ca | tanvī bhaktiparā śive |
-
-padminī sā tu vijñeyā | prasannā mṛgalocanā || (RA\_2.24)
-
-pūrṇimāyāmamāyāṃ vā | pakṣe pakṣe rajasvalā |
-
-ṣaḍbhedā kākiṇī nāmnā | pūrvaproktā rasapradā || (RA\_2.25)
-
-yasya tuṣṭo mahādevas | tasya siddho rasāyane |
-
-tayaiva devadeveśi | rasakarmāṇi kārayet || (RA\_2.26)
-
-tasya hi nirmalā buddhir | niścitā rasasādhane |
-
-tasmādguruś ca śiṣyaś ca | pūrvoktaḥ siddhibhāgbhavet || (RA\_2.27)
+tasya hi nirmalā buddhir | niścitā rasasādhane |  
+tasmādguruś ca śiṣyaś ca | pūrvoktaḥ siddhibhāgbhavet || 2.27 ||
 
 śrīdevyuvāca
 
-īdṛśair lakṣaṇaiḥ nārīṃ | kutaḥ prāpnoti sādhakaḥ |
+īdṛśair lakṣaṇaiḥ nārīṃ | kutaḥ prāpnoti sādhakaḥ |  
+yatra rūpaṃ mahādeva | lakṣaṇaṃ nātra vidyate || 2.28 ||
 
-yatra rūpaṃ mahādeva | lakṣaṇaṃ nātra vidyate || (RA\_2.28)
+lakṣaṇaṃ vidyate yatra | bhāvanā nātra vidyate |  
+athavā rūpahīnāyā | rūpaṃ kena pravartate || 2.29 ||
 
-lakṣaṇaṃ vidyate yatra | bhāvanā nātra vidyate |
-
-athavā rūpahīnāyā | rūpaṃ kena pravartate || (RA\_2.29)
-
-lakṣaṇatritayaṃ kutra | tvayā dṛṣṭaṃ maheśvara |
-
-tadetajjāyate yena | tamupāyaṃ vada prabho || (RA\_2.30)
+lakṣaṇatritayaṃ kutra | tvayā dṛṣṭaṃ maheśvara |  
+tadetajjāyate yena | tamupāyaṃ vada prabho || 2.30 ||
 
 śrībhairava uvāca
 
-śṛṇu devi paraṃ guhyaṃ | yat surair api durlabham |
+śṛṇu devi paraṃ guhyaṃ | yat surair api durlabham |  
+pituḥ sadāśivājjātaṃ | janma yaccaṇḍikodare || 2.31 ||
 
-pituḥ sadāśivājjātaṃ | janma yaccaṇḍikodare || (RA\_2.31)
+tāsāṃ buddhirbhaveddevi | nirmalā rasasādhane |  
+dāpayet tvaritāmantraṃ | japettaṃ darpavarjitā || 2.32 ||
 
-tāsāṃ buddhirbhaveddevi | nirmalā rasasādhane |
+lakṣamantraṃ japedyā tu | jāyate sā sulakṣaṇā |  
+baddhvā tu khecarīṃ mudrāṃ | japet pheṭkārabhairavīm || 2.33 ||
 
-dāpayet tvaritāmantraṃ | japettaṃ darpavarjitā || (RA\_2.32)
+mameyaṃ caṇḍikā mātā | janma ca tripurāntakāt |  
+kālikāhaṃ samudbhūtā- | smīdṛśaṃ saṃsmaret tu sā || 2.34 ||
 
-lakṣamantraṃ japedyā tu | jāyate sā sulakṣaṇā |
-
-baddhvā tu khecarīṃ mudrāṃ | japet pheṭkārabhairavīm || (RA\_2.33)
-
-mameyaṃ caṇḍikā mātā | janma ca tripurāntakāt |
-
-kālikāhaṃ samudbhūtā- | smīdṛśaṃ saṃsmaret tu sā || (RA\_2.34)
-
-bhūtaṃ bhavyaṃ bhaviṣyaṃ ca | trailokye kathayet tu sā |
-
-sahāyāstādṛśāstasya | yādṛśī bhavitavyatā || (RA\_2.35)
+bhūtaṃ bhavyaṃ bhaviṣyaṃ ca | trailokye kathayet tu sā |  
+sahāyāstādṛśāstasya | yādṛśī bhavitavyatā || 2.35 ||
 
 śrīdevyuvāca
 
-devadeva mahādeva | samastajñānabhājana |
-
-rasadīkṣāṃ tu pṛcchāmi | sādhakānāṃ hitāya vai || (RA\_2.36)
+devadeva mahādeva | samastajñānabhājana |  
+rasadīkṣāṃ tu pṛcchāmi | sādhakānāṃ hitāya vai || 2.36 ||
 
 śrībhairava uvāca
 
-śṛṇu bhairavi yadbhāvam | apūrvaṃ varṇayāmi te |
+śṛṇu bhairavi yadbhāvam | apūrvaṃ varṇayāmi te |  
+rasadīkṣāvidhānaṃ tu | tasmānnigaditaṃ śṛṇu || 2.37 ||
 
-rasadīkṣāvidhānaṃ tu | tasmānnigaditaṃ śṛṇu || (RA\_2.37)
+yatra rājā nayaparo | balavān dharmatatparaḥ |  
+mantrī ca dharmatattvajño | bhaktiśraddhāsamanvitaḥ || 2.38 ||
 
-yatra rājā nayaparo | balavān dharmatatparaḥ |
+tatredaṃ kārayet karma | rasabandhaṃ rasāyanam |  
+janā māheśvarā yatra | tatra sthāne tu kārayet || 2.39 ||
 
-mantrī ca dharmatattvajño | bhaktiśraddhāsamanvitaḥ || (RA\_2.38)
+kārayed vijane sthāne | paśuryatra na vidyate |  
+sugupte suṣame sthāne | sarvabādhāvivarjite || 2.40 ||
 
-tatredaṃ kārayet karma | rasabandhaṃ rasāyanam |
+prākāraparikhopete | kapāṭārgalarakṣite |  
+ekānte nirmale hṛdye | nānāpuṣpadrumānvite || 2.41 ||
 
-janā māheśvarā yatra | tatra sthāne tu kārayet || (RA\_2.39)
+haṃsakāraṇḍavākīrṇe | cakravākopaśobhite |  
+divyauṣadhigaṇopete | sajale śyāmaśādvale || 2.42 ||
 
-kārayed vijane sthāne | paśuryatra na vidyate |
+kumudotpalakahlāra- | kadalīṣaṇḍamaṇḍite |  
+citrite bhavanodyāne | kārayet parameśvari || 2.43 ||
 
-sugupte suṣame sthāne | sarvabādhāvivarjite || (RA\_2.40)
+tanmadhye devadeveśi | mattavāraṇasaṃyutam |  
+vātāyanasamopetam | ūrdhvanirgāmidhūmakam || 2.44 ||
 
-prākāraparikhopete | kapāṭārgalarakṣite |
+raktapatākāsaṃyuktaṃ | sajjopakaraṇaṃ tathā |  
+pravibhaktauṣadhituṣā- | kāṣṭhāraṇyotpalālayam || 2.45 ||
 
-ekānte nirmale hṛdye | nānāpuṣpadrumānvite || (RA\_2.41)
+samālikhitadigdevaṃ | samarcitavināyakam |  
+pratiṣṭhitam umeśābhyāṃ | lokapālaiś ca rakṣitam || 2.46 ||
 
-haṃsakāraṇḍavākīrṇe | cakravākopaśobhite |
+nirmāpayed ekatalaṃ | dvitalaṃ vāpi maṇḍapam |  
+atha pakṣe site devi | candratārābalānvite || 2.47 ||
 
-divyauṣadhigaṇopete | sajale śyāmaśādvale || (RA\_2.42)
+puṇye tithau muhūrte ca | lagne saumyagrahekṣite |  
+snātaḥ śuklāmbaradharaḥ | śuklamālyānulepanaḥ || 2.48 ||
 
-kumudotpalakahlāra- | kadalīṣaṇḍamaṇḍite |
+madhusarpirdadhikṣīra- | tilaiḥ saṃpūjya bālikāḥ |  
+kapilāgomayālipte | hiraṇyakalaśāvṛte || 2.49 ||
 
-citrite bhavanodyāne | kārayet parameśvari || (RA\_2.43)
+yavasiddhārthakāstīrṇe | gandhamālyopaśobhite |  
+tatreṣṭikābhiḥ racite | karapīṭhe sureśvari || 2.50 ||
 
-tanmadhye devadeveśi | mattavāraṇasaṃyutam |
+śilāpaṭṭaṃ samutkīrya | śilāpaṭṭārgalaṃ priye |  
+nyāsaṃ rasāṅkuśenaiva | kṛtvāṅgulihṛdādiṣu || 2.51 ||
 
-vātāyanasamopetam | ūrdhvanirgāmidhūmakam || (RA\_2.44)
+rasaliṅgaṃ nyasettatra | hemnā ca sahitaṃ priye |  
+oṃ hrīṃ śrīṃ sūtarājasya | mūlamantra udāhṛtaḥ || 2.52 ||
 
-raktapatākāsaṃyuktaṃ | sajjopakaraṇaṃ tathā |
+tasmin rasāṅkuśīṃ devīṃ | mūlenāvāhayetpriye |  
+caturasre tu dikpālān | pūjayitvā bahiḥ kramāt || 2.53 ||
 
-pravibhaktauṣadhituṣā- | kāṣṭhāraṇyotpalālayam || (RA\_2.45)
+nandinaṃ ca mahākālaṃ | bhṛṅgirīṭaṃ mahābalam |  
+kumbhakarṇaṃ ca sugrīvaṃ | bhṛṅgīkaṃ ca dṛḍhāyudham || 2.54 ||
 
-samālikhitadigdevaṃ | samarcitavināyakam |
+dvāre caturdhā vinyasya | pūjayed dakṣavāmayoḥ |  
+śukraṃ pūrve 'bhisaṃpūjya | skandamāgneyagocare || 2.55 ||
 
-pratiṣṭhitam umeśābhyāṃ | lokapālaiś ca rakṣitam || (RA\_2.46)
+dakṣiṇasyāṃ tato rudraṃ | pavanaṃ nairṛte tathā |  
+śivaṃ paścimabhāge tu | pāvakaṃ vāyave nyaset |  
+umāmuttarabhāge tu | vyāpakaṃ ceśagocare || 2.56 ||
 
-nirmāpayed ekatalaṃ | dvitalaṃ vāpi maṇḍapam |
+lepikā kṣepikā caiva | kṣārikā rañjikā tathā |  
+lohaṭī bandhakārī ca | bhūcarī mṛtyunāśinī || 2.57 ||
 
-atha pakṣe site devi | candratārābalānvite || (RA\_2.47)
+vibhūtiḥ khecarī caiva | daśa dūtyaḥ krameṇa ca |  
+pūjyāstvaṣṭadale padme | ūrdhvādhas tu daleṣu ca || 2.58 ||
 
-puṇye tithau muhūrte ca | lagne saumyagrahekṣite |
+mākṣiko vimalaḥ śailaś | capalo rasakastathā |  
+sasyako gandhatālau ca | pūrvādikramayogataḥ || 2.59 ||
 
-snātaḥ śuklāmbaradharaḥ | śuklamālyānulepanaḥ || (RA\_2.48)
+aṣṭādaśabhujā rudrāḥ | pañcavaktrās tryambakāḥ |  
+candrārdhaśobhimukuṭā | nīlagrīvā vṛṣadhvajāḥ || 2.60 ||
 
-madhusarpirdadhikṣīra- | tilaiḥ saṃpūjya bālikāḥ |
+svasvavarṇadharāḥ sarve | 'pyaṣṭavidyeśvarāstathā |  
+pūjanīyā maheśāni | dvitīye 'ṣṭadalāmbuje || 2.61 ||
 
-kapilāgomayālipte | hiraṇyakalaśāvṛte || (RA\_2.49)
+karṇikāyāṃ tu pūrvādi- | pūrvaṃ śakticatuṣṭayam |  
+mālinī hemaśaktiś ca | parā śaktirbalā smṛtā |  
+aparā vajraśaktiś ca | kāntijñeyaṃ parāparam || 2.62 ||
 
-yavasiddhārthakāstīrṇe | gandhamālyopaśobhite |
+madhye tāsāṃ ca śaktīnāṃ | sarvajñaṃ rasabhairavam |  
+śuddhasphaṭikasaṃkāśaṃ | pañcavaktraṃ tryambakam || 2.63 ||
 
-tatreṣṭikābhiḥ racite | karapīṭhe sureśvari || (RA\_2.50)
+jvalatpiṅgogranetraṃ ca | jvalajjihvānanaṃ tathā |  
+jvaladbhruvaṃ jvalatkeśaṃ | duṣprekṣyaṃ pretaviṣṭaram || 2.64 ||
 
-śilāpaṭṭaṃ samutkīrya | śilāpaṭṭārgalaṃ priye |
+jaṭāmukuṭasaṃyuktaṃ | candrārdhakṛtaśikharam |  
+vyāghracarmadharaṃ nāgo- | pavītaṃ vṛṣabhadhvajam || 2.65 ||
 
-nyāsaṃ rasāṅkuśenaiva | kṛtvāṅgulihṛdādiṣu || (RA\_2.51)
+aṣṭādaśabhujaṃ devam | īṣatprahasitānanam |  
+dvātriṃśārṇena manunā | pūjayet sakalaṃ śivam || 2.66 ||
 
-rasaliṅgaṃ nyasettatra | hemnā ca sahitaṃ priye |
+raseśvarasya mantraṃ ca | kathyamānaṃ nibodha me || 2.67 ||
 
-oṃ hrīṃ śrīṃ sūtarājasya | mūlamantra udāhṛtaḥ || (RA\_2.52)
+oṃ hrīṃ krīṃ raseśvarāya mahākālāya mahābalāyāghorabhairavāya vajravīra krodhakaṅkāla kṣlauḥ kṣlaḥ || 2.68 ||
 
-tasmin rasāṅkuśīṃ devīṃ | mūlenāvāhayetpriye |
+tasyotsaṅge mahādevīṃ | ratnābharaṇabhūṣaṇām |  
+uttaptahemarucirāṃ | pītavastrāṃ trilocanām || 2.69 ||
 
-caturasre tu dikpālān | pūjayitvā bahiḥ kramāt || (RA\_2.53)
+śvetacāmarayor madhye | muktāc chattreṇa śobhitām |  
+aṅkuśaṃ cākṣamālāṃ ca | dadhatīṃ dakṣahastayoḥ || 2.70 ||
 
-nandinaṃ ca mahākālaṃ | bhṛṅgirīṭaṃ mahābalam |
+pāśābhaye ca vāmābhyāṃ | candrārdhakṛtaśekharām |  
+rasāṅkuśīṃ mahādevīṃ | nīlagrīvāṃ kṛpāmayīm || 2.71 ||
 
-kumbhakarṇaṃ ca sugrīvaṃ | bhṛṅgīkaṃ ca dṛḍhāyudham || (RA\_2.54)
+pūjayed rasasiddhyarthaṃ | vidyayā pañcabījayā |  
+vāgbhavaṃ bhuvaneśīṃ ca | śrībījaṃ ca sureśvari || 2.72 ||
 
-dvāre caturdhā vinyasya | pūjayed dakṣavāmayoḥ |
+mādanaṃ śaktibījaṃ ca | vidyā paramadurlabhā |  
+dhūpadīpaistu naivedyaiḥ | puṣpatāmbūlacandanaiḥ || 2.73 ||
 
-śukraṃ pūrve 'bhisaṃpūjya | skandamāgneyagocare || (RA\_2.55)
+śāntipāṭhasya nirghoṣaiḥ | stotramaṅgalanisvanaiḥ |  
+ghaṇṭāṭaṅkārasaṃyuktaiḥ | pūjāṃ kṛtvā yathāvidhi || 2.74 ||
 
-dakṣiṇasyāṃ tato rudraṃ | pavanaṃ nairṛte tathā |
+aghoreṇa baliṃ dadyāt | sarvavighnopaśāntaye |  
+bhūtebhyo yakṣarakṣabhyo | piśācebhyaś ca yatnataḥ || 2.75 ||
 
-śivaṃ paścimabhāge tu | pāvakaṃ vāyave nyaset |
+aghoramantrasaṃyuktam | oṃkārādinamo 'ntakam |  
+sarvakarmākaraṃ devi | vighnopadravanāśanam || 2.76 ||
 
-umāmuttarabhāge tu | vyāpakaṃ ceśagocare || (RA\_2.56)
+yathāśakti japitvā tu | vidyāmeva rasāṅkuśīm |  
+kuṇḍaṃ vidhāya deveśi | yonicakraṃ samekhalam || 2.77 ||
 
-lepikā kṣepikā caiva | kṣārikā rañjikā tathā |
+tatrājyatilasaṃyuktaṃ | homaṃ kṛtvā krameṇa tu |  
+kalaśaṃ sthāpayed devi | payaḥpūrṇaṃ phalānvitam || 2.78 ||
 
-lohaṭī bandhakārī ca | bhūcarī mṛtyunāśinī || (RA\_2.57)
+pañcaratnasamopetaṃ | vāsobhiḥ pariveṣṭitam |  
+tatrāṣṭādaśavidyābhir | abhimantrya pṛthak pṛthak || 2.79 ||
 
-vibhūtiḥ khecarī caiva | daśa dūtyaḥ krameṇa ca |
+gandhapuṣpādibhiḥ pūrṇaṃ | pallavair upaśobhitam |  
+arghyapātraṃ ca saṃpūjya | vardhanyābhyukṣya sādhakam || 2.80 ||
 
-pūjyāstvaṣṭadale padme | ūrdhvādhas tu daleṣu ca || (RA\_2.58)
+śatamaṣṭottaraṃ caivam | arghyapātrodakena tu |  
+abhiṣicya vidhānena | kumbhatoyena mantravit || 2.81 ||
 
-mākṣiko vimalaḥ śailaś | capalo rasakastathā |
+vidyāmupadiśeddevi | pāṭhayed rasasādhakam |  
+kumāroyoginīyogi- | sādhakāṃś ca yathocitaiḥ || 2.82 ||
 
-sasyako gandhatālau ca | pūrvādikramayogataḥ || (RA\_2.59)
+tarpayed annapānaiś ca | jāgaraṃ tatra kārayet |  
+evaṃvihitadīkṣas tu | sādhakaḥ kṣuranāyike || 2.83 ||
 
-aṣṭādaśabhujā rudrāḥ | pañcavaktrās tryambakāḥ |
+mahābhūtamayīṃ tatra | varṇapañcakasaṃyutām |  
+pañcabījātmikāṃ vidyāṃ | prāṇāyāmātmasūtrake || 2.84 ||
 
-candrārdhaśobhimukuṭā | nīlagrīvā vṛṣadhvajāḥ || (RA\_2.60)
+mudrāṃ rasāṅkuśīṃ baddhvā | lakṣamekaṃ japetpriye |  
+tasya sidhyati deveśi | nirvighnaṃ rasabhairavaḥ || 2.85 ||
 
-svasvavarṇadharāḥ sarve | 'pyaṣṭavidyeśvarāstathā |
+praṇavādinamo 'ntas tu | tarpaṇānte japaḥ paraḥ |  
+ahiṃsā candanaṃ satyaṃ | puṣpam asteyadhūpanam || 2.86 ||
 
-pūjanīyā maheśāni | dvitīye 'ṣṭadalāmbuje || (RA\_2.61)
+brahmacaryaṃ mahādīpam | apratigrahaghaṇṭikām |  
+pāyasānnaṃ maheśāni | sarvabhūtadayātmakam || 2.87 ||
 
-karṇikāyāṃ tu pūrvādi- | pūrvaṃ śakticatuṣṭayam |
+saṃgūhyārādhayed devīṃ | sa bhavetsiddhibhājanam |  
+sahasraṃ vā śataṃ vāpi | trisaṃdhyaṃ saṃjapedimām || 2.88 ||
 
-mālinī hemaśaktiś ca | parā śaktirbalā smṛtā |
+asyā ājñāprasādena | jāyate khecaro rasaḥ |  
+divyauṣadhyaś ca tasyaiva | sidhyanti suravandite || 2.89 ||
 
-aparā vajraśaktiś ca | kāntijñeyaṃ parāparam || (RA\_2.62)
+anaṅkuśaṃ samāruhya | vane mattagajaṃ yathā |  
+tathā rasāṅkuśābhijño | rasendraṃ prāpya sīdati || 2.90 ||
 
-madhye tāsāṃ ca śaktīnāṃ | sarvajñaṃ rasabhairavam |
+vidyayā saha mantavyaṃ | guroḥ satsampradāyinaḥ |  
+rasaprayogajātaṃ tu | sarvataḥ siddhimicchatā || 2.91 ||
 
-śuddhasphaṭikasaṃkāśaṃ | pañcavaktraṃ tryambakam || (RA\_2.63)
+atha praśnāvatārāya | pūrvoktaṃ rasabhairavam |  
+samāhitamanā dhyāyet | tadālīnaṃ samācaret || 2.92 ||
 
-jvalatpiṅgogranetraṃ ca | jvalajjihvānanaṃ tathā |
+anāhate brahmarandhre | manaḥ kṛtvā nirāmaye |  
+karanyāsaṃ purā kṛtvā | aṅganyāsamanantaram |  
+yathāśakti japenmantraṃ | rasendrasya samāhitaḥ || 2.93 ||
 
-jvaladbhruvaṃ jvalatkeśaṃ | duṣprekṣyaṃ pretaviṣṭaram || (RA\_2.64)
+catuṣkoṇaṃ punaḥ kṛtvā | madhye ṣaṭkoṇamaṇḍalam |  
+hastamātraṃ dvihastaṃ vā | taṇḍulair vimalair likhet || 2.94 ||
 
-jaṭāmukuṭasaṃyuktaṃ | candrārdhakṛtaśikharam |
+sugandhair lepite sthāne | pūjayec candanādibhiḥ || 2.95 ||
 
-vyāghracarmadharaṃ nāgo- | pavītaṃ vṛṣabhadhvajam || (RA\_2.65)
+karṇikāyāṃ nyaseddevi | pūrvoktaṃ rasabhairavam |  
+ṣaṭkoṇe devatāṣaṭkaṃ | mahākālādi vinyaset || 2.96 ||
 
-aṣṭādaśabhujaṃ devam | īṣatprahasitānanam |
+mahākālaṃ mahābalam | aghoraṃ vajravīrakam |  
+nyaset krodhaṃ ca kaṅkālaṃ | mālāmantraiḥ samarcayet || 2.97 ||
 
-dvātriṃśārṇena manunā | pūjayet sakalaṃ śivam || (RA\_2.66)
+oṃ hrīṃ krauṃ kṣlaiṃ kṣlaṃ hrīṃ hrīṃ hrīṃ hrūḥ huṃ phaṭ raseśvarāya mahākālabhairavāya raudrarūpāya kṛṣṇapiṅgalalocanāya |  
+avatara 2 avatāraya 2 jalpa 2 jalpaya 2 śubhāśubhaṃ kathaya 2 kathāpaya 2 mahārakṣāṃ kuru 2 rasasiddhiṃ dehi |  
+iti mālāmantrāḥ |  
+oṃ mahākālabhairavāya hṛdayāya namaḥ |  
+oṃ mahābalabhairavāya śirase svāhā |  
+oṃ aghorabhairavāya śikhāyai vauṣaṭ |  
+oṃ vajravīrabhairavāya kavacāya hum |  
+oṃ krodhabhairavāya netrāya vauṣaṭ |  
+oṃ kaṅkālabhairavāya astrāya phaṭ |  
+sarvatra svāhāntam |  
+evam aṅganyāsāḥ |  
+evam aṅgulīnyāsān kuryādādau |  
+ete ṣaḍaṅge pūjane ca mūlamantrāḥ |  
+evaṃ nyāsākṣaraḥ kuṭaiḥ | gandhapuṣpaiḥ samarcayet |  
+pūrṇakumbhaṃ nyasenmadhye | śarāvaṃ taṇḍulaiḥ saha || 2.98 ||
 
-raseśvarasya mantraṃ ca | kathyamānaṃ nibodha me || (RA\_2.67)
+tasyopari ghṛtadīpaṃ | vartīṃ mantraiś ca mantrayet || 2.99 ||
 
-oṃ hrīṃ krīṃ raseśvarāya mahākālāya mahābalāyāghorabhairavāya vajravīra krodhakaṅkāla kṣlauḥ kṣlaḥ || Ras\_2.68 ||
+samānīya kumārīṃ tu | kumāraṃ vā suśobhanam |  
+ekadvitricatuḥpañca | yathālābhaṃ samānayet |  
+gandhapuṣpair dhūpadīpaiḥ | naivedyena ca pūjayet || 2.100 ||
 
-tasyotsaṅge mahādevīṃ | ratnābharaṇabhūṣaṇām |
+ekaikasyā nyasenmantraṃ | hṛdayādyāś ca devatāḥ || 2.101 ||
 
-uttaptahemarucirāṃ | pītavastrāṃ trilocanām || (RA\_2.69)
+tato nirīkṣya taddīpaṃ | sarvāstatra kumārikāḥ |  
+paśyanti devatā dīpe | kumārāś ca śubhāśubham |  
+siddhiṃ vāpyathavāsiddhiṃ | kathayanti kumārikāḥ || 2.102 ||
 
-śvetacāmarayor madhye | muktāc chattreṇa śobhitām |
+praśnāvatāraṃ jñātveti | rasakarmaṇi saṃcaret || 2.103 ||
 
-aṅkuśaṃ cākṣamālāṃ ca | dadhatīṃ dakṣahastayoḥ || (RA\_2.70)
+yaḥ purā devadeveśi | rasendre bhāvitātmavān |  
+saptajanma mṛto jāto | na tyajed rasabhāvanam || 2.104 ||
 
-pāśābhaye ca vāmābhyāṃ | candrārdhakṛtaśekharām |
+evaṃ śubhāśubhaṃ jñātvā | devatānugrahānvitaḥ |  
+maṇḍape pūrvavaddevīm | arcayitvā rasāṅkuśīm || 2.105 ||
 
-rasāṅkuśīṃ mahādevīṃ | nīlagrīvāṃ kṛpāmayīm || (RA\_2.71)
+ācāryam api saṃpūjya | dhūpasrakcandanādibhiḥ |  
+aghoreṇa baliṃ dattvā | tataḥ karma samācaret || 2.106 ||
 
-pūjayed rasasiddhyarthaṃ | vidyayā pañcabījayā |
+oṣadhyo maṇḍape prācyāṃ | rasasvedo 'gnigocare |  
+dakṣiṇasyāṃ lohamāro | nairṛtyāṃ peṣaṇādikam || 2.107 ||
 
-vāgbhavaṃ bhuvaneśīṃ ca | śrībījaṃ ca sureśvari || (RA\_2.72)
+drutikriyā tu vāruṇyāṃ | vāyavye dhamanaṃ priye |  
+varṇotkarṣas tu kauberyām | aiśānyāṃ rasavedhanam || 2.108 ||
 
-mādanaṃ śaktibījaṃ ca | vidyā paramadurlabhā |
+āsanaṃ tu guror madhye | niveśya suranāyike |  
+niyāmanādikaṃ karma | krāmaṇāntaṃ varānane |  
+rasāṅkuśena mantreṇa | kartavyaṃ sādhakena tu || 2.109 ||
 
-dhūpadīpaistu naivedyaiḥ | puṣpatāmbūlacandanaiḥ || (RA\_2.73)
+yaḥ purā devadeveśi | varṇito rasabhairavaḥ |  
+sadyojātaṃ tasya jānu | vāmadevaṃ tu guhyakam || 2.110 ||
 
-śāntipāṭhasya nirghoṣaiḥ | stotramaṅgalanisvanaiḥ |
+aghoraṃ hṛdayaṃ tasya | vaktraṃ tatpuruṣaṃ smṛtam |  
+yāvad bhrūmadhyam īśānam | ardhacandraṃ lalāṭakam || 2.111 ||
 
-ghaṇṭāṭaṅkārasaṃyuktaiḥ | pūjāṃ kṛtvā yathāvidhi || (RA\_2.74)
+bindur deveśi tasyordhve | bindorūrdhve sthito nadaḥ |  
+lalāṭaśirasor madhye | śaktistatraiva saṃsthitā || 2.112 ||
 
-aghoreṇa baliṃ dadyāt | sarvavighnopaśāntaye |
+vyāpinī brahmarandhrasthā | tasyordhve tūnmanā bhavet |  
+unmanā unmanībhāvam | unmanāpadamavyayam || 2.113 ||
 
-bhūtebhyo yakṣarakṣabhyo | piśācebhyaś ca yatnataḥ || (RA\_2.75)
+tasyordhve paramaṃ satyaṃ | vyomasthāyi parātparam |  
+śūnyaṃ śūnyaṃ punaḥ śūnyaṃ | triśūnyaṃ ca nirāmayam || 2.114 ||
 
-aghoramantrasaṃyuktam | oṃkārādinamo 'ntakam |
+nabhaś ca gaganaṃ vyoma | khamākāśaṃ ca kevalam |  
+niṣkalaṃ nirmalaṃ nityaṃ | nistaraṅgaṃ nirāmayam || 2.115 ||
 
-sarvakarmākaraṃ devi | vighnopadravanāśanam || (RA\_2.76)
+niṣprapañcaṃ nirādhāraṃ | nirguṇaṃ guṇagocaram |  
+evaṃrūpaṃ sadā dhyāyet | svadehe rasabhairavam || 2.116 ||
 
-yathāśakti japitvā tu | vidyāmeva rasāṅkuśīm |
+yadā ca niścalaṃ dhyāyet | yadā ca niścalaṃ manaḥ |  
+vahnimadhye tadā sūto | badhyate niścalastathā || 2.117 ||
 
-kuṇḍaṃ vidhāya deveśi | yonicakraṃ samekhalam || (RA\_2.77)
+yadā ca calati dhyānaṃ | raso vahnau na tiṣṭhati || 2.118 ||
 
-tatrājyatilasaṃyuktaṃ | homaṃ kṛtvā krameṇa tu |
+maṇḍalasya bahiḥ rātrau | surāmatsyāmiṣādibhiḥ |  
+arcayed yakṣagandharvān | piśācān rākṣasāṃstathā || 2.119 ||
 
-kalaśaṃ sthāpayed devi | payaḥpūrṇaṃ phalānvitam || (RA\_2.78)
+kriyākaraṇavighnāś ca | phalavighnāś ca koṭiśaḥ |  
+sambhavanti tathā tattac | chāntyai ca vaṭukeśvaram |  
+arcānugrahaṣaṭkaṃ ca | sampūjyādau samācaret || 2.120 ||
 
-pañcaratnasamopetaṃ | vāsobhiḥ pariveṣṭitam |
+karmānte ca punarbālam | aṣṭāṣṭakamanugraham |  
+sampūjya viniyuñjyāt tat | siddhadravyaṃ tu siddhidam || 2.121 ||
 
-tatrāṣṭādaśavidyābhir | abhimantrya pṛthak pṛthak || (RA\_2.79)
+siddhas tu nāśayed vādaṃ | taddeśaṃ tu parityajet |  
+bhramenmādhukarīṃ bhikṣāṃ | susiddhe tu mahārase || 2.122 ||
 
-gandhapuṣpādibhiḥ pūrṇaṃ | pallavair upaśobhitam |
+pramādādutthito vighno | rasabandhe kṛte sati |  
+rasaśāntirvidhātavyā | rasakṣobhaṃ na kārayet || 2.123 ||
 
-arghyapātraṃ ca saṃpūjya | vardhanyābhyukṣya sādhakam || (RA\_2.80)
+rasaṃ na darśayed devi | nārīhaste na pātayet |  
+nāryai guhyaṃ na vaktavyaṃ | dravyaṃ tābhyo hi gopayet || 2.124 ||
 
-śatamaṣṭottaraṃ caivam | arghyapātrodakena tu |
+paradravyair na kartavyaṃ | paradārānna saṃspṛśet |  
+parānnaṃ naiva bhuñjīta | parāṃścaiva na viśvaset || 2.125 ||
 
-abhiṣicya vidhānena | kumbhatoyena mantravit || (RA\_2.81)
+na deyaṃ duṣṭabuddhīnāṃ | goṣṭhīrūpeṇa yācake || 2.126 ||
 
-vidyāmupadiśeddevi | pāṭhayed rasasādhakam |
+aṣṭamyāṃ paurṇamāsyāṃ ca | amāvāsyāṃ yugādiṣu |  
+ayane viṣuve caiva | caturdaśyāṃ viśeṣataḥ |  
+rasotsavaṃ prakurvīta | yathāvittānusārataḥ || 2.127 ||
 
-kumāroyoginīyogi- | sādhakāṃś ca yathocitaiḥ || (RA\_2.82)
+evaṃ rasotsavaṃ devi | yaḥ kuryādbhaktisaṃyutaḥ |  
+brahmahatyādipāpāni | naśyanti vividhāni ca || 2.128 ||
 
-tarpayed annapānaiś ca | jāgaraṃ tatra kārayet |
+anena vidhinā yatra | pūjāṃ kurvanti sādhakāḥ |  
+na tatra rogadaurgatyaṃ | netayaḥ prabhavanti ca || 2.129 ||
 
-evaṃvihitadīkṣas tu | sādhakaḥ kṣuranāyike || (RA\_2.83)
+evaṃvidhāṃ rase pūjāṃ | pratiṣṭhāpya yathāvidhi |  
+paścāt karma vidhātavyam | ātmanaḥ śubham icchatām || 2.130 ||
 
-mahābhūtamayīṃ tatra | varṇapañcakasaṃyutām |
+anyathā kurute yas tu | tasya siddhir na jāyate |  
+apāyaḥ pāpaśaṅkā ca | buddhibhaṅgo hi jāyate || 2.131 ||
 
-pañcabījātmikāṃ vidyāṃ | prāṇāyāmātmasūtrake || (RA\_2.84)
+avajñā rogajātaṃ ca | saṃdehaś ca pade pade |  
+ālasyād gurulobhāc ca | parasya kathanena ca |  
+utpannam api vijñānaṃ | haranti kulakāḥ priye || 2.132 ||
 
-mudrāṃ rasāṅkuśīṃ baddhvā | lakṣamekaṃ japetpriye |
+dīkṣito rasakarmāṇi | mantranyāsavid ācaret |  
+tan mam ācakṣva deveśi | kim anyac chrotum icchasi || 2.133 ||
 
-tasya sidhyati deveśi | nirvighnaṃ rasabhairavaḥ || (RA\_2.85)
-
-praṇavādinamo 'ntas tu | tarpaṇānte japaḥ paraḥ |
-
-ahiṃsā candanaṃ satyaṃ | puṣpam asteyadhūpanam || (RA\_2.86)
-
-brahmacaryaṃ mahādīpam | apratigrahaghaṇṭikām |
-
-pāyasānnaṃ maheśāni | sarvabhūtadayātmakam || (RA\_2.87)
-
-saṃgūhyārādhayed devīṃ | sa bhavetsiddhibhājanam |
-
-sahasraṃ vā śataṃ vāpi | trisaṃdhyaṃ saṃjapedimām || (RA\_2.88)
-
-asyā ājñāprasādena | jāyate khecaro rasaḥ |
-
-divyauṣadhyaś ca tasyaiva | sidhyanti suravandite || (RA\_2.89)
-
-anaṅkuśaṃ samāruhya | vane mattagajaṃ yathā |
-
-tathā rasāṅkuśābhijño | rasendraṃ prāpya sīdati || (RA\_2.90)
-
-vidyayā saha mantavyaṃ | guroḥ satsampradāyinaḥ |
-
-rasaprayogajātaṃ tu | sarvataḥ siddhimicchatā || (RA\_2.91)
-
-atha praśnāvatārāya | pūrvoktaṃ rasabhairavam |
-
-samāhitamanā dhyāyet | tadālīnaṃ samācaret || (RA\_2.92)
-
-anāhate brahmarandhre | manaḥ kṛtvā nirāmaye |
-
-karanyāsaṃ purā kṛtvā | aṅganyāsamanantaram |
-
-yathāśakti japenmantraṃ | rasendrasya samāhitaḥ || (RA\_2.93)
-
-catuṣkoṇaṃ punaḥ kṛtvā | madhye ṣaṭkoṇamaṇḍalam |
-
-hastamātraṃ dvihastaṃ vā | taṇḍulair vimalair likhet || (RA\_2.94)
-
-sugandhair lepite sthāne | pūjayec candanādibhiḥ || (RA\_2.95)
-
-karṇikāyāṃ nyaseddevi | pūrvoktaṃ rasabhairavam |
-
-ṣaṭkoṇe devatāṣaṭkaṃ | mahākālādi vinyaset || (RA\_2.96)
-
-mahākālaṃ mahābalam | aghoraṃ vajravīrakam |
-
-nyaset krodhaṃ ca kaṅkālaṃ | mālāmantraiḥ samarcayet || (RA\_2.97)
-
-oṃ hrīṃ krauṃ kṣlaiṃ kṣlaṃ hrīṃ hrīṃ hrīṃ hrūḥ huṃ phaṭ raseśvarāya mahākālabhairavāya raudrarūpāya kṛṣṇapiṅgalalocanāya |
-
-avatara 2 avatāraya 2 jalpa 2 jalpaya 2 śubhāśubhaṃ kathaya 2 kathāpaya 2 mahārakṣāṃ kuru 2 rasasiddhiṃ dehi |
-
-iti mālāmantrāḥ |
-
-oṃ mahākālabhairavāya hṛdayāya namaḥ |
-
-oṃ mahābalabhairavāya śirase svāhā |
-
-oṃ aghorabhairavāya śikhāyai vauṣaṭ |
-
-oṃ vajravīrabhairavāya kavacāya hum |
-
-oṃ krodhabhairavāya netrāya vauṣaṭ |
-
-oṃ kaṅkālabhairavāya astrāya phaṭ |
-
-sarvatra svāhāntam |
-
-evam aṅganyāsāḥ |
-
-evam aṅgulīnyāsān kuryādādau |
-
-ete ṣaḍaṅge pūjane ca mūlamantrāḥ |
-
-evaṃ nyāsākṣaraḥ kuṭaiḥ | gandhapuṣpaiḥ samarcayet |
-
-pūrṇakumbhaṃ nyasenmadhye | śarāvaṃ taṇḍulaiḥ saha || (RA\_2.98)
-
-tasyopari ghṛtadīpaṃ | vartīṃ mantraiś ca mantrayet || (RA\_2.99)
-
-samānīya kumārīṃ tu | kumāraṃ vā suśobhanam |
-
-ekadvitricatuḥpañca | yathālābhaṃ samānayet |
-
-gandhapuṣpair dhūpadīpaiḥ | naivedyena ca pūjayet || (RA\_2.100)
-
-ekaikasyā nyasenmantraṃ | hṛdayādyāś ca devatāḥ || (RA\_2.101)
-
-tato nirīkṣya taddīpaṃ | sarvāstatra kumārikāḥ |
-
-paśyanti devatā dīpe | kumārāś ca śubhāśubham |
-
-siddhiṃ vāpyathavāsiddhiṃ | kathayanti kumārikāḥ || (RA\_2.102)
-
-praśnāvatāraṃ jñātveti | rasakarmaṇi saṃcaret || (RA\_2.103)
-
-yaḥ purā devadeveśi | rasendre bhāvitātmavān |
-
-saptajanma mṛto jāto | na tyajed rasabhāvanam || (RA\_2.104)
-
-evaṃ śubhāśubhaṃ jñātvā | devatānugrahānvitaḥ |
-
-maṇḍape pūrvavaddevīm | arcayitvā rasāṅkuśīm || (RA\_2.105)
-
-ācāryam api saṃpūjya | dhūpasrakcandanādibhiḥ |
-
-aghoreṇa baliṃ dattvā | tataḥ karma samācaret || (RA\_2.106)
-
-oṣadhyo maṇḍape prācyāṃ | rasasvedo 'gnigocare |
-
-dakṣiṇasyāṃ lohamāro | nairṛtyāṃ peṣaṇādikam || (RA\_2.107)
-
-drutikriyā tu vāruṇyāṃ | vāyavye dhamanaṃ priye |
-
-varṇotkarṣas tu kauberyām | aiśānyāṃ rasavedhanam || (RA\_2.108)
-
-āsanaṃ tu guror madhye | niveśya suranāyike |
-
-niyāmanādikaṃ karma | krāmaṇāntaṃ varānane |
-
-rasāṅkuśena mantreṇa | kartavyaṃ sādhakena tu || (RA\_2.109)
-
-yaḥ purā devadeveśi | varṇito rasabhairavaḥ |
-
-sadyojātaṃ tasya jānu | vāmadevaṃ tu guhyakam || (RA\_2.110)
-
-aghoraṃ hṛdayaṃ tasya | vaktraṃ tatpuruṣaṃ smṛtam |
-
-yāvad bhrūmadhyam īśānam | ardhacandraṃ lalāṭakam || (RA\_2.111)
-
-bindur deveśi tasyordhve | bindorūrdhve sthito nadaḥ |
-
-lalāṭaśirasor madhye | śaktistatraiva saṃsthitā || (RA\_2.112)
-
-vyāpinī brahmarandhrasthā | tasyordhve tūnmanā bhavet |
-
-unmanā unmanībhāvam | unmanāpadamavyayam || (RA\_2.113)
-
-tasyordhve paramaṃ satyaṃ | vyomasthāyi parātparam |
-
-śūnyaṃ śūnyaṃ punaḥ śūnyaṃ | triśūnyaṃ ca nirāmayam || (RA\_2.114)
-
-nabhaś ca gaganaṃ vyoma | khamākāśaṃ ca kevalam |
-
-niṣkalaṃ nirmalaṃ nityaṃ | nistaraṅgaṃ nirāmayam || (RA\_2.115)
-
-niṣprapañcaṃ nirādhāraṃ | nirguṇaṃ guṇagocaram |
-
-evaṃrūpaṃ sadā dhyāyet | svadehe rasabhairavam || (RA\_2.116)
-
-yadā ca niścalaṃ dhyāyet | yadā ca niścalaṃ manaḥ |
-
-vahnimadhye tadā sūto | badhyate niścalastathā || (RA\_2.117)
-
-yadā ca calati dhyānaṃ | raso vahnau na tiṣṭhati || (RA\_2.118)
-
-maṇḍalasya bahiḥ rātrau | surāmatsyāmiṣādibhiḥ |
-
-arcayed yakṣagandharvān | piśācān rākṣasāṃstathā || (RA\_2.119)
-
-kriyākaraṇavighnāś ca | phalavighnāś ca koṭiśaḥ |
-
-sambhavanti tathā tattac | chāntyai ca vaṭukeśvaram |
-
-arcānugrahaṣaṭkaṃ ca | sampūjyādau samācaret || (RA\_2.120)
-
-karmānte ca punarbālam | aṣṭāṣṭakamanugraham |
-
-sampūjya viniyuñjyāt tat | siddhadravyaṃ tu siddhidam || (RA\_2.121)
-
-siddhas tu nāśayed vādaṃ | taddeśaṃ tu parityajet |
-
-bhramenmādhukarīṃ bhikṣāṃ | susiddhe tu mahārase || (RA\_2.122)
-
-pramādādutthito vighno | rasabandhe kṛte sati |
-
-rasaśāntirvidhātavyā | rasakṣobhaṃ na kārayet || (RA\_2.123)
-
-rasaṃ na darśayed devi | nārīhaste na pātayet |
-
-nāryai guhyaṃ na vaktavyaṃ | dravyaṃ tābhyo hi gopayet || (RA\_2.124)
-
-paradravyair na kartavyaṃ | paradārānna saṃspṛśet |
-
-parānnaṃ naiva bhuñjīta | parāṃścaiva na viśvaset || (RA\_2.125)
-
-na deyaṃ duṣṭabuddhīnāṃ | goṣṭhīrūpeṇa yācake || (RA\_2.126)
-
-aṣṭamyāṃ paurṇamāsyāṃ ca | amāvāsyāṃ yugādiṣu |
-
-ayane viṣuve caiva | caturdaśyāṃ viśeṣataḥ |
-
-rasotsavaṃ prakurvīta | yathāvittānusārataḥ || (RA\_2.127)
-
-evaṃ rasotsavaṃ devi | yaḥ kuryādbhaktisaṃyutaḥ |
-
-brahmahatyādipāpāni | naśyanti vividhāni ca || (RA\_2.128)
-
-anena vidhinā yatra | pūjāṃ kurvanti sādhakāḥ |
-
-na tatra rogadaurgatyaṃ | netayaḥ prabhavanti ca || (RA\_2.129)
-
-evaṃvidhāṃ rase pūjāṃ | pratiṣṭhāpya yathāvidhi |
-
-paścāt karma vidhātavyam | ātmanaḥ śubham icchatām || (RA\_2.130)
-
-anyathā kurute yas tu | tasya siddhir na jāyate |
-
-apāyaḥ pāpaśaṅkā ca | buddhibhaṅgo hi jāyate || (RA\_2.131)
-
-avajñā rogajātaṃ ca | saṃdehaś ca pade pade |
-
-ālasyād gurulobhāc ca | parasya kathanena ca |
-
-utpannam api vijñānaṃ | haranti kulakāḥ priye || (RA\_2.132)
-
-dīkṣito rasakarmāṇi | mantranyāsavid ācaret |
-
-tan mam ācakṣva deveśi | kim anyac chrotum icchasi || (RA\_2.133)
-
-Tṛtīyaḥ paṭalaḥ \[Mantranyāsāḥ\]
+Tṛtīyaḥ paṭalaḥ [Mantranyāsāḥ]
 
 śrīdevyuvāca
 
-bhagavan devadeveśa | lokanātha jagatpate |
-
-mantranyāsaṃ samācakṣva | rasakarmopakārakam || (RA\_3.1)
+bhagavan devadeveśa | lokanātha jagatpate |  
+mantranyāsaṃ samācakṣva | rasakarmopakārakam || 3.1 ||
 
 śrībhairava uvāca
 
-punaranyaṃ pravakṣyāmi | mantramūrtiṃ rasāṅkuśīm |
+punaranyaṃ pravakṣyāmi | mantramūrtiṃ rasāṅkuśīm |  
+pañcamaṃ tu gṛhaṃ devi | durlabhaṃ devadānavaiḥ || 3.2 ||
 
-pañcamaṃ tu gṛhaṃ devi | durlabhaṃ devadānavaiḥ || (RA\_3.2)
+catvāraḥ pradhānagṛhāḥ | haṃsagṛhaṃ tu pañcamam |  
+yatra siddhir makārādiḥ | tiṣṭhate pañcame gṛhe || 3.3 ||
 
-catvāraḥ pradhānagṛhāḥ | haṃsagṛhaṃ tu pañcamam |
+liṅgāśrayaṃ yathā rūpaṃ | liṅgimāyā tu liṅginī |  
+gaganena tu sā jñeyā | bhagarekhā tu pañcame || 3.4 ||
 
-yatra siddhir makārādiḥ | tiṣṭhate pañcame gṛhe || (RA\_3.3)
+praṇavaṃ pūrvam uccārya | bījaṃ śabdamanuttaram |  
+hrīṃkāraṃ caiva krīṃkāraṃ | haṃsabuddhimanantaram || 3.5 ||
 
-liṅgāśrayaṃ yathā rūpaṃ | liṅgimāyā tu liṅginī |
+kālapāśaṃ mahāmantraṃ | gṛhṇīyāt sādhakeśvaraḥ |  
+mahārambhe tu tanmantraṃ | pratīhāraṃ rasāṅkuśīm || 3.6 ||
 
-gaganena tu sā jñeyā | bhagarekhā tu pañcame || (RA\_3.4)
+lakṣamekaṃ japettasya | mahāsiddhiḥ pravartate |  
+bālavatsapurīṣaṃ tu | tataḥ kenaiva grāhayet || 3.7 ||
 
-praṇavaṃ pūrvam uccārya | bījaṃ śabdamanuttaram |
+citāgnibhasma tenaiva | grāhayet parameśvari |  
+kṣetraṃ taduttamaṃ sthānaṃ | rasendrastatra tiṣṭhati || 3.8 ||
 
-hrīṃkāraṃ caiva krīṃkāraṃ | haṃsabuddhimanantaram || (RA\_3.5)
+mārjanyā mārjayetsthānaṃ | kubjikākhyā tu khecarī |  
+dvātriṃśadakṣarā devi | pañcanādeṣu saṃsthitā || 3.9 ||
 
-kālapāśaṃ mahāmantraṃ | gṛhṇīyāt sādhakeśvaraḥ |
+tataḥ siddhāś ca catvāraḥ | puruṣāṣṭādaśa smṛtāḥ |  
+arthapañcakasaṃyuktā | dhyānaṃ syāt pañcakaṃ punaḥ || 3.10 ||
 
-mahārambhe tu tanmantraṃ | pratīhāraṃ rasāṅkuśīm || (RA\_3.6)
+yoginīṣaṭkasaṃyuktaṃ | saptaviṃśatkramānvitam |  
+ekāśītipadair yuktaṃ | pañcāvaraṇasaṃyutam || 3.11 ||
 
-lakṣamekaṃ japettasya | mahāsiddhiḥ pravartate |
+anena kramayogena | mārjanīṃ paripūjayet |  
+anena mārjayet kṣetraṃ | rasendro yatra tiṣṭhati || 3.12 ||
 
-bālavatsapurīṣaṃ tu | tataḥ kenaiva grāhayet || (RA\_3.7)
+upalepaṃ tu tatraiva | caṇḍaghaṇṭāṃ tu kārayet |  
+pūrve gṛhe tu sā devī | caṇḍaghaṇṭā vyavasthitā || 3.13 ||
 
-citāgnibhasma tenaiva | grāhayet parameśvari |
+caṇḍabhairavikā devī | saṃsthitā dakṣiṇe gṛhe |  
+gomayaṃ tena gṛhṇīyāl | lepanārthaṃ varānane || 3.14 ||
 
-kṣetraṃ taduttamaṃ sthānaṃ | rasendrastatra tiṣṭhati || (RA\_3.8)
+caṇḍakāpālinī devī | saṃsthitā cottare gṛhe |  
+gṛhītvā codakaṃ tena | lepayed bhūmimaṇḍalam || 3.15 ||
 
-mārjanyā mārjayetsthānaṃ | kubjikākhyā tu khecarī |
+saptadaśākṣarāṃ kālīṃ | khallapāṣāṇato nyaset |  
+dvātriṃśadakṣaraṃ ghoraṃ | mardake tu niyojayet || 3.16 ||
 
-dvātriṃśadakṣarā devi | pañcanādeṣu saṃsthitā || (RA\_3.9)
+gṛhṇīyāt kāñjikāṃ devi | kālapāśena mantritaḥ |  
+evaṃ sukarmasaṃyogaṃ | kurute khecarīkulam || 3.17 ||
 
-tataḥ siddhāś ca catvāraḥ | puruṣāṣṭādaśa smṛtāḥ |
+aṣṭāśītisahasrāṇi | yāḥ sthitā divyakhecarī |  
+tāḥ sarvāḥ kiṃkarāstasya | auṣadhaṃ peṣayanti tāḥ || 3.18 ||
 
-arthapañcakasaṃyuktā | dhyānaṃ syāt pañcakaṃ punaḥ || (RA\_3.10)
+tāsāṃ sarvaṃ tu mantraikaṃ | caturakṣarasaṃyutam |  
+so 'haṃ haṃsaḥ |  
+sā vidyā khecarīṇāṃ tu | nāmnāṃ tu kulakhecarī || 3.19 ||
 
-yoginīṣaṭkasaṃyuktaṃ | saptaviṃśatkramānvitam |
+rājikāṃ saindhavaṃ nyasya | sā vidyā kulakhecarī |  
+mantrayet kāñjikāṃ tatra | mantrarājo rasāṅkuśī || 3.20 ||
 
-ekāśītipadair yuktaṃ | pañcāvaraṇasaṃyutam || (RA\_3.11)
+astravidyāṃ japettatra | yā jñātā pūrvabhārgave |  
+guḍeṣṭakāṃ tu saṃmardya | priye tanmarditaṃ rasam || 3.21 ||
 
-anena kramayogena | mārjanīṃ paripūjayet |
+kā kathā mantrarājasya | na vākyaṃ triśirasya ca |  
+ṣaḍaṅgaṃ yojayet tāṃ tu | tvaritaṃ dhārayet tataḥ || 3.22 ||
 
-anena mārjayet kṣetraṃ | rasendro yatra tiṣṭhati || (RA\_3.12)
+ḍāmarākhyaṃ mahāmantraṃ | dhamanīṣu niyojayet |  
+cintāmaṇimahāvidyāṃ | kavaceṣu niyojayet || 3.23 ||
 
-upalepaṃ tu tatraiva | caṇḍaghaṇṭāṃ tu kārayet |
+caṇḍikāyā mahāmantraṃ | taṃ tu pātre niyojayet |  
+navavidyāṃ varārohe | vinyasettuṣagomaye || 3.24 ||
 
-pūrve gṛhe tu sā devī | caṇḍaghaṇṭā vyavasthitā || (RA\_3.13)
+tripurābhairavīṃ devīṃ | rājikākāñjike nyaset |  
+guḍasya kālarātris tu | nyastavyā vīravandite || 3.25 ||
 
-caṇḍabhairavikā devī | saṃsthitā dakṣiṇe gṛhe |
+trikūṭākṣaṃ trinetraṃ tu | analasya tu vinyaset |  
+udake vinyaseddevi | caturaśīticaṇḍikāḥ || 3.26 ||
 
-gomayaṃ tena gṛhṇīyāl | lepanārthaṃ varānane || (RA\_3.14)
+kṣetrapālamaghorāstraṃ | nyastavyaṃ koṣṭhake priye |  
+mahāpāśupatāstraṃ tu | mūṣāyāṃ ca niyojayet || 3.27 ||
 
-caṇḍakāpālinī devī | saṃsthitā cottare gṛhe |
+etanmantragaṇaṃ devi | rasasthāne niyojayet |  
+tadā tu sidhyate tasya | sādhakasya phalaṃ priye || 3.28 ||
 
-gṛhītvā codakaṃ tena | lepayed bhūmimaṇḍalam || (RA\_3.15)
+rasāṅkuśaṃ mahāmantraṃ | japet tu hṛdayāntare |  
+anye ye yoginīmantrāḥ | sarvānnārīś ca jāpayet || 3.29 ||
 
-saptadaśākṣarāṃ kālīṃ | khallapāṣāṇato nyaset |
+aprakāśaṃ tu tenaiva | mantrarājaṃ rasāṅkuśam |  
+aprakāśaṃ ca nārīṇāṃ | rakṣayetpraṇavaṃ tathā |  
+mahāsamayavibhraṃśaṃ | nārīṇāṃ hṛdayaṃ yathā || 3.30 ||
 
-dvātriṃśadakṣaraṃ ghoraṃ | mardake tu niyojayet || (RA\_3.16)
+kubjikādyāstu ye mantrā | mayā te saṃprakāśitāḥ |  
+trailokyaṃ kṣobhitāste tu | na manyante mama priye || 3.31 ||
 
-gṛhṇīyāt kāñjikāṃ devi | kālapāśena mantritaḥ |
+rasāṅkuśena jñānena | trailokyaṃ vaśyatāṃ vrajet || 3.32 ||
 
-evaṃ sukarmasaṃyogaṃ | kurute khecarīkulam || (RA\_3.17)
+mantranyāsamiti jñātvā | yantramūṣāgnimānavit |  
+kurvāṇo rasakarmāṇi | siddhiṃ prāpnoti sādhakaḥ || 3.33 ||
 
-aṣṭāśītisahasrāṇi | yāḥ sthitā divyakhecarī |
-
-tāḥ sarvāḥ kiṃkarāstasya | auṣadhaṃ peṣayanti tāḥ || (RA\_3.18)
-
-tāsāṃ sarvaṃ tu mantraikaṃ | caturakṣarasaṃyutam |
-
-so 'haṃ haṃsaḥ |
-
-sā vidyā khecarīṇāṃ tu | nāmnāṃ tu kulakhecarī || (RA\_3.19)
-
-rājikāṃ saindhavaṃ nyasya | sā vidyā kulakhecarī |
-
-mantrayet kāñjikāṃ tatra | mantrarājo rasāṅkuśī || (RA\_3.20)
-
-astravidyāṃ japettatra | yā jñātā pūrvabhārgave |
-
-guḍeṣṭakāṃ tu saṃmardya | priye tanmarditaṃ rasam || (RA\_3.21)
-
-kā kathā mantrarājasya | na vākyaṃ triśirasya ca |
-
-ṣaḍaṅgaṃ yojayet tāṃ tu | tvaritaṃ dhārayet tataḥ || (RA\_3.22)
-
-ḍāmarākhyaṃ mahāmantraṃ | dhamanīṣu niyojayet |
-
-cintāmaṇimahāvidyāṃ | kavaceṣu niyojayet || (RA\_3.23)
-
-caṇḍikāyā mahāmantraṃ | taṃ tu pātre niyojayet |
-
-navavidyāṃ varārohe | vinyasettuṣagomaye || (RA\_3.24)
-
-tripurābhairavīṃ devīṃ | rājikākāñjike nyaset |
-
-guḍasya kālarātris tu | nyastavyā vīravandite || (RA\_3.25)
-
-trikūṭākṣaṃ trinetraṃ tu | analasya tu vinyaset |
-
-udake vinyaseddevi | caturaśīticaṇḍikāḥ || (RA\_3.26)
-
-kṣetrapālamaghorāstraṃ | nyastavyaṃ koṣṭhake priye |
-
-mahāpāśupatāstraṃ tu | mūṣāyāṃ ca niyojayet || (RA\_3.27)
-
-etanmantragaṇaṃ devi | rasasthāne niyojayet |
-
-tadā tu sidhyate tasya | sādhakasya phalaṃ priye || (RA\_3.28)
-
-rasāṅkuśaṃ mahāmantraṃ | japet tu hṛdayāntare |
-
-anye ye yoginīmantrāḥ | sarvānnārīś ca jāpayet || (RA\_3.29)
-
-aprakāśaṃ tu tenaiva | mantrarājaṃ rasāṅkuśam |
-
-aprakāśaṃ ca nārīṇāṃ | rakṣayetpraṇavaṃ tathā |
-
-mahāsamayavibhraṃśaṃ | nārīṇāṃ hṛdayaṃ yathā || (RA\_3.30)
-
-kubjikādyāstu ye mantrā | mayā te saṃprakāśitāḥ |
-
-trailokyaṃ kṣobhitāste tu | na manyante mama priye || (RA\_3.31)
-
-rasāṅkuśena jñānena | trailokyaṃ vaśyatāṃ vrajet || (RA\_3.32)
-
-mantranyāsamiti jñātvā | yantramūṣāgnimānavit |
-
-kurvāṇo rasakarmāṇi | siddhiṃ prāpnoti sādhakaḥ || (RA\_3.33)
-
-Caturthaḥ paṭalaḥ \[Yantramūṣāgnivarṇanaḥ\]
+Caturthaḥ paṭalaḥ [Yantramūṣāgnivarṇanaḥ]
 
 śrīdevyuvāca
 
-yantramūṣāgnimānāni | na jñātvā mantravedyapi |
-
-kiṃ karoti mahādeva | tāni me vaktumarhasi || (RA\_4.1)
+yantramūṣāgnimānāni | na jñātvā mantravedyapi |  
+kiṃ karoti mahādeva | tāni me vaktumarhasi || 4.1 ||
 
 śrībhairava uvāca
 
-rasoparasalohāni | vasanaṃ kāñjikam viḍam |
+rasoparasalohāni | vasanaṃ kāñjikam viḍam |  
+dhamanīlohayantrāṇi | khallapāṣāṇamardakam || 4.2 ||
 
-dhamanīlohayantrāṇi | khallapāṣāṇamardakam || (RA\_4.2)
+koṣṭhikā vakranālaṃ ca | gomayaṃ sāramindhanam |  
+mṛnmayāni ca yantrāṇi | musalolūkhalāni ca || 4.3 ||
 
-koṣṭhikā vakranālaṃ ca | gomayaṃ sāramindhanam |
+saṇḍasīpaṭṭasaṃdaṃśaṃ | mṛtpātrāyaḥkaṭorakam |  
+pratimānāni ca tulā- | chedanāni kaṣopalam || 4.4 ||
 
-mṛnmayāni ca yantrāṇi | musalolūkhalāni ca || (RA\_4.3)
+vaṃśanāḍīlohanāḍīm | ūṣāṅgārāṃs tathauṣadhīḥ |  
+snehāmlalavaṇakṣāra- | viṣāṇyupaviṣāṇi ca || 4.5 ||
 
-saṇḍasīpaṭṭasaṃdaṃśaṃ | mṛtpātrāyaḥkaṭorakam |
+evaṃ saṃgūhya sambhāraṃ | karmayogaṃ samācaret || 4.6 ||
 
-pratimānāni ca tulā- | chedanāni kaṣopalam || (RA\_4.4)
+dravadravyeṇa bhāṇḍasya | pūritārdhodarasya ca |  
+mukhe tiryakkṛte bhāṇḍe | rasaṃ sūtreṇa lambitam |  
+taṃ svedayet talagataṃ | dolāyantramiti smṛtam || 4.7 ||
 
-vaṃśanāḍīlohanāḍīm | ūṣāṅgārāṃs tathauṣadhīḥ |
+lohamūṣādvayaṃ kṛtvā | dvādaśāṅgulamānataḥ |  
+īṣac chidrānvitām ekāṃ | tatra gandhakasaṃyutām || 4.8 ||
 
-snehāmlalavaṇakṣāra- | viṣāṇyupaviṣāṇi ca || (RA\_4.5)
+mūṣāyāṃ rasayuktāyām | anyasyāṃ tāṃ praveśayet |  
+toyaṃ syāt sūtakasyādhaḥ | ūrdhvādho vahnidīpanam || 4.9 ||
 
-evaṃ saṃgūhya sambhāraṃ | karmayogaṃ samācaret || (RA\_4.6)
+rasonakarasaṃ bhadre | yatnato vastragālitam |  
+dāpayetpracuraṃ yatnāt | āplāvya rasagandhakau || 4.10 ||
 
-dravadravyeṇa bhāṇḍasya | pūritārdhodarasya ca |
+sthālikāyāṃ nidhāyordhvaṃ | sthālīm anyāṃ dṛḍhāṃ kuru |  
+saṃdhiṃ vilepayed yatnāt | mṛdā vastreṇa caiva hi || 4.11 ||
 
-mukhe tiryakkṛte bhāṇḍe | rasaṃ sūtreṇa lambitam |
+sthālyantare kapotākhyaṃ | puṭaṃ karṣāgninā sadā |  
+yantrasyādhaḥ karīṣāgniṃ | dadyāttīvrāgnimeva vā || 4.12 ||
 
-taṃ svedayet talagataṃ | dolāyantramiti smṛtam || (RA\_4.7)
+evaṃ tu tridinaṃ kuryāt | tato yantraṃ vimocayet |  
+taptodake taptacullyāṃ | na kuryāc chītale kriyām || 4.13 ||
 
-lohamūṣādvayaṃ kṛtvā | dvādaśāṅgulamānataḥ |
+na tatra kṣīyate sūto | na ca gacchati kutracit |  
+anena kramayogena | kuryādgandhakajāraṇam || 4.14 ||
 
-īṣac chidrānvitām ekāṃ | tatra gandhakasaṃyutām || (RA\_4.8)
+ūrdhvaṃ vahniradhaścāpo | madhye tu rasasaṃgrahaḥ |  
+mūṣāyantramidaṃ devi | jārayed gaganādikam || 4.15 ||
 
-mūṣāyāṃ rasayuktāyām | anyasyāṃ tāṃ praveśayet |
+garbhayantraṃ pravakṣyāmi | piṣṭikābhasmakāraṇam |  
+caturaṅguladīrghāṃ tu | mūṣikāṃ mṛnmayīṃ dṛḍhām || 4.16 ||
 
-toyaṃ syāt sūtakasyādhaḥ | ūrdhvādho vahnidīpanam || (RA\_4.9)
+tryaṅgulāṃ madhyavistāre | vartulaṃ kārayen mukham |  
+lohasya viṃśatirbhāgā | eko bhāgas tu gugguloḥ || 4.17 ||
 
-rasonakarasaṃ bhadre | yatnato vastragālitam |
+suślakṣṇaṃ peṣayitvā tu | toyaṃ dadyāt punaḥ punaḥ |  
+mūṣālepaṃ tataḥ kuryāt | tale piṣṭīṃ ca nikṣipet || 4.18 ||
 
-dāpayetpracuraṃ yatnāt | āplāvya rasagandhakau || (RA\_4.10)
+tuṣakarṣāgninā bhūmau | mṛdusvedaṃ tu kārayet |  
+ahorātraṃ trirātraṃ vā | rasendro bhasmatāṃ vrajet || 4.19 ||
 
-sthālikāyāṃ nidhāyordhvaṃ | sthālīm anyāṃ dṛḍhāṃ kuru |
+jāraṇe māraṇe caiva | rasarājasya rañjane |  
+yantramekaṃ paraṃ marma | yatrauṣadhyo mahābalam || 4.20 ||
 
-saṃdhiṃ vilepayed yatnāt | mṛdā vastreṇa caiva hi || (RA\_4.11)
+auṣadhīrahitaścāyaṃ | haṭhādyantreṇa badhyate |  
+sarvatra sūtako yāti | muktvā bhūdharalakṣaṇam || 4.21 ||
 
-sthālyantare kapotākhyaṃ | puṭaṃ karṣāgninā sadā |
+devatābhiḥ samākṛṣṭo | loṣṭastho 'pi hi gacchati |  
+tasmādyantrabalaṃ caikaṃ | na vilaṅghyaṃ vijānatā || 4.22 ||
 
-yantrasyādhaḥ karīṣāgniṃ | dadyāttīvrāgnimeva vā || (RA\_4.12)
+mantrauṣadhisamāyogāt | susiddhaṃ kurute hy ayam |  
+mantro 'ghoro 'tra japtavyo | japānte pūjayed rasam || 4.23 ||
 
-evaṃ tu tridinaṃ kuryāt | tato yantraṃ vimocayet |
+ekānte tu kriyā kāryā | dṛṣṭān yair viphalā bhavet || 4.24 ||
 
-taptodake taptacullyāṃ | na kuryāc chītale kriyām || (RA\_4.13)
+gandhakasya kṣayo nāsti | na rasasya kṣayo bhavet |  
+kṣayo yantrasya vijñeyaḥ | yantre vikriyate kriyā |  
+alābhe kāntalohasya | yantraṃ lohena kārayet || 4.25 ||
 
-na tatra kṣīyate sūto | na ca gacchati kutracit |
+vahnilakṣyam avijñāya | rasasyārdhakṣayo bhavet |  
+yantrakṣayavidhijñasya | caturthāṃśakṣayo bhavet || 4.26 ||
 
-anena kramayogena | kuryādgandhakajāraṇam || (RA\_4.14)
+dvimāsena dvitīyāṃśaṃ | tṛtīyāṃśaṃ tribhirbhavet |  
+mahāgniṃ sahate hy eṣa | sārito yatra tiṣṭhati || 4.27 ||
 
-ūrdhvaṃ vahniradhaścāpo | madhye tu rasasaṃgrahaḥ |
+kharparaṃ sikatāpūrṇaṃ | kṛtvā tasyopari nyaset |  
+aparaṃ kharparaṃ tatra | śanair mṛdvagninā pacet || 4.28 ||
 
-mūṣāyantramidaṃ devi | jārayed gaganādikam || (RA\_4.15)
+pañcakṣāraistathā mūtrair | lavaṇaiś ca viḍaṃ tataḥ |  
+haṃsapākaḥ sa vijñāto | yantratantrārthakovidaiḥ || 4.29 ||
 
-garbhayantraṃ pravakṣyāmi | piṣṭikābhasmakāraṇam |
+kṛṣṇā raktā ca pītā ca | śuklavarṇā ca mṛttikā |  
+ādyā śreṣṭhā kaniṣṭhāntyā | madhyamā madhyamā matā || 4.30 ||
 
-caturaṅguladīrghāṃ tu | mūṣikāṃ mṛnmayīṃ dṛḍhām || (RA\_4.16)
+dagdhadhānyatuṣopetā | mṛttikā koṣṭhikāvidhau |  
+vakranālakṛtā vāpi | śasyate surasundari || 4.31 ||
 
-tryaṅgulāṃ madhyavistāre | vartulaṃ kārayen mukham |
+gārā dagdhā tuṣā dagdhā | dagdhā valmīkamṛttikā |  
+ajāśvānāṃ malaṃ dagdhaṃ | yāvattat kṛṣṇatāṃ gatam || 4.32 ||
 
-lohasya viṃśatirbhāgā | eko bhāgas tu gugguloḥ || (RA\_4.17)
+vāsakasya ca pattrāṇi | valmīkasya mṛdā saha |  
+peṣayed vahnitoyena | yāvattat ślakṣṇatāṃ gatam || 4.33 ||
 
-suślakṣṇaṃ peṣayitvā tu | toyaṃ dadyāt punaḥ punaḥ |
+mardayet tena badhnīyāt | vakranālaṃ ca koṣṭhikām || 4.34 ||
 
-mūṣālepaṃ tataḥ kuryāt | tale piṣṭīṃ ca nikṣipet || (RA\_4.18)
+gārā dagdhā tuṣā dagdhā | dagdhā valmīkamṛttikā |  
+cīramaṅgārakaḥ kiṭṭaṃ | vajreṇāpi na bhidyate || 4.35 ||
 
-tuṣakarṣāgninā bhūmau | mṛdusvedaṃ tu kārayet |
+dagdhāṅgārasya ṣaḍbhāgā | bhāgaikā kṛṣṇamṛttikā |  
+cīramaṅgārakaḥ kiṭṭaṃ | vajramūṣā prakīrtitā || 4.36 ||
 
-ahorātraṃ trirātraṃ vā | rasendro bhasmatāṃ vrajet || (RA\_4.19)
+tuṣaṃ vastrasamaṃ dagdhāṃ | mṛttikā caturaṃśikā |  
+kupīpāṣāṇasaṃyuktā | varamūṣā prakīrtitā || 4.37 ||
 
-jāraṇe māraṇe caiva | rasarājasya rañjane |
+prakāśā cāndhamūṣā ca | mūṣā tu dvividhā smṛtā || 4.38 ||
 
-yantramekaṃ paraṃ marma | yatrauṣadhyo mahābalam || (RA\_4.20)
+prakāśamūṣā deveśi | śarāvākārasaṃyutā |  
+dravyanirvāhaṇe sā ca | vādikaiḥ supraśasyate || 4.39 ||
 
-auṣadhīrahitaścāyaṃ | haṭhādyantreṇa badhyate |
+andhamūṣā tu kartavyā | gostanākārasaṃnibhā |  
+pidhānakasamāyuktā | kiṃcid unnatamastakā || 4.40 ||
 
-sarvatra sūtako yāti | muktvā bhūdharalakṣaṇam || (RA\_4.21)
+pattralepe tathā raṅge | dvaṃdvamelāpake tathā |  
+saiva chidrānvitā mandā | gambhīrā sāraṇocitā || 4.41 ||
 
-devatābhiḥ samākṛṣṭo | loṣṭastho 'pi hi gacchati |
+tilabhasma dvir aṃśaṃ tu | iṣṭakāṃśasamanvitam |  
+bhasmamūṣā tu vijñeyā | tārāsaṃśodhane hitā || 4.42 ||
 
-tasmādyantrabalaṃ caikaṃ | na vilaṅghyaṃ vijānatā || (RA\_4.22)
+mokṣakṣārasya bhāgau dvau | iṣṭakāṃśasamanvitau |  
+mṛdbhāgās tāraśuddhyartham | uttamā varavarṇini || 4.43 ||
 
-mantrauṣadhisamāyogāt | susiddhaṃ kurute hy ayam |
+raktavargeṇa sammiśrā | raktavargapariplutā |  
+raktavargakṛtālepā | sarvaśuddhiṣu śobhanā || 4.44 ||
 
-mantro 'ghoro 'tra japtavyo | japānte pūjayed rasam || (RA\_4.23)
+śuklavargeṇa sammiśrā | śuklavargapariplutā |  
+śuklavargakṛtālepā | śuklaśuddhiṣu śobhanā || 4.45 ||
 
-ekānte tu kriyā kāryā | dṛṣṭān yair viphalā bhavet || (RA\_4.24)
+viḍavargeṇa sammiśrā | dhṛtimicchati jāraṇe |  
+nirvāhaṇaṃ prakurvīta | raktavargapraliptayā || 4.46 ||
 
-gandhakasya kṣayo nāsti | na rasasya kṣayo bhavet |
+viṣaṭaṅkaṇaguñjābhiḥ | mūṣālepaṃ tu kārayet |  
+prakāśāyāṃ prakurvīta | yadi vāṅgāralepanam || 4.47 ||
 
-kṣayo yantrasya vijñeyaḥ | yantre vikriyate kriyā |
+tasyāṃ vinyasya mūṣāyāṃ | dravyamāvartayed budhaḥ |  
+lepo varṇapuṭaṃ devi | raktamṛtsindhubhūkhagaiḥ || 4.48 ||
 
-alābhe kāntalohasya | yantraṃ lohena kārayet || (RA\_4.25)
+āvartamāne kanake | pītā tāre sitā prabhā |  
+śulve nīlanibhā tīkṣṇe | kṛṣṇavarṇā sureśvari || 4.49 ||
 
-vahnilakṣyam avijñāya | rasasyārdhakṣayo bhavet |
+vaṅge jvālā kapotābhā | nāge malinadhūmakā |  
+śaile tu dhūsarā devi | āyase kapilaprabhā || 4.50 ||
 
-yantrakṣayavidhijñasya | caturthāṃśakṣayo bhavet || (RA\_4.26)
+ayaskānte dhūmravarṇā | sasyake lohitā bhavet |  
+vajre nānāvidhā jvālā | khasattve pāṇḍuraprabhā || 4.51 ||
 
-dvimāsena dvitīyāṃśaṃ | tṛtīyāṃśaṃ tribhirbhavet |
+na visphuliṅgo na ca budbudaś ca | yadā na rekhāpaṭalaṃ na śabdaḥ |  
+mūṣāgataṃ ratnasamaṃ sthiraṃ ca | tadā viśuddhaṃ pravadanti loham || 4.52 ||
 
-mahāgniṃ sahate hy eṣa | sārito yatra tiṣṭhati || (RA\_4.27)
+pratīvāpaḥ purā yojyo | niṣekastadanantaram |  
+chādanaṃ tu pratīvāpaḥ | niṣekaṃ majjanaṃ viduḥ |  
+abhiṣekaṃ tadicchanti | snapanaṃ kriyate tu yat || 4.53 ||
 
-kharparaṃ sikatāpūrṇaṃ | kṛtvā tasyopari nyaset |
+vāpo niṣekaḥ snapanaṃ | drute nirmalatāṃ gate |  
+uṣṇenaiva hi vāñchanti | śītalaṃ na ca vāñchati || 4.54 ||
 
-aparaṃ kharparaṃ tatra | śanair mṛdvagninā pacet || (RA\_4.28)
+śukladīptiḥ saśabdaś ca | yadā vaiśvānaro bhavet |  
+lohāvartaḥ sa vijñeyaḥ | sattvaṃ patati nirmalam || 4.55 ||
 
-pañcakṣāraistathā mūtrair | lavaṇaiś ca viḍaṃ tataḥ |
+ṣoḍaśāṅgulavistīrṇaṃ | hastamātrāyataṃ śubham |  
+dhātusattvanipātārthaṃ | koṣṭhakaṃ varavarṇini || 4.56 ||
 
-haṃsapākaḥ sa vijñāto | yantratantrārthakovidaiḥ || (RA\_4.29)
+vaṃśakhādiramādhūka- | badarīdārusambhavaḥ |  
+paripūrṇaṃ dṛḍhāṅgāraiḥ | dhamedvātena koṣṭhakam |  
+bhastrayā jvālamārgeṇa | jvālayec ca hutāśanam || 4.57 ||
 
-kṛṣṇā raktā ca pītā ca | śuklavarṇā ca mṛttikā |
+pravitatamukhabhāgaṃ saṃvṛtāntaḥpradeśaṃ | sthalaracitacirāntarjālakaṃ koṣṭhakaṃ syāt |  
+bakagalasamamānaṃ vaṅkanālaṃ vidheyaṃ | śuṣiranalinikā syānmṛnmayī dīrghavṛttā || 4.58 ||
 
-ādyā śreṣṭhā kaniṣṭhāntyā | madhyamā madhyamā matā || (RA\_4.30)
+mṛnmaye lohapātre vā | ayaskāntamaye 'thavā |  
+pāṣāṇe sphaṭike vātha | muktāśailamaye 'thavā || 4.59 ||
 
-dagdhadhānyatuṣopetā | mṛttikā koṣṭhikāvidhau |
+sudṛḍho mardakaḥ kāryaḥ | caturaṅgulakocchrayaḥ |  
+sa ca lohamayaḥ śailo | hy ayaskāntamayo 'thavā || 4.60 ||
 
-vakranālakṛtā vāpi | śasyate surasundari || (RA\_4.31)
+aghorāstrābhidhānena | mahāpāśupatena vā |  
+mantreṇa racayec chuddhiṃ | bhūmiṃ tenaiva śodhayet || 4.61 ||
 
-gārā dagdhā tuṣā dagdhā | dagdhā valmīkamṛttikā |
+indhanāni ca sarvāṇi | dravyāṇi ca viśeṣataḥ |  
+dāhakaṃ jvālayet tena | khallaṃ tenaiva śodhayet || 4.62 ||
 
-ajāśvānāṃ malaṃ dagdhaṃ | yāvattat kṛṣṇatāṃ gatam || (RA\_4.32)
+rasaṃ viśodhayet tena | vinyaset divase śubhe |  
+khallopari nyasitvā ca | śivamūrtimanusmaret || 4.63 ||
 
-vāsakasya ca pattrāṇi | valmīkasya mṛdā saha |
+devatānugrahaṃ prāpya | yantramūṣāgnimānavit |  
+deveśi rasasiddhyarthaṃ | jānīyāt oṣadhīrapi || 4.64 ||
 
-peṣayed vahnitoyena | yāvattat ślakṣṇatāṃ gatam || (RA\_4.33)
+yantramūṣāgnimānāni | varṇitāni sureśvari |  
+tan mam ācakṣva deveśi | kim anyac chrotum icchasi || 4.65 ||
 
-mardayet tena badhnīyāt | vakranālaṃ ca koṣṭhikām || (RA\_4.34)
-
-gārā dagdhā tuṣā dagdhā | dagdhā valmīkamṛttikā |
-
-cīramaṅgārakaḥ kiṭṭaṃ | vajreṇāpi na bhidyate || (RA\_4.35)
-
-dagdhāṅgārasya ṣaḍbhāgā | bhāgaikā kṛṣṇamṛttikā |
-
-cīramaṅgārakaḥ kiṭṭaṃ | vajramūṣā prakīrtitā || (RA\_4.36)
-
-tuṣaṃ vastrasamaṃ dagdhāṃ | mṛttikā caturaṃśikā |
-
-kupīpāṣāṇasaṃyuktā | varamūṣā prakīrtitā || (RA\_4.37)
-
-prakāśā cāndhamūṣā ca | mūṣā tu dvividhā smṛtā || (RA\_4.38)
-
-prakāśamūṣā deveśi | śarāvākārasaṃyutā |
-
-dravyanirvāhaṇe sā ca | vādikaiḥ supraśasyate || (RA\_4.39)
-
-andhamūṣā tu kartavyā | gostanākārasaṃnibhā |
-
-pidhānakasamāyuktā | kiṃcid unnatamastakā || (RA\_4.40)
-
-pattralepe tathā raṅge | dvaṃdvamelāpake tathā |
-
-saiva chidrānvitā mandā | gambhīrā sāraṇocitā || (RA\_4.41)
-
-tilabhasma dvir aṃśaṃ tu | iṣṭakāṃśasamanvitam |
-
-bhasmamūṣā tu vijñeyā | tārāsaṃśodhane hitā || (RA\_4.42)
-
-mokṣakṣārasya bhāgau dvau | iṣṭakāṃśasamanvitau |
-
-mṛdbhāgās tāraśuddhyartham | uttamā varavarṇini || (RA\_4.43)
-
-raktavargeṇa sammiśrā | raktavargapariplutā |
-
-raktavargakṛtālepā | sarvaśuddhiṣu śobhanā || (RA\_4.44)
-
-śuklavargeṇa sammiśrā | śuklavargapariplutā |
-
-śuklavargakṛtālepā | śuklaśuddhiṣu śobhanā || (RA\_4.45)
-
-viḍavargeṇa sammiśrā | dhṛtimicchati jāraṇe |
-
-nirvāhaṇaṃ prakurvīta | raktavargapraliptayā || (RA\_4.46)
-
-viṣaṭaṅkaṇaguñjābhiḥ | mūṣālepaṃ tu kārayet |
-
-prakāśāyāṃ prakurvīta | yadi vāṅgāralepanam || (RA\_4.47)
-
-tasyāṃ vinyasya mūṣāyāṃ | dravyamāvartayed budhaḥ |
-
-lepo varṇapuṭaṃ devi | raktamṛtsindhubhūkhagaiḥ || (RA\_4.48)
-
-āvartamāne kanake | pītā tāre sitā prabhā |
-
-śulve nīlanibhā tīkṣṇe | kṛṣṇavarṇā sureśvari || (RA\_4.49)
-
-vaṅge jvālā kapotābhā | nāge malinadhūmakā |
-
-śaile tu dhūsarā devi | āyase kapilaprabhā || (RA\_4.50)
-
-ayaskānte dhūmravarṇā | sasyake lohitā bhavet |
-
-vajre nānāvidhā jvālā | khasattve pāṇḍuraprabhā || (RA\_4.51)
-
-na visphuliṅgo na ca budbudaś ca | yadā na rekhāpaṭalaṃ na śabdaḥ |
-
-mūṣāgataṃ ratnasamaṃ sthiraṃ ca | tadā viśuddhaṃ pravadanti loham || (RA\_4.52)
-
-pratīvāpaḥ purā yojyo | niṣekastadanantaram |
-
-chādanaṃ tu pratīvāpaḥ | niṣekaṃ majjanaṃ viduḥ |
-
-abhiṣekaṃ tadicchanti | snapanaṃ kriyate tu yat || (RA\_4.53)
-
-vāpo niṣekaḥ snapanaṃ | drute nirmalatāṃ gate |
-
-uṣṇenaiva hi vāñchanti | śītalaṃ na ca vāñchati || (RA\_4.54)
-
-śukladīptiḥ saśabdaś ca | yadā vaiśvānaro bhavet |
-
-lohāvartaḥ sa vijñeyaḥ | sattvaṃ patati nirmalam || (RA\_4.55)
-
-ṣoḍaśāṅgulavistīrṇaṃ | hastamātrāyataṃ śubham |
-
-dhātusattvanipātārthaṃ | koṣṭhakaṃ varavarṇini || (RA\_4.56)
-
-vaṃśakhādiramādhūka- | badarīdārusambhavaḥ |
-
-paripūrṇaṃ dṛḍhāṅgāraiḥ | dhamedvātena koṣṭhakam |
-
-bhastrayā jvālamārgeṇa | jvālayec ca hutāśanam || (RA\_4.57)
-
-pravitatamukhabhāgaṃ saṃvṛtāntaḥpradeśaṃ | sthalaracitacirāntarjālakaṃ koṣṭhakaṃ syāt |
-
-bakagalasamamānaṃ vaṅkanālaṃ vidheyaṃ | śuṣiranalinikā syānmṛnmayī dīrghavṛttā || Ras\_4.58 ||
-
-mṛnmaye lohapātre vā | ayaskāntamaye 'thavā |
-
-pāṣāṇe sphaṭike vātha | muktāśailamaye 'thavā || (RA\_4.59)
-
-sudṛḍho mardakaḥ kāryaḥ | caturaṅgulakocchrayaḥ |
-
-sa ca lohamayaḥ śailo | hy ayaskāntamayo 'thavā || (RA\_4.60)
-
-aghorāstrābhidhānena | mahāpāśupatena vā |
-
-mantreṇa racayec chuddhiṃ | bhūmiṃ tenaiva śodhayet || (RA\_4.61)
-
-indhanāni ca sarvāṇi | dravyāṇi ca viśeṣataḥ |
-
-dāhakaṃ jvālayet tena | khallaṃ tenaiva śodhayet || (RA\_4.62)
-
-rasaṃ viśodhayet tena | vinyaset divase śubhe |
-
-khallopari nyasitvā ca | śivamūrtimanusmaret || (RA\_4.63)
-
-devatānugrahaṃ prāpya | yantramūṣāgnimānavit |
-
-deveśi rasasiddhyarthaṃ | jānīyāt oṣadhīrapi || (RA\_4.64)
-
-yantramūṣāgnimānāni | varṇitāni sureśvari |
-
-tan mam ācakṣva deveśi | kim anyac chrotum icchasi || (RA\_4.65)
-
-Pañcamaḥ paṭalaḥ \[Oṣadhinirṇaya\]
+Pañcamaḥ paṭalaḥ [Oṣadhinirṇaya]
 
 śrīdevyuvāca
 
-niyāmanādikaṃ karma | krāmaṇāntaṃ sureśvara |
-
-yayā sampadyate hy eṣām | oṣadhīṃ vaktumarhasi || (RA\_5.1)
+niyāmanādikaṃ karma | krāmaṇāntaṃ sureśvara |  
+yayā sampadyate hy eṣām | oṣadhīṃ vaktumarhasi || 5.1 ||
 
 śrībhairava uvāca
 
-sarpākṣo vahnikarkoṭī | kañcukī jalabindujā |
+sarpākṣo vahnikarkoṭī | kañcukī jalabindujā |  
+śatāvarī bhṛṅgarājaḥ | śarapuṅkhā punarnavā || 5.2 ||
 
-śatāvarī bhṛṅgarājaḥ | śarapuṅkhā punarnavā || (RA\_5.2)
+maṇḍūkaparṇī matsyākṣī | brahmadaṇḍī śikhaṇḍinī |  
+anantā kākajaṅghā ca | kākamācī kapotikā || 5.3 ||
 
-maṇḍūkaparṇī matsyākṣī | brahmadaṇḍī śikhaṇḍinī |
+viṣṇukrāntā sahacarā | sahādevī mahābalā |  
+balā nāgabalā kṛṣṇā | cakramardaḥ kuruṅgiṇī || 5.4 ||
 
-anantā kākajaṅghā ca | kākamācī kapotikā || (RA\_5.3)
+pāṭhā cāmalakī nīlī | jvālinī padmacāriṇī |  
+phaṇitrijihvā gojihvā | kokilākṣo ghanadhvaniḥ || 5.5 ||
 
-viṣṇukrāntā sahacarā | sahādevī mahābalā |
+ākhuparṇī triparṇī ca | dviparṇī caikaparṇikā |  
+tittiḍī kṣīriṇī rāsnā | meṣaśṛṅgī ca kukkuṭī || 5.6 ||
 
-balā nāgabalā kṛṣṇā | cakramardaḥ kuruṅgiṇī || (RA\_5.4)
+kṛṣṇaparṇī ca tulasī | śvetā ca girikarṇikā |  
+etā niyāmakauṣadhyaḥ | puṣpamūladalānvitāḥ |  
+dolāsvedaḥ prakartavyo | mūlenānena suvrate || 5.7 ||
 
-pāṭhā cāmalakī nīlī | jvālinī padmacāriṇī |
+caṇḍālī rākṣasī vyāghrī | khaḍgārī gajakarṇikā |  
+śaṅkhapuṣpyagnidhamanī | lāṅgalī bālamocakā || 5.8 ||
 
-phaṇitrijihvā gojihvā | kokilākṣo ghanadhvaniḥ || (RA\_5.5)
+raktasnuhī raktaśṛṅgī | raktikā nīlacitrakaḥ |  
+śṛgālajihvā bṛhatī | vajrā cakrī ca rājikā || 5.9 ||
 
-ākhuparṇī triparṇī ca | dviparṇī caikaparṇikā |
+ekavīrā narakasā | rudantī brahmacāriṇī |  
+uccaṭā māninīkandā | kumārī raktacitrakaḥ || 5.10 ||
 
-tittiḍī kṣīriṇī rāsnā | meṣaśṛṅgī ca kukkuṭī || (RA\_5.6)
+lakṣmīḥ śākhoṭakaścaiva | kañcukī meṣaśṛṅgikā |  
+himāvatī somalatā | modā vyāghranakhī śamī || 5.11 ||
 
-kṛṣṇaparṇī ca tulasī | śvetā ca girikarṇikā |
+kāñcanī vanarājī ca | kākamācī ca keśinī |  
+ajamārī koṭarākṣī | hanūmatyaṅganāyikā || 5.12 ||
 
-etā niyāmakauṣadhyaḥ | puṣpamūladalānvitāḥ |
+narajīvā hemapuṣpī | kākamuṇḍī ca kālikā |  
+toyavallī gajārī ca | haṃsāṅghrī kuhukaṃvikā |  
+tāmbūlī sūryabhaktā ca | rasanirjīvakārikāḥ || 5.13 ||
 
-dolāsvedaḥ prakartavyo | mūlenānena suvrate || (RA\_5.7)
+kaṭutumbī ca gosandhī | devadālīndravāruṇī |  
+vākucī brahmabījāni | kārpāsaṃ kṛṣṇajīrakam || 5.14 ||
 
-caṇḍālī rākṣasī vyāghrī | khaḍgārī gajakarṇikā |
+kaṅgunī kṛṣṇakanakaṃ | śvetārkaṃ ca pipīlijam |  
+dantinī yavaciñcā ca | karkoṭī kāravallikā || 5.15 ||
 
-śaṅkhapuṣpyagnidhamanī | lāṅgalī bālamocakā || (RA\_5.8)
+gojihvā kākajaṅghā ca | mahākālī ca śambarī |  
+śvetaguñjā sitāṅkolaḥ | paṭolī bilvameva ca |  
+ekaikamoṣadhībījaṃ | mārayed rasabhairavam || 5.16 ||
 
-raktasnuhī raktaśṛṅgī | raktikā nīlacitrakaḥ |
+raktasnuhī somalatā | rudantī raktacitrakaḥ |  
+śākhoṭakī dagdharuhā | modinī vṛddhadārukaḥ || 5.17 ||
 
-śṛgālajihvā bṛhatī | vajrā cakrī ca rājikā || (RA\_5.9)
+triśūlī kṛṣṇamārjārī | cakrikā kṣīrakukkuṭī |  
+devadālī śaṅkhapuṣpī | kākamācī hanūmatī || 5.18 ||
 
-ekavīrā narakasā | rudantī brahmacāriṇī |
+nīlajyotis tṛṇajyotir | utkaṭā hemavallarī |  
+tridaṇḍī brahmadaṇḍī ca | cakrāṅkī sthalapadminī || 5.19 ||
 
-uccaṭā māninīkandā | kumārī raktacitrakaḥ || (RA\_5.10)
+nāgajihvā nāgakarṇī | vīrā vartulaparṇikā |  
+arkapattrī vaṃśapattrī | tāmraparṇī tatheśvarī |  
+indurī devadeveśi | rasabandhakarāḥ priye || 5.20 ||
 
-lakṣmīḥ śākhoṭakaścaiva | kañcukī meṣaśṛṅgikā |
+tīvragandharasasparśair | dravyaiḥ sthāvarajaṅgamaiḥ |  
+mriyate badhyate caiva | rasaḥ svedanamardanāt || 5.21 ||
 
-himāvatī somalatā | modā vyāghranakhī śamī || (RA\_5.11)
+sūryāvartaś ca kadalī | vandhyā kośātakī tathā |  
+vajrakandodakakaṇā | kākamācī ca śigrukaḥ || 5.22 ||
 
-kāñcanī vanarājī ca | kākamācī ca keśinī |
+devadālī ca deveśi | drāvikāḥ parikīrtitāḥ |  
+doṣān haranti yogina | dhātūnāṃ pāradasya ca || 5.23 ||
 
-ajamārī koṭarākṣī | hanūmatyaṅganāyikā || (RA\_5.12)
+kākamācī ghanaravaḥ | kāsamardaḥ kṛtāñjaliḥ |  
+varāhakarṇī saṭirī | haṃsadāvī śatāvarī || 5.24 ||
 
-narajīvā hemapuṣpī | kākamuṇḍī ca kālikā |
+tāmbūlī nāginī brahmī | haṃsapādī ca lakṣaṇā |  
+arjunī kṣīranālī ca | kāravello 'rkapattrikā |  
+vyāghrī cavī kuravakaḥ | krāmikāḥ suravandite || 5.25 ||
 
-toyavallī gajārī ca | haṃsāṅghrī kuhukaṃvikā |
+brahmadaṇḍaḥ sudaṇḍaś ca | lohadaṇḍastṛtīyakaḥ |  
+ete rasāyane yogyā | brahmaviṣṇumaheśvarāḥ || 5.26 ||
 
-tāmbūlī sūryabhaktā ca | rasanirjīvakārikāḥ || (RA\_5.13)
+bhūpāṭalī ca kaumārī | siṃhavallī ca śūkarī |  
+hemaparṇī paṭolī ca | nāgavallī ca bhṛṅgarāṭ |  
+ityaṣṭa mūlikāḥ proktāḥ | pañcaratnaṃ śṛṇu priye || 5.27 ||
 
-kaṭutumbī ca gosandhī | devadālīndravāruṇī |
+mantrasiddhāsanā devī | tathā kaṅkālakhecarī |  
+indirā ca kṣamāpālī | pañcamī tu niśācarī |  
+pañcaratnamidaṃ devi | rasaśodhanajāraṇe || 5.28 ||
 
-vākucī brahmabījāni | kārpāsaṃ kṛṣṇajīrakam || (RA\_5.14)
+rasasya bandhane śastam | ekaikaṃ suravandite |  
+rasāṅkuśena gṛhṇīyāt | pañcaratnāni suvrate |  
+dadāti khecarīṃ siddhiṃ | rasabhairavasaṃgame || 5.29 ||
 
-kaṅgunī kṛṣṇakanakaṃ | śvetārkaṃ ca pipīlijam |
+trikṣāraṃ ṭaṅkaṇakṣāro | yavakṣāraś ca sarjikā |  
+tilāpāmārgakadalī | palāśaśigrumocikāḥ |  
+mūlakārdrakaciñcāś ca | vṛkṣakṣārāḥ prakīrtitāḥ || 5.30 ||
 
-dantinī yavaciñcā ca | karkoṭī kāravallikā || (RA\_5.15)
+amlavetasajambīra- | luṅgāmlacaṇakāmlakam |  
+nāraṅgaṃ tintiṇīkaṃ ca | cāṅgeryamlagaṇottamāḥ || 5.31 ||
 
-gojihvā kākajaṅghā ca | mahākālī ca śambarī |
+sāmudraṃ saindhavaṃ caiva | cūlikālavaṇaṃ tathā |  
+sauvarcalaṃ ca kācaṃ ca | lavaṇāḥ pañca kīrtitāḥ || 5.32 ||
 
-śvetaguñjā sitāṅkolaḥ | paṭolī bilvameva ca |
+saktukaṃ kālakūṭaṃ ca | sitamustā tathaiva ca |  
+śṛṅgī kṛṣṇaviṣaṃ caiva | pañcaite tu mahāviṣāḥ || 5.33 ||
 
-ekaikamoṣadhībījaṃ | mārayed rasabhairavam || (RA\_5.16)
+snuhyarkonmattakaṃ caiva | karavīraṃ ca lāṅgalī |  
+pañcaivopaviṣā mukhyāḥ | tailāni hy uttamāni vai |  
+kusumbhakaṅguṇīnaktā- | tilasarṣapajāni tu || 5.34 ||
 
-raktasnuhī somalatā | rudantī raktacitrakaḥ |
+hastyaśvachāganārīṇāṃ | mūtraṃ gavyaṃ ca pañcamam || 5.35 ||
 
-śākhoṭakī dagdharuhā | modinī vṛddhadārukaḥ || (RA\_5.17)
+pittaṃ pañcavidhaṃ matsya- | gavāśvanarabarhijam || 5.36 ||
 
-triśūlī kṛṣṇamārjārī | cakrikā kṣīrakukkuṭī |
+vasā pañcavidhā matsya- | meṣāhinarabarhijā || 5.37 ||
 
-devadālī śaṅkhapuṣpī | kākamācī hanūmatī || (RA\_5.18)
+kapotacāṣagṛdhrāṇāṃ | śikhikukkuṭayoś ca viṭ || 5.38 ||
 
-nīlajyotis tṛṇajyotir | utkaṭā hemavallarī |
+mañjiṣṭhā kuṅkumaṃ lākṣā | khadiraścāsanaṃ tathā |  
+raktavargas tu deveśi | pītavargamataḥ śṛṇu |  
+kusumbhaṃ kiṃśukaṃ rātrī | pataṃgo madayantikā || 5.39 ||
 
-tridaṇḍī brahmadaṇḍī ca | cakrāṅkī sthalapadminī || (RA\_5.19)
+śuklavargaḥ sudhākūrma- | śaṅkhaśuktivarāṭikāḥ || 5.40 ||
 
-nāgajihvā nāgakarṇī | vīrā vartulaparṇikā |
+guñjāṭaṅkaṇamadhvājya- | guḍā drāvaṇapañcakam || 5.41 ||
 
-arkapattrī vaṃśapattrī | tāmraparṇī tatheśvarī |
+kācaṭaṅkaṇasauvīraṃ | śodhanatritayaṃ priye || 5.42 ||
 
-indurī devadeveśi | rasabandhakarāḥ priye || (RA\_5.20)
+sarve malaharāḥ kṣārāḥ | sarve cāmlāḥ prabodhakāḥ |  
+viṣāṇi ca tamoghnāni | snehā mārdavakārakāḥ || 5.43 ||
 
-tīvragandharasasparśair | dravyaiḥ sthāvarajaṅgamaiḥ |
+ityoṣadhigaṇāḥ proktāḥ | siddhidā rasasaṃgame |  
+kriyāṃ kurvanti tadyogāt | śaktayaś ca mahārasāḥ || 5.44 ||
 
-mriyate badhyate caiva | rasaḥ svedanamardanāt || (RA\_5.21)
+tan mam ācakṣva deveśi | kim anyac chrotum icchasi || 5.45 ||
 
-sūryāvartaś ca kadalī | vandhyā kośātakī tathā |
-
-vajrakandodakakaṇā | kākamācī ca śigrukaḥ || (RA\_5.22)
-
-devadālī ca deveśi | drāvikāḥ parikīrtitāḥ |
-
-doṣān haranti yogina | dhātūnāṃ pāradasya ca || (RA\_5.23)
-
-kākamācī ghanaravaḥ | kāsamardaḥ kṛtāñjaliḥ |
-
-varāhakarṇī saṭirī | haṃsadāvī śatāvarī || (RA\_5.24)
-
-tāmbūlī nāginī brahmī | haṃsapādī ca lakṣaṇā |
-
-arjunī kṣīranālī ca | kāravello 'rkapattrikā |
-
-vyāghrī cavī kuravakaḥ | krāmikāḥ suravandite || (RA\_5.25)
-
-brahmadaṇḍaḥ sudaṇḍaś ca | lohadaṇḍastṛtīyakaḥ |
-
-ete rasāyane yogyā | brahmaviṣṇumaheśvarāḥ || (RA\_5.26)
-
-bhūpāṭalī ca kaumārī | siṃhavallī ca śūkarī |
-
-hemaparṇī paṭolī ca | nāgavallī ca bhṛṅgarāṭ |
-
-ityaṣṭa mūlikāḥ proktāḥ | pañcaratnaṃ śṛṇu priye || (RA\_5.27)
-
-mantrasiddhāsanā devī | tathā kaṅkālakhecarī |
-
-indirā ca kṣamāpālī | pañcamī tu niśācarī |
-
-pañcaratnamidaṃ devi | rasaśodhanajāraṇe || (RA\_5.28)
-
-rasasya bandhane śastam | ekaikaṃ suravandite |
-
-rasāṅkuśena gṛhṇīyāt | pañcaratnāni suvrate |
-
-dadāti khecarīṃ siddhiṃ | rasabhairavasaṃgame || (RA\_5.29)
-
-trikṣāraṃ ṭaṅkaṇakṣāro | yavakṣāraś ca sarjikā |
-
-tilāpāmārgakadalī | palāśaśigrumocikāḥ |
-
-mūlakārdrakaciñcāś ca | vṛkṣakṣārāḥ prakīrtitāḥ || (RA\_5.30)
-
-amlavetasajambīra- | luṅgāmlacaṇakāmlakam |
-
-nāraṅgaṃ tintiṇīkaṃ ca | cāṅgeryamlagaṇottamāḥ || (RA\_5.31)
-
-sāmudraṃ saindhavaṃ caiva | cūlikālavaṇaṃ tathā |
-
-sauvarcalaṃ ca kācaṃ ca | lavaṇāḥ pañca kīrtitāḥ || (RA\_5.32)
-
-saktukaṃ kālakūṭaṃ ca | sitamustā tathaiva ca |
-
-śṛṅgī kṛṣṇaviṣaṃ caiva | pañcaite tu mahāviṣāḥ || (RA\_5.33)
-
-snuhyarkonmattakaṃ caiva | karavīraṃ ca lāṅgalī |
-
-pañcaivopaviṣā mukhyāḥ | tailāni hy uttamāni vai |
-
-kusumbhakaṅguṇīnaktā- | tilasarṣapajāni tu || (RA\_5.34)
-
-hastyaśvachāganārīṇāṃ | mūtraṃ gavyaṃ ca pañcamam || (RA\_5.35)
-
-pittaṃ pañcavidhaṃ matsya- | gavāśvanarabarhijam || (RA\_5.36)
-
-vasā pañcavidhā matsya- | meṣāhinarabarhijā || (RA\_5.37)
-
-kapotacāṣagṛdhrāṇāṃ | śikhikukkuṭayoś ca viṭ || (RA\_5.38)
-
-mañjiṣṭhā kuṅkumaṃ lākṣā | khadiraścāsanaṃ tathā |
-
-raktavargas tu deveśi | pītavargamataḥ śṛṇu |
-
-kusumbhaṃ kiṃśukaṃ rātrī | pataṃgo madayantikā || (RA\_5.39)
-
-śuklavargaḥ sudhākūrma- | śaṅkhaśuktivarāṭikāḥ || (RA\_5.40)
-
-guñjāṭaṅkaṇamadhvājya- | guḍā drāvaṇapañcakam || (RA\_5.41)
-
-kācaṭaṅkaṇasauvīraṃ | śodhanatritayaṃ priye || (RA\_5.42)
-
-sarve malaharāḥ kṣārāḥ | sarve cāmlāḥ prabodhakāḥ |
-
-viṣāṇi ca tamoghnāni | snehā mārdavakārakāḥ || (RA\_5.43)
-
-ityoṣadhigaṇāḥ proktāḥ | siddhidā rasasaṃgame |
-
-kriyāṃ kurvanti tadyogāt | śaktayaś ca mahārasāḥ || (RA\_5.44)
-
-tan mam ācakṣva deveśi | kim anyac chrotum icchasi || (RA\_5.45)
-
-Ṣaṣṭhaḥ paṭalaḥ \[Abhrakādilakṣaṇasaṃskāranirṇaya\]
+Ṣaṣṭhaḥ paṭalaḥ [Abhrakādilakṣaṇasaṃskāranirṇaya]
 
 śrīdevyuvāca
 
-devadeva mahādeva | śaktīnāṃ lakṣaṇaṃ katham |
-
-rasakarmaṇi yogyatve | saṃskāras tasya kathyatām || (RA\_6.1)
+devadeva mahādeva | śaktīnāṃ lakṣaṇaṃ katham |  
+rasakarmaṇi yogyatve | saṃskāras tasya kathyatām || 6.1 ||
 
 śrībhairava uvāca
 
-kadācidgirijā devī | haraṃ dṛṣṭvā manoharam |
+kadācidgirijā devī | haraṃ dṛṣṭvā manoharam |  
+mumoca yattadā vīryaṃ | tajjātaṃ śubhamabhrakam |  
+pītaṃ kṛṣṇaṃ tathā śuklaṃ | raktaṃ bhūmeś ca saṃgamāt || 6.2 ||
 
-mumoca yattadā vīryaṃ | tajjātaṃ śubhamabhrakam |
+abhrakaṃ kāntapāṣāṇaṃ | vajraṃ vaikrāntakaṃ śṛṇu || 6.3 ||
 
-pītaṃ kṛṣṇaṃ tathā śuklaṃ | raktaṃ bhūmeś ca saṃgamāt || (RA\_6.2)
+pinākaṃ darduraṃ nāgaṃ | vajraṃ cābhraṃ caturvidham |  
+pināke 'gniṃ praviṣṭe tu | śabdaś ciṭiciṭir bhavet || 6.4 ||
 
-abhrakaṃ kāntapāṣāṇaṃ | vajraṃ vaikrāntakaṃ śṛṇu || (RA\_6.3)
+dardure 'gniṃ praviṣṭe tu | śabdaḥ kukkuṭavadbhavet |  
+agniṃ praviṣṭaṃ nāgaṃ tu | phūtkāraṃ devi muñcati || 6.5 ||
 
-pinākaṃ darduraṃ nāgaṃ | vajraṃ cābhraṃ caturvidham |
+agniṃ praviṣṭaṃ vajraṃ tu | vajravattiṣṭhati priye || 6.6 ||
 
-pināke 'gniṃ praviṣṭe tu | śabdaś ciṭiciṭir bhavet || (RA\_6.4)
+kuṣṭhapradaṃ pinākābhraṃ | darduraṃ maraṇapradam |  
+nāgaṃ dehagataṃ nityaṃ | vyādhiṃ kuryād bhagaṃdaram || 6.7 ||
 
-dardure 'gniṃ praviṣṭe tu | śabdaḥ kukkuṭavadbhavet |
+rase rasāyane caiva | yojyaṃ vajrābhrakaṃ priye |  
+anekavarṇabhedena | taccaturvidhamabhrakam || 6.8 ||
 
-agniṃ praviṣṭaṃ nāgaṃ tu | phūtkāraṃ devi muñcati || (RA\_6.5)
+raktaṃ pītaṃ ca hemārthe | kṛṣṇaṃ hemaśarīrayoḥ |  
+tārakarmaṇi śuklaṃ ca | kācakiṭṭaṃ sadā tyajet || 6.9 ||
 
-agniṃ praviṣṭaṃ vajraṃ tu | vajravattiṣṭhati priye || (RA\_6.6)
+ekapattraṃ kṛtaṃ pūrvam | abhrakaṃ suranāyike |  
+agastyapuṣpatoyena | kumudānāṃ rasena ca || 6.10 ||
 
-kuṣṭhapradaṃ pinākābhraṃ | darduraṃ maraṇapradam |
+kapitindukajambīra- | meghanādapunarnavaiḥ |  
+yavaciñcāranālāmla- | karavīrāruṇotpalaiḥ || 6.11 ||
 
-nāgaṃ dehagataṃ nityaṃ | vyādhiṃ kuryād bhagaṃdaram || (RA\_6.7)
+vanasūraṇabhūdhātrī- | bhiṇḍīmūlāmlavetasaiḥ |  
+meṣaśṛṅgīśaśavasā- | śṛṅgatailaśamīrasaiḥ || 6.12 ||
 
-rase rasāyane caiva | yojyaṃ vajrābhrakaṃ priye |
+vajravallīkṣīrakanda- | maricaiḥ sumukhena ca |  
+tridinaṃ svedayed devi | jāyate doṣavarjitam || 6.13 ||
 
-anekavarṇabhedena | taccaturvidhamabhrakam || (RA\_6.8)
+dhānyābhrakaṃ purā kṛtvā | suślakṣṇaṃ navanītavat |  
+triṃśatpalaṃ vyomarajaḥ | kṣudramatsyapaladvayam || 6.14 ||
 
-raktaṃ pītaṃ ca hemārthe | kṛṣṇaṃ hemaśarīrayoḥ |
+tilacūrṇapalaṃ guñjā- | tripalaṃ pādaṭaṅkaṇam |  
+godhūmabaddhā tatpiṇḍī | pañcagavyena bhāvitā || 6.15 ||
 
-tārakarmaṇi śuklaṃ ca | kācakiṭṭaṃ sadā tyajet || (RA\_6.9)
+dhamanāt koṣṭhikāyantre | bhastrābhyāṃ tīvravahninā |  
+patatyabhrakasattvaṃ tu | sattvāni nikhilāni ca || 6.16 ||
 
-ekapattraṃ kṛtaṃ pūrvam | abhrakaṃ suranāyike |
+svedanauṣadhiniryāsa- | lolitaṃ puṭitaṃ muhuḥ |  
+mṛtaṃ tu pañcanicula- | puṭair bahulapotakam || 6.17 ||
 
-agastyapuṣpatoyena | kumudānāṃ rasena ca || (RA\_6.10)
+piṇḍitaṃ vyoma niṣkledaṃ | dattvā sattvaṃ nirañjanam |  
+umāphalaiś ca puṣpaiś ca | ṣaṣṭikāmlapariplutaiḥ |  
+aumadaṇḍavimardena | gamanaṃ dravati sphuṭam || 6.18 ||
 
-kapitindukajambīra- | meghanādapunarnavaiḥ |
+agnijāraṃ nave kumbhe | sthāpayitvā dharottaram |  
+gaganaṃ dravati kṣipraṃ | muktāphalasamaprabham || 6.19 ||
 
-yavaciñcāranālāmla- | karavīrāruṇotpalaiḥ || (RA\_6.11)
+śatadhā kañcukīcūrṇaṃ | kañcukīrasabhāvitam |  
+drāvayed gaganaṃ devi | lohāni sakalāni ca || 6.20 ||
 
-vanasūraṇabhūdhātrī- | bhiṇḍīmūlāmlavetasaiḥ |
+dhānyāmlake paryyuṣitaṃ | niculakṣāravāriṇi |  
+sthitaṃ taddravatāṃ vāti | nirleparasasannibham || 6.21 ||
 
-meṣaśṛṅgīśaśavasā- | śṛṅgatailaśamīrasaiḥ || (RA\_6.12)
+agastyapuṣpatoyena | piṣṭvā sūraṇakandake |  
+koṣṭhabhūmigataṃ māsaṃ | jāyate rasasannibham || 6.22 ||
 
-vajravallīkṣīrakanda- | maricaiḥ sumukhena ca |
+chāgamūtreṇa saṃsiktaṃ | kapitindukareṇunā |  
+abhrakaṃ vāpitaṃ devi | jāyate jalasannibham || 6.23 ||
 
-tridinaṃ svedayed devi | jāyate doṣavarjitam || (RA\_6.13)
+kākinīvījacūrṇena | ghṛṣṭamabhrakajaṃ rajaḥ |  
+snuhikṣīreṇa saptāhaṃ | siktaṃ dhmātaṃ drutaṃ bhavet || 6.24 ||
 
-dhānyābhrakaṃ purā kṛtvā | suślakṣṇaṃ navanītavat |
+apāmārgasya pañcāṅgam | abhrakaṃ ca supeṣitam |  
+sthāpayen mṛnmaye pātre | tadbhavet salilaṃ yathā || 6.25 ||
 
-triṃśatpalaṃ vyomarajaḥ | kṣudramatsyapaladvayam || (RA\_6.14)
+ghṛṣṭamabhrakacūrṇaṃ tu | kapālīmaricaiḥ saha |  
+śilayā vāpitaṃ bhūyo 'py | agastyarasasaṃyutam || 6.26 ||
 
-tilacūrṇapalaṃ guñjā- | tripalaṃ pādaṭaṅkaṇam |
+mārjārapādīsvarasa- | phalamūlāmlamarditam |  
+mātuluṅgaphale nyastaṃ | vrīhimadhye nidhāpayet |  
+taddravet pakṣamātreṇa | śilāsaindhavayojitam || 6.27 ||
 
-godhūmabaddhā tatpiṇḍī | pañcagavyena bhāvitā || (RA\_6.15)
+ekapatrīkṛtaṃ sapta- | dinaṃ munirase kṣipet |  
+dārvīmaricasaṃmiśraṃ | maurvīrasapariplutam || 6.28 ||
 
-dhamanāt koṣṭhikāyantre | bhastrābhyāṃ tīvravahninā |
+sauvarccalayuto meghā | vajravallīrasaplutaḥ |  
+śarāvasaṃpuṭe dhmāto | jāyate jalasannibhaḥ || 6.29 ||
 
-patatyabhrakasattvaṃ tu | sattvāni nikhilāni ca || (RA\_6.16)
+vegāphalasya cūrṇena | samamabhrakajaṃ rajaḥ |  
+bhāvitāṃ kuliśakṣīre | dhmātaṃ dravati tatkṣaṇāt || 6.30 ||
 
-svedanauṣadhiniryāsa- | lolitaṃ puṭitaṃ muhuḥ |
+vajravallīrasaiḥ piṣṭvā | vyoma sauvarcalānvitam |  
+śarāvasaṃṣuṭe paktvā | dravet salilasannibham || 6.31 ||
 
-mṛtaṃ tu pañcanicula- | puṭair bahulapotakam || (RA\_6.17)
+gomāṃsasaindhavārkaistu | munitoyayutaṃ punaḥ |  
+kadalīkandakāntaḥsthaṃ | gomayāgnau tryahaṃ dravet || 6.32 ||
 
-piṇḍitaṃ vyoma niṣkledaṃ | dattvā sattvaṃ nirañjanam |
+kṛṣṇābhrapatraṃ saṃgṛhya | pīlutailena lepayet |  
+saptāhamātape taptam | āmle kṣiptvā dinatrayam || 6.33 ||
 
-umāphalaiś ca puṣpaiś ca | ṣaṣṭikāmlapariplutaiḥ |
+vajrārkacitrakakṣāraṃ | tumbīkṣārastathārjunaḥ |  
+sarjakṣāro yavakṣāra- | ṣṭaṅkaṇaścāṣṭamo bhavet || 6.34 ||
 
-aumadaṇḍavimardena | gamanaṃ dravati sphuṭam || (RA\_6.18)
+kṣīrakandarasaṃ caiva | vajrakandarasaṃ tathā |  
+vṛhatītrayasaṃyuktaṃ | kṣāravargañca lepayet || 6.35 ||
 
-agnijāraṃ nave kumbhe | sthāpayitvā dharottaram |
+kalkenānena liptaṃ tat | patrābhraṃ kāṃsyabhājane |  
+dhamanāt sūryyatāpotthāt | tridinena drutaṃ bhavet || 6.36 ||
 
-gaganaṃ dravati kṣipraṃ | muktāphalasamaprabham || (RA\_6.19)
+athavābhrakapatraṃ tu | kañcukokṣīramadhyagam |  
+bhāvayec ca tathā tena | yāvaccūrṇaṃ tato bhavet || 6.37 ||
 
-śatadhā kañcukīcūrṇaṃ | kañcukīrasabhāvitam |
+grāhayed abhrapatrāṇi | nikṣipyāmle dinatrayam |  
+lepayet tena kalkena | kāṃsyapātre nidhāpayet |  
+sūryyatāpena saptāhaṃ | drutiḥ sañjāyate kṣaṇāt || 6.38 ||
 
-drāvayed gaganaṃ devi | lohāni sakalāni ca || (RA\_6.20)
+kākāṇḍīphalacūrṇena | drāvakaiḥ pañcabhistathā |  
+abhrakasya yutaṃ cūrṇaṃ | dhmātaṃ mūṣāgataṃ dravat || 6.39 ||
 
-dhānyāmlake paryyuṣitaṃ | niculakṣāravāriṇi |
+bhrāmakaṃ cumbakaṃ caiva | karṣakaṃ drāvakaṃ tathā |  
+evaṃ caturvidhaṃ kāntaṃ | romakāntañca pañcamam || 6.40 ||
 
-sthitaṃ taddravatāṃ vāti | nirleparasasannibham || (RA\_6.21)
+ekadvitricatuḥpañca | sarbbatomukhameva tat |  
+pītaṃ kṛṣṇaṃ tathā raktaṃ | trivarṇaṃ syāt pṛthak pṛthak || 6.41 ||
 
-agastyapuṣpatoyena | piṣṭvā sūraṇakandake |
+krameṇa devatāstatra | brahmaviṣṇumaheśvarāḥ || 6.42 ||
 
-koṣṭhabhūmigataṃ māsaṃ | jāyate rasasannibham || (RA\_6.22)
+sparśavedhi bhavet pītaṃ | kṛṣṇaṃ śreṣṭhaṃ rasāyane |  
+raktavarṇaṃ mahābhāge | rasabandhe praśasyate || 6.43 ||
 
-chāgamūtreṇa saṃsiktaṃ | kapitindukareṇunā |
+bhrāmakaṃ tu kaniṣṭhaṃ syāt | cumbakaṃ madhyamaṃ priye |  
+uttamaṃ karṣakaṃ devi | drāvakaṃ cottamottamam || 6.44 ||
 
-abhrakaṃ vāpitaṃ devi | jāyate jalasannibham || (RA\_6.23)
+bhrāmayellohajātaṃ tu | tatkāntaṃ bhrāmakaṃ priye |  
+cumbayec cumbakaṃ kāntaṃ | karṣayet karṣakaṃ priye || 6.45 ||
 
-kākinīvījacūrṇena | ghṛṣṭamabhrakajaṃ rajaḥ |
+yatsākṣāddrāvayellohaṃ | takrāntaṃ drāvakaṃ bhavet |  
+tadromakāntaṃ sphuṭitāt | yathā romodgamo bhavet || 6.46 ||
 
-snuhikṣīreṇa saptāhaṃ | siktaṃ dhmātaṃ drutaṃ bhavet || (RA\_6.24)
+kaniṣṭhaṃ syādekamukhaṃ | madhyaṃ dvitrimukhaṃ bhavet |  
+catuḥpañcamukhaṃ śreṣṭham | uttamaṃ sarvatomukham || 6.47 ||
 
-apāmārgasya pañcāṅgam | abhrakaṃ ca supeṣitam |
+bhrāmakaṃ cumbakañcaiva | vyādhināśe praśasyate |  
+rase rasāyane caiva | karṣakaṃ drāvakaṃ hitam || 6.48 ||
 
-sthāpayen mṛnmaye pātre | tadbhavet salilaṃ yathā || (RA\_6.25)
+madonmattagajaḥ sūtaḥ | kāntamaṅkuśamucyate |  
+kṣetraṃ khātvā grahītavyaṃ | tatprayatnena bhūyasā || 6.49 ||
 
-ghṛṣṭamabhrakacūrṇaṃ tu | kapālīmaricaiḥ saha |
+mārutātapavikṣiptaṃ | varjayet surasundari |  
+bahiḥsthitaṃ tvayaskāntaṃ | chāgaraktena bhāvayet || 6.50 ||
 
-śilayā vāpitaṃ bhūyo 'py | agastyarasasaṃyutam || (RA\_6.26)
+chāgaraktapraliptena | vāsasā pariveṣṭayet |  
+chāgacarmaparīveṣṭya | vinyaset pūrvvavat kṣitau || 6.51 ||
 
-mārjārapādīsvarasa- | phalamūlāmlamarditam |
+uddhṛtaṃ saptabhirmāsaiḥ | toyakumbhe vinikṣipet || 6.52 ||
 
-mātuluṅgaphale nyastaṃ | vrīhimadhye nidhāpayet |
+raktapuṣpaiḥ sadā pūjyaṃ | raktamālyānulepanaiḥ |  
+pūjitaṃ madyamāṃsaiś ca | yojyaṃ rasarasāyane || 6.53 ||
 
-taddravet pakṣamātreṇa | śilāsaindhavayojitam || (RA\_6.27)
+saṃskṛtaṃ chāgaraktena | bhrāmakaṃ cumbakaṃ bhavet |  
+anena kramayogena | drāvakaṃ bhavati priye || 6.54 ||
 
-ekapatrīkṛtaṃ sapta- | dinaṃ munirase kṣipet |
+sūtalohasya vakṣyāmi | saṃskāramatisaukhyadam |  
+jīvadehe praveśe ca | dehasaukhyabalapradam || 6.55 ||
 
-dārvīmaricasaṃmiśraṃ | maurvīrasapariplutam || (RA\_6.28)
+kāntalohaṃ vinā sūto | dehe na krāmati kvacit |  
+vedhayed vyāpayec chīghraṃ | tailabindurivāmbhasi || 6.56 ||
 
-sauvarccalayuto meghā | vajravallīrasaplutaḥ |
+na sūtena vinā kānto | na kāntaḥ sūtavarjitaḥ |  
+kāntasūtasamāyuktaḥ | prayogo dehadhārakaḥ || 6.57 ||
 
-śarāvasaṃpuṭe dhmāto | jāyate jalasannibhaḥ || (RA\_6.29)
+yavakṣārantu saṃgṛhya | snigdhabhāṇḍe nidhāpayet |  
+maricābhrakacūrṇena | piṇḍībandhantu kārayet |  
+kāntalohaṃ draveddhmātaṃ | nātra kāryā vicāraṇā || 6.58 ||
 
-vegāphalasya cūrṇena | samamabhrakajaṃ rajaḥ |
+triṃśaccumbakakāntaṃ ca | piṣṭvā tu triphalāmbhasā |  
+tenaiva kṣālanaṃ kāryyaṃ | pañcaniṣkaṃ tu ṭaṅkaṇam || 6.59 ||
 
-bhāvitāṃ kuliśakṣīre | dhmātaṃ dravati tatkṣaṇāt || (RA\_6.30)
+jīrṇavastre vinikṣipya | madhusarpiryutaṃ puṭet |  
+saṃsthāpya māsaparyyantaṃ | tatra śuddhirbhavetpriye || 6.60 ||
 
-vajravallīrasaiḥ piṣṭvā | vyoma sauvarcalānvitam |
+sināḍikāyā mūlaṃ tu | daśaniṣkamitaṃ yutam |  
+phalatrayakaṣāyana | khalle tu parimardayet || 6.61 ||
 
-śarāvasaṃṣuṭe paktvā | dravet salilasannibham || (RA\_6.31)
+trimūṣāsu samaṃ sthāpyam | aṣṭāṅgulamitāsu ca |  
+mūṣakālepanaṃ kāryyaṃ | tanmūlaṃ niṣkamātrakam || 6.62 ||
 
-gomāṃsasaindhavārkaistu | munitoyayutaṃ punaḥ |
+śivapañcamukhīkāryyā | mūṣāṃ prati samaṃ tataḥ |  
+yantrahaste susaṃbadhya | khoṭakaṃ ca śilātale || 6.63 ||
 
-kadalīkandakāntaḥsthaṃ | gomayāgnau tryahaṃ dravet || (RA\_6.32)
+tailena miśritaṃ kṛtvā | kāntanāgaṃ labhettataḥ |  
+abhrakakramayogena | drutipātañca sādhayet || 6.64 ||
 
-kṛṣṇābhrapatraṃ saṃgṛhya | pīlutailena lepayet |
+surāsurair mathyamāne | kṣīrode mandarādriṇā |  
+pītaṃ tadamṛtaṃ devair | amaratvam upāgatam || 6.65 ||
 
-saptāhamātape taptam | āmle kṣiptvā dinatrayam || (RA\_6.33)
+pibatāṃ bindavo devi | patitā bhūmimaṇḍale |  
+śuṣkāste vajratāṃ yātā | nānāvarṇā mahābalāḥ || 6.66 ||
 
-vajrārkacitrakakṣāraṃ | tumbīkṣārastathārjunaḥ |
+bindavaḥ ke 'pi sañjātāḥ | sasyakā vimalāstathā |  
+brāhmaṇāḥ kṣattriyā vaiśvāḥ | śudrāścaivamanekadhā || 6.67 ||
 
-sarjakṣāro yavakṣāra- | ṣṭaṅkaṇaścāṣṭamo bhavet || (RA\_6.34)
+śvetā raktāstathā pītā | kṛṣṇāścaiva caturvidhāḥ |  
+puruṣāś ca striyaścaiva | napuṃsakam anukramāt || 6.68 ||
 
-kṣīrakandarasaṃ caiva | vajrakandarasaṃ tathā |
+vṛttāḥ phalakasaṃpūrṇās | tejasvanto mahattarāḥ |  
+puruṣāste niboddhavyā | rekhābinduvivarjitāḥ || 6.69 ||
 
-vṛhatītrayasaṃyuktaṃ | kṣāravargañca lepayet || (RA\_6.35)
+rekhābindusamāyuktāḥ | khaṇḍāścaiva tu yoṣitaḥ |  
+trikoṇāḥ pattalā dīrghāḥ | vijñeyāste napuṃsakāḥ || 6.70 ||
 
-kalkenānena liptaṃ tat | patrābhraṃ kāṃsyabhājane |
+sattvavanto balopetā | lohe krāmaṇaśīlinaḥ |  
+rasabandhakarāḥ śīghraṃ | puṃvajrāḥ suravandite || 6.71 ||
 
-dhamanāt sūryyatāpotthāt | tridinena drutaṃ bhavet || (RA\_6.36)
+śarīrakāntijananāḥ | strīvajrāḥ svalpaśaktayaḥ |  
+napuṃsakāḥ sattvahīnāḥ | kaṣṭaṃ lohe kramanti ca || 6.72 ||
 
-athavābhrakapatraṃ tu | kañcukokṣīramadhyagam |
+kṣatriyāḥ sarvakāryyeṣu | varjyāś ca rasakarmaṇi |  
+uttamā madhyamāścaiva | kaniṣṭhāḥ parikīrtitāḥ || 6.73 ||
 
-bhāvayec ca tathā tena | yāvaccūrṇaṃ tato bhavet || (RA\_6.37)
+sthūlātisthūlamadhyāś ca | sūkṣmāḥ sūkṣmatarāḥ priye |  
+āsphoṭadāhabhedaiś ca | nirvyaṅgā nirupadravāḥ |  
+vīryyavantaś ca te jyeṣṭhā | nirmalā balavattarāḥ || 6.74 ||
 
-grāhayed abhrapatrāṇi | nikṣipyāmle dinatrayam |
+rasāyane bhaved vipro hy | aṇimādiguṇapradaḥ |  
+kṣatriyo mṛtyunāśārtho | valīpalitarogahā || 6.75 ||
 
-lepayet tena kalkena | kāṃsyapātre nidhāpayet |
+dravyakāro tathā vaiśyaḥ | śarīraṃ dṛḍhatāṃ nayet |  
+vyādhipraśamanaṃ śūdro | vayaḥstambhaṃ karoti ca || 6.76 ||
 
-sūryyatāpena saptāhaṃ | drutiḥ sañjāyate kṣaṇāt || (RA\_6.38)
+klībe klīvāḥ striyaḥ strīṇāṃ | sarbbeṣāṃ puruṣā hitāḥ || 6.77 ||
 
-kākāṇḍīphalacūrṇena | drāvakaiḥ pañcabhistathā |
+yathā jātistathotsāhaṃ | yathā sattvaṃ tathā guṇān |  
+yathā rucistathā śīlaṃ | yathā śīlaṃ tathā varam |  
+yathā varastathā varṇaṃ | kurvanti kuliśāḥ priye || 6.78 ||
 
-abhrakasya yutaṃ cūrṇaṃ | dhmātaṃ mūṣāgataṃ dravat || (RA\_6.39)
+śyāmā śamī ghanaravo | vaṣābhūnmattakodravāḥ |  
+ākhukarṇī munitaruḥ | kulatthaṃ cāmlavetasam || 6.79 ||
 
-bhrāmakaṃ cumbakaṃ caiva | karṣakaṃ drāvakaṃ tathā |
+meṣaśṛṅgī raso 'pyeṣāṃ | kandasya sūraṇasya tu |  
+śodhayet tridinaṃ vajraṃ | śuddhimeti sureśvari || 6.80 ||
 
-evaṃ caturvidhaṃ kāntaṃ | romakāntañca pañcamam || (RA\_6.40)
+meṣaśṛṅgaṃ bhujaṅgāsthi | kūrmapṛṣṭhaṃ śilājatu |  
+snukkīlālarasaṃ stanyaṃ | kāntapāṣāṇameva ca || 6.81 ||
 
-ekadvitricatuḥpañca | sarbbatomukhameva tat |
+vajrakaṃ cāpi vaikrāntaṃ | tanmadhye prakṣipet priye |  
+tīvrānale puṭaṃ dattvā | puṭāntaṃ yāvad āgatam || 6.82 ||
 
-pītaṃ kṛṣṇaṃ tathā raktaṃ | trivarṇaṃ syāt pṛthak pṛthak || (RA\_6.41)
+kulatthaṃ kodravaṃ cāpi | hayamūtreṇa peṣayet |  
+taptaṃ nipecayet pīṭhe | yāvattadbhasmatāṃ gatam || 6.83 ||
 
-krameṇa devatāstatra | brahmaviṣṇumaheśvarāḥ || (RA\_6.42)
+eṣa kāpāliko yogo | vajramāraṇa uttamaḥ || 6.84 ||
 
-sparśavedhi bhavet pītaṃ | kṛṣṇaṃ śreṣṭhaṃ rasāyane |
+mākṣikaṃ meṣaśṛṅgaṃ ca | śilāgandhakaṭaṅkaṇam |  
+vaikrāntaṃ tālakaṃ cāpi | vajrīkṣīrapariplutam || 6.85 ||
 
-raktavarṇaṃ mahābhāge | rasabandhe praśasyate || (RA\_6.43)
+lepaṃ mūṣodare dattvā | samāvarttaṃ tu kārayet |  
+mriyante hīrakāstatra | dvandve samyaṅmilanti ca || 6.86 ||
 
-bhrāmakaṃ tu kaniṣṭhaṃ syāt | cumbakaṃ madhyamaṃ priye |
+gandhakaṃ ca śilādhātuṃ | bhrāmakasya mukhaṃ tathā |  
+śaśakasya ca dantāṃś ca | vetasāmlena peṣayat || 6.87 ||
 
-uttamaṃ karṣakaṃ devi | drāvakaṃ cottamottamam || (RA\_6.44)
+anena siddhakalkena | mūṣālepaṃ tu kārayet |  
+andhamūṣāgataṃ dhmātaṃ | vajraṃ tu mriyate kṣaṇāt || 6.88 ||
 
-bhrāmayellohajātaṃ tu | tatkāntaṃ bhrāmakaṃ priye |
+tenaiva militaṃ vajraṃ | tārahemni na saṃśayaḥ || 6.89 ||
 
-cumbayec cumbakaṃ kāntaṃ | karṣayet karṣakaṃ priye || (RA\_6.45)
+tālakaṃ gandhakaṃ kāntaṃ | tāpyaṃ karpūraṭaṅkaṇam |  
+ciñcāsthi meṣaśṛṅgaṃ ca | strīrajaḥparipeṣitam |  
+mūṣālepagataṃ dhmātaṃ | vajraṃ tu mriyate kṣaṇāt || 6.90 ||
 
-yatsākṣāddrāvayellohaṃ | takrāntaṃ drāvakaṃ bhavet |
+śarapuṅkhasya pañcāṅgaṃ | peṣyaṃ strīrajasā tataḥ |  
+peṭārībījam athavā | saṃpeṣyaṃ taṇḍulāmbhasā || 6.91 ||
 
-tadromakāntaṃ sphuṭitāt | yathā romodgamo bhavet || (RA\_6.46)
+peṣyaṃ trikarṣakārpāsa- | mūlaṃ vā taṇḍulāmbhasā |  
+āraktarākāmūlaṃ vā | strīstanyena tu peṣitam || 6.92 ||
 
-kaniṣṭhaṃ syādekamukhaṃ | madhyaṃ dvitrimukhaṃ bhavet |
+peṣayed vajrakandaṃ vā | vajrīkṣīreṇa suvrate |  
+tatkalkapuṭitaṃ dhmātaṃ | vajraṃ caiva mṛtaṃ bhavet || 6.93 ||
 
-catuḥpañcamukhaṃ śreṣṭham | uttamaṃ sarvatomukham || (RA\_6.47)
+mahānadīśvetaśuktyāṃ | dinam ekan tu bhāvitam |  
+kṣīreṇottaravāruṇyāḥ | kalkenānena suvrate || 6.94 ||
 
-bhrāmakaṃ cumbakañcaiva | vyādhināśe praśasyate |
+tālena meṣaśṛṅgyā ca | vajravallyā ca veṣṭitam |  
+andhamūṣāgataṃ dhmātaṃ | vajraṃ tu mriyate kṣaṇāt || 6.95 ||
 
-rase rasāyane caiva | karṣakaṃ drāvakaṃ hitam || (RA\_6.48)
+kāntasya piṣṭikāmadhye | vajraṃ devi vinikṣipet |  
+peṣayed gandhatailena | mriyate vajram īśvari || 6.96 ||
 
-madonmattagajaḥ sūtaḥ | kāntamaṅkuśamucyate |
+kulatthāmbhasi kāsīsa- | saurāṣṭrītālakānvite |  
+apāmārgakṣārayute | vajraṃ siktaṃ mṛtaṃ bhavet || 6.97 ||
 
-kṣetraṃ khātvā grahītavyaṃ | tatprayatnena bhūyasā || (RA\_6.49)
+amṛtākandatimira- | bījatvakkṣīraveṣṭitam |  
+meṣaśṛṅgagataṃ vajraṃ | mṛlliptaṃ mriyate puṭaiḥ || 6.98 ||
 
-mārutātapavikṣiptaṃ | varjayet surasundari |
+peṭārī haṃsapādī ca | vajravallī ca sūraṇam |  
+aśvatthasyāṅkurā devi | sarve strīstanyapeṣitāḥ || 6.99 ||
 
-bahiḥsthitaṃ tvayaskāntaṃ | chāgaraktena bhāvayet || (RA\_6.50)
+anena siddhakalkena | veṣṭitaṃ bṛhatīphale |  
+kṣiptaṃ bahirmṛdā liptaṃ | mriyate saptabhiḥ puṭaiḥ || 6.100 ||
 
-chāgaraktapraliptena | vāsasā pariveṣṭayet |
+śvetendurekhāpuṣpāmbu- | gandhakatrayamākṣikaiḥ |  
+veṣṭitaṃ kuliśaṃ devi | puṭapākāt mṛtaṃ bhavet || 6.101 ||
 
-chāgacarmaparīveṣṭya | vinyaset pūrvvavat kṣitau || (RA\_6.51)
+aśvatthabadarībhiṇḍī- | mākṣīkaṃ karkaṭāsthi ca |  
+snuhīkṣīreṇa saṃpeṣya | puṭādvipro mṛto bhavet || 6.102 ||
 
-uddhṛtaṃ saptabhirmāsaiḥ | toyakumbhe vinikṣipet || (RA\_6.52)
+karavīrārkadugdhena | meṣaśṛṅgaṃ sahiṅgulam |  
+udumbarasamāyuktaṃ | puṭāt kṣatriyamāraṇam || 6.103 ||
 
-raktapuṣpaiḥ sadā pūjyaṃ | raktamālyānulepanaiḥ |
+bālā cātibalā caiva | gandhakaṃ karkaṭāsthi ca |  
+kṣīreṇottaravāruṇyāḥ | puṭanādvaiśyamāraṇam || 6.104 ||
 
-pūjitaṃ madyamāṃsaiś ca | yojyaṃ rasarasāyane || (RA\_6.53)
+kaṇḍūlasūraṇenaiva | śilayā laśunena ca |  
+nyagrodhaśaṅkhadugdhena | śūdro 'pi mriyate kṣaṇāt || 6.105 ||
 
-saṃskṛtaṃ chāgaraktena | bhrāmakaṃ cumbakaṃ bhavet |
+sthūlā bahusthūlapuṭaiḥ | naśyanti phalakādayaḥ |  
+susvinnā iva jāyante | mṛdutvamupajāyate || 6.106 ||
 
-anena kramayogena | drāvakaṃ bhavati priye || (RA\_6.54)
+piṣṭvāmalakapañcāṅgaṃ | gaurābhām indravāruṇīm |  
+anena veṣṭitaṃ vajraṃ | mriyate saptabhiḥ puṭaiḥ || 6.107 ||
 
-sūtalohasya vakṣyāmi | saṃskāramatisaukhyadam |
+mātṛvāhakajīvasya | madhye vajraṃ vinikṣipet |  
+dolāsvede tryahaṃ devi | guṇapattrasamaṃ bhavet || 6.108 ||
 
-jīvadehe praveśe ca | dehasaukhyabalapradam || (RA\_6.55)
+eraṇḍavṛkṣamadhye tu | vajraṃ devi vinikṣipet |  
+ekamāse gate devi | guṇapattrasamaṃ bhavet || 6.109 ||
 
-kāntalohaṃ vinā sūto | dehe na krāmati kvacit |
+kāntasya piṣṭikāmadhye | vajraṃ devi vinikṣipet |  
+kārpāsanimbapattraṃ ca | badarīpattrasaṃyutam || 6.110 ||
 
-vedhayed vyāpayec chīghraṃ | tailabindurivāmbhasi || (RA\_6.56)
+ekatra peṣayet tat tu | kāntagolakaveṣṭitam |  
+bāhye tāmbūlapattreṇa | sthāpayej jānumadhyataḥ || 6.111 ||
 
-na sūtena vinā kānto | na kāntaḥ sūtavarjitaḥ |
+yāmadvayena tadvajraṃ | jāyate mṛdu niścitam |  
+tatkṣaṇānmriyate vajraṃ | tāre hemni na saṃśayaḥ || 6.112 ||
 
-kāntasūtasamāyuktaḥ | prayogo dehadhārakaḥ || (RA\_6.57)
+jambīraphalamadhyasthaṃ | vastrapoṭalikāgatam |  
+kvāthayet kodravakvāthe | krameṇānena tu tryaham |  
+tad vajraṃ jāyate khoṭaṃ | hemnā milati tatkṣaṇāt || 6.113 ||
 
-yavakṣārantu saṃgṛhya | snigdhabhāṇḍe nidhāpayet |
+nāgavallyā praliptaṃ tu | tat pattreṇaiva veṣṭitam |  
+jānumadhye sthitaṃ yāmaṃ | mṛdu saṃjāyate dhruvam || 6.114 ||
 
-maricābhrakacūrṇena | piṇḍībandhantu kārayet |
+mūle vajralatāyāstu | mṛdu vajraṃ vinikṣipet |  
+puṭaṃ dadyāt prayatnena | bhasmībhavati tatkṣaṇāt || 6.115 ||
 
-kāntalohaṃ draveddhmātaṃ | nātra kāryā vicāraṇā || (RA\_6.58)
+sukhādbandhakaraṃ hy āśu | sattvaṃ muñcati tatkṣaṇāt |  
+sarvamṛtyupraśamanāḥ | sarvasiddhikarāś ca te || 6.116 ||
 
-triṃśaccumbakakāntaṃ ca | piṣṭvā tu triphalāmbhasā |
+asthiśṛṅkhalamadhyasthaṃ | kṛtvā vajraṃ virandhritam |  
+jalabhāṇḍe tu tat svinnaṃ | saptāhaṃ dravatāṃ vrajet || 6.117 ||
 
-tenaiva kṣālanaṃ kāryyaṃ | pañcaniṣkaṃ tu ṭaṅkaṇam || (RA\_6.59)
+kṣāratrayaṃ rāmaṭhaṃ ca | caṇakāmlāmlavetasam |  
+kṣiptvā jvālāmukhīkṣīraṃ | sthalakumbhīrasena ca || 6.118 ||
 
-jīrṇavastre vinikṣipya | madhusarpiryutaṃ puṭet |
+etaistu marditaṃ vajraṃ | snuhyarkapayasā tathā |  
+dolāyāṃ svedayed devi | jāyate rasavad yathā || 6.119 ||
 
-saṃsthāpya māsaparyyantaṃ | tatra śuddhirbhavetpriye || (RA\_6.60)
+athavāpyabhrakaṃ svinnaṃ | mauktikaṃ ca pravālakam |  
+mākṣikaṃ nīlapuṣpaṃ ca | pītaṃ marakataṃ mahat |  
+vaiḍūryasphaṭikādīni | dravanti salilaṃ yathā || 6.120 ||
 
-sināḍikāyā mūlaṃ tu | daśaniṣkamitaṃ yutam |
+lohajātaṃ tathā dhmātam | agnivarṇaṃ tu dṛśyate |  
+vāpitaṃ sakṛd ekena | mṛtaṃ jalasamaṃ bhavet || 6.121 ||
 
-phalatrayakaṣāyana | khalle tu parimardayet || (RA\_6.61)
+muktāphalaṃ tu saptāhaṃ | vetasāmlena bhāvitam |  
+jambīrodaramadhyasthaṃ | dhānyarāśau nidhāpayet |  
+puṭapākena taccūrṇaṃ | jāyate salilaṃ yathā || 6.122 ||
 
-trimūṣāsu samaṃ sthāpyam | aṣṭāṅgulamitāsu ca |
+śṛṇu devi mahābhāge | vaikrāntākhyaṃ mahārasam || 6.123 ||
 
-mūṣakālepanaṃ kāryyaṃ | tanmūlaṃ niṣkamātrakam || (RA\_6.62)
+daityendro mahiṣaḥ siddho | haradehasamudbhavaḥ |  
+durgā bhagavatī devī | taṃ śūlena vyamardayat || 6.124 ||
 
-śivapañcamukhīkāryyā | mūṣāṃ prati samaṃ tataḥ |
+tasya raktaṃ tu patitaṃ | yatra yatra sthitaṃ bhuvi |  
+tatra tatra tu vaikrānto | vajrākāro mahārasaḥ || 6.125 ||
 
-yantrahaste susaṃbadhya | khoṭakaṃ ca śilātale || (RA\_6.63)
+vindhyasya dakṣiṇe cāsti | uttare nāsti sarvathā |  
+vikṛntayati lohāni | tena vaikrāntakaḥ smṛtaḥ || 6.126 ||
 
-tailena miśritaṃ kṛtvā | kāntanāgaṃ labhettataḥ |
+śvetaḥ pītastathā rakto | nīlaḥ pārāvataprabhaḥ |  
+mayūravālasadṛśaś | cānyo marakataprabhaḥ || 6.127 ||
 
-abhrakakramayogena | drutipātañca sādhayet || (RA\_6.64)
+dehasiddhikaraḥ kṛṣṇaḥ | pīte pītaḥ site sitaḥ |  
+sarvārthasiddhido raktaḥ | tathā marakataprabhaḥ |  
+śeṣe dve niṣphale varjye | vaikrāntamiti saptadhā || 6.128 ||
 
-surāsurair mathyamāne | kṣīrode mandarādriṇā |
+yatra kṣetre sthitaṃ devi | vaikrāntaṃ tatra bhairavam |  
+vināyakaṃ ca sampūjya | gṛhṇīyāt sādhakottamaḥ || 6.129 ||
 
-pītaṃ tadamṛtaṃ devair | amaratvam upāgatam || (RA\_6.65)
+vaikrāntaṃ cūrṇitaṃ sūkṣmaṃ | surāsuranamaskṛtam |  
+vyāghrīkandasya madhyasthaṃ | dhamayitvā puṭe sthitam || 6.130 ||
 
-pibatāṃ bindavo devi | patitā bhūmimaṇḍale |
+aśvamūtreṇa mṛdvagnau | svedayet saptavāsarāt |  
+chāyāśuṣkaṃ tataḥ kuryād | idaṃ vaikrāntamuttamam || 6.131 ||
 
-śuṣkāste vajratāṃ yātā | nānāvarṇā mahābalāḥ || (RA\_6.66)
+athavā lavaṇakṣāra- | mūtrāmlakṛṣṇatailakaiḥ |  
+kulatthakodravakvāthe | svedayet sapta vāsarān || 6.132 ||
 
-bindavaḥ ke 'pi sañjātāḥ | sasyakā vimalāstathā |
+vandhyācūrṇaṃ tu vaikrāntaṃ | samāṃśena tu cūrṇayet |  
+ajāmūtreṇa saṃbhāvya | chāyāśuṣkaṃ tu kārayet |  
+andhanāle dhamitvā tu | mūṣāsattvaṃ tu jāyate || 6.133 ||
 
-brāhmaṇāḥ kṣattriyā vaiśvāḥ | śudrāścaivamanekadhā || (RA\_6.67)
+mokṣamoraṭapālāśa- | kṣāragomūtrabhāvitam |  
+vajrakandaśiphākalka- | lākṣāṭaṅkaṇasaṃyutam || 6.134 ||
 
-śvetā raktāstathā pītā | kṛṣṇāścaiva caturvidhāḥ |
+vaikrāntasambhavaṃ cūrṇaṃ | meṣaśṛṅgīdravānvitam |  
+piṇḍitaṃ mūkamūṣāyāṃ | dhmātaṃ sattvaṃ vimuñcati || 6.135 ||
 
-puruṣāś ca striyaścaiva | napuṃsakam anukramāt || (RA\_6.68)
+vaikrāntaṃ vajrakandaṃ ca | peṣayed vajravāriṇā |  
+māhiṣe navanīte ca | sakṣaudraṃ piṇḍitaṃ tataḥ |  
+śodhayitvā dhamet sattvam | indragopasamaṃ patet || 6.136 ||
 
-vṛttāḥ phalakasaṃpūrṇās | tejasvanto mahattarāḥ |
+ketakīsvarasaḥ kāṅkṣī | maṇimatthaṃ sakhecaram |  
+svedanājjāyate devi | vaikrāntaṃ rasasaṃnibham || 6.137 ||
 
-puruṣāste niboddhavyā | rekhābinduvivarjitāḥ || (RA\_6.69)
+suvarṇaṃ rajataṃ tāmraṃ | kāntalohasya vā rajaḥ |  
+anena svedavidhinā | dravanti salilaṃ yathā || 6.138 ||
 
-rekhābindusamāyuktāḥ | khaṇḍāścaiva tu yoṣitaḥ |
-
-trikoṇāḥ pattalā dīrghāḥ | vijñeyāste napuṃsakāḥ || (RA\_6.70)
-
-sattvavanto balopetā | lohe krāmaṇaśīlinaḥ |
-
-rasabandhakarāḥ śīghraṃ | puṃvajrāḥ suravandite || (RA\_6.71)
-
-śarīrakāntijananāḥ | strīvajrāḥ svalpaśaktayaḥ |
-
-napuṃsakāḥ sattvahīnāḥ | kaṣṭaṃ lohe kramanti ca || (RA\_6.72)
-
-kṣatriyāḥ sarvakāryyeṣu | varjyāś ca rasakarmaṇi |
-
-uttamā madhyamāścaiva | kaniṣṭhāḥ parikīrtitāḥ || (RA\_6.73)
-
-sthūlātisthūlamadhyāś ca | sūkṣmāḥ sūkṣmatarāḥ priye |
-
-āsphoṭadāhabhedaiś ca | nirvyaṅgā nirupadravāḥ |
-
-vīryyavantaś ca te jyeṣṭhā | nirmalā balavattarāḥ || (RA\_6.74)
-
-rasāyane bhaved vipro hy | aṇimādiguṇapradaḥ |
-
-kṣatriyo mṛtyunāśārtho | valīpalitarogahā || (RA\_6.75)
-
-dravyakāro tathā vaiśyaḥ | śarīraṃ dṛḍhatāṃ nayet |
-
-vyādhipraśamanaṃ śūdro | vayaḥstambhaṃ karoti ca || (RA\_6.76)
-
-klībe klīvāḥ striyaḥ strīṇāṃ | sarbbeṣāṃ puruṣā hitāḥ || (RA\_6.77)
-
-yathā jātistathotsāhaṃ | yathā sattvaṃ tathā guṇān |
-
-yathā rucistathā śīlaṃ | yathā śīlaṃ tathā varam |
-
-yathā varastathā varṇaṃ | kurvanti kuliśāḥ priye || (RA\_6.78)
-
-śyāmā śamī ghanaravo | vaṣābhūnmattakodravāḥ |
-
-ākhukarṇī munitaruḥ | kulatthaṃ cāmlavetasam || (RA\_6.79)
-
-meṣaśṛṅgī raso 'pyeṣāṃ | kandasya sūraṇasya tu |
-
-śodhayet tridinaṃ vajraṃ | śuddhimeti sureśvari || (RA\_6.80)
-
-meṣaśṛṅgaṃ bhujaṅgāsthi | kūrmapṛṣṭhaṃ śilājatu |
-
-snukkīlālarasaṃ stanyaṃ | kāntapāṣāṇameva ca || (RA\_6.81)
-
-vajrakaṃ cāpi vaikrāntaṃ | tanmadhye prakṣipet priye |
-
-tīvrānale puṭaṃ dattvā | puṭāntaṃ yāvad āgatam || (RA\_6.82)
-
-kulatthaṃ kodravaṃ cāpi | hayamūtreṇa peṣayet |
-
-taptaṃ nipecayet pīṭhe | yāvattadbhasmatāṃ gatam || (RA\_6.83)
-
-eṣa kāpāliko yogo | vajramāraṇa uttamaḥ || (RA\_6.84)
-
-mākṣikaṃ meṣaśṛṅgaṃ ca | śilāgandhakaṭaṅkaṇam |
-
-vaikrāntaṃ tālakaṃ cāpi | vajrīkṣīrapariplutam || (RA\_6.85)
-
-lepaṃ mūṣodare dattvā | samāvarttaṃ tu kārayet |
-
-mriyante hīrakāstatra | dvandve samyaṅmilanti ca || (RA\_6.86)
-
-gandhakaṃ ca śilādhātuṃ | bhrāmakasya mukhaṃ tathā |
-
-śaśakasya ca dantāṃś ca | vetasāmlena peṣayat || (RA\_6.87)
-
-anena siddhakalkena | mūṣālepaṃ tu kārayet |
-
-andhamūṣāgataṃ dhmātaṃ | vajraṃ tu mriyate kṣaṇāt || (RA\_6.88)
-
-tenaiva militaṃ vajraṃ | tārahemni na saṃśayaḥ || (RA\_6.89)
-
-tālakaṃ gandhakaṃ kāntaṃ | tāpyaṃ karpūraṭaṅkaṇam |
-
-ciñcāsthi meṣaśṛṅgaṃ ca | strīrajaḥparipeṣitam |
-
-mūṣālepagataṃ dhmātaṃ | vajraṃ tu mriyate kṣaṇāt || (RA\_6.90)
-
-śarapuṅkhasya pañcāṅgaṃ | peṣyaṃ strīrajasā tataḥ |
-
-peṭārībījam athavā | saṃpeṣyaṃ taṇḍulāmbhasā || (RA\_6.91)
-
-peṣyaṃ trikarṣakārpāsa- | mūlaṃ vā taṇḍulāmbhasā |
-
-āraktarākāmūlaṃ vā | strīstanyena tu peṣitam || (RA\_6.92)
-
-peṣayed vajrakandaṃ vā | vajrīkṣīreṇa suvrate |
-
-tatkalkapuṭitaṃ dhmātaṃ | vajraṃ caiva mṛtaṃ bhavet || (RA\_6.93)
-
-mahānadīśvetaśuktyāṃ | dinam ekan tu bhāvitam |
-
-kṣīreṇottaravāruṇyāḥ | kalkenānena suvrate || (RA\_6.94)
-
-tālena meṣaśṛṅgyā ca | vajravallyā ca veṣṭitam |
-
-andhamūṣāgataṃ dhmātaṃ | vajraṃ tu mriyate kṣaṇāt || (RA\_6.95)
-
-kāntasya piṣṭikāmadhye | vajraṃ devi vinikṣipet |
-
-peṣayed gandhatailena | mriyate vajram īśvari || (RA\_6.96)
-
-kulatthāmbhasi kāsīsa- | saurāṣṭrītālakānvite |
-
-apāmārgakṣārayute | vajraṃ siktaṃ mṛtaṃ bhavet || (RA\_6.97)
-
-amṛtākandatimira- | bījatvakkṣīraveṣṭitam |
-
-meṣaśṛṅgagataṃ vajraṃ | mṛlliptaṃ mriyate puṭaiḥ || (RA\_6.98)
-
-peṭārī haṃsapādī ca | vajravallī ca sūraṇam |
-
-aśvatthasyāṅkurā devi | sarve strīstanyapeṣitāḥ || (RA\_6.99)
-
-anena siddhakalkena | veṣṭitaṃ bṛhatīphale |
-
-kṣiptaṃ bahirmṛdā liptaṃ | mriyate saptabhiḥ puṭaiḥ || (RA\_6.100)
-
-śvetendurekhāpuṣpāmbu- | gandhakatrayamākṣikaiḥ |
-
-veṣṭitaṃ kuliśaṃ devi | puṭapākāt mṛtaṃ bhavet || (RA\_6.101)
-
-aśvatthabadarībhiṇḍī- | mākṣīkaṃ karkaṭāsthi ca |
-
-snuhīkṣīreṇa saṃpeṣya | puṭādvipro mṛto bhavet || (RA\_6.102)
-
-karavīrārkadugdhena | meṣaśṛṅgaṃ sahiṅgulam |
-
-udumbarasamāyuktaṃ | puṭāt kṣatriyamāraṇam || (RA\_6.103)
-
-bālā cātibalā caiva | gandhakaṃ karkaṭāsthi ca |
-
-kṣīreṇottaravāruṇyāḥ | puṭanādvaiśyamāraṇam || (RA\_6.104)
-
-kaṇḍūlasūraṇenaiva | śilayā laśunena ca |
-
-nyagrodhaśaṅkhadugdhena | śūdro 'pi mriyate kṣaṇāt || (RA\_6.105)
-
-sthūlā bahusthūlapuṭaiḥ | naśyanti phalakādayaḥ |
-
-susvinnā iva jāyante | mṛdutvamupajāyate || (RA\_6.106)
-
-piṣṭvāmalakapañcāṅgaṃ | gaurābhām indravāruṇīm |
-
-anena veṣṭitaṃ vajraṃ | mriyate saptabhiḥ puṭaiḥ || (RA\_6.107)
-
-mātṛvāhakajīvasya | madhye vajraṃ vinikṣipet |
-
-dolāsvede tryahaṃ devi | guṇapattrasamaṃ bhavet || (RA\_6.108)
-
-eraṇḍavṛkṣamadhye tu | vajraṃ devi vinikṣipet |
-
-ekamāse gate devi | guṇapattrasamaṃ bhavet || (RA\_6.109)
-
-kāntasya piṣṭikāmadhye | vajraṃ devi vinikṣipet |
-
-kārpāsanimbapattraṃ ca | badarīpattrasaṃyutam || (RA\_6.110)
-
-ekatra peṣayet tat tu | kāntagolakaveṣṭitam |
-
-bāhye tāmbūlapattreṇa | sthāpayej jānumadhyataḥ || (RA\_6.111)
-
-yāmadvayena tadvajraṃ | jāyate mṛdu niścitam |
-
-tatkṣaṇānmriyate vajraṃ | tāre hemni na saṃśayaḥ || (RA\_6.112)
-
-jambīraphalamadhyasthaṃ | vastrapoṭalikāgatam |
-
-kvāthayet kodravakvāthe | krameṇānena tu tryaham |
-
-tad vajraṃ jāyate khoṭaṃ | hemnā milati tatkṣaṇāt || (RA\_6.113)
-
-nāgavallyā praliptaṃ tu | tat pattreṇaiva veṣṭitam |
-
-jānumadhye sthitaṃ yāmaṃ | mṛdu saṃjāyate dhruvam || (RA\_6.114)
-
-mūle vajralatāyāstu | mṛdu vajraṃ vinikṣipet |
-
-puṭaṃ dadyāt prayatnena | bhasmībhavati tatkṣaṇāt || (RA\_6.115)
-
-sukhādbandhakaraṃ hy āśu | sattvaṃ muñcati tatkṣaṇāt |
-
-sarvamṛtyupraśamanāḥ | sarvasiddhikarāś ca te || (RA\_6.116)
-
-asthiśṛṅkhalamadhyasthaṃ | kṛtvā vajraṃ virandhritam |
-
-jalabhāṇḍe tu tat svinnaṃ | saptāhaṃ dravatāṃ vrajet || (RA\_6.117)
-
-kṣāratrayaṃ rāmaṭhaṃ ca | caṇakāmlāmlavetasam |
-
-kṣiptvā jvālāmukhīkṣīraṃ | sthalakumbhīrasena ca || (RA\_6.118)
-
-etaistu marditaṃ vajraṃ | snuhyarkapayasā tathā |
-
-dolāyāṃ svedayed devi | jāyate rasavad yathā || (RA\_6.119)
-
-athavāpyabhrakaṃ svinnaṃ | mauktikaṃ ca pravālakam |
-
-mākṣikaṃ nīlapuṣpaṃ ca | pītaṃ marakataṃ mahat |
-
-vaiḍūryasphaṭikādīni | dravanti salilaṃ yathā || (RA\_6.120)
-
-lohajātaṃ tathā dhmātam | agnivarṇaṃ tu dṛśyate |
-
-vāpitaṃ sakṛd ekena | mṛtaṃ jalasamaṃ bhavet || (RA\_6.121)
-
-muktāphalaṃ tu saptāhaṃ | vetasāmlena bhāvitam |
-
-jambīrodaramadhyasthaṃ | dhānyarāśau nidhāpayet |
-
-puṭapākena taccūrṇaṃ | jāyate salilaṃ yathā || (RA\_6.122)
-
-śṛṇu devi mahābhāge | vaikrāntākhyaṃ mahārasam || (RA\_6.123)
-
-daityendro mahiṣaḥ siddho | haradehasamudbhavaḥ |
-
-durgā bhagavatī devī | taṃ śūlena vyamardayat || (RA\_6.124)
-
-tasya raktaṃ tu patitaṃ | yatra yatra sthitaṃ bhuvi |
-
-tatra tatra tu vaikrānto | vajrākāro mahārasaḥ || (RA\_6.125)
-
-vindhyasya dakṣiṇe cāsti | uttare nāsti sarvathā |
-
-vikṛntayati lohāni | tena vaikrāntakaḥ smṛtaḥ || (RA\_6.126)
-
-śvetaḥ pītastathā rakto | nīlaḥ pārāvataprabhaḥ |
-
-mayūravālasadṛśaś | cānyo marakataprabhaḥ || (RA\_6.127)
-
-dehasiddhikaraḥ kṛṣṇaḥ | pīte pītaḥ site sitaḥ |
-
-sarvārthasiddhido raktaḥ | tathā marakataprabhaḥ |
-
-śeṣe dve niṣphale varjye | vaikrāntamiti saptadhā || (RA\_6.128)
-
-yatra kṣetre sthitaṃ devi | vaikrāntaṃ tatra bhairavam |
-
-vināyakaṃ ca sampūjya | gṛhṇīyāt sādhakottamaḥ || (RA\_6.129)
-
-vaikrāntaṃ cūrṇitaṃ sūkṣmaṃ | surāsuranamaskṛtam |
-
-vyāghrīkandasya madhyasthaṃ | dhamayitvā puṭe sthitam || (RA\_6.130)
-
-aśvamūtreṇa mṛdvagnau | svedayet saptavāsarāt |
-
-chāyāśuṣkaṃ tataḥ kuryād | idaṃ vaikrāntamuttamam || (RA\_6.131)
-
-athavā lavaṇakṣāra- | mūtrāmlakṛṣṇatailakaiḥ |
-
-kulatthakodravakvāthe | svedayet sapta vāsarān || (RA\_6.132)
-
-vandhyācūrṇaṃ tu vaikrāntaṃ | samāṃśena tu cūrṇayet |
-
-ajāmūtreṇa saṃbhāvya | chāyāśuṣkaṃ tu kārayet |
-
-andhanāle dhamitvā tu | mūṣāsattvaṃ tu jāyate || (RA\_6.133)
-
-mokṣamoraṭapālāśa- | kṣāragomūtrabhāvitam |
-
-vajrakandaśiphākalka- | lākṣāṭaṅkaṇasaṃyutam || (RA\_6.134)
-
-vaikrāntasambhavaṃ cūrṇaṃ | meṣaśṛṅgīdravānvitam |
-
-piṇḍitaṃ mūkamūṣāyāṃ | dhmātaṃ sattvaṃ vimuñcati || (RA\_6.135)
-
-vaikrāntaṃ vajrakandaṃ ca | peṣayed vajravāriṇā |
-
-māhiṣe navanīte ca | sakṣaudraṃ piṇḍitaṃ tataḥ |
-
-śodhayitvā dhamet sattvam | indragopasamaṃ patet || (RA\_6.136)
-
-ketakīsvarasaḥ kāṅkṣī | maṇimatthaṃ sakhecaram |
-
-svedanājjāyate devi | vaikrāntaṃ rasasaṃnibham || (RA\_6.137)
-
-suvarṇaṃ rajataṃ tāmraṃ | kāntalohasya vā rajaḥ |
-
-anena svedavidhinā | dravanti salilaṃ yathā || (RA\_6.138)
-
-ityuktamabhrakādīnāṃ | caturṇāṃ lakṣaṇādikam |
-
-tan mam ācakṣva deveśi | kim anyac chrotum icchasi || (RA\_6.139)
+ityuktamabhrakādīnāṃ | caturṇāṃ lakṣaṇādikam |  
+tan mam ācakṣva deveśi | kim anyac chrotum icchasi || 6.139 ||
 
 iti śrīpārvatīparameśvarasaṃvāde rasārṇave rasasaṃhitāyām abhrakādilakṣaṇasaṃskāranirṇayo nāma ṣaṣṭhaḥ paṭalaḥ
 
-7 \[Mahārasoparasalohalakṣaṇasaṃskāraratnadrāvaṇamāraṇanirṇayaḥ\]
+7 [Mahārasoparasalohalakṣaṇasaṃskāraratnadrāvaṇamāraṇanirṇayaḥ]
 
 śrīdevyuvāca
 
-saha lakṣaṇasaṃskārair | ājñāpaya mahārasān |
-
-anyac ca tādṛśaṃ deva | rasavidyopakārakam || (RA\_7.1)
+saha lakṣaṇasaṃskārair | ājñāpaya mahārasān |  
+anyac ca tādṛśaṃ deva | rasavidyopakārakam || 7.1 ||
 
 śrībhairava uvāca
 
-mākṣiko vimalaḥ śailaś | capalo rasakastathā |
+mākṣiko vimalaḥ śailaś | capalo rasakastathā |  
+sasyako daradaścaiva | srotoñjanam athāṣṭakam |  
+aṣṭau mahārasāścaivam | etān prathamataḥ śṛṇu || 7.2 ||
 
-sasyako daradaścaiva | srotoñjanam athāṣṭakam |
+kṛṣṇas tu bhārataṃ śrutvā | yoganidrāmupāgataḥ |  
+tasya pādatale viddhaṃ | vyādhena mṛgaśaṅkayā || 7.3 ||
 
-aṣṭau mahārasāścaivam | etān prathamataḥ śṛṇu || (RA\_7.2)
+ye tatra patitā bhūmau | kṣatādrudhirabindavaḥ |  
+te nimbaphalasaṃsthānā | jātā vai mākṣikopalāḥ || 7.4 ||
 
-kṛṣṇas tu bhārataṃ śrutvā | yoganidrāmupāgataḥ |
+mākṣiko dvividhastatra | pītaśuklavibhāgataḥ |  
+vimalastrividho devi | śuklaḥ pītaś ca lohitaḥ || 7.5 ||
 
-tasya pādatale viddhaṃ | vyādhena mṛgaśaṅkayā || (RA\_7.3)
+tailāranālatakreṣu | gomūtre kadalīrase |  
+kulatthakodravakvāthaiḥ | mākṣikaṃ vimalaṃ tathā |  
+muhuḥ śūraṇakandasthaṃ | svedayed varavarṇini || 7.6 ||
 
-ye tatra patitā bhūmau | kṣatādrudhirabindavaḥ |
+kṣārāmlalavaṇair aṇḍa- | tailasarpiḥsamanvitam |  
+puṭatrayaṃ pradātavyaṃ | taddvayaṃ śodhitaṃ bhavet || 7.7 ||
 
-te nimbaphalasaṃsthānā | jātā vai mākṣikopalāḥ || (RA\_7.4)
+mākṣikaṃ cūrṇitaṃ stanya- | snuhyarkakṣīrabhāvitam |  
+sattvaṃ muñcati sudhmātaṃ | ṭaṅkakaṅkuṣṭhamoditam || 7.8 ||
 
-mākṣiko dvividhastatra | pītaśuklavibhāgataḥ |
+kadalīkandatulasī- | nāraṅgāmlapariplutam |  
+saptasaptapuṭopetaṃ | pañcadrāvakasaṃyutam |  
+strīstanyamoditaṃ dhmātaṃ | sattvaṃ muñcati mākṣikam || 7.9 ||
 
-vimalastrividho devi | śuklaḥ pītaś ca lohitaḥ || (RA\_7.5)
+kṣaudragandharvatailābhyāṃ | gomūtreṇa ghṛtena ca |  
+kadalīkandasāreṇa | bhāvitaṃ mākṣikaṃ muhuḥ |  
+mūṣāyāṃ muñcati dhmātaṃ | sattvaṃ śulvanibhaṃ mṛdu || 7.10 ||
 
-tailāranālatakreṣu | gomūtre kadalīrase |
+devadālīrasaṃ kṣiptvā | pādāṃśaṭaṅkaṇair yutam |  
+prakaṭāṃ mūṣikāṃ kṛtvā | dhamet sattvam apekṣitam || 7.11 ||
 
-kulatthakodravakvāthaiḥ | mākṣikaṃ vimalaṃ tathā |
+kimatra citraṃ kadalīrasena | supācitaṃ sūraṇakandasampuṭe |  
+vātāritailena puṭena tāpyaṃ | puṭena dagdhaṃ varaśuddhim eti || 7.12 ||
 
-muhuḥ śūraṇakandasthaṃ | svedayed varavarṇini || (RA\_7.6)
+gomūtraiś ca snuhikṣīraiḥ | bhāvyameraṇḍatailakaiḥ |  
+mākṣikaṃ dinam ekaṃ tu | marditaṃ vaṭakīkṛtam |  
+abhravaddhamayet sattvaṃ | sasyakasyāpyayaṃ vidhiḥ || 7.13 ||
 
-kṣārāmlalavaṇair aṇḍa- | tailasarpiḥsamanvitam |
+tāpyam āvartakaṃ dhātu- | mākṣikaṃ madhudhātukam |  
+mākṣikaṃ tiktamadhuraṃ | mehārśaḥkṣayakuṣṭhanut |  
+kaphapittaharaṃ balyaṃ | yogavāhi rasāyanam || 7.14 ||
 
-puṭatrayaṃ pradātavyaṃ | taddvayaṃ śodhitaṃ bhavet || (RA\_7.7)
+jvarasaṃnipātadāridryāṇyapi yannāmakathanamātreṇa /\*  
+naśyanti yojanaśate kas tasmāllohavedhakaraḥ || 7.15 || /\*  
+vimalaṃ śigrutoyena | kāṅkṣīkāsīsaṭaṅkaṇaiḥ |  
+vajrakandasamāyuktaṃ | bhāvitaṃ kadalīrasaiḥ || 7.16 ||
 
-mākṣikaṃ cūrṇitaṃ stanya- | snuhyarkakṣīrabhāvitam |
+mokṣakakṣārasaṃyuktaṃ | dhāmitaṃ mūkamūṣayā |  
+sattvaṃ candrārkasaṃkāśaṃ | prayacchati na saṃśayaḥ || 7.17 ||
 
-sattvaṃ muñcati sudhmātaṃ | ṭaṅkakaṅkuṣṭhamoditam || (RA\_7.8)
+patito 'patitaśceti | dvividhaḥ śailā īśvari |  
+granthāntare 'pi kīrtyo 'sau | kīrtito bahubhiḥ suraiḥ || 7.18 ||
 
-kadalīkandatulasī- | nāraṅgāmlapariplutam |
+nidāghe gharmasaṃtaptā | dhātusāraṃ dharādharāḥ |  
+niryāsaṃ ca vimuñcanti | tacchilājatu kīrtitam || 7.19 ||
 
-saptasaptapuṭopetaṃ | pañcadrāvakasaṃyutam |
+śilāvad dhātukaṃ dhmātaṃ | śailajaṃ girisānujam |  
+jatvadrijaṃ giriḥ śailaḥ | proktastvayānukīrtitaḥ || 7.20 ||
 
-strīstanyamoditaṃ dhmātaṃ | sattvaṃ muñcati mākṣikam || (RA\_7.9)
+kṣārāmlagojalair dhmātaṃ | śudhyate ca śilājatu |  
+athavā goghṛtenāpi | triphaladvyārdrakadravaiḥ |  
+lohapātre vinikṣipya | śodhayet tat tu yatnataḥ || 7.21 ||
 
-kṣaudragandharvatailābhyāṃ | gomūtreṇa ghṛtena ca |
+śailaṃ vicūrṇayitvā tu | dhānyāmlopaviṣair viṣaiḥ |  
+piṇḍaṃ baddhvā tu vidhivat | pātayec capalaṃ yathā || 7.22 ||
 
-kadalīkandasāreṇa | bhāvitaṃ mākṣikaṃ muhuḥ |
+gauraḥ śveto 'ruṇaḥ kṛṣṇaś | capalas tu praśasyate |  
+haimābhaścaiva tārābho | viśeṣādrasabandhakaḥ || 7.23 ||
 
-mūṣāyāṃ muñcati dhmātaṃ | sattvaṃ śulvanibhaṃ mṛdu || (RA\_7.10)
+śeṣau madhyau ca lākṣāvat | śīghradrāvau tu niṣphalau |  
+vaṅgavaddravate vahnau | capalastena kīrtitaḥ || 7.24 ||
 
-devadālīrasaṃ kṣiptvā | pādāṃśaṭaṅkaṇair yutam |
+vastreṇa baddhvā capalaṃ | laṅghayed yadi sāgaram |  
+vastraṃ ca veṣṭayet sadyaḥ | tenāsau capalaḥ smṛtaḥ || 7.25 ||
 
-prakaṭāṃ mūṣikāṃ kṛtvā | dhamet sattvam apekṣitam || (RA\_7.11)
+sārayet puṭapākena | capalaṃ girimastake |  
+dehabandhaṃ karotyeva | viśeṣādrasabandhanam || 7.26 ||
 
-kimatra citraṃ kadalīrasena | supācitaṃ sūraṇakandasampuṭe |
+capalaścapalāvedhaṃ | karoti ghanavaccalaḥ |  
+capalo lekhanaḥ snigdho | dehalohakaro mataḥ || 7.27 ||
 
-vātāritailena puṭena tāpyaṃ | puṭena dagdhaṃ varaśuddhim eti || (RA\_7.12)
+mṛttikāguḍapāṣāṇa- | bhedato rasakastridhā || 7.28 ||
 
-gomūtraiś ca snuhikṣīraiḥ | bhāvyameraṇḍatailakaiḥ |
+pītas tu mṛttikākāro | mṛttikārasako varaḥ |  
+guḍābho madhyamo jñeyaḥ | pāṣāṇābhaḥ kaniṣṭhakaḥ || 7.29 ||
 
-mākṣikaṃ dinam ekaṃ tu | marditaṃ vaṭakīkṛtam |
+kaṭukālābuniryāse- | nāloḍya rasakaṃ pacet |  
+śuddho doṣavinirmuktaḥ | pītavarṇas tu jāyate || 7.30 ||
 
-abhravaddhamayet sattvaṃ | sasyakasyāpyayaṃ vidhiḥ || (RA\_7.13)
+kimatra citraṃ rasakaṃ rasena | rajasvalāyāḥ kusumena bhāvitam |  
+krameṇa kṛtvā uragena rañjitaṃ | karoti śulbaṃ tripuṭena kāñcanam || 7.31 ||
 
-tāpyam āvartakaṃ dhātu- | mākṣikaṃ madhudhātukam |
+kṣīyate nāpi vahnisthaḥ | sattvarūpo mahābalaḥ || 7.32 ||
 
-mākṣikaṃ tiktamadhuraṃ | mehārśaḥkṣayakuṣṭhanut |
+rasakaṃ cūrṇayitvā tu | baddhvā vastre vicakṣaṇaḥ |  
+mūtre nidhāpayet strīṇāṃ | saptarātraṃ sureśvari || 7.33 ||
 
-kaphapittaharaṃ balyaṃ | yogavāhi rasāyanam || (RA\_7.14)
+puṣpāṇāṃ raktapītānāṃ | rasaiḥ pattraiś ca bhāvayet || 7.34 ||
 
-jvarasaṃnipātadāridryāṇyapi yannāmakathanamātreṇa /\*
+kṣāraiḥ snehaistathā cāmlaiḥ | bhāvitaṃ rasakaṃ muhuḥ |  
+ūrṇālākṣāniśāpathyā- | bhūlatādhūmasaṃyutam || 7.35 ||
 
-naśyanti yojanaśate kas tasmāllohavedhakaraḥ || Ras\_7.15 /\*
+mūkamūṣāgataṃ dhmātaṃ | ṭaṅkaṇena samanvitam |  
+sattvaṃ kuṭilasaṃkāśaṃ | muñcatyeva na saṃśayaḥ || 7.36 ||
 
-vimalaṃ śigrutoyena | kāṅkṣīkāsīsaṭaṅkaṇaiḥ |
+gobhaddo rasakastutthaṃ | kṣitikiṭṭo rasodbhavaḥ |  
+kharparo netrarogāriḥ | rītikṛttāmrarañjakaḥ || 7.37 ||
 
-vajrakandasamāyuktaṃ | bhāvitaṃ kadalīrasaiḥ || (RA\_7.16)
+rasako rañjako rūkṣo | vātakṛt śleṣmanāśanaḥ |  
+tridoṣaghnaṃ tu tatsattvaṃ | netradoṣavināśanam || 7.38 ||
 
-mokṣakakṣārasaṃyuktaṃ | dhāmitaṃ mūkamūṣayā |
+kālakūṭaviṣaṃ pītvā | garuḍaḥ soḍhumakṣamaḥ |  
+sudhām api tathāvāmat | bhukta āśīviṣāmṛte |  
+svayaṃ vinirgate cañcvoḥ | sasyako 'bhūt sa kālikaḥ || 7.39 ||
 
-sattvaṃ candrārkasaṃkāśaṃ | prayacchati na saṃśayaḥ || (RA\_7.17)
+ekadhā sasyakastasya | strīmūtre bhāvayed rajaḥ |  
+śaśaśoṇitamadhye vā | dinamekaṃ nidhāpayet || 7.40 ||
 
-patito 'patitaśceti | dvividhaḥ śailā īśvari |
+tasya cūrṇaṃ maheśāni | pādasaubhāgyasaṃyutam |  
+karañjatailamadhyasthaṃ | dinamekaṃ nidhāpayet || 7.41 ||
 
-granthāntare 'pi kīrtyo 'sau | kīrtito bahubhiḥ suraiḥ || (RA\_7.18)
+madhyasthamandhamūṣāyāḥ | dhamayet kokilātrayam |  
+indragopakasaṃkāśaṃ | sattvaṃ patati śobhanam || 7.42 ||
 
-nidāghe gharmasaṃtaptā | dhātusāraṃ dharādharāḥ |
+ekadhā sasyakastasmāt | dhmāto nipatito bhavet |  
+kālikārahito raktaḥ | śikhikaṇṭhasamākṛtiḥ || 7.43 ||
 
-niryāsaṃ ca vimuñcanti | tacchilājatu kīrtitam || (RA\_7.19)
+sasyo mayūratutthaṃ syāt | vahnikṛt kālanāśanaḥ |  
+rasāyane tu yogyaḥ syād | vayaḥstambhakaro bhavet || 7.44 ||
 
-śilāvad dhātukaṃ dhmātaṃ | śailajaṃ girisānujam |
+sasyakaḥ śuddhimāpnoti | raktavargeṇa bhāvitaḥ || 7.45 ||
 
-jatvadrijaṃ giriḥ śailaḥ | proktastvayānukīrtitaḥ || (RA\_7.20)
+daradastrividhaḥ proktaś | carmāraḥ śukatuṇḍakaḥ |  
+haṃsapādastṛtīyaḥ syād | guṇavānuttarottaraḥ || 7.46 ||
 
-kṣārāmlagojalair dhmātaṃ | śudhyate ca śilājatu |
+cūrṇapāradabhedena | dvividho daradaḥ punaḥ || 7.47 ||
 
-athavā goghṛtenāpi | triphaladvyārdrakadravaiḥ |
+gomāṃse māhiṣe mūtre | dadhyamlatilatailayoḥ |  
+ekaikaṃ tridinaṃ paktvā | śikhipittena bhāvayet || 7.48 ||
 
-lohapātre vinikṣipya | śodhayet tat tu yatnataḥ || (RA\_7.21)
+daradaṃ pātanāyantre | pātayet salilāśaye |  
+sattvaṃ tu sūtasaṃkāśaṃ | jāyate nātra saṃśayaḥ || 7.49 ||
 
-śailaṃ vicūrṇayitvā tu | dhānyāmlopaviṣair viṣaiḥ |
+laghukandaraso mlec cho | hiṅgulaṃ cūrṇapāradam |  
+maṇirāgajamasyaiva | nāma carmāragandhikam || 7.50 ||
 
-piṇḍaṃ baddhvā tu vidhivat | pātayec capalaṃ yathā || (RA\_7.22)
+tiktoṣṇaṃ hiṅgulaṃ divyaṃ | rasagandhakasambhavam |  
+lohakuṣṭhaharaṃ divya- | balamedhāgnidīpanam || 7.51 ||
 
-gauraḥ śveto 'ruṇaḥ kṛṣṇaś | capalas tu praśasyate |
+kimatra citraṃ daradaḥ subhāvitaḥ | kṣīreṇa meṣyā bahuśo 'mlavargaiḥ |  
+sitaṃ suvarṇaṃ bahugharmatāpitaṃ | karoti sākṣādvarakuṅkumaprabham || 7.52 ||
 
-haimābhaścaiva tārābho | viśeṣādrasabandhakaḥ || (RA\_7.23)
+valmīkaśikharākāraṃ | bhaṅge nīlotpaladyuti |  
+ghṛṣṭaṃ tu gairikacchāyaṃ | srotojaṃ suravandite || 7.53 ||
 
-śeṣau madhyau ca lākṣāvat | śīghradrāvau tu niṣphalau |
+gośakṛdrasamūtreṣu | ghṛtakṣaudravasāsu ca |  
+bhāvitaṃ bahuśastac ca | kṣipraṃ badhnāti sūtakam || 7.54 ||
 
-vaṅgavaddravate vahnau | capalastena kīrtitaḥ || (RA\_7.24)
+evaṃ mahārasāḥ proktāḥ | śṛṇuṣvoparasān priye || 7.55 ||
 
-vastreṇa baddhvā capalaṃ | laṅghayed yadi sāgaram |
+gandhakastālakaḥ śilā | saurāṣṭrī khagagairikam |  
+rājāvartaś ca kaṅkuṣṭham | aṣṭā uparasāḥ smṛtāḥ || 7.56 ||
 
-vastraṃ ca veṣṭayet sadyaḥ | tenāsau capalaḥ smṛtaḥ || (RA\_7.25)
+śvetadvīpe purā devi | sarvaratnavibhūṣite |  
+sarvakāmamaye ramye | tīre kṣīrapayonidheḥ || 7.57 ||
 
-sārayet puṭapākena | capalaṃ girimastake |
+vidyādharībhirmukhyābhir | aṅganābhiś ca yoṣite |  
+siddhāṅganābhistviṣṭābhis | tathaivāpsarasāṃ gaṇaiḥ || 7.58 ||
 
-dehabandhaṃ karotyeva | viśeṣādrasabandhanam || (RA\_7.26)
+devāṅganābhiranyābhiḥ | krīḍitābhiḥ purā priye |  
+gītanṛtyair vicitraiś ca | vādyair nānāvidhaistathā || 7.59 ||
 
-capalaścapalāvedhaṃ | karoti ghanavaccalaḥ |
+evaṃ saṃkrīḍamānāyās | tavābhūt prasṛtaṃ rajaḥ |  
+tadrajo 'tīva suśroṇi | sugandhi sumanoharam || 7.60 ||
 
-capalo lekhanaḥ snigdho | dehalohakaro mataḥ || (RA\_7.27)
+rajasaścātibāhulyāt | vāsaste raktatāṃ yayau |  
+tatra tyaktvā tu tadvāsaḥ | susnātā kṣīrasāgare || 7.61 ||
 
-mṛttikāguḍapāṣāṇa- | bhedato rasakastridhā || (RA\_7.28)
+vṛtā devāṅganābhistvaṃ | suraiścāpi puraṃ gatā |  
+ūrmibhiste rajovastraṃ | nītaṃ madhye payonidheḥ || 7.62 ||
 
-pītas tu mṛttikākāro | mṛttikārasako varaḥ |
+evaṃ te śoṇitaṃ bhadre | praviṣṭaṃ kṣīrasāgare |  
+kṣīrābdhimathane caitad | amṛtena sahotthitam |  
+nijagandhena tān sarvān | harṣayaddevadānavān || 7.63 ||
 
-guḍābho madhyamo jñeyaḥ | pāṣāṇābhaḥ kaniṣṭhakaḥ || (RA\_7.29)
+tato devagaṇair uktaṃ | gandhakākhyo bhavatvayam || 7.64 ||
 
-kaṭukālābuniryāse- | nāloḍya rasakaṃ pacet |
+rasasya bandhanārthāya | jāraṇāya bhavatvayam |  
+ye guṇāḥ pārade proktās | te caivātra bhavantviti || 7.65 ||
 
-śuddho doṣavinirmuktaḥ | pītavarṇas tu jāyate || (RA\_7.30)
+iti devagaṇaiḥ prītaiḥ | purā proktaṃ sureśvari |  
+tenāyaṃ gandhako nāma | vikhyātaḥ kṣitimaṇḍale || 7.66 ||
 
-kimatra citraṃ rasakaṃ rasena | rajasvalāyāḥ kusumena bhāvitam |
+sa cāpi trividho devi | śukacañcunibho varaḥ |  
+madhyamaḥ pītavarṇaḥ syāc | chuklavarṇo 'dhamaḥ priye || 7.67 ||
 
-krameṇa kṛtvā uragena rañjitaṃ | karoti śulbaṃ tripuṭena kāñcanam || (RA\_7.31)
+karañjair aṇḍatailena | drāvayitvājadugdhake |  
+siñcedunmattaniryāse | trīnvārāṃstaṃ pṛthak pṛthak || 7.68 ||
 
-kṣīyate nāpi vahnisthaḥ | sattvarūpo mahābalaḥ || (RA\_7.32)
+jvālinībījacūrṇena | matsyapittaiś ca bhāvayet |  
+bhṛṅgāmbhasā vā saptāhaṃ | bhāvitaḥ kṣālito 'mbhasā || 7.69 ||
 
-rasakaṃ cūrṇayitvā tu | baddhvā vastre vicakṣaṇaḥ |
+tāpito badarāṅgāraiḥ | ghṛtākte lohabhājane |  
+āvartitaś ca mṛdvagnau | ghṛtāktakarpaṭopari || 7.70 ||
 
-mūtre nidhāpayet strīṇāṃ | saptarātraṃ sureśvari || (RA\_7.33)
+kṣipraṃ bhṛṅgasya niryāse | kṣālito gandhako hitaḥ || 7.71 ||
 
-puṣpāṇāṃ raktapītānāṃ | rasaiḥ pattraiś ca bhāvayet || (RA\_7.34)
+gandhako hi svabhāvena | rasarūpaḥ svarūpataḥ |  
+gandhakaṃ śodhayet kṣīre | śṛṅgaverarase tathā || 7.72 ||
 
-kṣāraiḥ snehaistathā cāmlaiḥ | bhāvitaṃ rasakaṃ muhuḥ |
+rase ca bhṛṅgarājasya | nimbukasya rase tathā |  
+śodhitaḥ saptavārāṇi | gandhako jāyate 'malaḥ || 7.73 ||
 
-ūrṇālākṣāniśāpathyā- | bhūlatādhūmasaṃyutam || (RA\_7.35)
+tālakaḥ paṭalaḥ piṇḍo | dvidhā tatrādya uttamaḥ |  
+kuṣmāṇḍe tu śataṃ vārān | tālakaṃ svedayed budhaḥ || 7.74 ||
 
-mūkamūṣāgataṃ dhmātaṃ | ṭaṅkaṇena samanvitam |
+snukkṣīrakaṭukālābu- | rasayoḥ saptadhā pṛthak |  
+tilasarṣapaśigrūṇi | lākṣā ca lavaṇaṃ guḍaḥ |  
+ṭaṅkaṇaṃ ca yutair hyetaiḥ | tālakaṃ bhūdhare dravet || 7.75 ||
 
-sattvaṃ kuṭilasaṃkāśaṃ | muñcatyeva na saṃśayaḥ || (RA\_7.36)
+vyādhighātaphalakṣāraṃ | madhukuṣmāṇḍakaṃ tathā |  
+dravaiḥ punarnavodbhūtaiḥ | saptāhaṃ mardayed budhaḥ || 7.76 ||
 
-gobhaddo rasakastutthaṃ | kṣitikiṭṭo rasodbhavaḥ |
+dattvā pādāṃśakaṃ sarvaṃ | tataḥ pātanayantrake |  
+dadyāt puṭaṃ gajākāraṃ | patet sattvaṃ sutālakāt || 7.77 ||
 
-kharparo netrarogāriḥ | rītikṛttāmrarañjakaḥ || (RA\_7.37)
+raktā śilā tu gomāṃse | luṅgāmlena vipācitā |  
+tāṃ raktapītapuṣpāṇāṃ | rasaiḥ pittaiś ca bhāvayet || 7.78 ||
 
-rasako rañjako rūkṣo | vātakṛt śleṣmanāśanaḥ |
+sitā kṛṣṇā ca saurāṣṭrī | cūrṇakhaṇḍātmikā ca sā || 7.79 ||
 
-tridoṣaghnaṃ tu tatsattvaṃ | netradoṣavināśanam || (RA\_7.38)
+gopittena śataṃ vārān | saurāṣṭrīṃ bhāvayet tataḥ |  
+dhamitvā pātayet sattvaṃ | krāmaṇaṃ cātiguhyakam || 7.80 ||
 
-kālakūṭaviṣaṃ pītvā | garuḍaḥ soḍhumakṣamaḥ |
+kāsīsaṃ trividhaṃ śuklaṃ | kṛṣṇaṃ pītamiti priye || 7.81 ||
 
-sudhām api tathāvāmat | bhukta āśīviṣāmṛte |
+kāsīsaṃ cūrṇayitvā tu | kāsamardarasena ca |  
+rājakośātakītoyaiḥ | pittaiś ca paribhāvayet || 7.82 ||
 
-svayaṃ vinirgate cañcvoḥ | sasyako 'bhūt sa kālikaḥ || (RA\_7.39)
+gairikaṃ trividhaṃ rakta- | hemakevalabhedataḥ |  
+raktavargarasakvātha- | pittaistadbhāvayet pṛthak || 7.83 ||
 
-ekadhā sasyakastasya | strīmūtre bhāvayed rajaḥ |
+anena kramayogena | gairikaṃ vimalaṃ dhamet |  
+kramāt sitaṃ ca raktaṃ ca | sattvaṃ patati śobhanam || 7.84 ||
 
-śaśaśoṇitamadhye vā | dinamekaṃ nidhāpayet || (RA\_7.40)
+rājāvarto dvidhā devi | gulikācūrṇabhedataḥ || 7.85 ||
 
-tasya cūrṇaṃ maheśāni | pādasaubhāgyasaṃyutam |
+taccūrṇaṃ devadeveśi | mahiṣīkṣīrasaṃyutam |  
+vipacedāyase pātre | goghṛtena vimiśritam || 7.86 ||
 
-karañjatailamadhyasthaṃ | dinamekaṃ nidhāpayet || (RA\_7.41)
+taccūrṇitaṃ sureśāni | kunaṭīghṛtamiśritam |  
+saubhāgyapañcagavyena | piṇḍībaddhaṃ tu kārayet |  
+dhamitaṃ khādirāṅgāraiḥ | sattvaṃ muñcati śobhanam || 7.87 ||
 
-madhyasthamandhamūṣāyāḥ | dhamayet kokilātrayam |
+kaṅkuṣṭhaṃ vidrumacchāyaṃ | tac ca sattvamayaṃ priye || 7.88 ||
 
-indragopakasaṃkāśaṃ | sattvaṃ patati śobhanam || (RA\_7.42)
+sūryāvartodakakaṇā- | vahniśigruśiphārasaiḥ |  
+kadalīkandasāreṇa | vandhyākośātakīrasaiḥ || 7.89 ||
 
-ekadhā sasyakastasmāt | dhmāto nipatito bhavet |
+kākamācīdevadālī- | vajrakandarasaistathā |  
+ebhir vyastaiḥ samastair vā | kṣārāmlasnehasaindhavaiḥ |  
+mahārasāścoparasāḥ | śuddhimāyānti bhāvitāḥ || 7.90 ||
 
-kālikārahito raktaḥ | śikhikaṇṭhasamākṛtiḥ || (RA\_7.43)
+lākṣālavaṇasaubhāgya- | dhūmasārakaṭutrayam |  
+śigrumūlamadhūcchiṣṭaṃ | pathyāgugguludhātavaḥ || 7.91 ||
 
-sasyo mayūratutthaṃ syāt | vahnikṛt kālanāśanaḥ |
+sarjikāsarjaniryāsa- | piṇyākorṇāsamanvitam |  
+pārāvatamalakṣudra- | matsyadrāvakapañcakam || 7.92 ||
 
-rasāyane tu yogyaḥ syād | vayaḥstambhakaro bhavet || (RA\_7.44)
+tilasarṣapagodhūma- | māṣaniṣpāvacikkasam |  
+chāgakṣīreṇa saṃyuktaṃ | vajrapiṇḍī tu kīrtitā || 7.93 ||
 
-sasyakaḥ śuddhimāpnoti | raktavargeṇa bhāvitaḥ || (RA\_7.45)
+anayā vajrapiṇḍyā tu | pañcamāhiṣayuktayā |  
+mahārasā moditāstu | pañcagavyena bhāvitāḥ || 7.94 ||
 
-daradastrividhaḥ proktaś | carmāraḥ śukatuṇḍakaḥ |
+koṣṭhe kharāgninā dhmātāḥ | sattvaṃ muñcanti suvrate |  
+evaṃ śilābhyo jīvebhyo | mṛdbhyaḥ sattvaṃ prajāyate || 7.95 ||
 
-haṃsapādastṛtīyaḥ syād | guṇavānuttarottaraḥ || (RA\_7.46)
+evaṃ coparasāḥ proktāḥ | śṛṇu lohānyataḥ param || 7.96 ||
 
-cūrṇapāradabhedena | dvividho daradaḥ punaḥ || (RA\_7.47)
+suvarṇaṃ rajataṃ tāmraṃ | tīkṣṇaṃ vaṅgaṃ bhujaṃgamam |  
+lohaṃ tu ṣaḍvidhaṃ tac ca | yathā pūrvaṃ tadakṣayam || 7.97 ||
 
-gomāṃse māhiṣe mūtre | dadhyamlatilatailayoḥ |
+tatrāditaḥ sureśāni | sāraṃ lohadvayaṃ smṛtam |  
+sādhāraṇe tīkṣṇaśulve | vaṅganāgau tu pūtikau || 7.98 ||
 
-ekaikaṃ tridinaṃ paktvā | śikhipittena bhāvayet || (RA\_7.48)
+rasajaṃ kṣetrajaṃ caiva | lohasaṃkarajaṃ tathā |  
+trividhaṃ jāyate hema | caturthaṃ nopalabhyate || 7.99 ||
 
-daradaṃ pātanāyantre | pātayet salilāśaye |
+raktābhaṃ pītavarṇaṃ ca | dvividhaṃ devi kāñcanam |  
+dāhe raktaṃ sitaṃ chede | nikaṣe kuṅkumaprabham || 7.100 ||
 
-sattvaṃ tu sūtasaṃkāśaṃ | jāyate nātra saṃśayaḥ || (RA\_7.49)
+sagauravaṃ mṛdu snigdhaṃ | tāraśulvavivarjitam |  
+hema ṣoḍaśavarṇāḍhyaṃ | śasyate dehalohayoḥ || 7.101 ||
 
-laghukandaraso mlec cho | hiṅgulaṃ cūrṇapāradam |
+mṛttikā mātuluṅgāmlaiḥ | pañcavāsarabhāvitā |  
+sabhasmalavaṇā hema | śodhayet puṭapākataḥ || 7.102 ||
 
-maṇirāgajamasyaiva | nāma carmāragandhikam || (RA\_7.50)
+śuklaṃ ca tārakṛṣṇaṃ ca | dvividhaṃ rajataṃ priye |  
+guru snigdhaṃ mṛdu śvetaṃ | tāramuttamamiṣyate || 7.103 ||
 
-tiktoṣṇaṃ hiṅgulaṃ divyaṃ | rasagandhakasambhavam |
+nāgena kṣārarājena | drāvitaṃ śuddhimicchati |  
+tāraṃ trivāraṃ nikṣiptaṃ | piśācītailamadhyataḥ || 7.104 ||
 
-lohakuṣṭhaharaṃ divya- | balamedhāgnidīpanam || (RA\_7.51)
+tāmraṃ ca dvividhaṃ proktaṃ | raktaṃ kṛṣṇaṃ sureśvari |  
+ghanaghātasahaṃ snigdhaṃ | raktapattraṃ mṛdūttamam || 7.105 ||
 
-kimatra citraṃ daradaḥ subhāvitaḥ | kṣīreṇa meṣyā bahuśo 'mlavargaiḥ |
+snuhyarkakṣīralavaṇa- | kṣārāmlaparilepitam |  
+tāmrapattraṃ ca nirguṇḍī- | rasamadhye tu ḍhālayet || 7.106 ||
 
-sitaṃ suvarṇaṃ bahugharmatāpitaṃ | karoti sākṣādvarakuṅkumaprabham || (RA\_7.52)
+rohaṇaṃ vājaraṃ caiva | tṛtīyaṃ ca paḍālakam |  
+iti tīkṣṇaṃ tridhā tac ca | kāntalohamiti smṛtam || 7.107 ||
 
-valmīkaśikharākāraṃ | bhaṅge nīlotpaladyuti |
+nīlaṃ kṛṣṇamiti snigdhaṃ | sūkṣmadhāramayaḥ śubham |  
+guḍūcī haṃsapādī ca | naktamālaḥ phalatrayam || 7.108 ||
 
-ghṛṣṭaṃ tu gairikacchāyaṃ | srotojaṃ suravandite || (RA\_7.53)
+gopālakī gorasānāṃ | tumbururlohanighnakaḥ |  
+eṣāṃ rase ḍhālayet tat | giridoṣanivṛttaye || 7.109 ||
 
-gośakṛdrasamūtreṣu | ghṛtakṣaudravasāsu ca |
+trapu ca dvividhaṃ jñeyaṃ | śvetakṛṣṇavibhedataḥ |  
+śvetaṃ laghu mṛdu snigdham | uttamaṃ vaṅgamucyate || 7.110 ||
 
-bhāvitaṃ bahuśastac ca | kṣipraṃ badhnāti sūtakam || (RA\_7.54)
+nāgastvekavidho devi | śīghradrāvī mṛdurguruḥ || 7.111 ||
 
-evaṃ mahārasāḥ proktāḥ | śṛṇuṣvoparasān priye || (RA\_7.55)
+mahiṣasyāsthicūrṇena | vāpāttanmūtrasecanāt |  
+vaṅgaṃ śuddhaṃ bhavet tadvat | nāgo nāgāsthimūtrataḥ || 7.112 ||
 
-gandhakastālakaḥ śilā | saurāṣṭrī khagagairikam |
+gaurīphalāni kṣurako | rajanītumburūṇi ca |  
+kuberākṣasya bījāni | mallikāyāś ca sundari || 7.113 ||
 
-rājāvartaś ca kaṅkuṣṭham | aṣṭā uparasāḥ smṛtāḥ || (RA\_7.56)
+palāśaśuṣkāpāmārga- | kṣārasnukkṣīrayogataḥ |  
+saptadhā parivāpena | śodhayanti bhujaṃgamam || 7.114 ||
 
-śvetadvīpe purā devi | sarvaratnavibhūṣite |
+snuhīkṣīrasamāyogāt | vaṅgaṃ cāvāpayet tataḥ || 7.115 ||
 
-sarvakāmamaye ramye | tīre kṣīrapayonidheḥ || (RA\_7.57)
+snuhyarkakṣīrahalinī- | kañcukīkandacitrakaiḥ |  
+guñjākarañjadhuttūra- | hayagandhāṅghritālakaiḥ || 7.116 ||
 
-vidyādharībhirmukhyābhir | aṅganābhiś ca yoṣite |
+naktamāleṅgudīśakra- | vāruṇīmūlasaṃyutaiḥ |  
+piṣṭair māhiṣatakre tu | saptarātroṣitaistataḥ |  
+niṣekaḥ sarvalohānāṃ | malaṃ hanti na saṃśayaḥ || 7.117 ||
 
-siddhāṅganābhistviṣṭābhis | tathaivāpsarasāṃ gaṇaiḥ || (RA\_7.58)
+devadālīphalarajaḥ- | svarasair bhāvitaṃ muhuḥ |  
+drāvayet kanakaṃ vāpāt | bhūyo na kaṭhinaṃ bhavet || 7.118 ||
 
-devāṅganābhiranyābhiḥ | krīḍitābhiḥ purā priye |
+akhilāni ca sattvāni | drāvayet tatprabhāvataḥ || 7.119 ||
 
-gītanṛtyair vicitraiś ca | vādyair nānāvidhaistathā || (RA\_7.59)
+samāṃśaṃ suragopasya | suradālyāś ca yadrajaḥ |  
+āvāpāt kurute devi | kanakaṃ jalasaṃnibham || 7.120 ||
 
-evaṃ saṃkrīḍamānāyās | tavābhūt prasṛtaṃ rajaḥ |
+maṇḍūkāsthivasāṭaṅka- | hayalālendragopakaiḥ |  
+prativāpena kanakaṃ | suciraṃ tiṣṭhati drutam || 7.121 ||
 
-tadrajo 'tīva suśroṇi | sugandhi sumanoharam || (RA\_7.60)
+triḥsaptakṛtvo gomūtre | jvālinībhasma gālitam |  
+śoṣayet tasya vāpena | tīkṣṇaṃ mūṣāgataṃ dravet || 7.122 ||
 
-rajasaścātibāhulyāt | vāsaste raktatāṃ yayau |
+triḥsaptakṛtvo nicula- | bhasmanā bhāvitena tu |  
+ketakyāstu rasaistīkṣṇam | āvāpāddravatāṃ vrajet || 7.123 ||
 
-tatra tyaktvā tu tadvāsaḥ | susnātā kṣīrasāgare || (RA\_7.61)
+pakvadhātrīphalarasaiḥ | śaṅkhe saptāhabhāvitam |  
+punaḥ kañcukitoyena | bhāvitaṃ saptavāsaram || 7.124 ||
 
-vṛtā devāṅganābhistvaṃ | suraiścāpi puraṃ gatā |
+śarāvayugalāntaḥsthaṃ | sudṛḍhaṃ paridhāmitam |  
+tattīkṣṇacūrṇaṃ deveśi | rasarūpaṃ prajāyate || 7.125 ||
 
-ūrmibhiste rajovastraṃ | nītaṃ madhye payonidheḥ || (RA\_7.62)
+tālakaṃ gandhapāṣāṇa- | śilāmākṣikagairikam |  
+kāsīsaṃ khaṇḍasaurāṣṭrī- | tutthamabhrakameva ca || 7.126 ||
 
-evaṃ te śoṇitaṃ bhadre | praviṣṭaṃ kṣīrasāgare |
+śvaśṛgālatarakṣūṇāṃ | kukkuṭasya malaṃ tathā |  
+mayūragṛdhramārjāra- | viṣṭhā ca samabhāgakam || 7.127 ||
 
-kṣīrābdhimathane caitad | amṛtena sahotthitam |
+bhāvayet triḥ snuhīkṣīrair | devadālīrasena ca |  
+tatkalkam aṣṭamāṃśena | lohapattrāṇi lepayet || 7.128 ||
 
-nijagandhena tān sarvān | harṣayaddevadānavān || (RA\_7.63)
+dhamed drutaṃ bhavelloham | etair eva niṣecayet |  
+aṅkolasya tu mūlāni | kāñjikena prapeṣayet |  
+lohalepaṃ tato dadyāt | agnisthaṃ dhārayet priye || 7.129 ||
 
-tato devagaṇair uktaṃ | gandhakākhyo bhavatvayam || (RA\_7.64)
+punarlepaṃ tato dadyāt | paricchinnārasena tu |  
+matsyapittena deveśi | vahnisthaṃ dhārayet priye || 7.130 ||
 
-rasasya bandhanārthāya | jāraṇāya bhavatvayam |
+punarlepaṃ prakurvīta | lāṅgalīkandasambhavam |  
+tribhirlepair drutaṃ lohaṃ | nirmalaṃ svacchavārivat || 7.131 ||
 
-ye guṇāḥ pārade proktās | te caivātra bhavantviti || (RA\_7.65)
+cūrṇitaṃ devi kūrmāsthi | meṣaśṛṅgaṃ śilājatu |  
+kurute prativāpena | balavajjalavat sthiram || 7.132 ||
 
-iti devagaṇaiḥ prītaiḥ | purā proktaṃ sureśvari |
+arkāpāmārgamusalī- | niculaṃ citrakaṃ tathā |  
+kadalī potakī dālī | kṣārameṣāṃ tu sādhayet || 7.133 ||
 
-tenāyaṃ gandhako nāma | vikhyātaḥ kṣitimaṇḍale || (RA\_7.66)
+gālayen māhiṣe mūtre | ṣaḍvārānsuravandite |  
+āvāpāddrāvayed eta- | dabhrasattvādijaṃ rajaḥ || 7.134 ||
 
-sa cāpi trividho devi | śukacañcunibho varaḥ |
+dantīdanto viśeṣeṇa | drāvayet salilaṃ yathā || 7.135 ||
 
-madhyamaḥ pītavarṇaḥ syāc | chuklavarṇo 'dhamaḥ priye || (RA\_7.67)
+rasenottaravāruṇyāḥ | plutaṃ vaikrāntajaṃ rajaḥ |  
+prativāpena lohāni | drāvayet salilopamam || 7.136 ||
 
-karañjair aṇḍatailena | drāvayitvājadugdhake |
+ratnānāṃ drāvaṇaṃ vakṣye | gaganasya drutiṃ tathā || 7.137 ||
 
-siñcedunmattaniryāse | trīnvārāṃstaṃ pṛthak pṛthak || (RA\_7.68)
+triphalā ca trikaṭukaṃ | trikṣāraṃ paṭupañcakam |  
+balā cātibalā caiva | tṛtīyā ca mahābalā || 7.138 ||
 
-jvālinībījacūrṇena | matsyapittaiś ca bhāvayet |
+aśvagandhā cavī nārī | bhūlatā mātṛvāhakaḥ |  
+gopendramaṇḍalī caiva | ṣaḍbindurdvimukhī tathā || 7.139 ||
 
-bhṛṅgāmbhasā vā saptāhaṃ | bhāvitaḥ kṣālito 'mbhasā || (RA\_7.69)
+dhīrā sūraṇakandaś ca | kañcukī ca punarnavā |  
+snuhyarkonmattahalinī | pāṭhā cottaravāruṇī || 7.140 ||
 
-tāpito badarāṅgāraiḥ | ghṛtākte lohabhājane |
+ayaskānto gokṣuraś ca | mṛdudūrvāmlavetasam |  
+śilājatu ca sauvīraṃ | viṣagandhakaṭaṅkaṇam || 7.141 ||
 
-āvartitaś ca mṛdvagnau | ghṛtāktakarpaṭopari || (RA\_7.70)
+pṛthagdaśapalaṃ sarvaṃ | sūkṣmacūrṇaṃ tu kārayet |  
+kumbhadvayaṃ kulatthānāṃ | kāṣṭhena tiniśasya ca || 7.142 ||
 
-kṣipraṃ bhṛṅgasya niryāse | kṣālito gandhako hitaḥ || (RA\_7.71)
+kvāthayen mṛdutāpena | yāvat kumbhāvaśeṣitam |  
+tena kvāthena taccūrṇaṃ | bhāvayed ekaviṃśatim || 7.143 ||
 
-gandhako hi svabhāvena | rasarūpaḥ svarūpataḥ |
+ratnāni tena liptāni | tatkvāthasthaṃ dhamet punaḥ |  
+ahorātreṇa tānyāśu | dravanti salilaṃ yathā || 7.144 ||
 
-gandhakaṃ śodhayet kṣīre | śṛṅgaverarase tathā || (RA\_7.72)
+abhrakādīni lohāni | dravanti hy avicārataḥ |  
+nirmalāni ca jāyante | harabījopamāni ca || 7.145 ||
 
-rase ca bhṛṅgarājasya | nimbukasya rase tathā |
+milanti ca rasenāśu | vahnisthānyakṣayāṇi ca |  
+tair drutaiḥ sparśamātreṇa | kṣaṇād badhyeta sūtakaḥ || 7.146 ||
 
-śodhitaḥ saptavārāṇi | gandhako jāyate 'malaḥ || (RA\_7.73)
+lohānāṃ māraṇaṃ vakṣye | samāhitamanāḥ śṛṇu |  
+snuhīkṣīreṇa sindūraṃ | kanakaṃ rajataṃ punaḥ || 7.147 ||
 
-tālakaḥ paṭalaḥ piṇḍo | dvidhā tatrādya uttamaḥ |
+tenaiva mākṣikaṃ tāmram | ajākṣīreṇa gandhakam |  
+stanyena hiṅgulaṃ tīkṣṇaṃ | vaṅgatālapalāśakam || 7.148 ||
 
-kuṣmāṇḍe tu śataṃ vārān | tālakaṃ svedayed budhaḥ || (RA\_7.74)
+nāgaṃ śilārkakṣīreṇa | svacchapattrīkṛtaṃ priye |  
+mārayet puṭapākena | nirutthaṃ bhasma jāyate || 7.149 ||
 
-snukkṣīrakaṭukālābu- | rasayoḥ saptadhā pṛthak |
+na so 'sti lohamātaṃgo | yaṃ na gandhakakesarī |  
+nihanyādgandhamātreṇa | yadvā mākṣikakesarī || 7.150 ||
 
-tilasarṣapaśigrūṇi | lākṣā ca lavaṇaṃ guḍaḥ |
+rasībhavanti lohāni | mṛtāni suravandite |  
+haranti rogān sakalān | rasayuktāni kiṃ punaḥ |  
+śīlanānnāśayantyeva | valīpalitarugjarāḥ || 7.151 ||
 
-ṭaṅkaṇaṃ ca yutair hyetaiḥ | tālakaṃ bhūdhare dravet || (RA\_7.75)
+vajramākṣikatīkṣṇābhraṃ | śasyate dehakarmaṇi |  
+nāgaṃ vaṅgaṃ suvīraṃ ca | dravyakarmaṇi yojayet || 7.152 ||
 
-vyādhighātaphalakṣāraṃ | madhukuṣmāṇḍakaṃ tathā |
+paribālaṃ tu yallohaṃ | tathā ca malayodbhavam |  
+etallohadvayaṃ devi | viśeṣāddeharakṣaṇam || 7.153 ||
 
-dravaiḥ punarnavodbhūtaiḥ | saptāhaṃ mardayed budhaḥ || (RA\_7.76)
+rāgaṃ mahārasādīnāṃ | jñātvā bījāni sādhayet |  
+tan mam ācakṣva deveśi | kim anyac chrotum arhasi || 7.154 ||
 
-dattvā pādāṃśakaṃ sarvaṃ | tataḥ pātanayantrake |
-
-dadyāt puṭaṃ gajākāraṃ | patet sattvaṃ sutālakāt || (RA\_7.77)
-
-raktā śilā tu gomāṃse | luṅgāmlena vipācitā |
-
-tāṃ raktapītapuṣpāṇāṃ | rasaiḥ pittaiś ca bhāvayet || (RA\_7.78)
-
-sitā kṛṣṇā ca saurāṣṭrī | cūrṇakhaṇḍātmikā ca sā || (RA\_7.79)
-
-gopittena śataṃ vārān | saurāṣṭrīṃ bhāvayet tataḥ |
-
-dhamitvā pātayet sattvaṃ | krāmaṇaṃ cātiguhyakam || (RA\_7.80)
-
-kāsīsaṃ trividhaṃ śuklaṃ | kṛṣṇaṃ pītamiti priye || (RA\_7.81)
-
-kāsīsaṃ cūrṇayitvā tu | kāsamardarasena ca |
-
-rājakośātakītoyaiḥ | pittaiś ca paribhāvayet || (RA\_7.82)
-
-gairikaṃ trividhaṃ rakta- | hemakevalabhedataḥ |
-
-raktavargarasakvātha- | pittaistadbhāvayet pṛthak || (RA\_7.83)
-
-anena kramayogena | gairikaṃ vimalaṃ dhamet |
-
-kramāt sitaṃ ca raktaṃ ca | sattvaṃ patati śobhanam || (RA\_7.84)
-
-rājāvarto dvidhā devi | gulikācūrṇabhedataḥ || (RA\_7.85)
-
-taccūrṇaṃ devadeveśi | mahiṣīkṣīrasaṃyutam |
-
-vipacedāyase pātre | goghṛtena vimiśritam || (RA\_7.86)
-
-taccūrṇitaṃ sureśāni | kunaṭīghṛtamiśritam |
-
-saubhāgyapañcagavyena | piṇḍībaddhaṃ tu kārayet |
-
-dhamitaṃ khādirāṅgāraiḥ | sattvaṃ muñcati śobhanam || (RA\_7.87)
-
-kaṅkuṣṭhaṃ vidrumacchāyaṃ | tac ca sattvamayaṃ priye || (RA\_7.88)
-
-sūryāvartodakakaṇā- | vahniśigruśiphārasaiḥ |
-
-kadalīkandasāreṇa | vandhyākośātakīrasaiḥ || (RA\_7.89)
-
-kākamācīdevadālī- | vajrakandarasaistathā |
-
-ebhir vyastaiḥ samastair vā | kṣārāmlasnehasaindhavaiḥ |
-
-mahārasāścoparasāḥ | śuddhimāyānti bhāvitāḥ || (RA\_7.90)
-
-lākṣālavaṇasaubhāgya- | dhūmasārakaṭutrayam |
-
-śigrumūlamadhūcchiṣṭaṃ | pathyāgugguludhātavaḥ || (RA\_7.91)
-
-sarjikāsarjaniryāsa- | piṇyākorṇāsamanvitam |
-
-pārāvatamalakṣudra- | matsyadrāvakapañcakam || (RA\_7.92)
-
-tilasarṣapagodhūma- | māṣaniṣpāvacikkasam |
-
-chāgakṣīreṇa saṃyuktaṃ | vajrapiṇḍī tu kīrtitā || (RA\_7.93)
-
-anayā vajrapiṇḍyā tu | pañcamāhiṣayuktayā |
-
-mahārasā moditāstu | pañcagavyena bhāvitāḥ || (RA\_7.94)
-
-koṣṭhe kharāgninā dhmātāḥ | sattvaṃ muñcanti suvrate |
-
-evaṃ śilābhyo jīvebhyo | mṛdbhyaḥ sattvaṃ prajāyate || (RA\_7.95)
-
-evaṃ coparasāḥ proktāḥ | śṛṇu lohānyataḥ param || (RA\_7.96)
-
-suvarṇaṃ rajataṃ tāmraṃ | tīkṣṇaṃ vaṅgaṃ bhujaṃgamam |
-
-lohaṃ tu ṣaḍvidhaṃ tac ca | yathā pūrvaṃ tadakṣayam || (RA\_7.97)
-
-tatrāditaḥ sureśāni | sāraṃ lohadvayaṃ smṛtam |
-
-sādhāraṇe tīkṣṇaśulve | vaṅganāgau tu pūtikau || (RA\_7.98)
-
-rasajaṃ kṣetrajaṃ caiva | lohasaṃkarajaṃ tathā |
-
-trividhaṃ jāyate hema | caturthaṃ nopalabhyate || (RA\_7.99)
-
-raktābhaṃ pītavarṇaṃ ca | dvividhaṃ devi kāñcanam |
-
-dāhe raktaṃ sitaṃ chede | nikaṣe kuṅkumaprabham || (RA\_7.100)
-
-sagauravaṃ mṛdu snigdhaṃ | tāraśulvavivarjitam |
-
-hema ṣoḍaśavarṇāḍhyaṃ | śasyate dehalohayoḥ || (RA\_7.101)
-
-mṛttikā mātuluṅgāmlaiḥ | pañcavāsarabhāvitā |
-
-sabhasmalavaṇā hema | śodhayet puṭapākataḥ || (RA\_7.102)
-
-śuklaṃ ca tārakṛṣṇaṃ ca | dvividhaṃ rajataṃ priye |
-
-guru snigdhaṃ mṛdu śvetaṃ | tāramuttamamiṣyate || (RA\_7.103)
-
-nāgena kṣārarājena | drāvitaṃ śuddhimicchati |
-
-tāraṃ trivāraṃ nikṣiptaṃ | piśācītailamadhyataḥ || (RA\_7.104)
-
-tāmraṃ ca dvividhaṃ proktaṃ | raktaṃ kṛṣṇaṃ sureśvari |
-
-ghanaghātasahaṃ snigdhaṃ | raktapattraṃ mṛdūttamam || (RA\_7.105)
-
-snuhyarkakṣīralavaṇa- | kṣārāmlaparilepitam |
-
-tāmrapattraṃ ca nirguṇḍī- | rasamadhye tu ḍhālayet || (RA\_7.106)
-
-rohaṇaṃ vājaraṃ caiva | tṛtīyaṃ ca paḍālakam |
-
-iti tīkṣṇaṃ tridhā tac ca | kāntalohamiti smṛtam || (RA\_7.107)
-
-nīlaṃ kṛṣṇamiti snigdhaṃ | sūkṣmadhāramayaḥ śubham |
-
-guḍūcī haṃsapādī ca | naktamālaḥ phalatrayam || (RA\_7.108)
-
-gopālakī gorasānāṃ | tumbururlohanighnakaḥ |
-
-eṣāṃ rase ḍhālayet tat | giridoṣanivṛttaye || (RA\_7.109)
-
-trapu ca dvividhaṃ jñeyaṃ | śvetakṛṣṇavibhedataḥ |
-
-śvetaṃ laghu mṛdu snigdham | uttamaṃ vaṅgamucyate || (RA\_7.110)
-
-nāgastvekavidho devi | śīghradrāvī mṛdurguruḥ || (RA\_7.111)
-
-mahiṣasyāsthicūrṇena | vāpāttanmūtrasecanāt |
-
-vaṅgaṃ śuddhaṃ bhavet tadvat | nāgo nāgāsthimūtrataḥ || (RA\_7.112)
-
-gaurīphalāni kṣurako | rajanītumburūṇi ca |
-
-kuberākṣasya bījāni | mallikāyāś ca sundari || (RA\_7.113)
-
-palāśaśuṣkāpāmārga- | kṣārasnukkṣīrayogataḥ |
-
-saptadhā parivāpena | śodhayanti bhujaṃgamam || (RA\_7.114)
-
-snuhīkṣīrasamāyogāt | vaṅgaṃ cāvāpayet tataḥ || (RA\_7.115)
-
-snuhyarkakṣīrahalinī- | kañcukīkandacitrakaiḥ |
-
-guñjākarañjadhuttūra- | hayagandhāṅghritālakaiḥ || (RA\_7.116)
-
-naktamāleṅgudīśakra- | vāruṇīmūlasaṃyutaiḥ |
-
-piṣṭair māhiṣatakre tu | saptarātroṣitaistataḥ |
-
-niṣekaḥ sarvalohānāṃ | malaṃ hanti na saṃśayaḥ || (RA\_7.117)
-
-devadālīphalarajaḥ- | svarasair bhāvitaṃ muhuḥ |
-
-drāvayet kanakaṃ vāpāt | bhūyo na kaṭhinaṃ bhavet || (RA\_7.118)
-
-akhilāni ca sattvāni | drāvayet tatprabhāvataḥ || (RA\_7.119)
-
-samāṃśaṃ suragopasya | suradālyāś ca yadrajaḥ |
-
-āvāpāt kurute devi | kanakaṃ jalasaṃnibham || (RA\_7.120)
-
-maṇḍūkāsthivasāṭaṅka- | hayalālendragopakaiḥ |
-
-prativāpena kanakaṃ | suciraṃ tiṣṭhati drutam || (RA\_7.121)
-
-triḥsaptakṛtvo gomūtre | jvālinībhasma gālitam |
-
-śoṣayet tasya vāpena | tīkṣṇaṃ mūṣāgataṃ dravet || (RA\_7.122)
-
-triḥsaptakṛtvo nicula- | bhasmanā bhāvitena tu |
-
-ketakyāstu rasaistīkṣṇam | āvāpāddravatāṃ vrajet || (RA\_7.123)
-
-pakvadhātrīphalarasaiḥ | śaṅkhe saptāhabhāvitam |
-
-punaḥ kañcukitoyena | bhāvitaṃ saptavāsaram || (RA\_7.124)
-
-śarāvayugalāntaḥsthaṃ | sudṛḍhaṃ paridhāmitam |
-
-tattīkṣṇacūrṇaṃ deveśi | rasarūpaṃ prajāyate || (RA\_7.125)
-
-tālakaṃ gandhapāṣāṇa- | śilāmākṣikagairikam |
-
-kāsīsaṃ khaṇḍasaurāṣṭrī- | tutthamabhrakameva ca || (RA\_7.126)
-
-śvaśṛgālatarakṣūṇāṃ | kukkuṭasya malaṃ tathā |
-
-mayūragṛdhramārjāra- | viṣṭhā ca samabhāgakam || (RA\_7.127)
-
-bhāvayet triḥ snuhīkṣīrair | devadālīrasena ca |
-
-tatkalkam aṣṭamāṃśena | lohapattrāṇi lepayet || (RA\_7.128)
-
-dhamed drutaṃ bhavelloham | etair eva niṣecayet |
-
-aṅkolasya tu mūlāni | kāñjikena prapeṣayet |
-
-lohalepaṃ tato dadyāt | agnisthaṃ dhārayet priye || (RA\_7.129)
-
-punarlepaṃ tato dadyāt | paricchinnārasena tu |
-
-matsyapittena deveśi | vahnisthaṃ dhārayet priye || (RA\_7.130)
-
-punarlepaṃ prakurvīta | lāṅgalīkandasambhavam |
-
-tribhirlepair drutaṃ lohaṃ | nirmalaṃ svacchavārivat || (RA\_7.131)
-
-cūrṇitaṃ devi kūrmāsthi | meṣaśṛṅgaṃ śilājatu |
-
-kurute prativāpena | balavajjalavat sthiram || (RA\_7.132)
-
-arkāpāmārgamusalī- | niculaṃ citrakaṃ tathā |
-
-kadalī potakī dālī | kṣārameṣāṃ tu sādhayet || (RA\_7.133)
-
-gālayen māhiṣe mūtre | ṣaḍvārānsuravandite |
-
-āvāpāddrāvayed eta- | dabhrasattvādijaṃ rajaḥ || (RA\_7.134)
-
-dantīdanto viśeṣeṇa | drāvayet salilaṃ yathā || (RA\_7.135)
-
-rasenottaravāruṇyāḥ | plutaṃ vaikrāntajaṃ rajaḥ |
-
-prativāpena lohāni | drāvayet salilopamam || (RA\_7.136)
-
-ratnānāṃ drāvaṇaṃ vakṣye | gaganasya drutiṃ tathā || (RA\_7.137)
-
-triphalā ca trikaṭukaṃ | trikṣāraṃ paṭupañcakam |
-
-balā cātibalā caiva | tṛtīyā ca mahābalā || (RA\_7.138)
-
-aśvagandhā cavī nārī | bhūlatā mātṛvāhakaḥ |
-
-gopendramaṇḍalī caiva | ṣaḍbindurdvimukhī tathā || (RA\_7.139)
-
-dhīrā sūraṇakandaś ca | kañcukī ca punarnavā |
-
-snuhyarkonmattahalinī | pāṭhā cottaravāruṇī || (RA\_7.140)
-
-ayaskānto gokṣuraś ca | mṛdudūrvāmlavetasam |
-
-śilājatu ca sauvīraṃ | viṣagandhakaṭaṅkaṇam || (RA\_7.141)
-
-pṛthagdaśapalaṃ sarvaṃ | sūkṣmacūrṇaṃ tu kārayet |
-
-kumbhadvayaṃ kulatthānāṃ | kāṣṭhena tiniśasya ca || (RA\_7.142)
-
-kvāthayen mṛdutāpena | yāvat kumbhāvaśeṣitam |
-
-tena kvāthena taccūrṇaṃ | bhāvayed ekaviṃśatim || (RA\_7.143)
-
-ratnāni tena liptāni | tatkvāthasthaṃ dhamet punaḥ |
-
-ahorātreṇa tānyāśu | dravanti salilaṃ yathā || (RA\_7.144)
-
-abhrakādīni lohāni | dravanti hy avicārataḥ |
-
-nirmalāni ca jāyante | harabījopamāni ca || (RA\_7.145)
-
-milanti ca rasenāśu | vahnisthānyakṣayāṇi ca |
-
-tair drutaiḥ sparśamātreṇa | kṣaṇād badhyeta sūtakaḥ || (RA\_7.146)
-
-lohānāṃ māraṇaṃ vakṣye | samāhitamanāḥ śṛṇu |
-
-snuhīkṣīreṇa sindūraṃ | kanakaṃ rajataṃ punaḥ || (RA\_7.147)
-
-tenaiva mākṣikaṃ tāmram | ajākṣīreṇa gandhakam |
-
-stanyena hiṅgulaṃ tīkṣṇaṃ | vaṅgatālapalāśakam || (RA\_7.148)
-
-nāgaṃ śilārkakṣīreṇa | svacchapattrīkṛtaṃ priye |
-
-mārayet puṭapākena | nirutthaṃ bhasma jāyate || (RA\_7.149)
-
-na so 'sti lohamātaṃgo | yaṃ na gandhakakesarī |
-
-nihanyādgandhamātreṇa | yadvā mākṣikakesarī || (RA\_7.150)
-
-rasībhavanti lohāni | mṛtāni suravandite |
-
-haranti rogān sakalān | rasayuktāni kiṃ punaḥ |
-
-śīlanānnāśayantyeva | valīpalitarugjarāḥ || (RA\_7.151)
-
-vajramākṣikatīkṣṇābhraṃ | śasyate dehakarmaṇi |
-
-nāgaṃ vaṅgaṃ suvīraṃ ca | dravyakarmaṇi yojayet || (RA\_7.152)
-
-paribālaṃ tu yallohaṃ | tathā ca malayodbhavam |
-
-etallohadvayaṃ devi | viśeṣāddeharakṣaṇam || (RA\_7.153)
-
-rāgaṃ mahārasādīnāṃ | jñātvā bījāni sādhayet |
-
-tan mam ācakṣva deveśi | kim anyac chrotum arhasi || (RA\_7.154)
-
-## 8 \[Bījasādhana\]
+## 8 [Bījasādhana]
 
 śrīdevyuvāca
 
-mahārasānāṃ lohānāṃ | ratnānāṃ ca sureśvara |
-
-rāgasaṃkhyāṃ tathā bīja- | sādhanaṃ ca vada prabho || (RA\_8.1)
+mahārasānāṃ lohānāṃ | ratnānāṃ ca sureśvara |  
+rāgasaṃkhyāṃ tathā bīja- | sādhanaṃ ca vada prabho || 8.1 ||
 
 śrībhairava uvāca
 
-mahāraseṣu dviguṇas | tāmrarāgaḥ sureśvari |
+mahāraseṣu dviguṇas | tāmrarāgaḥ sureśvari |  
+giridoṣe kṣayaṃ nīte | sūtakaṃ rañjayanti te || 8.2 ||
 
-giridoṣe kṣayaṃ nīte | sūtakaṃ rañjayanti te || (RA\_8.2)
+sasyakaścapalaś caiva | rājāvartaś ca mākṣikaḥ |  
+vimalo gairikaṃ caiṣām | ekaikaṃ dviguṇaṃ bhavet || 8.3 ||
 
-sasyakaścapalaś caiva | rājāvartaś ca mākṣikaḥ |
+bhrāmakādiṣu kānteṣv apy | ekadvitriguṇo hi saḥ |  
+ekaikamabhrake caiva | śvetapītāruṇaḥ site || 8.4 ||
 
-vimalo gairikaṃ caiṣām | ekaikaṃ dviguṇaṃ bhavet || (RA\_8.3)
+aṣṭādaśasahasrāṇi | sthitā rāgāś ca gandhake |  
+ayutaṃ darade devi | śilāyāṃ dvisahasrakam || 8.5 ||
 
-bhrāmakādiṣu kānteṣv apy | ekadvitriguṇo hi saḥ |
+rasake saptasāhasraṃ | kaṅkuṣṭhe tu catuṣṭayam |  
+rasagarbhe prakāśante | jāraṇaṃ tu bhavedyadi || 8.6 ||
 
-ekaikamabhrake caiva | śvetapītāruṇaḥ site || (RA\_8.4)
+dvādaśāgraṃ śataṃ pañca | nāge rāgā vyavasthitāḥ |  
+śatahīnaṃ sahasraṃ tu | vaṅge rāgā vyavasthitāḥ || 8.7 ||
 
-aṣṭādaśasahasrāṇi | sthitā rāgāś ca gandhake |
+rāgāṇāṃ śatapañcāśat | śulvamadhye vyavasthitāḥ |  
+raktapītāś ca śuklāś ca | hemni rāgāś ca ṣoḍaśa || 8.8 ||
 
-ayutaṃ darade devi | śilāyāṃ dvisahasrakam || (RA\_8.5)
+rāgāḥ ṣaṣṭisahasrāṇi | śakranīle vyavasthitāḥ |  
+mahānīle ca deveśi | te rāgā dviguṇāḥ sthitāḥ || 8.9 ||
 
-rasake saptasāhasraṃ | kaṅkuṣṭhe tu catuṣṭayam |
+māṇikye tu sureśāni | rāgā lakṣatrayodaśa |  
+gajavārisamutpannaṃ | ratnaṃ muktāphalaṃ viduḥ || 8.10 ||
 
-rasagarbhe prakāśante | jāraṇaṃ tu bhavedyadi || (RA\_8.6)
+gaje trīṇi sahasrāṇi | ṣaṭsahasrāṇi vārije |  
+navalakṣaṃ ca rāgāṇāṃ | padmarāge vyavasthitāḥ || 8.11 ||
 
-dvādaśāgraṃ śataṃ pañca | nāge rāgā vyavasthitāḥ |
+bhedayet sarvalohāni | yac ca kena na bhidyate |  
+tadvajraṃ tasya deveśi | rāgaṃ lakṣadvayaṃ viduḥ || 8.12 ||
 
-śatahīnaṃ sahasraṃ tu | vaṅge rāgā vyavasthitāḥ || (RA\_8.7)
+ṣoḍaśaiva sahasrāṇi | puṣparāge vyavasthitāḥ |  
+pādonalakṣarāgāstu | proktā marakate priye || 8.13 ||
 
-rāgāṇāṃ śatapañcāśat | śulvamadhye vyavasthitāḥ |
+rāgasaṃkhyāṃ na jānāti | saṃkrāntasya rasasya tu |  
+adhikaṃ mārayellohaṃ | hīnaṃ caiva prakāśayet || 8.14 ||
 
-raktapītāś ca śuklāś ca | hemni rāgāś ca ṣoḍaśa || (RA\_8.8)
+mānavendraḥ prakurvīta | yo hi jānāti pārvati |  
+śatakoṭipramāṇena | rāgasaṃkhyāṃ prakalpayet |  
+sparśanaṃ caivamālokya | śatakoṭistu vidhyate || 8.15 ||
 
-rāgāḥ ṣaṣṭisahasrāṇi | śakranīle vyavasthitāḥ |
+ataḥ paraṃ pravakṣyāmi | bījānāṃ sādhanaṃ priye |  
+hematāravaśādbījaṃ | dvividhaṃ tāvadīśvari || 8.16 ||
 
-mahānīle ca deveśi | te rāgā dviguṇāḥ sthitāḥ || (RA\_8.9)
+pītāruṇair hemabījaṃ | tārabījaṃ sitair bhavet |  
+kalpitaṃ rañjitaṃ pakvam | iti bhūyastridhā bhavet || 8.17 ||
 
-māṇikye tu sureśāni | rāgā lakṣatrayodaśa |
+kalpitaṃ dvividhaṃ tac ca | śuddhamiśravibhedataḥ || 8.18 ||
 
-gajavārisamutpannaṃ | ratnaṃ muktāphalaṃ viduḥ || (RA\_8.10)
+rasoparasalohānāṃ | bījānāṃ kalpanaṃ pṛthak |  
+śuddhaṃ miśraṃ tu saṃyogāt | yathālābhaṃ sureśvari || 8.19 ||
 
-gaje trīṇi sahasrāṇi | ṣaṭsahasrāṇi vārije |
+sattvamāvartitaṃ vyomni | śodhitaṃ kācaṭaṅkaṇaiḥ |  
+ciñcāphalāmlanirguṇḍī- | pattrakalkaniṣecanaiḥ |  
+pakvaṃ niviḍitaṃ devi | rasapiṣṭikṣamaṃ bhavet || 8.20 ||
 
-navalakṣaṃ ca rāgāṇāṃ | padmarāge vyavasthitāḥ || (RA\_8.11)
+snehakṣārāmlavargaiś ca | śilāyāś ca puṭatrayāt |  
+mṛtāhe dhūpanāyantre | dhūpagandhānulepanāt |  
+vaṅgasyāpi vidhānena | tālakasya hatasya vā || 8.21 ||
 
-bhedayet sarvalohāni | yac ca kena na bhidyate |
+tāpyahiṅgulayorvāpi | hate ca rasakasya vā |  
+rasagarbhe dravet kṛṣṇaṃ | pattraṃ kanakatārayoḥ || 8.22 ||
 
-tadvajraṃ tasya deveśi | rāgaṃ lakṣadvayaṃ viduḥ || (RA\_8.12)
+saṃkarākhyaṃ tu durmelyaṃ | priye mṛdukharāhvayam |  
+tataḥ saṃmṛditaṃ devi | dvaṃdvamelāpanaṃ drutam |  
+bhavet samarasaṃ garbhe | rasarājasya ca dravet || 8.23 ||
 
-ṣoḍaśaiva sahasrāṇi | puṣparāge vyavasthitāḥ |
+ataḥ paraṃ pravakṣyāmi | dvaṃdvamelāpanaṃ śṛṇu || 8.24 ||
 
-pādonalakṣarāgāstu | proktā marakate priye || (RA\_8.13)
+varṣābhūkadalīkanda- | kākamācīpunarnavāḥ |  
+cūrṇaṃ narakapālaṃ ca | guñjāṭaṅkaṇasaṃyutam |  
+kṣīratailena sudhmātaṃ | hemābhraṃ milati priye || 8.25 ||
 
-rāgasaṃkhyāṃ na jānāti | saṃkrāntasya rasasya tu |
+anenaiva vidhānena | tārābhram api melayet || 8.26 ||
 
-adhikaṃ mārayellohaṃ | hīnaṃ caiva prakāśayet || (RA\_8.14)
+vaṅgamāvartya deveśi | punaḥ sūtakayojitam |  
+kadalīkandatoyena | mardayeṭṭaṅkaṇānvitam |  
+andhamūṣāgataṃ dhmātaṃ | vaṅgābhraṃ milati kṣaṇāt || 8.27 ||
 
-mānavendraḥ prakurvīta | yo hi jānāti pārvati |
+cūrṇaṃ narakapālasya | strīstanyaṃ vanaśigrukam |  
+guñjāṭaṅkaṇasaṃyuktaṃ | vaṅgābhraṃ milati kṣaṇāt || 8.28 ||
 
-śatakoṭipramāṇena | rāgasaṃkhyāṃ prakalpayet |
+abhrakaṃ cūrṇayitvā tu | kākamācīrasaplutam |  
+kapitthatoyasaṃspṛṣṭaṃ | rasaṭaṅkaṇasaṃyutam |  
+vaṅgapattrāntaranyastaṃ | dhmātaṃ vaṅgābhrakaṃ milet || 8.29 ||
 
-sparśanaṃ caivamālokya | śatakoṭistu vidhyate || (RA\_8.15)
+āvartya kaṭutailena | bhasmāpāmārgajaṃ kṣipet |  
+vaṅgābhraṃ haritālaṃ ca | nāgābhre tu manaḥśilāḥ || 8.30 ||
 
-ataḥ paraṃ pravakṣyāmi | bījānāṃ sādhanaṃ priye |
+hemābhraṃ nāgatāpyena | tārābhraṃ vaṅgatālakāt |  
+gandhakena tu śulvābhraṃ | tīkṣṇābhraṃ sindhuhiṅgulāt |  
+vaṅgābhraṃ haritālena | nāgābhraṃ śilayā milet || 8.31 ||
 
-hematāravaśādbījaṃ | dvividhaṃ tāvadīśvari || (RA\_8.16)
+lāṅgalī cāmarīkeśaṃ | kārpāsāsthikulatthakam |  
+bhūlatā cāśmadalanī | strīstanyaṃ suragopakaḥ || 8.32 ||
 
-pītāruṇair hemabījaṃ | tārabījaṃ sitair bhavet |
+etatpraliptamūṣāyāṃ | sudhmātāstīvravahninā |  
+kāntābhraśailavimalā | milanti sakalān kṣaṇāt || 8.33 ||
 
-kalpitaṃ rañjitaṃ pakvam | iti bhūyastridhā bhavet || (RA\_8.17)
+latāchuchundarīmāṃsaṃ | viṣaṭaṅkaṇayojitam |  
+mūṣālepena kurute | sarvadvaṃdveṣu melanam || 8.34 ||
 
-kalpitaṃ dvividhaṃ tac ca | śuddhamiśravibhedataḥ || (RA\_8.18)
+abhrakaṃ surasā śṛṅgaṃ | maṇḍūkasya vasā viṣam |  
+guñjāṭaṅkaṇayogena | sarvasattveṣu melanam || 8.35 ||
 
-rasoparasalohānāṃ | bījānāṃ kalpanaṃ pṛthak |
+ṭaṅkaṇorṇāgirijatu- | karṇākhyāmalakarkaṭaiḥ |  
+milanti sarvadvaṃdvāni | strīstanyaparipeṣitaiḥ || 8.36 ||
 
-śuddhaṃ miśraṃ tu saṃyogāt | yathālābhaṃ sureśvari || (RA\_8.19)
+dhātakīgugguluguḍa- | sarjayāvakaṭaṅkaṇaiḥ |  
+strīstanyapeṣitaiḥ sarvaṃ | dvaṃdvajaṃ tu rasāyane || 8.37 ||
 
-sattvamāvartitaṃ vyomni | śodhitaṃ kācaṭaṅkaṇaiḥ |
+khasattvaṃ sūkṣmacūrṇaṃ tu | pūrvakalkena saṃyutam |  
+andhamūṣāgataṃ dhmātaṃ | saṃkaraṃ milati kṣaṇāt || 8.38 ||
 
-ciñcāphalāmlanirguṇḍī- | pattrakalkaniṣecanaiḥ |
+vāpitaṃ tāpyarasaka- | sasyakair daradena ca |  
+khasattvaṃ syānnibaddhaṃ ca | dṛḍhaṃ dhmātaṃ milettataḥ || 8.39 ||
 
-pakvaṃ niviḍitaṃ devi | rasapiṣṭikṣamaṃ bhavet || (RA\_8.20)
+rasoparasalohāni | sarvāṇyekatra dhāmayet |  
+anyonyaṃ dvaṃdvatāṃ yānti | dravanti salilaṃ yathā || 8.40 ||
 
-snehakṣārāmlavargaiś ca | śilāyāś ca puṭatrayāt |
+bījāni kalpitānyevaṃ | rañjitāni paraṃ śṛṇu || 8.41 ||
 
-mṛtāhe dhūpanāyantre | dhūpagandhānulepanāt |
+ghanaṃ mākṣikacūrṇena | śulvacūrṇena rañjitam |  
+dvaṃdvitaṃ tāpyasattvena | rasarājasya rañjanam || 8.42 ||
 
-vaṅgasyāpi vidhānena | tālakasya hatasya vā || (RA\_8.21)
+āraktavallīgomūtraḥ | bahudhā paribhāvitaiḥ |  
+kunaṭīgandhapāṣāṇair | hemamākṣikahiṅgulaiḥ || 8.43 ||
 
-tāpyahiṅgulayorvāpi | hate ca rasakasya vā |
+vāpitaṃ sevitaṃ rakta- | gaṇaiḥ snehair mṛtaṃ tataḥ |  
+rañjanaṃ rasarājasya | tīkṣṇatāmrau viśeṣataḥ || 8.44 ||
 
-rasagarbhe dravet kṛṣṇaṃ | pattraṃ kanakatārayoḥ || (RA\_8.22)
+kevalaṃ vimalaṃ tāmraṃ | vāpitaṃ daradena ca |  
+kurute triguṇaṃ jīrṇaṃ | lākṣābhaṃ nirmalaṃ rasam || 8.45 ||
 
-saṃkarākhyaṃ tu durmelyaṃ | priye mṛdukharāhvayam |
+rasakaṃ dviguṇaṃ dattvā | tāmraṃ sudhmātamīśvari |  
+kṛṣṇābhrakasya cūrṇaṃ ca | raktavargair muhuḥ puṭaiḥ || 8.46 ||
 
-tataḥ saṃmṛditaṃ devi | dvaṃdvamelāpanaṃ drutam |
+tāpyena vā mṛtaṃ hema | triguṇena nivāpitam |  
+bhāṇḍikāyāṃ tu rasakaṃ | tāpyasaindhavasaṃyutam || 8.47 ||
 
-bhavet samarasaṃ garbhe | rasarājasya ca dravet || (RA\_8.23)
+indragopanibhaṃ yāvat | sarvaṃ dviguṇajāraṇāt |  
+drutaṃ hemanibhaṃ sūtaṃ | kurute nātra saṃśayaḥ || 8.48 ||
 
-ataḥ paraṃ pravakṣyāmi | dvaṃdvamelāpanaṃ śṛṇu || (RA\_8.24)
+abhrakaṃ hema tāmraṃ ca | śilayā mākṣikeṇa ca |  
+gairikeṇa ca mukhyena | rasakena ca rañjayet || 8.49 ||
 
-varṣābhūkadalīkanda- | kākamācīpunarnavāḥ |
+bījāni rañjitānyevaṃ | pakvabījānyataḥ śṛṇu || 8.50 ||
 
-cūrṇaṃ narakapālaṃ ca | guñjāṭaṅkaṇasaṃyutam |
+mahārasānuparasān | tīkṣṇalohāni ca kṣipet |  
+samāṃśaṃ samamākṣīkaṃ | gandhakāvāpayogataḥ || 8.51 ||
 
-kṣīratailena sudhmātaṃ | hemābhraṃ milati priye || (RA\_8.25)
+śataśo vāpayed etat | akṣīṇaṃ sāvaśeṣitam |  
+samāṃśaṃ rasarājasya | garbhe dravati niścitam || 8.52 ||
 
-anenaiva vidhānena | tārābhram api melayet || (RA\_8.26)
+tadetadviṣṭikāstambhe | jāraṇāyāṃ sureśvari |  
+rañjane rasarājasya | sāraṇāyāṃ ca śasyate || 8.53 ||
 
-vaṅgamāvartya deveśi | punaḥ sūtakayojitam |
+tadeva śataśo rakta- | gaṇaiḥ snehair niṣecitam |  
+adhikaṃ śasyate teṣu | sahasrāṃśena vedhakṛt || 8.54 ||
 
-kadalīkandatoyena | mardayeṭṭaṅkaṇānvitam |
+nirvyūḍhaṃ nāgavaṅgābhyāṃ | kriyāyāṃ hematārayoḥ |  
+khasattvaṃ raviṇā yojyaṃ | dvaṃdvitaṃ syādrasāyane || 8.55 ||
 
-andhamūṣāgataṃ dhmātaṃ | vaṅgābhraṃ milati kṣaṇāt || (RA\_8.27)
+sasnehakṣārapañcāmlaiḥ | rasaistaistālakādibhiḥ |  
+samadvitriguṇān tāmre | vāhayed vaṅgapannagān || 8.56 ||
 
-cūrṇaṃ narakapālasya | strīstanyaṃ vanaśigrukam |
+raktasnehaniṣiktaṃ tad | rasākṛṣṭiriti smṛtam || 8.57 ||
 
-guñjāṭaṅkaṇasaṃyuktaṃ | vaṅgābhraṃ milati kṣaṇāt || (RA\_8.28)
+mākṣikaṃ gandhapāṣāṇaṃ | haritālaṃ manaḥśilām |  
+vaikrāntakaṃ kāntamukhyaṃ | sasyakaṃ vimalāñjanam |  
+rasakaṃ vāpitaṃ śaśvac- | cūrṇitaṃ hemni vāhayet || 8.58 ||
 
-abhrakaṃ cūrṇayitvā tu | kākamācīrasaplutam |
+lohaparpaṭikātāpya- | kaṅkuṣṭhavimalābhrakaiḥ |  
+mṛtaśulvaśilāsattva- | snuhyarkakṣīrahiṅgulaiḥ |  
+nāgo nirjīvatāṃ yāti | puṭayogaiḥ punaḥ punaḥ || 8.59 ||
 
-kapitthatoyasaṃspṛṣṭaṃ | rasaṭaṅkaṇasaṃyutam |
+rasatālakaśaṅkhābhra- | ciñcākṣāraistathā trapuḥ |  
+mṛtaṃ nāgaṃ mṛtaṃ vaṅgaṃ | śulvaṃ tīkṣṇaṃ ca vā mṛtam |  
+ekaikamuttame hemni | vāhayet suravandite || 8.60 ||
 
-vaṅgapattrāntaranyastaṃ | dhmātaṃ vaṅgābhrakaṃ milet || (RA\_8.29)
+nirutthe pannage hemni | nirvyūḍhe śataśo gaṇe |  
+gorocanānibhaṃ dhāma | bhāskare tārasaṃnibham || 8.61 ||
 
-āvartya kaṭutailena | bhasmāpāmārgajaṃ kṣipet |
+tīkṣṇābhrakaṃ ravisamaṃ | mākṣikaṃ dviguṇaṃ tathā |  
+āvartitaṃ cūrṇitaṃ ca | māritaṃ saptabhiḥ puṭaiḥ || 8.62 ||
 
-vaṅgābhraṃ haritālaṃ ca | nāgābhre tu manaḥśilāḥ || (RA\_8.30)
+vyūḍhe śataguṇe hemni | tadbījaṃ jārayet samam |  
+candrārkapattralepena | śatabhāgena vedhayet || 8.63 ||
 
-hemābhraṃ nāgatāpyena | tārābhraṃ vaṅgatālakāt |
+ūrdhvādho mākṣikaṃ dattvā | śulvaṃ hemasamaṃ bhavet |  
+evaṃ daśaguṇaṃ vyūḍhaṃ | bījaṃ kāraṇasaṃnibham || 8.64 ||
 
-gandhakena tu śulvābhraṃ | tīkṣṇābhraṃ sindhuhiṅgulāt |
+rasakābhraṃ kāntatāmre | bhāgavṛddhyā dhamettataḥ |  
+mākṣikeṇa hataṃ tac ca | bīje nirvāhayet priye || 8.65 ||
 
-vaṅgābhraṃ haritālena | nāgābhraṃ śilayā milet || (RA\_8.31)
+dvātriṃśadguṇitaṃ hemni | nāgaṃ tāpyaṃ hataṃ vahet |  
+triṃśadguṇaśilāvāpaṃ | nāgabījamudāhṛtam || 8.66 ||
 
-lāṅgalī cāmarīkeśaṃ | kārpāsāsthikulatthakam |
+tāpyatālakavāpena | sattvaṃ pītābhrakasya tu |  
+bīje nirvāhayed etat | yoṣāmṛṣṭasya vedhakam || 8.67 ||
 
-bhūlatā cāśmadalanī | strīstanyaṃ suragopakaḥ || (RA\_8.32)
+nāgaḥ karoti mṛdutāṃ | nirvyūḍhastāṃ ca raktatām |  
+vāpitaṃ pītatāṃ tīkṣṇaṃ | kāntasthāṃ kālikāṃ viṣam || 8.68 ||
 
-etatpraliptamūṣāyāṃ | sudhmātāstīvravahninā |
+hemabījamiti proktaṃ | tārabījamataḥ śṛṇu || 8.69 ||
 
-kāntābhraśailavimalā | milanti sakalān kṣaṇāt || (RA\_8.33)
+tīkṣṇābhratāpyavimala- | rasakaṃ samabhāgikam |  
+vaṅgabhāgāstu catvāraḥ | sarvaṃ dhmātaṃ vicūrṇitam || 8.70 ||
 
-latāchuchundarīmāṃsaṃ | viṣaṭaṅkaṇayojitam |
+puṭena nihataṃ kāryaṃ | vyūḍhaṃ tāraṃ tu vedhayet |  
+dvātriṃśatsadguṇaṃ tāre | vaṅge tāpyaṃ hataṃ vahet |  
+triṃśadguṇāt tālavāpāt | vaṅgabījamudāhṛtam || 8.71 ||
 
-mūṣālepena kurute | sarvadvaṃdveṣu melanam || (RA\_8.34)
+kuṭilaṃ vimalaṃ tīkṣṇaṃ | khasattvaṃ cāpi vāhayet |  
+vaṅgābhraṃ tāpyasattvaṃ vā | tālamākṣikavāpataḥ |  
+śuklapuṣpagaṇaiḥ sekaṃ | snehayuktaistu kārayet || 8.72 ||
 
-abhrakaṃ surasā śṛṅgaṃ | maṇḍūkasya vasā viṣam |
+uktāni tārabījāni | bījānāṃ rañjanaṃ śṛṇu || 8.73 ||
 
-guñjāṭaṅkaṇayogena | sarvasattveṣu melanam || (RA\_8.35)
+tīkṣṇamākṣikaśulvaṃ ca | nāgaṃ capalamāritam |  
+sindūrasaṃnibhaṃ yāvat | tena bījāni rañjayet || 8.74 ||
 
-ṭaṅkaṇorṇāgirijatu- | karṇākhyāmalakarkaṭaiḥ |
+nidhāya kharpare nāgaṃ | brahmabījadalaiḥ saha |  
+dagdhamagnimadho dattvā | vahnivarṇaṃ yadā bhavet || 8.75 ||
 
-milanti sarvadvaṃdvāni | strīstanyaparipeṣitaiḥ || (RA\_8.36)
+vāsakena vibhītena | śākakiṃśukaśigrubhiḥ |  
+koraṇḍakasya puṣpeṇa | bakulasyārjunasya ca || 8.76 ||
 
-dhātakīgugguluguḍa- | sarjayāvakaṭaṅkaṇaiḥ |
+ahimāreṇa nāginyā | kumāryā nāgakanyayā |  
+śilayā ca triguṇayā | kvathitenājavāriṇā || 8.77 ||
 
-strīstanyapeṣitaiḥ sarvaṃ | dvaṃdvajaṃ tu rasāyane || (RA\_8.37)
+bhāvitaṃ kharparasthaṃ ca | plāvayitvā punaḥ punaḥ |  
+saptabhirdivasair eva | māritaṃ suravandite || 8.78 ||
 
-khasattvaṃ sūkṣmacūrṇaṃ tu | pūrvakalkena saṃyutam |
+puṭayed gandhakenādāv | āmlaiś ca tadanantaram |  
+idaṃ dalānāṃ bījānāṃ | rasarājasya rañjane |  
+udghāṭe krāmaṇe yojyaṃ | piṣṭīstambhe viśeṣataḥ || 8.79 ||
 
-andhamūṣāgataṃ dhmātaṃ | saṃkaraṃ milati kṣaṇāt || (RA\_8.38)
+mañjiṣṭhākiṃśukarase | khadiraṃ raktacandanam |  
+karavīraṃ devadāruṃ | saralaṃ rajanīdvayam || 8.80 ||
 
-vāpitaṃ tāpyarasaka- | sasyakair daradena ca |
+anyāni raktapuṣpāṇi | piṣṭvā lākṣārasena tu |  
+tailaṃ vipācayed devi | tena bījāni rañjayet || 8.81 ||
 
-khasattvaṃ syānnibaddhaṃ ca | dṛḍhaṃ dhmātaṃ milettataḥ || (RA\_8.39)
+dviguṇe raktapuṣpāṇāṃ | raktapītagaṇasya ca |  
+kvāthe caturguṇe kṣīre | tailamekaṃ sureśvari || 8.82 ||
 
-rasoparasalohāni | sarvāṇyekatra dhāmayet |
+jyotiṣmatīkarañjākhya- | kaṭutumbīsamudbhavam |  
+pāṭalīpippalīkāma- | kākatuṇḍīrasānvitam || 8.83 ||
 
-anyonyaṃ dvaṃdvatāṃ yānti | dravanti salilaṃ yathā || (RA\_8.40)
+bhekaśūkarameṣāhi- | matsyakūrmajalaukasām |  
+vasayā caikayā yuktaṃ | ṣoḍaśāṃśaiḥ supeṣitaiḥ || 8.84 ||
 
-bījāni kalpitānyevaṃ | rañjitāni paraṃ śṛṇu || (RA\_8.41)
+bhūlatāmalamākṣīka- | dvaṃdvamelāpanauṣadhaiḥ |  
+pācitaṃ gālitaṃ caitat | sāraṇā tailamucyate || 8.85 ||
 
-ghanaṃ mākṣikacūrṇena | śulvacūrṇena rañjitam |
+rasatulyaṃ yathā bījaṃ | gataṃ garbhadrutiṃ priye |  
+vyāpakatvena sarve ca | samabhāgāstatheṣyate || 8.86 ||
 
-dvaṃdvitaṃ tāpyasattvena | rasarājasya rañjanam || (RA\_8.42)
+pakvaṃ śreṣṭhaṃ samaṃ garbhe | yaddravedrañjayec ca tam || 8.87 ||
 
-āraktavallīgomūtraḥ | bahudhā paribhāvitaiḥ |
+evamuktāni bījāni | jārayed viḍayogataḥ |  
+tan mam ācakṣva deveśi | kim anyac chrotum icchasi || 8.88 ||
 
-kunaṭīgandhapāṣāṇair | hemamākṣikahiṅgulaiḥ || (RA\_8.43)
-
-vāpitaṃ sevitaṃ rakta- | gaṇaiḥ snehair mṛtaṃ tataḥ |
-
-rañjanaṃ rasarājasya | tīkṣṇatāmrau viśeṣataḥ || (RA\_8.44)
-
-kevalaṃ vimalaṃ tāmraṃ | vāpitaṃ daradena ca |
-
-kurute triguṇaṃ jīrṇaṃ | lākṣābhaṃ nirmalaṃ rasam || (RA\_8.45)
-
-rasakaṃ dviguṇaṃ dattvā | tāmraṃ sudhmātamīśvari |
-
-kṛṣṇābhrakasya cūrṇaṃ ca | raktavargair muhuḥ puṭaiḥ || (RA\_8.46)
-
-tāpyena vā mṛtaṃ hema | triguṇena nivāpitam |
-
-bhāṇḍikāyāṃ tu rasakaṃ | tāpyasaindhavasaṃyutam || (RA\_8.47)
-
-indragopanibhaṃ yāvat | sarvaṃ dviguṇajāraṇāt |
-
-drutaṃ hemanibhaṃ sūtaṃ | kurute nātra saṃśayaḥ || (RA\_8.48)
-
-abhrakaṃ hema tāmraṃ ca | śilayā mākṣikeṇa ca |
-
-gairikeṇa ca mukhyena | rasakena ca rañjayet || (RA\_8.49)
-
-bījāni rañjitānyevaṃ | pakvabījānyataḥ śṛṇu || (RA\_8.50)
-
-mahārasānuparasān | tīkṣṇalohāni ca kṣipet |
-
-samāṃśaṃ samamākṣīkaṃ | gandhakāvāpayogataḥ || (RA\_8.51)
-
-śataśo vāpayed etat | akṣīṇaṃ sāvaśeṣitam |
-
-samāṃśaṃ rasarājasya | garbhe dravati niścitam || (RA\_8.52)
-
-tadetadviṣṭikāstambhe | jāraṇāyāṃ sureśvari |
-
-rañjane rasarājasya | sāraṇāyāṃ ca śasyate || (RA\_8.53)
-
-tadeva śataśo rakta- | gaṇaiḥ snehair niṣecitam |
-
-adhikaṃ śasyate teṣu | sahasrāṃśena vedhakṛt || (RA\_8.54)
-
-nirvyūḍhaṃ nāgavaṅgābhyāṃ | kriyāyāṃ hematārayoḥ |
-
-khasattvaṃ raviṇā yojyaṃ | dvaṃdvitaṃ syādrasāyane || (RA\_8.55)
-
-sasnehakṣārapañcāmlaiḥ | rasaistaistālakādibhiḥ |
-
-samadvitriguṇān tāmre | vāhayed vaṅgapannagān || (RA\_8.56)
-
-raktasnehaniṣiktaṃ tad | rasākṛṣṭiriti smṛtam || (RA\_8.57)
-
-mākṣikaṃ gandhapāṣāṇaṃ | haritālaṃ manaḥśilām |
-
-vaikrāntakaṃ kāntamukhyaṃ | sasyakaṃ vimalāñjanam |
-
-rasakaṃ vāpitaṃ śaśvac- | cūrṇitaṃ hemni vāhayet || (RA\_8.58)
-
-lohaparpaṭikātāpya- | kaṅkuṣṭhavimalābhrakaiḥ |
-
-mṛtaśulvaśilāsattva- | snuhyarkakṣīrahiṅgulaiḥ |
-
-nāgo nirjīvatāṃ yāti | puṭayogaiḥ punaḥ punaḥ || (RA\_8.59)
-
-rasatālakaśaṅkhābhra- | ciñcākṣāraistathā trapuḥ |
-
-mṛtaṃ nāgaṃ mṛtaṃ vaṅgaṃ | śulvaṃ tīkṣṇaṃ ca vā mṛtam |
-
-ekaikamuttame hemni | vāhayet suravandite || (RA\_8.60)
-
-nirutthe pannage hemni | nirvyūḍhe śataśo gaṇe |
-
-gorocanānibhaṃ dhāma | bhāskare tārasaṃnibham || (RA\_8.61)
-
-tīkṣṇābhrakaṃ ravisamaṃ | mākṣikaṃ dviguṇaṃ tathā |
-
-āvartitaṃ cūrṇitaṃ ca | māritaṃ saptabhiḥ puṭaiḥ || (RA\_8.62)
-
-vyūḍhe śataguṇe hemni | tadbījaṃ jārayet samam |
-
-candrārkapattralepena | śatabhāgena vedhayet || (RA\_8.63)
-
-ūrdhvādho mākṣikaṃ dattvā | śulvaṃ hemasamaṃ bhavet |
-
-evaṃ daśaguṇaṃ vyūḍhaṃ | bījaṃ kāraṇasaṃnibham || (RA\_8.64)
-
-rasakābhraṃ kāntatāmre | bhāgavṛddhyā dhamettataḥ |
-
-mākṣikeṇa hataṃ tac ca | bīje nirvāhayet priye || (RA\_8.65)
-
-dvātriṃśadguṇitaṃ hemni | nāgaṃ tāpyaṃ hataṃ vahet |
-
-triṃśadguṇaśilāvāpaṃ | nāgabījamudāhṛtam || (RA\_8.66)
-
-tāpyatālakavāpena | sattvaṃ pītābhrakasya tu |
-
-bīje nirvāhayed etat | yoṣāmṛṣṭasya vedhakam || (RA\_8.67)
-
-nāgaḥ karoti mṛdutāṃ | nirvyūḍhastāṃ ca raktatām |
-
-vāpitaṃ pītatāṃ tīkṣṇaṃ | kāntasthāṃ kālikāṃ viṣam || (RA\_8.68)
-
-hemabījamiti proktaṃ | tārabījamataḥ śṛṇu || (RA\_8.69)
-
-tīkṣṇābhratāpyavimala- | rasakaṃ samabhāgikam |
-
-vaṅgabhāgāstu catvāraḥ | sarvaṃ dhmātaṃ vicūrṇitam || (RA\_8.70)
-
-puṭena nihataṃ kāryaṃ | vyūḍhaṃ tāraṃ tu vedhayet |
-
-dvātriṃśatsadguṇaṃ tāre | vaṅge tāpyaṃ hataṃ vahet |
-
-triṃśadguṇāt tālavāpāt | vaṅgabījamudāhṛtam || (RA\_8.71)
-
-kuṭilaṃ vimalaṃ tīkṣṇaṃ | khasattvaṃ cāpi vāhayet |
-
-vaṅgābhraṃ tāpyasattvaṃ vā | tālamākṣikavāpataḥ |
-
-śuklapuṣpagaṇaiḥ sekaṃ | snehayuktaistu kārayet || (RA\_8.72)
-
-uktāni tārabījāni | bījānāṃ rañjanaṃ śṛṇu || (RA\_8.73)
-
-tīkṣṇamākṣikaśulvaṃ ca | nāgaṃ capalamāritam |
-
-sindūrasaṃnibhaṃ yāvat | tena bījāni rañjayet || (RA\_8.74)
-
-nidhāya kharpare nāgaṃ | brahmabījadalaiḥ saha |
-
-dagdhamagnimadho dattvā | vahnivarṇaṃ yadā bhavet || (RA\_8.75)
-
-vāsakena vibhītena | śākakiṃśukaśigrubhiḥ |
-
-koraṇḍakasya puṣpeṇa | bakulasyārjunasya ca || (RA\_8.76)
-
-ahimāreṇa nāginyā | kumāryā nāgakanyayā |
-
-śilayā ca triguṇayā | kvathitenājavāriṇā || (RA\_8.77)
-
-bhāvitaṃ kharparasthaṃ ca | plāvayitvā punaḥ punaḥ |
-
-saptabhirdivasair eva | māritaṃ suravandite || (RA\_8.78)
-
-puṭayed gandhakenādāv | āmlaiś ca tadanantaram |
-
-idaṃ dalānāṃ bījānāṃ | rasarājasya rañjane |
-
-udghāṭe krāmaṇe yojyaṃ | piṣṭīstambhe viśeṣataḥ || (RA\_8.79)
-
-mañjiṣṭhākiṃśukarase | khadiraṃ raktacandanam |
-
-karavīraṃ devadāruṃ | saralaṃ rajanīdvayam || (RA\_8.80)
-
-anyāni raktapuṣpāṇi | piṣṭvā lākṣārasena tu |
-
-tailaṃ vipācayed devi | tena bījāni rañjayet || (RA\_8.81)
-
-dviguṇe raktapuṣpāṇāṃ | raktapītagaṇasya ca |
-
-kvāthe caturguṇe kṣīre | tailamekaṃ sureśvari || (RA\_8.82)
-
-jyotiṣmatīkarañjākhya- | kaṭutumbīsamudbhavam |
-
-pāṭalīpippalīkāma- | kākatuṇḍīrasānvitam || (RA\_8.83)
-
-bhekaśūkarameṣāhi- | matsyakūrmajalaukasām |
-
-vasayā caikayā yuktaṃ | ṣoḍaśāṃśaiḥ supeṣitaiḥ || (RA\_8.84)
-
-bhūlatāmalamākṣīka- | dvaṃdvamelāpanauṣadhaiḥ |
-
-pācitaṃ gālitaṃ caitat | sāraṇā tailamucyate || (RA\_8.85)
-
-rasatulyaṃ yathā bījaṃ | gataṃ garbhadrutiṃ priye |
-
-vyāpakatvena sarve ca | samabhāgāstatheṣyate || (RA\_8.86)
-
-pakvaṃ śreṣṭhaṃ samaṃ garbhe | yaddravedrañjayec ca tam || (RA\_8.87)
-
-evamuktāni bījāni | jārayed viḍayogataḥ |
-
-tan mam ācakṣva deveśi | kim anyac chrotum icchasi || (RA\_8.88)
-
-## 9 \[Viḍakathana\]
+## 9 [Viḍakathana]
 
 śrīdevyuvāca
 
-bījānāṃ kalanaṃ proktaṃ | viśeṣeṇa ca sādhanam |
-
-jāryante tāni yaiḥ sūte | tān viḍān vaktumarhasi || (RA\_9.1)
+bījānāṃ kalanaṃ proktaṃ | viśeṣeṇa ca sādhanam |  
+jāryante tāni yaiḥ sūte | tān viḍān vaktumarhasi || 9.1 ||
 
 śrībhairava uvāca
 
-kāsīsaṃ saindhavaṃ kāṅkṣī | sauvīraṃ vyoṣagandhakam |
+kāsīsaṃ saindhavaṃ kāṅkṣī | sauvīraṃ vyoṣagandhakam |  
+sauvarcalaṃ sarjikā ca | mālatīnīrasambhavam |  
+śigrumūlarasaiḥ sikto | viḍo 'yaṃ sarvajāraṇaḥ || 9.2 ||
 
-sauvarcalaṃ sarjikā ca | mālatīnīrasambhavam |
+nirdagdhaṃ śaṅkhacūrṇaṃ tu | ravikṣīraśataplutam |  
+puṭitaṃ bahuśo devi | praśasto jāraṇāviḍaḥ || 9.3 ||
 
-śigrumūlarasaiḥ sikto | viḍo 'yaṃ sarvajāraṇaḥ || (RA\_9.2)
+śataśo vā plutaṃ cūrṇaṃ | gandhakasya gavāṃ jalaiḥ || 9.4 ||
 
-nirdagdhaṃ śaṅkhacūrṇaṃ tu | ravikṣīraśataplutam |
+nirdagdhaṃ śaṅkhacūrṇaṃ tu | śigrumūlāmbubhāvitam |  
+śataśo viṣasindhūttha- | saṃyutaṃ vaḍavāmukham || 9.5 ||
 
-puṭitaṃ bahuśo devi | praśasto jāraṇāviḍaḥ || (RA\_9.3)
+ṭaṅkaṇaṃ śataśo devi | bhāvayet kiṃśukadravaiḥ |  
+viḍo vahnimukhākhyo 'yaṃ | lohānāṃ jāraṇe priye || 9.6 ||
 
-śataśo vā plutaṃ cūrṇaṃ | gandhakasya gavāṃ jalaiḥ || (RA\_9.4)
+cūlikā gandhapāṣāṇaḥ | kāntasya ca mukhaṃ priye |  
+ekaikameva paryāptaṃ | lauhacūrṇasya jāraṇe || 9.7 ||
 
-nirdagdhaṃ śaṅkhacūrṇaṃ tu | śigrumūlāmbubhāvitam |
+gandhatālakasindhūtthaṃ | cūlīṭaṅkaṇabhūkhagam |  
+kṣārairmūtraiś ca vipaced | ayaṃ jvālāmukho viḍaḥ || 9.8 ||
 
-śataśo viṣasindhūttha- | saṃyutaṃ vaḍavāmukham || (RA\_9.5)
+ekaviṃśatiparyāyaṃ | devadālīdaladravaiḥ |  
+bhāvito niculakṣāraḥ | sarvasattvāni jārayet || 9.9 ||
 
-ṭaṅkaṇaṃ śataśo devi | bhāvayet kiṃśukadravaiḥ |
+vāstukair aṇḍakadalī- | devadālīpunarnavam |  
+vāsā palāśaniculaṃ | tilakāñcanamākṣikam || 9.10 ||
 
-viḍo vahnimukhākhyo 'yaṃ | lohānāṃ jāraṇe priye || (RA\_9.6)
+sarvāṅgaṃ khaṇḍaśaśchinnaṃ | nātiśuṣkaṃ śilātale |  
+dagdhakāṇḍais tilānāṃ tu | pañcāṅgaṃ mūlakasya ca || 9.11 ||
 
-cūlikā gandhapāṣāṇaḥ | kāntasya ca mukhaṃ priye |
+plāvayen mūtravargeṇa | jalaṃ tasmāt parisrutam |  
+lohapātre pacedyantre | haṃsapāke 'gnimānavit || 9.12 ||
 
-ekaikameva paryāptaṃ | lauhacūrṇasya jāraṇe || (RA\_9.7)
+bāṣpāṇāṃ budbudānāṃ ca | bahūnāmudgamo yadā |  
+tadā kāsīsasaurāṣṭrī- | kṣāratrayakaṭutrayam || 9.13 ||
 
-gandhatālakasindhūtthaṃ | cūlīṭaṅkaṇabhūkhagam |
+gandhakaṃ ca sitaṃ hiṅgu- | lavaṇāni ca ṣaṭ tathā |  
+eṣāṃ cūrṇaṃ kṣipedeṣa | lohasampuṭamadhyagaḥ |  
+saptāhaṃ bhūgataḥ paścād | dhānyasthaḥ pravaro viḍaḥ || 9.14 ||
 
-kṣārairmūtraiś ca vipaced | ayaṃ jvālāmukho viḍaḥ || (RA\_9.8)
+jambīrāmlena pacanaṃ | śigrumūladraveṇa ca |  
+cūlikāgandhakāsiktau | dvau viḍau śataśaḥ kramāt || 9.15 ||
 
-ekaviṃśatiparyāyaṃ | devadālīdaladravaiḥ |
+koṣātakīdalarasaiḥ | kṣārair vā niculodbhavaiḥ |  
+devadālīśivābījaṃ | guñjāsaindhavaṭaṅkaṇam |  
+bhāvayed amlavargeṇa | viḍo 'yaṃ hemajāraṇaḥ || 9.16 ||
 
-bhāvito niculakṣāraḥ | sarvasattvāni jārayet || (RA\_9.9)
+mūlakārdrakacitrāṇāṃ | kṣārair gomūtragālitaiḥ |  
+gandhakaḥ śataśo bhāvyo | viḍo 'yaṃ hemajāraṇe || 9.17 ||
 
-vāstukair aṇḍakadalī- | devadālīpunarnavam |
+haritālaśilākṣāro | lavaṇaṃ śaṅkhaśuktikā |  
+haṃsapākavipakvo 'yaṃ | viḍaḥ syād dhemajāraṇe || 9.18 ||
 
-vāsā palāśaniculaṃ | tilakāñcanamākṣikam || (RA\_9.10)
+evaṃ saṃgṛhya sambhārān | rasakarma samācaret |  
+tan mam ācakṣva deveśi | kim anyac chrotum icchasi || 9.19 ||
 
-sarvāṅgaṃ khaṇḍaśaśchinnaṃ | nātiśuṣkaṃ śilātale |
-
-dagdhakāṇḍais tilānāṃ tu | pañcāṅgaṃ mūlakasya ca || (RA\_9.11)
-
-plāvayen mūtravargeṇa | jalaṃ tasmāt parisrutam |
-
-lohapātre pacedyantre | haṃsapāke 'gnimānavit || (RA\_9.12)
-
-bāṣpāṇāṃ budbudānāṃ ca | bahūnāmudgamo yadā |
-
-tadā kāsīsasaurāṣṭrī- | kṣāratrayakaṭutrayam || (RA\_9.13)
-
-gandhakaṃ ca sitaṃ hiṅgu- | lavaṇāni ca ṣaṭ tathā |
-
-eṣāṃ cūrṇaṃ kṣipedeṣa | lohasampuṭamadhyagaḥ |
-
-saptāhaṃ bhūgataḥ paścād | dhānyasthaḥ pravaro viḍaḥ || (RA\_9.14)
-
-jambīrāmlena pacanaṃ | śigrumūladraveṇa ca |
-
-cūlikāgandhakāsiktau | dvau viḍau śataśaḥ kramāt || (RA\_9.15)
-
-koṣātakīdalarasaiḥ | kṣārair vā niculodbhavaiḥ |
-
-devadālīśivābījaṃ | guñjāsaindhavaṭaṅkaṇam |
-
-bhāvayed amlavargeṇa | viḍo 'yaṃ hemajāraṇaḥ || (RA\_9.16)
-
-mūlakārdrakacitrāṇāṃ | kṣārair gomūtragālitaiḥ |
-
-gandhakaḥ śataśo bhāvyo | viḍo 'yaṃ hemajāraṇe || (RA\_9.17)
-
-haritālaśilākṣāro | lavaṇaṃ śaṅkhaśuktikā |
-
-haṃsapākavipakvo 'yaṃ | viḍaḥ syād dhemajāraṇe || (RA\_9.18)
-
-evaṃ saṃgṛhya sambhārān | rasakarma samācaret |
-
-tan mam ācakṣva deveśi | kim anyac chrotum icchasi || (RA\_9.19)
-
-## 10 \[Rasaśodhana\]
+## 10 [Rasaśodhana]
 
 śrīdevyuvāca
 
-rasasya lakṣaṇaṃ kiṃvā | rasakarma ca kīdṛśam |
-
-tanna jānāmi deveśa | vaktumarhasi tattvataḥ || (RA\_10.1)
+rasasya lakṣaṇaṃ kiṃvā | rasakarma ca kīdṛśam |  
+tanna jānāmi deveśa | vaktumarhasi tattvataḥ || 10.1 ||
 
 śrībhairava uvāca
 
-prāgevoktā rasotpattis | tallakṣaṇam ataḥ śṛṇu || (RA\_10.2)
+prāgevoktā rasotpattis | tallakṣaṇam ataḥ śṛṇu || 10.2 ||
 
-tasya nāmasahasrāṇi | ayutānyarbudāni ca |
+tasya nāmasahasrāṇi | ayutānyarbudāni ca |  
+śakyate na mayā vaktuṃ | saṃkṣepāt kathyate śṛṇu || 10.3 ||
 
-śakyate na mayā vaktuṃ | saṃkṣepāt kathyate śṛṇu || (RA\_10.3)
+raso rasendraḥ sūtaś ca | pāradaścātha miśrakaḥ || 10.4 ||
 
-raso rasendraḥ sūtaś ca | pāradaścātha miśrakaḥ || (RA\_10.4)
+rasaṃ siddharasaṃ vidyāt | siddhakṣetrasamāśrayam |  
+nāśayet sakalān rogān | valīpalitam eva saḥ || 10.5 ||
 
-rasaṃ siddharasaṃ vidyāt | siddhakṣetrasamāśrayam |
+dehalohakaraṃ śuddhaṃ | rasendramadhunā śṛṇu |  
+śarīre hemni kartā ca | jāraṇe sāraṇāsu ca || 10.6 ||
 
-nāśayet sakalān rogān | valīpalitam eva saḥ || (RA\_10.5)
+īṣatpītaś ca rūkṣāṅgo | doṣayuktaś ca sūtakaḥ || 10.7 ||
 
-dehalohakaraṃ śuddhaṃ | rasendramadhunā śṛṇu |
+yo bāhyābhyantare śveto | bahulaṃ kañcukāvṛtaḥ |  
+taṃ vidyāt pāradaṃ devi | tārakarmaṇi yojayet ||
 
-śarīre hemni kartā ca | jāraṇe sāraṇāsu ca || (RA\_10.6)
+yathā kāñjikasaṃsparśāt | kṣīrabhāṇḍaṃ vinaśyati |  
+tathā hema śarīraṃ ca | pāradena vinaśyati || 10.8 ||
 
-īṣatpītaś ca rūkṣāṅgo | doṣayuktaś ca sūtakaḥ || (RA\_10.7)
+mayūrapattrikābhāsaṃ | miśrakaṃ ca vidurbudhāḥ |  
+dhūmravarṇaṃ rasaṃ dṛṣṭvā | viśeṣeṇopalabhyate |  
+miśrakaṃ tu vijānīyād | udvāhakarmakārakam || 10.9 ||
 
-yo bāhyābhyantare śveto | bahulaṃ kañcukāvṛtaḥ |
+evaṃ pañcavidhā devi | rasabhedā nirūpitāḥ || 10.10 ||
 
-taṃ vidyāt pāradaṃ devi | tārakarmaṇi yojayet || (RA\_10.8:1)
+svedanaṃ mardanaṃ caiva | cāraṇaṃ jāraṇaṃ tathā |  
+drāvaṇaṃ rañjanaṃ caiva | sāraṇaṃ krāmaṇaṃ kramāt |  
+iti yo vetti tattvena | tasya sidhyati sūtakaḥ || 10.11 ||
 
-yathā kāñjikasaṃsparśāt | kṣīrabhāṇḍaṃ vinaśyati |
+tīvratvaṃ jāyate svedāt | amalatvaṃ ca mardanāt |  
+cāraṇena balaṃ kuryāt | jāraṇādbandhanaṃ bhavet || 10.12 ||
 
-tathā hema śarīraṃ ca | pāradena vinaśyati || (RA\_10.8:2)
+ekatvaṃ drāvaṇāt tasya | raktatvaṃ raktakāñjanāt |  
+vyāpitvaṃ sāraṇāt tasya | krāmitvaṃ krāmaṇāttathā || 10.13 ||
 
-mayūrapattrikābhāsaṃ | miśrakaṃ ca vidurbudhāḥ |
+malago malarūpeṇa | tvarito haṃsago bhavet |  
+malago malarūpeṇa | sadhūmo dhūmago bhavet || 10.14 ||
 
-dhūmravarṇaṃ rasaṃ dṛṣṭvā | viśeṣeṇopalabhyate |
+anyā jīvagatirdevi | jīvo 'ṇḍādiva niṣkramet |  
+sa tāvajjīvayejjīvaṃ | tena jīvo rasaḥ smṛtaḥ || 10.15 ||
 
-miśrakaṃ tu vijānīyād | udvāhakarmakārakam || (RA\_10.9)
+catuṣṭayī gatistasya | nipuṇena tu labhyate |  
+catasro gatayo dṛśyā | adṛśyā pañcamī gatiḥ || 10.16 ||
 
-evaṃ pañcavidhā devi | rasabhedā nirūpitāḥ || (RA\_10.10)
+mantradhyānādinā tasya | kṣīyate pañcamī gatiḥ || 10.17 ||
 
-svedanaṃ mardanaṃ caiva | cāraṇaṃ jāraṇaṃ tathā |
+dhūmaściṭiciṭiścaiva | maṇḍūkaplutireva ca |  
+akampaś ca vikampaś ca | pañcāvasthā rasasya tu || 10.18 ||
 
-drāvaṇaṃ rañjanaṃ caiva | sāraṇaṃ krāmaṇaṃ kramāt |
+mathyamānasya kalkena | sambhaveddhi gatitrayam |  
+jale gatirmalagatiḥ | punar haṃsagatistataḥ || 10.19 ||
 
-iti yo vetti tattvena | tasya sidhyati sūtakaḥ || (RA\_10.11)
+hema dattvā tataḥ śuddhaṃ | tat tu stambhen niyāmake |  
+niyāmakagaṇauṣadhyā | rasaṃ dattvā vipācayet || 10.20 ||
 
-tīvratvaṃ jāyate svedāt | amalatvaṃ ca mardanāt |
+niyamito na prayāti | tathā dhūmagatiṃ śive || 10.21 ||
 
-cāraṇena balaṃ kuryāt | jāraṇādbandhanaṃ bhavet || (RA\_10.12)
+kaṇikācālarahito | budbudaiścāpavarjitaḥ |  
+niyamito bhavatyeṣa | cullikāgnisahastathā || 10.22 ||
 
-ekatvaṃ drāvaṇāt tasya | raktatvaṃ raktakāñjanāt |
+aniyamya yadā sūtaṃ | jārayet kāñjikāśaye |  
+jāyate niścitaṃ bhadre | tadā tasya gatitrayam || 10.23 ||
 
-vyāpitvaṃ sāraṇāt tasya | krāmitvaṃ krāmaṇāttathā || (RA\_10.13)
+dolāsvedena cāvaśyaṃ | svedito hi dinatrayam |  
+vasubhaṇṭādibhirdevi | rasarājo na hīyate || 10.24 ||
 
-malago malarūpeṇa | tvarito haṃsago bhavet |
+akṣīṇaṃ tu rasaṃ dṛṣṭvā | dadyādvyomādikaṃ tataḥ |  
+svedanaṃ ca tataḥ karma | dīyamānasya mardanam || 10.25 ||
 
-malago malarūpeṇa | sadhūmo dhūmago bhavet || (RA\_10.14)
+rasāliṅgita āhāraḥ | piṣṭiketyabhidhīyate |  
+taddrutaṃ rasagarbhe tu | jāraṇaṃ parikīrtitam || 10.26 ||
 
-anyā jīvagatirdevi | jīvo 'ṇḍādiva niṣkramet |
+jāraṇā tatsamākhyātā | tadevaṃ copalabhyate |  
+jīrṇānte rañjanaṃ kāryaṃ | raktavargagaṇena ca || 10.27 ||
 
-sa tāvajjīvayejjīvaṃ | tena jīvo rasaḥ smṛtaḥ || (RA\_10.15)
+jīrṇaṃ jīrṇaṃ tu saṃraktaṃ | samahemnā tu sārayet |  
+sāraṇāyantrayogena | badhyate sārito rasaḥ || 10.28 ||
 
-catuṣṭayī gatistasya | nipuṇena tu labhyate |
+sāritaḥ sāritaścaiva | yathā bhavati sūtakaḥ |  
+krāmaṇena samāyuktaṃ | taṃ ca vedhe niyojayet || 10.29 ||
 
-catasro gatayo dṛśyā | adṛśyā pañcamī gatiḥ || (RA\_10.16)
+āroṭaḥ pārado brahmā | mūrchitas tu janārdanaḥ |  
+baddhas tu rudrarūpaḥ syāt | karmayogabalādrasaḥ || 10.30 ||
 
-mantradhyānādinā tasya | kṣīyate pañcamī gatiḥ || (RA\_10.17)
+śṛṇu devi pravakṣyāmi | karmayogasya vistaram || 10.31 ||
 
-dhūmaściṭiciṭiścaiva | maṇḍūkaplutireva ca |
+pāradasya trayo doṣā | viṣaṃ vahnirmalas tathā |  
+viṣeṇa saviṣaṃ vidyāt | vahnau kuṣṭhī bhavennaraḥ |  
+malenodararogī syāt | mriyate ca rasāyane || 10.32 ||
 
-akampaś ca vikampaś ca | pañcāvasthā rasasya tu || (RA\_10.18)
+ṣaṭtruṭyaścaikalikṣā syāt | ṣaḍlikṣā yūka eva ca |  
+ṣaḍyūkāstu rajaḥsaṃjñāḥ | kathitāstava suvrate || 10.33 ||
 
-mathyamānasya kalkena | sambhaveddhi gatitrayam |
+ṣaḍrajaḥ sarṣapaḥ sākṣāt | siddhārthaḥ sa ca kīrtitaḥ |  
+ṣaṭsiddhārthāś ca deveśi | yavastvekaḥ prakīrtitaḥ || 10.34 ||
 
-jale gatirmalagatiḥ | punar haṃsagatistataḥ || (RA\_10.19)
+ṣaḍyavair ekaguñjā syāt | ṣaḍguñjāścaikamāṣakaḥ |  
+māṣā dvādaśa tolaḥ syāt | aṣṭau tolāḥ palaṃ bhavet || 10.35 ||
 
-hema dattvā tataḥ śuddhaṃ | tat tu stambhen niyāmake |
+dvātriṃśatpalakaṃ devi | śubhaṃ tu parikīrtitam |  
+śubhasya tu sahasre dve | bhāra ekaḥ prakīrtitaḥ || 10.36 ||
 
-niyāmakagaṇauṣadhyā | rasaṃ dattvā vipācayet || (RA\_10.20)
+dve sahasre palānāṃ tu | sahasraṃ śatameva vā |  
+aṣṭāviṃśat palānāṃ tu | daśa pañcakameva vā || 10.37 ||
 
-niyamito na prayāti | tathā dhūmagatiṃ śive || (RA\_10.21)
+palārdhenaiva saṃskāraḥ | kartavyaḥ sūtakasya tu || 10.38 ||
 
-kaṇikācālarahito | budbudaiścāpavarjitaḥ |
+mahābalā nāgabalā | meghanādā punarnavā |  
+meṣaśṛṅgī ca tatsāraiḥ | navasārasamanvitam |  
+pāradaṃ devadeveśi | svedayed divasatrayam || 10.39 ||
 
-niyamito bhavatyeṣa | cullikāgnisahastathā || (RA\_10.22)
+girikarṇī ca mīnākṣī | sahadevī punarnavā |  
+uragā triphalā kāntā | laghuparṇī śatāvarī || 10.40 ||
 
-aniyamya yadā sūtaṃ | jārayet kāñjikāśaye |
+tuṣavarje tu dhānyāmle | sarvaṃ saṃkṣubhya nikṣipet |  
+ekādaśaguṇe 'mle 'smin | ṣoḍaśāṃśair vimarditam || 10.41 ||
 
-jāyate niścitaṃ bhadre | tadā tasya gatitrayam || (RA\_10.23)
+āsurīlavaṇavyoṣa- | citrakārdrakamūlakaiḥ |  
+dolāyāṃ svedayed devi | tridinaṃ mṛdunāgninā || 10.42 ||
 
-dolāsvedena cāvaśyaṃ | svedito hi dinatrayam |
+aṅkolas tu viṣaṃ hanti | vahnimāragvadhaḥ priye |  
+citrakas tu malaṃ hanyāt | kumārī saptakañcukam || 10.43 ||
 
-vasubhaṇṭādibhirdevi | rasarājo na hīyate || (RA\_10.24)
+tasmād ebhiḥ samopetair | mardayet pātayed budhaḥ || 10.44 ||
 
-akṣīṇaṃ tu rasaṃ dṛṣṭvā | dadyādvyomādikaṃ tataḥ |
+vidyādhareṇa yantreṇa | bhāvayed doṣavarjitam |  
+tatastriguṇavastrasthaṃ | taṃ rasaṃ devi gālitam || 10.45 ||
 
-svedanaṃ ca tataḥ karma | dīyamānasya mardanam || (RA\_10.25)
+triphalāvahnimūlatvāt | gṛhakanyārasānvitam |  
+nirudgāre tu pāṣāṇe | mardayet pātayet punaḥ || 10.46 ||
 
-rasāliṅgita āhāraḥ | piṣṭiketyabhidhīyate |
+dhūmasāraguḍavyoṣa- | rajanīsitasarṣapaiḥ |  
+iṣṭikākāñjikorṇābhiḥ | tridinaṃ mardayet tataḥ || 10.47 ||
 
-taddrutaṃ rasagarbhe tu | jāraṇaṃ parikīrtitam || (RA\_10.26)
+nirmalo jāyate sūtaḥ | matprabhāvaṃ prakāśayet || 10.48 ||
 
-jāraṇā tatsamākhyātā | tadevaṃ copalabhyate |
+vāsakena vibhītena | mardayet pātayet punaḥ |  
+nāgavaṅgādikā doṣā | yānti nāśam upādhijāḥ || 10.49 ||
 
-jīrṇānte rañjanaṃ kāryaṃ | raktavargagaṇena ca || (RA\_10.27)
+saptavāraṃ kākamācyā | gatadoṣaṃ vimardayet |  
+pātayet saptavāraṃ ca | giridoṣaṃ tyajedrasaḥ || 10.50 ||
 
-jīrṇaṃ jīrṇaṃ tu saṃraktaṃ | samahemnā tu sārayet |
+kṣetradoṣaṃ tyajeddevi | gokarṇarasamūrchitaḥ || 10.51 ||
 
-sāraṇāyantrayogena | badhyate sārito rasaḥ || (RA\_10.28)
+kārpāsapattraniryāse | svinnas trikaṭukānvite |  
+saptakañcukanirmuktaḥ | saptāhājjāyate rasaḥ || 10.52 ||
 
-sāritaḥ sāritaścaiva | yathā bhavati sūtakaḥ |
+kākamācī jayā brāhmī | gāṅgerī raktacitrakaḥ |  
+maṇḍūkī mudgaparṇī ca | śṛṅgaveraṃ rasāṅkuśaḥ || 10.53 ||
 
-krāmaṇena samāyuktaṃ | taṃ ca vedhe niyojayet || (RA\_10.29)
+devadālī śaṅkhapuṣpī | kākajaṅghā śatāvarī |  
+kumārī bhṛṅgarājaś ca | nirguṇḍī grīṣmasundaraḥ || 10.54 ||
 
-āroṭaḥ pārado brahmā | mūrchitas tu janārdanaḥ |
+śūlinī śūrpaparṇī ca | gojihvā kṣīrakañcukaḥ |  
+tadrasair marditaḥ pātyaḥ | saptadhā nirmalo bhavet || 10.55 ||
 
-baddhas tu rudrarūpaḥ syāt | karmayogabalādrasaḥ || (RA\_10.30)
+tāmreṇa piṣṭikāṃ kṛtvā | pātayed ūrdhvapātane |  
+vaṅganāgau parityajya | śuddho bhavati sūtakaḥ || 10.56 ||
 
-śṛṇu devi pravakṣyāmi | karmayogasya vistaram || (RA\_10.31)
+marditas triphalāśigru- | rājikāpaṭucitrakaiḥ |  
+ūrdhvabhāṇḍagataḥ pācyaḥ | pradīptair upalair adhaḥ || 10.57 ||
 
-pāradasya trayo doṣā | viṣaṃ vahnirmalas tathā |
+sṛṣṭyambujanirodhena | labdhaprāyo bhavedrasaḥ |  
+karkoṭīkañcukībimbī- | sarpākṣyambujasaṃyutam || 10.58 ||
 
-viṣeṇa saviṣaṃ vidyāt | vahnau kuṣṭhī bhavennaraḥ |
+rasaṃ niyāmake dadyāt | tejasvī nirmalo bhavet |  
+evaṃ viśodhitaḥ sūto | bhadrāṣṭāṃśaviśoṣitaḥ || 10.59 ||
 
-malenodararogī syāt | mriyate ca rasāyane || (RA\_10.32)
+kṣudrāmlalavaṇakṣāra- | bhūkhagoṣaṇaśigrubhiḥ |  
+rājikāṭaṅkaṇayutair | āranāle dinatrayam |  
+svedanāddīpito devi | grāsārthī jāyate rasaḥ || 10.60 ||
 
-ṣaṭtruṭyaścaikalikṣā syāt | ṣaḍlikṣā yūka eva ca |
+vyomasattvādibījāni | rasajāraṇaśodhane |  
+tan mam ācakṣva deveśi | kim anyac chrotum icchasi || 10.61 ||
 
-ṣaḍyūkāstu rajaḥsaṃjñāḥ | kathitāstava suvrate || (RA\_10.33)
-
-ṣaḍrajaḥ sarṣapaḥ sākṣāt | siddhārthaḥ sa ca kīrtitaḥ |
-
-ṣaṭsiddhārthāś ca deveśi | yavastvekaḥ prakīrtitaḥ || (RA\_10.34)
-
-ṣaḍyavair ekaguñjā syāt | ṣaḍguñjāścaikamāṣakaḥ |
-
-māṣā dvādaśa tolaḥ syāt | aṣṭau tolāḥ palaṃ bhavet || (RA\_10.35)
-
-dvātriṃśatpalakaṃ devi | śubhaṃ tu parikīrtitam |
-
-śubhasya tu sahasre dve | bhāra ekaḥ prakīrtitaḥ || (RA\_10.36)
-
-dve sahasre palānāṃ tu | sahasraṃ śatameva vā |
-
-aṣṭāviṃśat palānāṃ tu | daśa pañcakameva vā || (RA\_10.37)
-
-palārdhenaiva saṃskāraḥ | kartavyaḥ sūtakasya tu || (RA\_10.38)
-
-mahābalā nāgabalā | meghanādā punarnavā |
-
-meṣaśṛṅgī ca tatsāraiḥ | navasārasamanvitam |
-
-pāradaṃ devadeveśi | svedayed divasatrayam || (RA\_10.39)
-
-girikarṇī ca mīnākṣī | sahadevī punarnavā |
-
-uragā triphalā kāntā | laghuparṇī śatāvarī || (RA\_10.40)
-
-tuṣavarje tu dhānyāmle | sarvaṃ saṃkṣubhya nikṣipet |
-
-ekādaśaguṇe 'mle 'smin | ṣoḍaśāṃśair vimarditam || (RA\_10.41)
-
-āsurīlavaṇavyoṣa- | citrakārdrakamūlakaiḥ |
-
-dolāyāṃ svedayed devi | tridinaṃ mṛdunāgninā || (RA\_10.42)
-
-aṅkolas tu viṣaṃ hanti | vahnimāragvadhaḥ priye |
-
-citrakas tu malaṃ hanyāt | kumārī saptakañcukam || (RA\_10.43)
-
-tasmād ebhiḥ samopetair | mardayet pātayed budhaḥ || (RA\_10.44)
-
-vidyādhareṇa yantreṇa | bhāvayed doṣavarjitam |
-
-tatastriguṇavastrasthaṃ | taṃ rasaṃ devi gālitam || (RA\_10.45)
-
-triphalāvahnimūlatvāt | gṛhakanyārasānvitam |
-
-nirudgāre tu pāṣāṇe | mardayet pātayet punaḥ || (RA\_10.46)
-
-dhūmasāraguḍavyoṣa- | rajanīsitasarṣapaiḥ |
-
-iṣṭikākāñjikorṇābhiḥ | tridinaṃ mardayet tataḥ || (RA\_10.47)
-
-nirmalo jāyate sūtaḥ | matprabhāvaṃ prakāśayet || (RA\_10.48)
-
-vāsakena vibhītena | mardayet pātayet punaḥ |
-
-nāgavaṅgādikā doṣā | yānti nāśam upādhijāḥ || (RA\_10.49)
-
-saptavāraṃ kākamācyā | gatadoṣaṃ vimardayet |
-
-pātayet saptavāraṃ ca | giridoṣaṃ tyajedrasaḥ || (RA\_10.50)
-
-kṣetradoṣaṃ tyajeddevi | gokarṇarasamūrchitaḥ || (RA\_10.51)
-
-kārpāsapattraniryāse | svinnas trikaṭukānvite |
-
-saptakañcukanirmuktaḥ | saptāhājjāyate rasaḥ || (RA\_10.52)
-
-kākamācī jayā brāhmī | gāṅgerī raktacitrakaḥ |
-
-maṇḍūkī mudgaparṇī ca | śṛṅgaveraṃ rasāṅkuśaḥ || (RA\_10.53)
-
-devadālī śaṅkhapuṣpī | kākajaṅghā śatāvarī |
-
-kumārī bhṛṅgarājaś ca | nirguṇḍī grīṣmasundaraḥ || (RA\_10.54)
-
-śūlinī śūrpaparṇī ca | gojihvā kṣīrakañcukaḥ |
-
-tadrasair marditaḥ pātyaḥ | saptadhā nirmalo bhavet || (RA\_10.55)
-
-tāmreṇa piṣṭikāṃ kṛtvā | pātayed ūrdhvapātane |
-
-vaṅganāgau parityajya | śuddho bhavati sūtakaḥ || (RA\_10.56)
-
-marditas triphalāśigru- | rājikāpaṭucitrakaiḥ |
-
-ūrdhvabhāṇḍagataḥ pācyaḥ | pradīptair upalair adhaḥ || (RA\_10.57)
-
-sṛṣṭyambujanirodhena | labdhaprāyo bhavedrasaḥ |
-
-karkoṭīkañcukībimbī- | sarpākṣyambujasaṃyutam || (RA\_10.58)
-
-rasaṃ niyāmake dadyāt | tejasvī nirmalo bhavet |
-
-evaṃ viśodhitaḥ sūto | bhadrāṣṭāṃśaviśoṣitaḥ || (RA\_10.59)
-
-kṣudrāmlalavaṇakṣāra- | bhūkhagoṣaṇaśigrubhiḥ |
-
-rājikāṭaṅkaṇayutair | āranāle dinatrayam |
-
-svedanāddīpito devi | grāsārthī jāyate rasaḥ || (RA\_10.60)
-
-vyomasattvādibījāni | rasajāraṇaśodhane |
-
-tan mam ācakṣva deveśi | kim anyac chrotum icchasi || (RA\_10.61)
-
-## 11 \[Bālajāraṇa\]
+## 11 [Bālajāraṇa]
 
 śrīdevyuvāca
 
-lakṣaṇaṃ śodhanaṃ caiva | pāradasya śrutaṃ mayā |
-
-cāraṇaṃ jāraṇaṃ caiva | śrotumicchāmi bhairava || (RA\_11.1)
+lakṣaṇaṃ śodhanaṃ caiva | pāradasya śrutaṃ mayā |  
+cāraṇaṃ jāraṇaṃ caiva | śrotumicchāmi bhairava || 11.1 ||
 
 śrībhairava uvāca
 
-sarvapāpakṣaye jāte | prāpyate rasajāraṇā |
+sarvapāpakṣaye jāte | prāpyate rasajāraṇā |  
+tatprāptau prāptameva syād | vijñānaṃ muktikāraṇam || 11.2 ||
 
-tatprāptau prāptameva syād | vijñānaṃ muktikāraṇam || (RA\_11.2)
+mokṣābhivyañjakaṃ devi | jāraṇaṃ sādhakasya tu |  
+yāvanna jāryate sūtaḥ | tāvat tu na ca nirvṛtiḥ || 11.3 ||
 
-mokṣābhivyañjakaṃ devi | jāraṇaṃ sādhakasya tu |
+khallas tu pīṭhikā devi | rasendro liṅgamucyate |  
+mardanaṃ vandanaṃ tasya | grāsaḥ pūjā vidhīyate || 11.4 ||
 
-yāvanna jāryate sūtaḥ | tāvat tu na ca nirvṛtiḥ || (RA\_11.3)
+yāvad dināni vahnistho | jāryate dhāryate rasaḥ |  
+tāvadyugasahasrāṇi | śivaloke mahīyate || 11.5 ||
 
-khallas tu pīṭhikā devi | rasendro liṅgamucyate |
+dinamekaṃ rasendrasya | yo dadāti hutāśanam |  
+dravanti tasya pāpāni | kurvannapi na lipyate || 11.6 ||
 
-mardanaṃ vandanaṃ tasya | grāsaḥ pūjā vidhīyate || (RA\_11.4)
+jāraṇā dvividhā bāla- | jāraṇā baddhajāraṇā |  
+tatrādau parameśāni | vakṣyate bālajāraṇā || 11.7 ||
 
-yāvad dināni vahnistho | jāryate dhāryate rasaḥ |
+gaganaṃ jārayed ādau | sarvasattvamataḥ param |  
+tato mākṣikaśuddhaṃ ca | suvarṇaṃ tadanantaram || 11.8 ||
 
-tāvadyugasahasrāṇi | śivaloke mahīyate || (RA\_11.5)
+garbhasthaṃ drāvayitvā tu | tato bāhyadrutiṃ dravet |  
+sitaṃ sitena dravyeṇa | raktaṃ raktena rañjayet || 11.9 ||
 
-dinamekaṃ rasendrasya | yo dadāti hutāśanam |
+sāraṇaṃ krāmaṇaṃ jñātvā | tato vedhaṃ prayojayet || 11.10 ||
 
-dravanti tasya pāpāni | kurvannapi na lipyate || (RA\_11.6)
+oṃ namo 'mṛtalohāya parāmṛtarasodbhavāya huṃ svāhā || 11.11 ||
 
-jāraṇā dvividhā bāla- | jāraṇā baddhajāraṇā |
+sarvasattvopakārāya | bhagavan tvadanujñayā |  
+jāraṇaṃ kartumicchāmi | grāsaṃ gṛhṇa mama prabho || 11.12 ||
 
-tatrādau parameśāni | vakṣyate bālajāraṇā || (RA\_11.7)
+kuruṣveti śivenoktaṃ | grāhyameva subuddhinā || 11.13 ||
 
-gaganaṃ jārayed ādau | sarvasattvamataḥ param |
+śṛṇu devi pravakṣyāmi | vyomajāraṇam uttamam |  
+pattrābhrajāraṇaṃ sattva- | jāraṇaṃ ceti taddvidhā || 11.14 ||
 
-tato mākṣikaśuddhaṃ ca | suvarṇaṃ tadanantaram || (RA\_11.8)
+nirmukhaṃ samukhaṃ caiva | vāsanāmukhameva ca |  
+ekaikaṃ trividhaṃ tac ca | tad vakṣyāmy ānupūrvaśaḥ || 11.15 ||
 
-garbhasthaṃ drāvayitvā tu | tato bāhyadrutiṃ dravet |
+vaikrāntavajrasaṃsparśād | divyauṣadhibalena vā |  
+nirmukho bhakṣayed devi | kṣaṇena gaganaṃ rasaḥ || 11.16 ||
 
-sitaṃ sitena dravyeṇa | raktaṃ raktena rañjayet || (RA\_11.9)
+hemakarmaṇi hemaiva | tāre tāro mukhaṃ bhavet || 11.17 ||
 
-sāraṇaṃ krāmaṇaṃ jñātvā | tato vedhaṃ prayojayet || (RA\_11.10)
+taptakhallakṛtā piṣṭiḥ | ślakṣṇam alpālpamabhrakam |  
+amlavetasajambīra- | bījapūrāmlabhūkhagaiḥ |  
+marditaṃ carate devi | seyaṃ samukhajāraṇā || 11.18 ||
 
-oṃ namo 'mṛtalohāya parāmṛtarasodbhavāya huṃ svāhā || Ras\_11.11 ||
+kṣāratrayaṃ pañcapaṭu | kākṣīkāsīsagandhakam |  
+mākṣikaṃ cāmlasaṃyuktaṃ | tāmrapātre tu jārayet || 11.19 ||
 
-sarvasattvopakārāya | bhagavan tvadanujñayā |
+etaccābhiṣavād divyaṃ | kārayitvā vicakṣaṇaḥ |  
+jāraṇārthaṃ ca bījānāṃ | vajrāṇāṃ ca viśeṣataḥ || 11.20 ||
 
-jāraṇaṃ kartumicchāmi | grāsaṃ gṛhṇa mama prabho || (RA\_11.12)
+tasminnāvartitaṃ nāgaṃ | vaṅgaṃ vā suravandite |  
+niṣecayec chataṃ vāraṃ | na rasāyanakarmaṇi || 11.21 ||
 
-kuruṣveti śivenoktaṃ | grāhyameva subuddhinā || (RA\_11.13)
+anena sakalaṃ devi | cāraṇāvas tu bhāvayet |  
+kṣārāmle bhāvitaṃ vyoma | rajasā prathamena ca || 11.22 ||
 
-śṛṇu devi pravakṣyāmi | vyomajāraṇam uttamam |
+sṛṣṭitrayodakakaṇā- | tumburudravamarditam |  
+carejjaredvā puṭitaṃ | yavaciñcārasena ca || 11.23 ||
 
-pattrābhrajāraṇaṃ sattva- | jāraṇaṃ ceti taddvidhā || (RA\_11.14)
+śatāvarī gadā rambhā | meghanādā punarnavā |  
+śigruko yavaciñcā ca | bhāvitaṃ tadrasaiḥ kramāt || 11.24 ||
 
-nirmukhaṃ samukhaṃ caiva | vāsanāmukhameva ca |
+mūlaṃ hilamucāyāstu | kauverīmūlameva ca |  
+kadalīmusalīśigru- | tāmbūlīvāṇapīlukam || 11.25 ||
 
-ekaikaṃ trividhaṃ tac ca | tad vakṣyāmy ānupūrvaśaḥ || (RA\_11.15)
+alambuṣā balā kolam | āsphoṭaḥ kharamañjarī |  
+tumburustiktaśākaṃ vāpy | eṣām ekarasena tu |  
+rājikāvyoṣayuktena | tridinaṃ svinnamabhrakam || 11.26 ||
 
-vaikrāntavajrasaṃsparśād | divyauṣadhibalena vā |
+kāsīsatuvarīsindhu- | ṭaṅkaṇakṣārasaṃyutaḥ |  
+pūrvābhiṣavayogena | sūtakaścarati kṣaṇāt || 11.27 ||
 
-nirmukho bhakṣayed devi | kṣaṇena gaganaṃ rasaḥ || (RA\_11.16)
+golako bhavati kṣipraṃ | sarvasiddhipradāyakaḥ || 11.28 ||
 
-hemakarmaṇi hemaiva | tāre tāro mukhaṃ bhavet || (RA\_11.17)
+gṛhītvā devi dhānyāmlam | amlavargeṇa saṃyutam |  
+kvāthayitvābhrakaṃ tat tu | snuhīkṣīreṇa mardayet || 11.29 ||
 
-taptakhallakṛtā piṣṭiḥ | ślakṣṇam alpālpamabhrakam |
+āraṇyagomayenaiva | kapotākhyaṃ puṭaṃ tataḥ || 11.30 ||
 
-amlavetasajambīra- | bījapūrāmlabhūkhagaiḥ |
+kadalīkandaniryāsair | mūlakandarasena ca |  
+kākamācī ca mīnākṣī | apāmārgo munistathā || 11.31 ||
 
-marditaṃ carate devi | seyaṃ samukhajāraṇā || (RA\_11.18)
+eraṇḍamārdrakaṃ caiva | meghanādā punarnavā |  
+ekaikasya dravair eva | puṭaikaikaṃ pradāpayet || 11.32 ||
 
-kṣāratrayaṃ pañcapaṭu | kākṣīkāsīsagandhakam |
+vajrīkṣīreṇa saṃyuktaṃ | dolāyantreṇa pācayet |  
+chāyāśuṣkaṃ tataḥ kṛtvā | caṇakāmlena saṃyutam || 11.33 ||
 
-mākṣikaṃ cāmlasaṃyuktaṃ | tāmrapātre tu jārayet || (RA\_11.19)
+navasāraṃ ca kāsīsaṃ | vacāṃ nimbaṃ tathaiva ca |  
+abhrasya ṣoḍaśāṃśena | ekaikaṃ tatra nikṣipet || 11.34 ||
 
-etaccābhiṣavād divyaṃ | kārayitvā vicakṣaṇaḥ |
+nidhāya tāmrapātre tu | gharṣayet tac ca suvrate |  
+navavāraṃ tato devi | lohapātre tu jārayet || 11.35 ||
 
-jāraṇārthaṃ ca bījānāṃ | vajrāṇāṃ ca viśeṣataḥ || (RA\_11.20)
+rasena saha deveśi | caṇakāmlena kāñjikam |  
+mṛdvagninā tu niṣkvāthyaṃ | praharārdhena jāyeta || 11.36 ||
 
-tasminnāvartitaṃ nāgaṃ | vaṅgaṃ vā suravandite |
+somavallīrasaiḥ piṣṭvā | vyoma sauvarcalānvitam |  
+śanaiḥ śanair haṃsapādyā | dāpayec ca puṭatrayam || 11.37 ||
 
-niṣecayec chataṃ vāraṃ | na rasāyanakarmaṇi || (RA\_11.21)
+somavallīrasenaiva | saptavāraṃ ca dāpayet |  
+pātayen mṛnmaye bhāṇḍe | rasena saha saṃyutam || 11.38 ||
 
-anena sakalaṃ devi | cāraṇāvas tu bhāvayet |
+mūlaṃ siteṣupuṅkhāyā | gavyakṣīreṇa gharṣayet |  
+kalkena lepayet sūtaṃ | gaganaṃ ca tadūrdhvagam || 11.39 ||
 
-kṣārāmle bhāvitaṃ vyoma | rajasā prathamena ca || (RA\_11.22)
+tāpayed ravitāpena | nirmukhaṃ grasate kṣaṇam |  
+jāyate piṣṭikā śīghraṃ | nātra kāryā vicāraṇā || 11.40 ||
 
-sṛṣṭitrayodakakaṇā- | tumburudravamarditam |
+tilaparṇīrasenaiva | gaganaṃ bhāvayet priye |  
+mardanājjāyate piṣṭī | nātra kāryā vicāraṇā || 11.41 ||
 
-carejjaredvā puṭitaṃ | yavaciñcārasena ca || (RA\_11.23)
+muṇḍīniryāsake nāgaṃ | bahuśas tu niṣecayet |  
+tenābhrakaṃ tu saṃplāvya | bhūyobhūyaḥ puṭe dahet || 11.42 ||
 
-śatāvarī gadā rambhā | meghanādā punarnavā |
+citrakārdrakamūlānām | ekaikena tu saptadhā |  
+plāvitavyaṃ prayatnena | gandhakābhrakacūrṇakam || 11.43 ||
 
-śigruko yavaciñcā ca | bhāvitaṃ tadrasaiḥ kramāt || (RA\_11.24)
+nāgaśuṇḍīrasastanya- | rajoluṅgāmlabhāvitam |  
+ṣoḍaśāṃśena tadvattaṃ | dolāyāṃ tu caredrasaḥ || 11.44 ||
 
-mūlaṃ hilamucāyāstu | kauverīmūlameva ca |
+catuḥṣaṣṭiguṇaṃ devi | dvātriṃśadguṇameva vā |  
+athavā ṣoḍaśaguṇaṃ | tathāṣṭaguṇameva vā |  
+caturguṇaṃ vā dviguṇaṃ | samaṃ vā cārayet priye || 11.45 ||
 
-kadalīmusalīśigru- | tāmbūlīvāṇapīlukam || (RA\_11.25)
+paramabhrakasattvasya | jāraṇaṃ śṛṇu pārvati || 11.46 ||
 
-alambuṣā balā kolam | āsphoṭaḥ kharamañjarī |
+vyomasattvaṃ samāṃśena | tāpyasattvena saṃyutam |  
+sa khalvevaṃ careddevi | garbhadrāvī bhavedrasaḥ || 11.47 ||
 
-tumburustiktaśākaṃ vāpy | eṣām ekarasena tu |
+nāgābhraṃ devi vaṅgābhraṃ | tīkṣṇābhraṃ bhāskarābhrakam |  
+tārābhraṃ devi hemābhraṃ | rasagarbheṇa jārayet || 11.48 ||
 
-rājikāvyoṣayuktena | tridinaṃ svinnamabhrakam || (RA\_11.26)
+pūrvābhiṣekayogena | garbhe dravati mardanāt || 11.49 ||
 
-kāsīsatuvarīsindhu- | ṭaṅkaṇakṣārasaṃyutaḥ |
+catuḥṣaṣṭyaṃśakaḥ pūrvaḥ | dvātriṃśāṃśo dvitīyakaḥ |  
+tṛtīyaḥ ṣoḍaśāṃśas tu | caturtho 'ṣṭāṃśa eva ca || 11.50 ||
 
-pūrvābhiṣavayogena | sūtakaścarati kṣaṇāt || (RA\_11.27)
+pañcamas tu caturthāṃśaḥ | ṣaṣṭho dvyaṃśaḥ prakīrtitaḥ |  
+grāso rasasya dātavyaḥ | sasattvasyābhrakasya ca || 11.51 ||
 
-golako bhavati kṣipraṃ | sarvasiddhipradāyakaḥ || (RA\_11.28)
+catuḥṣaṣṭyaṃśake grāse | daṇḍadhārī bhavedrasaḥ |  
+jalaukāvaddvitīye ca | grāsayoge sureśvari || 11.52 ||
 
-gṛhītvā devi dhānyāmlam | amlavargeṇa saṃyutam |
+grāsena tu tṛtīyena | kākaviṣṭhāsamo bhavet |  
+grāsena tu caturthena | dadhimaṇḍasamo bhavet || 11.53 ||
 
-kvāthayitvābhrakaṃ tat tu | snuhīkṣīreṇa mardayet || (RA\_11.29)
+pañcame carite grāse | navanītasamo bhavet |  
+ṣaṣṭhe tu golakākāraḥ | kramājjīrṇasya lakṣaṇam || 11.54 ||
 
-āraṇyagomayenaiva | kapotākhyaṃ puṭaṃ tataḥ || (RA\_11.30)
+kāñjikena niṣiktena | raktavyoma śataplutam |  
+khallāntaścārayet tac ca | śulvavāsanayā saha || 11.55 ||
 
-kadalīkandaniryāsair | mūlakandarasena ca |
+hema tāraṃ ca saṃghṛṣya | khalle tatra rasaṃ nyaset |  
+kāñjīsahitakāsīsaṃ | sindhunā carate rasaḥ || 11.56 ||
 
-kākamācī ca mīnākṣī | apāmārgo munistathā || (RA\_11.31)
+hema sīsaṃ tu saṃghṛṣya | rasaṃ tatra pradāpayet |  
+nāgahemayutaṃ vyoma | samajīrṇaṃ drutaṃ bhavet |  
+abhrakoparasān kṣipraṃ | mukhenaiva caratyayam || 11.57 ||
 
-eraṇḍamārdrakaṃ caiva | meghanādā punarnavā |
+tāraṃ vaṅgaṃ ca saṃghṛṣya | rasaṃ tatra pradāpayet |  
+nāgahemayutaṃ vyoma | samajīrṇaṃ drutaṃ bhavet |  
+mukhena carate vyoma | tārakarmaṇi śasyate || 11.58 ||
 
-ekaikasya dravair eva | puṭaikaikaṃ pradāpayet || (RA\_11.32)
+samukhaṃ nirmukhaṃ vāpi | yatnataś cārayen nabhaḥ || 11.59 ||
 
-vajrīkṣīreṇa saṃyuktaṃ | dolāyantreṇa pācayet |
+cāraṇāṃ trividhāmevaṃ | kṛtvā garbhadrutiṃ rase |  
+jārayet svedayet piṇḍaṃ | pariṇāmakramais tribhiḥ || 11.60 ||
 
-chāyāśuṣkaṃ tataḥ kṛtvā | caṇakāmlena saṃyutam || (RA\_11.33)
+paṭvamlakṣāragomūtra- | snuhīkṣīraiḥ pralepitam |  
+bahiś ca baddhaṃ vastreṇa | bhūyo grāsaṃ niveditam |  
+kṣārāranālataileṣu | svedayen mṛdunāgninā || 11.61 ||
 
-navasāraṃ ca kāsīsaṃ | vacāṃ nimbaṃ tathaiva ca |
+krameṇānena deveśi | jāryate divasais tribhiḥ |  
+yantrād uddhṛtamātraṃ tu | lohapātre sthitaṃ rasam || 11.62 ||
 
-abhrasya ṣoḍaśāṃśena | ekaikaṃ tatra nikṣipet || (RA\_11.34)
+koṣṇena kāñjikenādau | kṣālitaṃ vastragālitam |  
+pātre sukhoṣṇahastena | yāvat śeṣaṃ vimardayet || 11.63 ||
 
-nidhāya tāmrapātre tu | gharṣayet tac ca suvrate |
+caturguṇena vastreṇa | pīḍito nirmalaś ca saḥ || 11.64 ||
 
-navavāraṃ tato devi | lohapātre tu jārayet || (RA\_11.35)
+gālanakriyayā grāse | sati niṣpeṣanirgate |  
+sa bhaveddaṇḍadhārī ca | jīrṇagrāsastathā rasaḥ || 11.65 ||
 
-rasena saha deveśi | caṇakāmlena kāñjikam |
+ajīrṇe pācayet piṣṭīṃ | svedayen mardayet tathā |  
+vetasāmlaprayogeṇa | jīrṇe grāsaṃ tu dāpayet || 11.66 ||
 
-mṛdvagninā tu niṣkvāthyaṃ | praharārdhena jāyeta || (RA\_11.36)
+iṣṭikāguḍadagdhorṇā- | rājīsaindhavadhūmajaiḥ |  
+ṣoḍaśāṃśaiḥ sa dhānyāmlaiḥ | mardyaḥ svedyaś ca pāradaḥ || 11.67 ||
 
-somavallīrasaiḥ piṣṭvā | vyoma sauvarcalānvitam |
+nirmalīkaraṇārthaṃ tu | grāse grāse punaḥ punaḥ |  
+jīrṇābhro jīrṇabījo 'pi | rāgān gṛhṇāti nirmalaḥ || 11.68 ||
 
-śanaiḥ śanair haṃsapādyā | dāpayec ca puṭatrayam || (RA\_11.37)
+krameṇānena dolāyāṃ | cāryaṃ grāsacatuṣṭayam |  
+tataḥ kacchapayantreṇa | jvālanaṃ bandhanaṃ kramāt || 11.69 ||
 
-somavallīrasenaiva | saptavāraṃ ca dāpayet |
+ūrdhvādhaś cāṣṭamāṃśena | viḍaṃ dattvāpi jārayet |  
+samajīrṇābhrakaḥ sūtaḥ | śatavedhī bhavet priye || 11.70 ||
 
-pātayen mṛnmaye bhāṇḍe | rasena saha saṃyutam || (RA\_11.38)
+sahasravedhī dviguṇe | triguṇe 'yutavedhakaḥ |  
+caturguṇe lakṣavedhī | sa bhavedbhūcaro rasaḥ || 11.71 ||
 
-mūlaṃ siteṣupuṅkhāyā | gavyakṣīreṇa gharṣayet |
+jīrṇe pañcaguṇe devi | brahmāyurjāyate rasaḥ |  
+āyustu ṣaḍguṇe viṣṇoḥ | koṭivedhī bhavedrasaḥ || 11.72 ||
 
-kalkena lepayet sūtaṃ | gaganaṃ ca tadūrdhvagam || (RA\_11.39)
+rasasya sarvadoṣāstu | ṣaḍguṇenābhrakena tu |  
+jīrṇena nāśamāyānti | nātra kāryā vicāraṇā || 11.73 ||
 
-tāpayed ravitāpena | nirmukhaṃ grasate kṣaṇam |
+rasarāje yadā jīrṇaṃ | ṣaḍguṇaṃ gaganaṃ priye |  
+tadā grasati lohāni | tyajec ca gatimātmanaḥ || 11.74 ||
 
-jāyate piṣṭikā śīghraṃ | nātra kāryā vicāraṇā || (RA\_11.40)
+dhūmaś ciṭiciṭiścaiva | maṇḍūkaplutireva ca |  
+sakampaś ca vikampaś ca | pañcāvasthā rasasya tu || 11.75 ||
 
-tilaparṇīrasenaiva | gaganaṃ bhāvayet priye |
+kapilo 'tha nirudgāri- | vipluṣaś caiva muñcati |  
+agnau tiṣṭhati niṣkampo | vyomajīrṇasya lakṣaṇam || 11.76 ||
 
-mardanājjāyate piṣṭī | nātra kāryā vicāraṇā || (RA\_11.41)
+samajīrṇo bhavedbālo | yauvanasthaścaturguṇam |  
+vṛddhas tu ṣaḍguṇaṃ jīrṇaḥ | kuryāt karma pṛthak pṛthak || 11.77 ||
 
-muṇḍīniryāsake nāgaṃ | bahuśas tu niṣecayet |
+bālas tu pattralepena | kalkayogena yauvanaḥ |  
+vṛddho vidhyati lohāni | jāritaḥ sārito 'thavā || 11.78 ||
 
-tenābhrakaṃ tu saṃplāvya | bhūyobhūyaḥ puṭe dahet || (RA\_11.42)
+kumāras tu raso devi | na samartho rasāyane |  
+yauvanastho raso devi | kṣamo dehasya rakṣaṇe || 11.79 ||
 
-citrakārdrakamūlānām | ekaikena tu saptadhā |
+jarāvastho raso yaś ca | dehe lohena saṃkramet |  
+abhāve 'bhrakasattvasya | kāntasattvaṃ pradāpayet || 11.80 ||
 
-plāvitavyaṃ prayatnena | gandhakābhrakacūrṇakam || (RA\_11.43)
+kāntasya cāpyabhāve tu | tīkṣṇalohaṃ tu dāpayet |  
+anena kramayogena | sarvasattvāni jārayet || 11.81 ||
 
-nāgaśuṇḍīrasastanya- | rajoluṅgāmlabhāvitam |
+eko 'pi hemasaṃyuktaś | cāmīkarakaraḥ kṣaṇāt |  
+gandhakāt parato nāsti | raseṣūparaseṣu vā || 11.82 ||
 
-ṣoḍaśāṃśena tadvattaṃ | dolāyāṃ tu caredrasaḥ || (RA\_11.44)
+pūrvoktayantrayogena | dvir aṣṭaguṇagandhakam |  
+athavā dvādaśaguṇaṃ | ṣaḍguṇaṃ vāpi jārayet || 11.83 ||
 
-catuḥṣaṣṭiguṇaṃ devi | dvātriṃśadguṇameva vā |
+mākṣikaṃ sattvamādāya | pādāṃśena tu jārayet |  
+tato 'pi sarvasattvāni | drāvayet sūtagarbhataḥ || 11.84 ||
 
-athavā ṣoḍaśaguṇaṃ | tathāṣṭaguṇameva vā |
+hemapāvakayoḥ sakhyaṃ | tathā kāñcanasūtayoḥ |  
+vahnisūtakayor vairaṃ | tayormitreṇa mitratā || 11.85 ||
 
-caturguṇaṃ vā dviguṇaṃ | samaṃ vā cārayet priye || (RA\_11.45)
+agniko yavaciñcā ca | vasuhaṭṭaś ca rāgiṇī |  
+dolāsvedena tat pakvaṃ | hemajāraṇamuttamam || 11.86 ||
 
-paramabhrakasattvasya | jāraṇaṃ śṛṇu pārvati || (RA\_11.46)
+palāśabhasmāpāmārgo | yavakṣāraś ca kāñjikam |  
+sauvarcalaṃ ca kāsīsaṃ | sāmudraṃ saindhavaṃ tathā || 11.87 ||
 
-vyomasattvaṃ samāṃśena | tāpyasattvena saṃyutam |
+āsurī ṭaṅkaṇaścaiva | navasārastathaiva ca |  
+karpūraścaiva mākṣīkaṃ | samabhāgāni kārayet || 11.88 ||
 
-sa khalvevaṃ careddevi | garbhadrāvī bhavedrasaḥ || (RA\_11.47)
+snuhyarkadugdhair deveśi | mūṣālepaṃ tu kārayet |  
+viḍacūrṇaṃ tato dattvā | kanakaṃ jārayet priye || 11.89 ||
 
-nāgābhraṃ devi vaṅgābhraṃ | tīkṣṇābhraṃ bhāskarābhrakam |
+śṛṇu devi pravakṣyāmi | bhūcarākhyaṃ tu jāraṇam || 11.90 ||
 
-tārābhraṃ devi hemābhraṃ | rasagarbheṇa jārayet || (RA\_11.48)
+kṛṣṇaṃ pītaṃ raktamabhraṃ | śulve tīkṣṇe ca melayet || 11.91 ||
 
-pūrvābhiṣekayogena | garbhe dravati mardanāt || (RA\_11.49)
+śulve tīkṣṇaṃ yadā cūrṇaṃ | dvāviṃśatiguṇaṃ priye |  
+gandhanāgaṃ tato 'rdhaṃ tu | krameṇaiva tu melayet || 11.92 ||
 
-catuḥṣaṣṭyaṃśakaḥ pūrvaḥ | dvātriṃśāṃśo dvitīyakaḥ |
+hemnā tu saha dātavyaṃ | sūtakaikena ṣoḍaśa |  
+gandhanāgaṃ yadā jīrṇaṃ | tadā baddho bhavedrasaḥ |  
+hemni jīrṇe tato 'rdhena | mṛtalohena rañjayet || 11.93 ||
 
-tṛtīyaḥ ṣoḍaśāṃśas tu | caturtho 'ṣṭāṃśa eva ca || (RA\_11.50)
+gandhakena hataṃ śulvaṃ | mākṣikaṃ daradāyasam |  
+puṭena mārayec chuddhaṃ | hema dadyāt tu ṣaḍguṇam || 11.94 ||
 
-pañcamas tu caturthāṃśaḥ | ṣaṣṭho dvyaṃśaḥ prakīrtitaḥ |
+sūtake hemabījaṃ ca | yadā jīrṇaṃ caturguṇam |  
+baddharāgaṃ vijānīyāt | hemābho jāyate rasaḥ || 11.95 ||
 
-grāso rasasya dātavyaḥ | sasattvasyābhrakasya ca || (RA\_11.51)
+sāraṇāyantramadhyasthaṃ | tenaiva saha sārayet |  
+tribhāgasāritaṃ kṛtvā | punas tatraiva jārayet || 11.96 ||
 
-catuḥṣaṣṭyaṃśake grāse | daṇḍadhārī bhavedrasaḥ |
+jāritaḥ sāritaścaiva | punarjāritasāritaḥ |  
+saptaśṛṅkhalikāyogāt | koṭivedhī bhavedrasaḥ || 11.97 ||
 
-jalaukāvaddvitīye ca | grāsayoge sureśvari || (RA\_11.52)
+bhūcarī jāraṇā proktā | khecarīṃ jāraṇāṃ śṛṇu || 11.98 ||
 
-grāsena tu tṛtīyena | kākaviṣṭhāsamo bhavet |
+hīramukhyāni ratnāni | rasocchiṣṭāni kārayet |  
+kaṭutumbasya bījāni | tasyārdhena tu dāpayet || 11.99 ||
 
-grāsena tu caturthena | dadhimaṇḍasamo bhavet || (RA\_11.53)
+mahājāraṇamityuktaṃ | kalkaṃ kuryādvicakṣaṇaḥ |  
+vajramūṣāmukhe caiva | tanmadhye sthāpayed rasam || 11.100 ||
 
-pañcame carite grāse | navanītasamo bhavet |
+katakaṃ kanakaṃ caivam | ekīkṛtya ca mardayet |  
+padmarāgaṃ prayatnena | rase grāsaṃ tu dāpayet || 11.101 ||
 
-ṣaṣṭhe tu golakākāraḥ | kramājjīrṇasya lakṣaṇam || (RA\_11.54)
+ekādaśaguṇaṃ yāvat | padmarāgaṃ tu sūtake |  
+rāgajīrṇas tu deveśi | liṅgākāro bhavedrasaḥ || 11.102 ||
 
-kāñjikena niṣiktena | raktavyoma śataplutam |
+rakṣitavyaṃ prayatnena | lokapālāṣṭakena ca |  
+ṣaḍbhāgaṃ sūtakendrasya | teṣu sarveṣu dāpayet || 11.103 ||
 
-khallāntaścārayet tac ca | śulvavāsanayā saha || (RA\_11.55)
+bhakṣitavyaṃ prayatnena | natvā ca gurudevayoḥ |  
+sarvasiddhānnamaskṛtya | devatāś ca viśeṣataḥ || 11.104 ||
 
-hema tāraṃ ca saṃghṛṣya | khalle tatra rasaṃ nyaset |
+mūrchāṅgadāhaś ca tato | jāyate nātra saṃśayaḥ |  
+ātmānamutthitaṃ paśyet | divyatejomahābalam || 11.105 ||
 
-kāñjīsahitakāsīsaṃ | sindhunā carate rasaḥ || (RA\_11.56)
+śaṅkhakāhalanirghoṣaiḥ | siddhavidyādharaiḥ saha |  
+icchayā vicarellokān | kāmarūpī vimānagaḥ || 11.106 ||
 
-hema sīsaṃ tu saṃghṛṣya | rasaṃ tatra pradāpayet |
+devāś ca yatra līyante | siddhastatraiva līyate || 11.107 ||
 
-nāgahemayutaṃ vyoma | samajīrṇaṃ drutaṃ bhavet |
+punaranyaṃ pravakṣyāmi | jāraṇāyogamuttamam || 11.108 ||
 
-abhrakoparasān kṣipraṃ | mukhenaiva caratyayam || (RA\_11.57)
+sughṛṣṭaṃ pācitaṃ sūtaṃ | sarvadoṣojjhitaṃ tataḥ |  
+śākapallavasāreṇa | viṣṇukrāntārasena ca || 11.109 ||
 
-tāraṃ vaṅgaṃ ca saṃghṛṣya | rasaṃ tatra pradāpayet |
+palāśapuṣpatoyena | bhāvitaṃ gandhakaṃ samam |  
+samaṃ kṛṣṇābhrasattvaṃ ca | rasakaṃ cāṣṭakaṃ guṇam || 11.110 ||
 
-nāgahemayutaṃ vyoma | samajīrṇaṃ drutaṃ bhavet |
+tīkṣṇaśulvoragaṃ caiva | kūrmayantreṇa jārayet |  
+kāñcanaṃ jārayet paścāt | viḍayogena pārvati || 11.111 ||
 
-mukhena carate vyoma | tārakarmaṇi śasyate || (RA\_11.58)
+tataḥ siddhaṃ vijānīyāt | dvaidhaṃ śulvasya dāpayet |  
+karmasaṃkhyāpramāṇena | nāgo bhavati kāñcanam || 11.112 ||
 
-samukhaṃ nirmukhaṃ vāpi | yatnataś cārayen nabhaḥ || (RA\_11.59)
+ataḥ paraṃ pravakṣyāmi | jāraṇākramamuttamam || 11.113 ||
 
-cāraṇāṃ trividhāmevaṃ | kṛtvā garbhadrutiṃ rase |
+bījacūrṇāni tailena | bhāvayitvā punaḥ punaḥ |  
+ṣoḍaśāṃśena tadgrāsam | aṅgulyā mardayec chanaiḥ || 11.114 ||
 
-jārayet svedayet piṇḍaṃ | pariṇāmakramais tribhiḥ || (RA\_11.60)
+ārdrakādi tato yogād | dātavyaṃ ṣoḍaśāṃśataḥ |  
+bhūrje dattvā tato deyaṃ | dolāyantre vinikṣipet || 11.115 ||
 
-paṭvamlakṣāragomūtra- | snuhīkṣīraiḥ pralepitam |
+ahorātreṇa tadbījaṃ | sūtako grasati priye |  
+tamuddhṛtya rasaṃ devi | khalle saṃmardayet tataḥ || 11.116 ||
 
-bahiś ca baddhaṃ vastreṇa | bhūyo grāsaṃ niveditam |
+tato yantre vinikṣipya | divārātraṃ dṛḍhāgninā |  
+taptaṃ samuddhṛtaṃ yantrāt | taptakhalle vimardayet || 11.117 ||
 
-kṣārāranālataileṣu | svedayen mṛdunāgninā || (RA\_11.61)
+mardayitvābhrake piṇḍaṃ | kṣiptvā tatra puṭaṃ dadet |  
+tato garbhe patatyāśu | jārayet tat sukhena tu || 11.118 ||
 
-krameṇānena deveśi | jāryate divasais tribhiḥ |
+dolāyantre tato dattvā | ārdrapiṇḍena saṃyutam |  
+tṛtīye divase sūto | jarate grasate tataḥ || 11.119 ||
 
-yantrād uddhṛtamātraṃ tu | lohapātre sthitaṃ rasam || (RA\_11.62)
+samajīrṇaṃ tato yāvat | dolāyantre vicakṣaṇaḥ |  
+paścāt kacchapayantreṇa | samajīrṇaṃ tu pārvati |  
+taṃ grāsadvādaśāṃśena | kacchapena tu jārayet || 11.120 ||
 
-koṣṇena kāñjikenādau | kṣālitaṃ vastragālitam |
+prāgvadārdrakayogaṃ ca | garbhadrāvaṇameva ca |  
+paścāttaṃ devi nikṣipya | puṭaṃ dadyādvicakṣaṇaḥ || 11.121 ||
 
-pātre sukhoṣṇahastena | yāvat śeṣaṃ vimardayet || (RA\_11.63)
+aṣṭāṃśena tato grāsaṃ | garbhadrāvaṃ ca pūrvavat |  
+kandodare sūraṇasya | taṃ vinikṣipya sūtakam |  
+puṭet tu jāritastāvat | yāvat kando na dahyate || 11.122 ||
 
-caturguṇena vastreṇa | pīḍito nirmalaś ca saḥ || (RA\_11.64)
+pādāṃśena tu mūṣāyā | grāsaḥ sūte vidhīyate |  
+pūrvavac ca viḍaṃ dadyāt | garbhadrāvaṇameva ca || 11.123 ||
 
-gālanakriyayā grāse | sati niṣpeṣanirgate |
+evaṃ caturguṇe jīrṇe | sūtako balavān bhavet |  
+tataḥ śalākayā grāsān | agnistho grasate rasaḥ || 11.124 ||
 
-sa bhaveddaṇḍadhārī ca | jīrṇagrāsastathā rasaḥ || (RA\_11.65)
+tato ratnāni jāryāṇi | vakṣyamāṇakrameṇa tu || 11.125 ||
 
-ajīrṇe pācayet piṣṭīṃ | svedayen mardayet tathā |
+abhrakaṃ bhrāmakaṃ caiva | śaṅkhanābhiṃ tathaiva ca |  
+rasānuparasān dattvā | mahājāraṇasaṃyutān || 11.126 ||
 
-vetasāmlaprayogeṇa | jīrṇe grāsaṃ tu dāpayet || (RA\_11.66)
+vajrakandaṃ vajralatā | meṣaśṛṅgyamṛtāyasam |  
+kaṭutumbasya bījāni | mṛtalohāni pācayet || 11.127 ||
 
-iṣṭikāguḍadagdhorṇā- | rājīsaindhavadhūmajaiḥ |
+sarvāṇi samabhāgāni | śikhiśoṇitamātritam |  
+tāvattaṃ mardayet prājño | yāvat karma dṛḍhaṃ bhavet || 11.128 ||
 
-ṣoḍaśāṃśaiḥ sa dhānyāmlaiḥ | mardyaḥ svedyaś ca pāradaḥ || (RA\_11.67)
+mūṣā vallākṛtiścaiva | kartavyā chādanaiḥ saha |  
+tanmadhye sthāpayet sūtam | adhovātena dhāmayet || 11.129 ||
 
-nirmalīkaraṇārthaṃ tu | grāse grāse punaḥ punaḥ |
+ādau tatraiva dātavyaṃ | vajramauṣadhalepitam |  
+gṛhyate ko 'tra saṃdeho | yathā tīvre hutāśane || 11.130 ||
 
-jīrṇābhro jīrṇabījo 'pi | rāgān gṛhṇāti nirmalaḥ || (RA\_11.68)
+kuliśena puṭe dagdhe | karṣvagnau tena mardayet |  
+yāvad ekādaśaguṇaṃ | kuliśaṃ jārayet punaḥ || 11.131 ||
 
-krameṇānena dolāyāṃ | cāryaṃ grāsacatuṣṭayam |
+sudagdhaśaṅkhanābhiś ca | mātuluṅgarasaplutaḥ |  
+muktāphalaṃ tato deyaṃ | vajrajīrṇe tu sūtake || 11.132 ||
 
-tataḥ kacchapayantreṇa | jvālanaṃ bandhanaṃ kramāt || (RA\_11.69)
+anena kramayogena | hy ekādaśaguṇaṃ bhavet |  
+kevalaṃ śikhipittaṃ ca | nīlī niryāsamiśritam || 11.133 ||
 
-ūrdhvādhaś cāṣṭamāṃśena | viḍaṃ dattvāpi jārayet |
+nīlotpalāni liptāni | prakṣiptāni tu sūtake |  
+rase kalpenmahārāgān | hīnarāgān parityajet || 11.134 ||
 
-samajīrṇābhrakaḥ sūtaḥ | śatavedhī bhavet priye || (RA\_11.70)
+raktāni śikhipittaṃ ca | mahāratnasamanvitam |  
+sadratnaṃ lepayet tena | pradravet rasamadhyataḥ || 11.135 ||
 
-sahasravedhī dviguṇe | triguṇe 'yutavedhakaḥ |
+rajanīṃ caiva kuṣṭhaṃ ca | brahmaniryāsabhāvitam |  
+jāraṇaṃ puṣparāgasya | tenaiva saha dāpayet || 11.136 ||
 
-caturguṇe lakṣavedhī | sa bhavedbhūcaro rasaḥ || (RA\_11.71)
+bahuratneṣu jīrṇeṣu | bhṛṅgarāgeṣu suvrate |  
+rasendro dṛśyate devi | nīlapītāruṇacchaviḥ || 11.137 ||
 
-jīrṇe pañcaguṇe devi | brahmāyurjāyate rasaḥ |
+śuddhāni hemapattrāṇi | śatāṃśena tu lepayet |  
+puṭena mārayed etad | indragopanibhaṃ bhavet || 11.138 ||
 
-āyustu ṣaḍguṇe viṣṇoḥ | koṭivedhī bhavedrasaḥ || (RA\_11.72)
+saṃsparśādvedhayetsarvam | idaṃ hema mṛtaṃ priye |  
+tribhāgaṃ sūtakendrasya | tenaiva saha sārayet || 11.139 ||
 
-rasasya sarvadoṣāstu | ṣaḍguṇenābhrakena tu |
+mūṣāmadhyasthite tasmin | punas tenaiva jārayet |  
+dhūmavedhī bhaveddevi | punaḥ sāritajāritaḥ || 11.140 ||
 
-jīrṇena nāśamāyānti | nātra kāryā vicāraṇā || (RA\_11.73)
+anena kramayogena | yadi jīrṇā triśṛṅkhalā |  
+vedhayen nātra saṃdeho | giripātālabhūtalam || 11.141 ||
 
-rasarāje yadā jīrṇaṃ | ṣaḍguṇaṃ gaganaṃ priye |
+pārśvajyotiḥ pradṛśyeta | cordhvaṃ naiva tu dṛśyate |  
+bhūcaraṃ taṃ vijānīyāt | rasendraṃ nātra saṃśayaḥ || 11.142 ||
 
-tadā grasati lohāni | tyajec ca gatimātmanaḥ || (RA\_11.74)
+tenāśrāntagatirdevi | yojanānāṃ śataṃ vrajet |  
+divyatejā mahākāyo | divyadṛṣṭirmahābalaḥ || 11.143 ||
 
-dhūmaś ciṭiciṭiścaiva | maṇḍūkaplutireva ca |
+sarvarogavinirmukto | jīvedācandratārakam |  
+tasya mūtrapurīṣaṃ tu | sarvalohāni vidhyati || 11.144 ||
 
-sakampaś ca vikampaś ca | pañcāvasthā rasasya tu || (RA\_11.75)
+samajīrṇena vajreṇa | hemnā ca sahitena ca |  
+agnistho jārayellohān | bandhamāyāti sūtakaḥ || 11.145 ||
 
-kapilo 'tha nirudgāri- | vipluṣaś caiva muñcati |
+sārayet tena bījena | sahasram api vedhayet |  
+sāritaṃ jārayet paścāt | lepyaṃ kṣepyaṃ sahasraśaḥ || 11.146 ||
 
-agnau tiṣṭhati niṣkampo | vyomajīrṇasya lakṣaṇam || (RA\_11.76)
+sārayet tena bījena | lakṣavedhamavāpnuyāt |  
+anena kramayogena | koṭivedhī bhavedrasaḥ || 11.147 ||
 
-samajīrṇo bhavedbālo | yauvanasthaścaturguṇam |
+kevalaṃ tu yadā vajraṃ | samajīrṇaṃ tu jārayet |  
+baddhaḥ sūtastadā jñeyo | niṣkampo nirupadravaḥ || 11.148 ||
 
-vṛddhas tu ṣaḍguṇaṃ jīrṇaḥ | kuryāt karma pṛthak pṛthak || (RA\_11.77)
+agnistho jāyate sūtaḥ | śalākāṃ grasate kṣaṇāt |  
+haṭhāgninā dhāmyamāno | grasate sarvamādarāt || 11.149 ||
 
-bālas tu pattralepena | kalkayogena yauvanaḥ |
+carate jarate sūta | āyurdravyapradāyakaḥ |  
+mūṣāsthaṃ dhamayet sūtaṃ | haṭhāgnau naiva kampate || 11.150 ||
 
-vṛddho vidhyati lohāni | jāritaḥ sārito 'thavā || (RA\_11.78)
+jārayet sarvaratnāni | baddhaḥ khecaratāṃ nayet |  
+iti lohe 'ṣṭaguṇite | jīrṇe syādrasabandhanam || 11.151 ||
 
-kumāras tu raso devi | na samartho rasāyane |
+lohāni sattvaṃ triguṇaṃ | dviguṇaṃ kanakaṃ tathā |  
+dhūmāvalokavedhī syāt | bhavennirvāṇado rasaḥ || 11.152 ||
 
-yauvanastho raso devi | kṣamo dehasya rakṣaṇe || (RA\_11.79)
+ādāv aṣṭaguṇaṃ jāryaṃ | vyomasattvaṃ mahārasam |  
+samaṃ hemadaśāṃśena | vajraratnāni jārayet || 11.153 ||
 
-jarāvastho raso yaś ca | dehe lohena saṃkramet |
+sarvaṃ ca jārayed vajraṃ | tadāsau khecaro rasaḥ |  
+bhramet pradakṣiṇāvartaḥ | koṭivedhī ca jāyate || 11.154 ||
 
-abhāve 'bhrakasattvasya | kāntasattvaṃ pradāpayet || (RA\_11.80)
+same tu pannage jīrṇe | daśavedhī bhavedrasaḥ |  
+dviguṇe śatavedhī syāt | triguṇe tu sahasrakam || 11.155 ||
 
-kāntasya cāpyabhāve tu | tīkṣṇalohaṃ tu dāpayet |
+caturguṇe 'yutaṃ devi | krameṇānena vardhayet |  
+uttarottaravṛddhyātu | jārayet tatra pannagam || 11.156 ||
 
-anena kramayogena | sarvasattvāni jārayet || (RA\_11.81)
+kuṭilaṃ pannagaṃ jāryaṃ | tatra saṃkhyākrameṇa tu |  
+tadvādameti deveśi | koṭivedhī bhavedrasaḥ || 11.157 ||
 
-eko 'pi hemasaṃyuktaś | cāmīkarakaraḥ kṣaṇāt |
+ruruṇā dānavendreṇa | bhakṣito bhasmasūtakaḥ |  
+jāritaṃ dvādaśaguṇaṃ | yatra tīkṣṇaṃ sureśvari || 11.158 ||
 
-gandhakāt parato nāsti | raseṣūparaseṣu vā || (RA\_11.82)
+bhakṣayitvā palaikaṃ tu | dānavo baladarpitaḥ |  
+jagadutpāṭitaṃ tena | kailāso 'pi ca cūrṇitaḥ || 11.159 ||
 
-pūrvoktayantrayogena | dvir aṣṭaguṇagandhakam |
+tatra mayā kṣaṇaṃ dhyātvā | dṛṣṭvā tanmāyayā kṛtam |  
+jāritaṃ pannage sūtaṃ | samāṃśaṃ śilayā hatam || 11.160 ||
 
-athavā dvādaśaguṇaṃ | ṣaḍguṇaṃ vāpi jārayet || (RA\_11.83)
+tena sūtena saṃliptaṃ | triśūlaṃ himaśailaje |  
+tena śūlena nihato | dānavo baladarpitaḥ || 11.161 ||
 
-mākṣikaṃ sattvamādāya | pādāṃśena tu jārayet |
+hema śulvaṃ tathā tīkṣṇaṃ | vājaraṃ ca paḍālakam |  
+rohaṇaṃ kāntalohaṃ ca | jārayet tattvasaṃkhyayā || 11.162 ||
 
-tato 'pi sarvasattvāni | drāvayet sūtagarbhataḥ || (RA\_11.84)
+ekaike rasarājo 'yaṃ | baddhaḥ khecaratāṃ nayet |  
+gandhanāge drute devi | jāraṇāṃ sukarāṃ śṛṇu || 11.163 ||
 
-hemapāvakayoḥ sakhyaṃ | tathā kāñcanasūtayoḥ |
+ādau saṃśodhitaṃ sūtaṃ | rajanīcūrṇasaṃyutam |  
+mardayed yāvad ākṛṣṇaṃ | kṣālayed uṣṇakāñjikaiḥ || 11.164 ||
 
-vahnisūtakayor vairaṃ | tayormitreṇa mitratā || (RA\_11.85)
+evaṃ muhurmuhurghṛṣṭo | gandhanāgo drutiṃ caret || 11.165 ||
 
-agniko yavaciñcā ca | vasuhaṭṭaś ca rāgiṇī |
+nāgasya mūtre deveśi | vatsasya mahiṣasya vā |  
+āvartyāvartya bhujagaṃ | sapta vārān niṣecayet || 11.166 ||
 
-dolāsvedena tat pakvaṃ | hemajāraṇamuttamam || (RA\_11.86)
+kṛtvā kaṇṭakavedhyāni | tasya pattrāṇi sundari |  
+caturthāṃśapramāṇena | gandhakasya tu yojayet || 11.167 ||
 
-palāśabhasmāpāmārgo | yavakṣāraś ca kāñjikam |
+prasārya lākṣāpaṭalaṃ | romāṇi tadanantaram |  
+ūrdhvaṃ gandhakacūrṇaṃ ca | tato nāgadalaṃ tathā || 11.168 ||
 
-sauvarcalaṃ ca kāsīsaṃ | sāmudraṃ saindhavaṃ tathā || (RA\_11.87)
+gandhakaṃ naralomāni | lākṣāyāḥ paṭalaṃ kramāt |  
+ūrdhvaṃ prasārya saṃsthāpya | sūtrair vartiṃ tu kārayet || 11.169 ||
 
-āsurī ṭaṅkaṇaścaiva | navasārastathaiva ca |
+karañjatailamadhye tu | daśarātraṃ nidhāpayet |  
+dīptāgrabhāgāṃ tāṃ vartiṃ | saṇḍaśyā tu vidhārayet || 11.170 ||
 
-karpūraścaiva mākṣīkaṃ | samabhāgāni kārayet || (RA\_11.88)
+tāṃ drutiṃ pātayetpātre | sauvīraṭaṅkaṇānvite |  
+kācakūpyāś ca madhye tu | tattailaṃ sthāpayet priye || 11.171 ||
 
-snuhyarkadugdhair deveśi | mūṣālepaṃ tu kārayet |
+kṛtvā gostanamūṣāyāṃ | liptāyāṃ śilayā rasam |  
+catuḥṣaṣṭyādibhāgena | jñātvā devi balābalam || 11.172 ||
 
-viḍacūrṇaṃ tato dattvā | kanakaṃ jārayet priye || (RA\_11.89)
+gandhanāgadrutiṃ dattvā | tāṃ mūṣāṃ suravandite |  
+garte gomayasampūrṇe | vinyasya puṭapācanam |  
+dadyāt karīṣatuṣayoḥ | prasṛtidvitayena ca || 11.173 ||
 
-śṛṇu devi pravakṣyāmi | bhūcarākhyaṃ tu jāraṇam || (RA\_11.90)
+dadyādajīrṇaśaṅkāyāṃ | siṃhavallīrasasya tu |  
+caturbindūn puṭe prāgvad | evaṃ pratidinaṃ bhavet || 11.174 ||
 
-kṛṣṇaṃ pītaṃ raktamabhraṃ | śulve tīkṣṇe ca melayet || (RA\_11.91)
+jāraṇātriguṇāt sūto | bhavejjambūphalaprabhaḥ || 11.175 ||
 
-śulve tīkṣṇaṃ yadā cūrṇaṃ | dvāviṃśatiguṇaṃ priye |
+mākṣikaṃ sattvamalpālpaṃ | mṛtanāgasamanvitam |  
+mūṣāgataṃ bhavedyāvat | kācaṃ dattvādharottaram |  
+evaṃ dvādaśavārāṃstu | sudhmātaṃ rañjitaṃ bhavet || 11.176 ||
 
-gandhanāgaṃ tato 'rdhaṃ tu | krameṇaiva tu melayet || (RA\_11.92)
+tena pakvaṃ bījacūrṇaṃ | pārade pādabhāgikam |  
+marditaṃ caṇakāmlena | kṣaṇādgarbhadrutirbhavet || 11.177 ||
 
-hemnā tu saha dātavyaṃ | sūtakaikena ṣoḍaśa |
+garbhadrutirna ceddevi | varṇikādvayagandhayoḥ |  
+raktasindhūdbhavālarka- | ṭaṅkaṇāśugapuṅkhataḥ |  
+kalkena liptaṃ puṭitaṃ | bījaṃ garbhe drutaṃ bhavet || 11.178 ||
 
-gandhanāgaṃ yadā jīrṇaṃ | tadā baddho bhavedrasaḥ |
+bīje pādārdhatulyāṃśe | jīrṇe vedhaṃ karoti saḥ |  
+daśaṣoḍaśabhāgena | dvāviṃśāṃśena ca kramāt || 11.179 ||
 
-hemni jīrṇe tato 'rdhena | mṛtalohena rañjayet || (RA\_11.93)
+saṃyojya triguṇāṃ rītiṃ | tāre tārāvaśeṣitaiḥ |  
+tārāriṣṭamidaṃ liptvā | tena sūtena vedhayet || 11.180 ||
 
-gandhakena hataṃ śulvaṃ | mākṣikaṃ daradāyasam |
+ataḥ paraṃ tu saṃskāraṃ | vakṣye nāgābhrajāraṇam |  
+karavīrāruṇāṃ devi | cūrṇayitvā manaḥśilām || 11.181 ||
 
-puṭena mārayec chuddhaṃ | hema dadyāt tu ṣaḍguṇam || (RA\_11.94)
+bhāvayed viṃśatiṃ vārān | yavaciñcārasena tu |  
+tena kalkena saṃlipya | nāgapattraṃ prayatnataḥ |  
+karṣvanalena vipacet | yāvattat cūrṇitaṃ bhavet || 11.182 ||
 
-sūtake hemabījaṃ ca | yadā jīrṇaṃ caturguṇam |
+rasakasya ca bhāgāṃs trīn | bhāgaikaṃ daradasya ca |  
+peṣayen mātuluṅgena | pādagandhaṃ śilāviṣam || 11.183 ||
 
-baddharāgaṃ vijānīyāt | hemābho jāyate rasaḥ || (RA\_11.95)
+kalkenānena liptāyāṃ | mūṣāyāṃ puṭapācitam |  
+taṃ nāgaṃ dhamayed evaṃ | saptadhā hemavadbhavet || 11.184 ||
 
-sāraṇāyantramadhyasthaṃ | tenaiva saha sārayet |
+pītābhrakaṃ tv ekadalaṃ | liptāyāṃ maricena tu |  
+mūṣāyāṃ dhmātamagnyābhaṃ | saubhāñjanarase kṣipet || 11.185 ||
 
-tribhāgasāritaṃ kṛtvā | punas tatraiva jārayet || (RA\_11.96)
+pātayetpūrvavidhinā | tat sattvaṃ hemabhāsuram || 11.186 ||
 
-jāritaḥ sāritaścaiva | punarjāritasāritaḥ |
+pattraṃ rañjitanāgasya | sattvaṃ pītābhrakasya ca |  
+strīstanyakācadhūmottha- | guñjāyaskāntaṭaṅkaṇaiḥ |  
+tutthena saṃyutenaitan | nāgābhraṃ dvaṃdvitaṃ bhavet || 11.187 ||
 
-saptaśṛṅkhalikāyogāt | koṭivedhī bhavedrasaḥ || (RA\_11.97)
+kiṃvāranālasiddhārtha- | dhūmasāreṣṭakāguḍaiḥ |  
+mardayet tridinaṃ sūtaṃ | dolāyāṃ svedayet tryaham || 11.188 ||
 
-bhūcarī jāraṇā proktā | khecarīṃ jāraṇāṃ śṛṇu || (RA\_11.98)
+punarnavāmeṣaśṛṅgī- | sarpākṣīkalkasaṃyutam |  
+athāsurī sindhuviṣaṃ | maricaiḥ paripeṣitaiḥ |  
+dolāyantre punarapi | svedayed divasatrayam || 11.189 ||
 
-hīramukhyāni ratnāni | rasocchiṣṭāni kārayet |
+aṣṭamāṃśena nāgābhraṃ | cārayitvā sureśvari |  
+śilābhāgadvayaṃ caikaṃ | sindhusauvarcalaṃ bhavet || 11.190 ||
 
-kaṭutumbasya bījāni | tasyārdhena tu dāpayet || (RA\_11.99)
+ṭaṅkārdhaṃ viṣapādaṃ ca | viḍaḥ piṇḍāṣṭamāṃśataḥ |  
+tridine kacchape jāryam | evaṃ jāryaṃ tu ṣaḍguṇam || 11.191 ||
 
-mahājāraṇamityuktaṃ | kalkaṃ kuryādvicakṣaṇaḥ |
+śailaṃ tutthoragaṃ tāmraṃ | tīkṣṇaghoṣārakāñcanam |  
+kramavṛddham idaṃ tutthaṃ | tāpyasattvanipātanāt || 11.192 ||
 
-vajramūṣāmukhe caiva | tanmadhye sthāpayed rasam || (RA\_11.100)
+hemāvaśeṣaṃ tadbījaṃ | pādāṃśaṃ mātulāmbhasā |  
+cārayed rasarājasya | jārayet kanakānvitaiḥ || 11.193 ||
 
-katakaṃ kanakaṃ caivam | ekīkṛtya ca mardayet |
+tāpyasauvarcalaśilā- | gandhakāsīsaṭaṅkaṇaiḥ |  
+padmayantre niveśyātha | kīlaṃ dattvā sureśvari || 11.194 ||
 
-padmarāgaṃ prayatnena | rase grāsaṃ tu dāpayet || (RA\_11.101)
+dhameddinatrayaṃ mandaṃ | yāvad bījaṃ drutaṃ bhavet |  
+tameva samajīrṇaṃ tu | vahnau niṣkampanaṃ rasam || 11.195 ||
 
-ekādaśaguṇaṃ yāvat | padmarāgaṃ tu sūtake |
+tataḥ ṣaḍguṇabījena | sāraṇā kramayogataḥ |  
+tārāriṣṭamahiṃ śulbaṃ | sahasrāṃśena vedhayet || 11.196 ||
 
-rāgajīrṇas tu deveśi | liṅgākāro bhavedrasaḥ || (RA\_11.102)
+viṣagandhakatāpyābhra- | kākaviṣṭhā ghanadhvaniḥ |  
+sahadevīvahniśikhā- | kalkena kramate rasaḥ || 11.197 ||
 
-rakṣitavyaṃ prayatnena | lokapālāṣṭakena ca |
+mūrchito mṛtasūtaś ca | jalūkābandha eva ca |  
+caturtho mūrtibandhas tu | paṭṭabandhas tu pañcamaḥ |  
+bhasmasūtaś ca khoṭaś ca | saṃskārāt saptadhā rasaḥ || 11.198 ||
 
-ṣaḍbhāgaṃ sūtakendrasya | teṣu sarveṣu dāpayet || (RA\_11.103)
+nāgavarṇaṃ bhavet sūtaṃ | vihāya ghanacāpalam |  
+lakṣaṇaṃ dṛśyate yasya | mūrchitaṃ taṃ vadanti hi || 11.199 ||
 
-bhakṣitavyaṃ prayatnena | natvā ca gurudevayoḥ |
+ārdratvaṃ ca ghanatvaṃ ca | tejogauravacāpalam |  
+yasyaitāni na dṛśyante | taṃ vidyānmṛtasūtakam || 11.200 ||
 
-sarvasiddhānnamaskṛtya | devatāś ca viśeṣataḥ || (RA\_11.104)
+nānāvarṇaṃ tathā svacchaṃ | drutaṃ yonau jalūkavat |  
+badhyate sūtakaṃ yac ca | jalūkābandhalakṣaṇam || 11.201 ||
 
-mūrchāṅgadāhaś ca tato | jāyate nātra saṃśayaḥ |
+gurutvamaruṇatvaṃ ca | tejasā sūryasaṃnibham |  
+śikhimadhye dhṛtaṃ tiṣṭhet | mūrtibandhasya lakṣaṇam || 11.202 ||
 
-ātmānamutthitaṃ paśyet | divyatejomahābalam || (RA\_11.105)
+śalākājāraṇādvāpi | mūrtibandhatvamiṣyate || 11.203 ||
 
-śaṅkhakāhalanirghoṣaiḥ | siddhavidyādharaiḥ saha |
+śvetaṃ pītaṃ guru tathā | mṛdu sikthakasaṃnibham |  
+agnimadhye yadā tiṣṭhet | paṭṭabandhasya lakṣaṇam || 11.204 ||
 
-icchayā vicarellokān | kāmarūpī vimānagaḥ || (RA\_11.106)
+kṛṣṇaṃ śvetaṃ tathā pītaṃ | nīlaṃ bhasmanibhaṃ tathā |  
+capalatvaṃ yadā naṣṭaṃ | bhasmasūtasya lakṣaṇam || 11.205 ||
 
-devāś ca yatra līyante | siddhastatraiva līyate || (RA\_11.107)
+kukkuṭāṇḍanibhaṃ sūtaṃ | yadā lavaṇabhedi ca |  
+āvartate rasastadvat | khoṭakasya ca lakṣaṇam || 11.206 ||
 
-punaranyaṃ pravakṣyāmi | jāraṇāyogamuttamam || (RA\_11.108)
+athavā chedane snigdhaṃ | raśminā mṛdunā dravet |  
+akṣayaṃ kaṭhinaṃ śvetaṃ | khoṭabandhasya lakṣaṇam || 11.207 ||
 
-sughṛṣṭaṃ pācitaṃ sūtaṃ | sarvadoṣojjhitaṃ tataḥ |
+khoṭādayas tu ye pañca | vihāya jalukākṛti |  
+haṭhāgnau dhāmitāḥ santi | na tiṣṭhatyeva mūrchitaḥ || 11.208 ||
 
-śākapallavasāreṇa | viṣṇukrāntārasena ca || (RA\_11.109)
+taruṇādityasaṃkāśo | nānāvarṇaḥ sureśvari |  
+vedhayed dehalohāni | rañjito rasabhairavaḥ || 11.209 ||
 
-palāśapuṣpatoyena | bhāvitaṃ gandhakaṃ samam |
+śodhanaṃ sūtakasyādau | grāsamānamataḥ param |  
+jāraṇaṃ vyomasattvasya | sarvasattvasya jāraṇam || 11.210 ||
 
-samaṃ kṛṣṇābhrasattvaṃ ca | rasakaṃ cāṣṭakaṃ guṇam || (RA\_11.110)
+garbhabāhyadrutiḥ paścāt | suvarṇasya tu jāraṇam |  
+divyauṣadhipuṭaḥ paścāt | ratnabandhamataḥ param || 11.211 ||
 
-tīkṣṇaśulvoragaṃ caiva | kūrmayantreṇa jārayet |
+rañjanaṃ ca tato devi | jāraṇā cānusāraṇā |  
+krāmaṇaṃ ca tato deyaṃ | sūtakasya vicakṣaṇaiḥ || 11.212 ||
 
-kāñcanaṃ jārayet paścāt | viḍayogena pārvati || (RA\_11.111)
+evaṃ kramaṃ tu yo vetti | tasya siddhirna saṃśayaḥ || 11.213 ||
 
-tataḥ siddhaṃ vijānīyāt | dvaidhaṃ śulvasya dāpayet |
+vedhakaṃ yas tu jānāti | dehe lohe rasāyane |  
+tasya janma jarā vyādhir | naśyatyeva na saṃśayaḥ || 11.214 ||
 
-karmasaṃkhyāpramāṇena | nāgo bhavati kāñcanam || (RA\_11.112)
+dehe tu pañcaratnāni | nāgaṃ vaṅgaṃ tathāyasam |  
+krāmaṇaṃ rasarājasya | bheṣajaṃ vyādhināśanam || 11.215 ||
 
-ataḥ paraṃ pravakṣyāmi | jāraṇākramamuttamam || (RA\_11.113)
+auṣadhaiḥ kramate sūto | yogaśaktikrameṇa tu |  
+kramate vyādhisaṃghāte | grasate duṣṭamāmayam || 11.216 ||
 
-bījacūrṇāni tailena | bhāvayitvā punaḥ punaḥ |
+tasya tu krāmaṇaṃ jñātvā | tato vaidyair upācaret |  
+krāmaṇena vinā sūto | na kramet na ca vedhayet |  
+dehalohāmayān sarvān | vṛthā syāt kevalaṃ śramaḥ || 11.217 ||
 
-ṣoḍaśāṃśena tadgrāsam | aṅgulyā mardayec chanaiḥ || (RA\_11.114)
+yasya rogasya yo yogas | tenaiva saha yojayet |  
+rasendro harati vyādhīn | narakuñjaravājinām || 11.218 ||
 
-ārdrakādi tato yogād | dātavyaṃ ṣoḍaśāṃśataḥ |
+āroṭo balamādhatte | mūrchito vyādhināśanaḥ |  
+baddhena khecarīsiddhiḥ | māritenājarāmaraḥ || 11.219 ||
 
-bhūrje dattvā tato deyaṃ | dolāyantre vinikṣipet || (RA\_11.115)
+viśeṣādvyādhiśamano | gandhakena tu mūrchitaḥ |  
+oṣadhyā ghātitaḥ sūto | yathā bhūyo na jīvati || 11.220 ||
 
-ahorātreṇa tadbījaṃ | sūtako grasati priye |
-
-tamuddhṛtya rasaṃ devi | khalle saṃmardayet tataḥ || (RA\_11.116)
-
-tato yantre vinikṣipya | divārātraṃ dṛḍhāgninā |
-
-taptaṃ samuddhṛtaṃ yantrāt | taptakhalle vimardayet || (RA\_11.117)
-
-mardayitvābhrake piṇḍaṃ | kṣiptvā tatra puṭaṃ dadet |
-
-tato garbhe patatyāśu | jārayet tat sukhena tu || (RA\_11.118)
-
-dolāyantre tato dattvā | ārdrapiṇḍena saṃyutam |
-
-tṛtīye divase sūto | jarate grasate tataḥ || (RA\_11.119)
-
-samajīrṇaṃ tato yāvat | dolāyantre vicakṣaṇaḥ |
-
-paścāt kacchapayantreṇa | samajīrṇaṃ tu pārvati |
-
-taṃ grāsadvādaśāṃśena | kacchapena tu jārayet || (RA\_11.120)
-
-prāgvadārdrakayogaṃ ca | garbhadrāvaṇameva ca |
-
-paścāttaṃ devi nikṣipya | puṭaṃ dadyādvicakṣaṇaḥ || (RA\_11.121)
-
-aṣṭāṃśena tato grāsaṃ | garbhadrāvaṃ ca pūrvavat |
-
-kandodare sūraṇasya | taṃ vinikṣipya sūtakam |
-
-puṭet tu jāritastāvat | yāvat kando na dahyate || (RA\_11.122)
-
-pādāṃśena tu mūṣāyā | grāsaḥ sūte vidhīyate |
-
-pūrvavac ca viḍaṃ dadyāt | garbhadrāvaṇameva ca || (RA\_11.123)
-
-evaṃ caturguṇe jīrṇe | sūtako balavān bhavet |
-
-tataḥ śalākayā grāsān | agnistho grasate rasaḥ || (RA\_11.124)
-
-tato ratnāni jāryāṇi | vakṣyamāṇakrameṇa tu || (RA\_11.125)
-
-abhrakaṃ bhrāmakaṃ caiva | śaṅkhanābhiṃ tathaiva ca |
-
-rasānuparasān dattvā | mahājāraṇasaṃyutān || (RA\_11.126)
-
-vajrakandaṃ vajralatā | meṣaśṛṅgyamṛtāyasam |
-
-kaṭutumbasya bījāni | mṛtalohāni pācayet || (RA\_11.127)
-
-sarvāṇi samabhāgāni | śikhiśoṇitamātritam |
-
-tāvattaṃ mardayet prājño | yāvat karma dṛḍhaṃ bhavet || (RA\_11.128)
-
-mūṣā vallākṛtiścaiva | kartavyā chādanaiḥ saha |
-
-tanmadhye sthāpayet sūtam | adhovātena dhāmayet || (RA\_11.129)
-
-ādau tatraiva dātavyaṃ | vajramauṣadhalepitam |
-
-gṛhyate ko 'tra saṃdeho | yathā tīvre hutāśane || (RA\_11.130)
-
-kuliśena puṭe dagdhe | karṣvagnau tena mardayet |
-
-yāvad ekādaśaguṇaṃ | kuliśaṃ jārayet punaḥ || (RA\_11.131)
-
-sudagdhaśaṅkhanābhiś ca | mātuluṅgarasaplutaḥ |
-
-muktāphalaṃ tato deyaṃ | vajrajīrṇe tu sūtake || (RA\_11.132)
-
-anena kramayogena | hy ekādaśaguṇaṃ bhavet |
-
-kevalaṃ śikhipittaṃ ca | nīlī niryāsamiśritam || (RA\_11.133)
-
-nīlotpalāni liptāni | prakṣiptāni tu sūtake |
-
-rase kalpenmahārāgān | hīnarāgān parityajet || (RA\_11.134)
-
-raktāni śikhipittaṃ ca | mahāratnasamanvitam |
-
-sadratnaṃ lepayet tena | pradravet rasamadhyataḥ || (RA\_11.135)
-
-rajanīṃ caiva kuṣṭhaṃ ca | brahmaniryāsabhāvitam |
-
-jāraṇaṃ puṣparāgasya | tenaiva saha dāpayet || (RA\_11.136)
-
-bahuratneṣu jīrṇeṣu | bhṛṅgarāgeṣu suvrate |
-
-rasendro dṛśyate devi | nīlapītāruṇacchaviḥ || (RA\_11.137)
-
-śuddhāni hemapattrāṇi | śatāṃśena tu lepayet |
-
-puṭena mārayed etad | indragopanibhaṃ bhavet || (RA\_11.138)
-
-saṃsparśādvedhayetsarvam | idaṃ hema mṛtaṃ priye |
-
-tribhāgaṃ sūtakendrasya | tenaiva saha sārayet || (RA\_11.139)
-
-mūṣāmadhyasthite tasmin | punas tenaiva jārayet |
-
-dhūmavedhī bhaveddevi | punaḥ sāritajāritaḥ || (RA\_11.140)
-
-anena kramayogena | yadi jīrṇā triśṛṅkhalā |
-
-vedhayen nātra saṃdeho | giripātālabhūtalam || (RA\_11.141)
-
-pārśvajyotiḥ pradṛśyeta | cordhvaṃ naiva tu dṛśyate |
-
-bhūcaraṃ taṃ vijānīyāt | rasendraṃ nātra saṃśayaḥ || (RA\_11.142)
-
-tenāśrāntagatirdevi | yojanānāṃ śataṃ vrajet |
-
-divyatejā mahākāyo | divyadṛṣṭirmahābalaḥ || (RA\_11.143)
-
-sarvarogavinirmukto | jīvedācandratārakam |
-
-tasya mūtrapurīṣaṃ tu | sarvalohāni vidhyati || (RA\_11.144)
-
-samajīrṇena vajreṇa | hemnā ca sahitena ca |
-
-agnistho jārayellohān | bandhamāyāti sūtakaḥ || (RA\_11.145)
-
-sārayet tena bījena | sahasram api vedhayet |
-
-sāritaṃ jārayet paścāt | lepyaṃ kṣepyaṃ sahasraśaḥ || (RA\_11.146)
-
-sārayet tena bījena | lakṣavedhamavāpnuyāt |
-
-anena kramayogena | koṭivedhī bhavedrasaḥ || (RA\_11.147)
-
-kevalaṃ tu yadā vajraṃ | samajīrṇaṃ tu jārayet |
-
-baddhaḥ sūtastadā jñeyo | niṣkampo nirupadravaḥ || (RA\_11.148)
-
-agnistho jāyate sūtaḥ | śalākāṃ grasate kṣaṇāt |
-
-haṭhāgninā dhāmyamāno | grasate sarvamādarāt || (RA\_11.149)
-
-carate jarate sūta | āyurdravyapradāyakaḥ |
-
-mūṣāsthaṃ dhamayet sūtaṃ | haṭhāgnau naiva kampate || (RA\_11.150)
-
-jārayet sarvaratnāni | baddhaḥ khecaratāṃ nayet |
-
-iti lohe 'ṣṭaguṇite | jīrṇe syādrasabandhanam || (RA\_11.151)
-
-lohāni sattvaṃ triguṇaṃ | dviguṇaṃ kanakaṃ tathā |
-
-dhūmāvalokavedhī syāt | bhavennirvāṇado rasaḥ || (RA\_11.152)
-
-ādāv aṣṭaguṇaṃ jāryaṃ | vyomasattvaṃ mahārasam |
-
-samaṃ hemadaśāṃśena | vajraratnāni jārayet || (RA\_11.153)
-
-sarvaṃ ca jārayed vajraṃ | tadāsau khecaro rasaḥ |
-
-bhramet pradakṣiṇāvartaḥ | koṭivedhī ca jāyate || (RA\_11.154)
-
-same tu pannage jīrṇe | daśavedhī bhavedrasaḥ |
-
-dviguṇe śatavedhī syāt | triguṇe tu sahasrakam || (RA\_11.155)
-
-caturguṇe 'yutaṃ devi | krameṇānena vardhayet |
-
-uttarottaravṛddhyātu | jārayet tatra pannagam || (RA\_11.156)
-
-kuṭilaṃ pannagaṃ jāryaṃ | tatra saṃkhyākrameṇa tu |
-
-tadvādameti deveśi | koṭivedhī bhavedrasaḥ || (RA\_11.157)
-
-ruruṇā dānavendreṇa | bhakṣito bhasmasūtakaḥ |
-
-jāritaṃ dvādaśaguṇaṃ | yatra tīkṣṇaṃ sureśvari || (RA\_11.158)
-
-bhakṣayitvā palaikaṃ tu | dānavo baladarpitaḥ |
-
-jagadutpāṭitaṃ tena | kailāso 'pi ca cūrṇitaḥ || (RA\_11.159)
-
-tatra mayā kṣaṇaṃ dhyātvā | dṛṣṭvā tanmāyayā kṛtam |
-
-jāritaṃ pannage sūtaṃ | samāṃśaṃ śilayā hatam || (RA\_11.160)
-
-tena sūtena saṃliptaṃ | triśūlaṃ himaśailaje |
-
-tena śūlena nihato | dānavo baladarpitaḥ || (RA\_11.161)
-
-hema śulvaṃ tathā tīkṣṇaṃ | vājaraṃ ca paḍālakam |
-
-rohaṇaṃ kāntalohaṃ ca | jārayet tattvasaṃkhyayā || (RA\_11.162)
-
-ekaike rasarājo 'yaṃ | baddhaḥ khecaratāṃ nayet |
-
-gandhanāge drute devi | jāraṇāṃ sukarāṃ śṛṇu || (RA\_11.163)
-
-ādau saṃśodhitaṃ sūtaṃ | rajanīcūrṇasaṃyutam |
-
-mardayed yāvad ākṛṣṇaṃ | kṣālayed uṣṇakāñjikaiḥ || (RA\_11.164)
-
-evaṃ muhurmuhurghṛṣṭo | gandhanāgo drutiṃ caret || (RA\_11.165)
-
-nāgasya mūtre deveśi | vatsasya mahiṣasya vā |
-
-āvartyāvartya bhujagaṃ | sapta vārān niṣecayet || (RA\_11.166)
-
-kṛtvā kaṇṭakavedhyāni | tasya pattrāṇi sundari |
-
-caturthāṃśapramāṇena | gandhakasya tu yojayet || (RA\_11.167)
-
-prasārya lākṣāpaṭalaṃ | romāṇi tadanantaram |
-
-ūrdhvaṃ gandhakacūrṇaṃ ca | tato nāgadalaṃ tathā || (RA\_11.168)
-
-gandhakaṃ naralomāni | lākṣāyāḥ paṭalaṃ kramāt |
-
-ūrdhvaṃ prasārya saṃsthāpya | sūtrair vartiṃ tu kārayet || (RA\_11.169)
-
-karañjatailamadhye tu | daśarātraṃ nidhāpayet |
-
-dīptāgrabhāgāṃ tāṃ vartiṃ | saṇḍaśyā tu vidhārayet || (RA\_11.170)
-
-tāṃ drutiṃ pātayetpātre | sauvīraṭaṅkaṇānvite |
-
-kācakūpyāś ca madhye tu | tattailaṃ sthāpayet priye || (RA\_11.171)
-
-kṛtvā gostanamūṣāyāṃ | liptāyāṃ śilayā rasam |
-
-catuḥṣaṣṭyādibhāgena | jñātvā devi balābalam || (RA\_11.172)
-
-gandhanāgadrutiṃ dattvā | tāṃ mūṣāṃ suravandite |
-
-garte gomayasampūrṇe | vinyasya puṭapācanam |
-
-dadyāt karīṣatuṣayoḥ | prasṛtidvitayena ca || (RA\_11.173)
-
-dadyādajīrṇaśaṅkāyāṃ | siṃhavallīrasasya tu |
-
-caturbindūn puṭe prāgvad | evaṃ pratidinaṃ bhavet || (RA\_11.174)
-
-jāraṇātriguṇāt sūto | bhavejjambūphalaprabhaḥ || (RA\_11.175)
-
-mākṣikaṃ sattvamalpālpaṃ | mṛtanāgasamanvitam |
-
-mūṣāgataṃ bhavedyāvat | kācaṃ dattvādharottaram |
-
-evaṃ dvādaśavārāṃstu | sudhmātaṃ rañjitaṃ bhavet || (RA\_11.176)
-
-tena pakvaṃ bījacūrṇaṃ | pārade pādabhāgikam |
-
-marditaṃ caṇakāmlena | kṣaṇādgarbhadrutirbhavet || (RA\_11.177)
-
-garbhadrutirna ceddevi | varṇikādvayagandhayoḥ |
-
-raktasindhūdbhavālarka- | ṭaṅkaṇāśugapuṅkhataḥ |
-
-kalkena liptaṃ puṭitaṃ | bījaṃ garbhe drutaṃ bhavet || (RA\_11.178)
-
-bīje pādārdhatulyāṃśe | jīrṇe vedhaṃ karoti saḥ |
-
-daśaṣoḍaśabhāgena | dvāviṃśāṃśena ca kramāt || (RA\_11.179)
-
-saṃyojya triguṇāṃ rītiṃ | tāre tārāvaśeṣitaiḥ |
-
-tārāriṣṭamidaṃ liptvā | tena sūtena vedhayet || (RA\_11.180)
-
-ataḥ paraṃ tu saṃskāraṃ | vakṣye nāgābhrajāraṇam |
-
-karavīrāruṇāṃ devi | cūrṇayitvā manaḥśilām || (RA\_11.181)
-
-bhāvayed viṃśatiṃ vārān | yavaciñcārasena tu |
-
-tena kalkena saṃlipya | nāgapattraṃ prayatnataḥ |
-
-karṣvanalena vipacet | yāvattat cūrṇitaṃ bhavet || (RA\_11.182)
-
-rasakasya ca bhāgāṃs trīn | bhāgaikaṃ daradasya ca |
-
-peṣayen mātuluṅgena | pādagandhaṃ śilāviṣam || (RA\_11.183)
-
-kalkenānena liptāyāṃ | mūṣāyāṃ puṭapācitam |
-
-taṃ nāgaṃ dhamayed evaṃ | saptadhā hemavadbhavet || (RA\_11.184)
-
-pītābhrakaṃ tv ekadalaṃ | liptāyāṃ maricena tu |
-
-mūṣāyāṃ dhmātamagnyābhaṃ | saubhāñjanarase kṣipet || (RA\_11.185)
-
-pātayetpūrvavidhinā | tat sattvaṃ hemabhāsuram || (RA\_11.186)
-
-pattraṃ rañjitanāgasya | sattvaṃ pītābhrakasya ca |
-
-strīstanyakācadhūmottha- | guñjāyaskāntaṭaṅkaṇaiḥ |
-
-tutthena saṃyutenaitan | nāgābhraṃ dvaṃdvitaṃ bhavet || (RA\_11.187)
-
-kiṃvāranālasiddhārtha- | dhūmasāreṣṭakāguḍaiḥ |
-
-mardayet tridinaṃ sūtaṃ | dolāyāṃ svedayet tryaham || (RA\_11.188)
-
-punarnavāmeṣaśṛṅgī- | sarpākṣīkalkasaṃyutam |
-
-athāsurī sindhuviṣaṃ | maricaiḥ paripeṣitaiḥ |
-
-dolāyantre punarapi | svedayed divasatrayam || (RA\_11.189)
-
-aṣṭamāṃśena nāgābhraṃ | cārayitvā sureśvari |
-
-śilābhāgadvayaṃ caikaṃ | sindhusauvarcalaṃ bhavet || (RA\_11.190)
-
-ṭaṅkārdhaṃ viṣapādaṃ ca | viḍaḥ piṇḍāṣṭamāṃśataḥ |
-
-tridine kacchape jāryam | evaṃ jāryaṃ tu ṣaḍguṇam || (RA\_11.191)
-
-śailaṃ tutthoragaṃ tāmraṃ | tīkṣṇaghoṣārakāñcanam |
-
-kramavṛddham idaṃ tutthaṃ | tāpyasattvanipātanāt || (RA\_11.192)
-
-hemāvaśeṣaṃ tadbījaṃ | pādāṃśaṃ mātulāmbhasā |
-
-cārayed rasarājasya | jārayet kanakānvitaiḥ || (RA\_11.193)
-
-tāpyasauvarcalaśilā- | gandhakāsīsaṭaṅkaṇaiḥ |
-
-padmayantre niveśyātha | kīlaṃ dattvā sureśvari || (RA\_11.194)
-
-dhameddinatrayaṃ mandaṃ | yāvad bījaṃ drutaṃ bhavet |
-
-tameva samajīrṇaṃ tu | vahnau niṣkampanaṃ rasam || (RA\_11.195)
-
-tataḥ ṣaḍguṇabījena | sāraṇā kramayogataḥ |
-
-tārāriṣṭamahiṃ śulbaṃ | sahasrāṃśena vedhayet || (RA\_11.196)
-
-viṣagandhakatāpyābhra- | kākaviṣṭhā ghanadhvaniḥ |
-
-sahadevīvahniśikhā- | kalkena kramate rasaḥ || (RA\_11.197)
-
-mūrchito mṛtasūtaś ca | jalūkābandha eva ca |
-
-caturtho mūrtibandhas tu | paṭṭabandhas tu pañcamaḥ |
-
-bhasmasūtaś ca khoṭaś ca | saṃskārāt saptadhā rasaḥ || (RA\_11.198)
-
-nāgavarṇaṃ bhavet sūtaṃ | vihāya ghanacāpalam |
-
-lakṣaṇaṃ dṛśyate yasya | mūrchitaṃ taṃ vadanti hi || (RA\_11.199)
-
-ārdratvaṃ ca ghanatvaṃ ca | tejogauravacāpalam |
-
-yasyaitāni na dṛśyante | taṃ vidyānmṛtasūtakam || (RA\_11.200)
-
-nānāvarṇaṃ tathā svacchaṃ | drutaṃ yonau jalūkavat |
-
-badhyate sūtakaṃ yac ca | jalūkābandhalakṣaṇam || (RA\_11.201)
-
-gurutvamaruṇatvaṃ ca | tejasā sūryasaṃnibham |
-
-śikhimadhye dhṛtaṃ tiṣṭhet | mūrtibandhasya lakṣaṇam || (RA\_11.202)
-
-śalākājāraṇādvāpi | mūrtibandhatvamiṣyate || (RA\_11.203)
-
-śvetaṃ pītaṃ guru tathā | mṛdu sikthakasaṃnibham |
-
-agnimadhye yadā tiṣṭhet | paṭṭabandhasya lakṣaṇam || (RA\_11.204)
-
-kṛṣṇaṃ śvetaṃ tathā pītaṃ | nīlaṃ bhasmanibhaṃ tathā |
-
-capalatvaṃ yadā naṣṭaṃ | bhasmasūtasya lakṣaṇam || (RA\_11.205)
-
-kukkuṭāṇḍanibhaṃ sūtaṃ | yadā lavaṇabhedi ca |
-
-āvartate rasastadvat | khoṭakasya ca lakṣaṇam || (RA\_11.206)
-
-athavā chedane snigdhaṃ | raśminā mṛdunā dravet |
-
-akṣayaṃ kaṭhinaṃ śvetaṃ | khoṭabandhasya lakṣaṇam || (RA\_11.207)
-
-khoṭādayas tu ye pañca | vihāya jalukākṛti |
-
-haṭhāgnau dhāmitāḥ santi | na tiṣṭhatyeva mūrchitaḥ || (RA\_11.208)
-
-taruṇādityasaṃkāśo | nānāvarṇaḥ sureśvari |
-
-vedhayed dehalohāni | rañjito rasabhairavaḥ || (RA\_11.209)
-
-śodhanaṃ sūtakasyādau | grāsamānamataḥ param |
-
-jāraṇaṃ vyomasattvasya | sarvasattvasya jāraṇam || (RA\_11.210)
-
-garbhabāhyadrutiḥ paścāt | suvarṇasya tu jāraṇam |
-
-divyauṣadhipuṭaḥ paścāt | ratnabandhamataḥ param || (RA\_11.211)
-
-rañjanaṃ ca tato devi | jāraṇā cānusāraṇā |
-
-krāmaṇaṃ ca tato deyaṃ | sūtakasya vicakṣaṇaiḥ || (RA\_11.212)
-
-evaṃ kramaṃ tu yo vetti | tasya siddhirna saṃśayaḥ || (RA\_11.213)
-
-vedhakaṃ yas tu jānāti | dehe lohe rasāyane |
-
-tasya janma jarā vyādhir | naśyatyeva na saṃśayaḥ || (RA\_11.214)
-
-dehe tu pañcaratnāni | nāgaṃ vaṅgaṃ tathāyasam |
-
-krāmaṇaṃ rasarājasya | bheṣajaṃ vyādhināśanam || (RA\_11.215)
-
-auṣadhaiḥ kramate sūto | yogaśaktikrameṇa tu |
-
-kramate vyādhisaṃghāte | grasate duṣṭamāmayam || (RA\_11.216)
-
-tasya tu krāmaṇaṃ jñātvā | tato vaidyair upācaret |
-
-krāmaṇena vinā sūto | na kramet na ca vedhayet |
-
-dehalohāmayān sarvān | vṛthā syāt kevalaṃ śramaḥ || (RA\_11.217)
-
-yasya rogasya yo yogas | tenaiva saha yojayet |
-
-rasendro harati vyādhīn | narakuñjaravājinām || (RA\_11.218)
-
-āroṭo balamādhatte | mūrchito vyādhināśanaḥ |
-
-baddhena khecarīsiddhiḥ | māritenājarāmaraḥ || (RA\_11.219)
-
-viśeṣādvyādhiśamano | gandhakena tu mūrchitaḥ |
-
-oṣadhyā ghātitaḥ sūto | yathā bhūyo na jīvati || (RA\_11.220)
-
-sahi krāmati loheṣu | tena kuryādrasāyanam |
-
-tan mam ācakṣva deveśi | kim anyac chrotum icchasi || (RA\_11.221)
+sahi krāmati loheṣu | tena kuryādrasāyanam |  
+tan mam ācakṣva deveśi | kim anyac chrotum icchasi || 11.221 ||
 
 ## 12
 
 śrīdevyuvāca
 
-oṣadhī kīdṛśī nātha | rasamūrchākarī śubhā |
-
-kena vā bhasmasūtaḥ syāt | kena vā khoṭabandhanam || (RA\_12.1)
+oṣadhī kīdṛśī nātha | rasamūrchākarī śubhā |  
+kena vā bhasmasūtaḥ syāt | kena vā khoṭabandhanam || 12.1 ||
 
 śrībhairava uvāca
 
-śṛṇu bhairavi yatnena | rahasyaṃ rasabandhanam |
+śṛṇu bhairavi yatnena | rahasyaṃ rasabandhanam |  
+brahmaviṣṇusurendrādyair | na jñātaṃ vīravandite || 12.2 ||
 
-brahmaviṣṇusurendrādyair | na jñātaṃ vīravandite || (RA\_12.2)
+gaṅgāyamunayor madhye | prayogo nāma rākṣasaḥ |  
+tasyāsanne varārohe | kṣaṇād badhyeta sūtakaḥ || 12.3 ||
 
-gaṅgāyamunayor madhye | prayogo nāma rākṣasaḥ |
+niśācarasya pattrāṇi | gṛhṇīyāt sādhakottamaḥ |  
+adho niṣpīḍitaṃ devi | raso bhavati cottamaḥ || 12.4 ||
 
-tasyāsanne varārohe | kṣaṇād badhyeta sūtakaḥ || (RA\_12.3)
+rasaṃ saṃmardya tenaiva | dināni trīṇi vārttikaḥ |  
+āroṭaṃ bandhayet kṣipraṃ | gaganaṃ tatra jārayet || 12.5 ||
 
-niśācarasya pattrāṇi | gṛhṇīyāt sādhakottamaḥ |
+tena pattrarasenaiva | sādhayed gaganaṃ punaḥ |  
+saptadhā bhāvitaṃ tena | tryūṣaṇena sahaikataḥ |  
+yantre vidyādhare devi | gaganaṃ tatra jārayet || 12.6 ||
 
-adho niṣpīḍitaṃ devi | raso bhavati cottamaḥ || (RA\_12.4)
+māsamātreṇa deveśi | jīryate tat samaṃ same |  
+samajīrṇe rase devi | śatavedhī bhavedrasaḥ || 12.7 ||
 
-rasaṃ saṃmardya tenaiva | dināni trīṇi vārttikaḥ |
+niśācararase devi | gandhakaṃ bhāvayet tataḥ |  
+bhāvayet saptavāraṃ tu | dvipadyāś ca rasena tu || 12.8 ||
 
-āroṭaṃ bandhayet kṣipraṃ | gaganaṃ tatra jārayet || (RA\_12.5)
+tārasya pattralepena | ardhārdhakāñcanottamam |  
+gandhake samajīrṇe 'smin | śatavedhī raso bhavet || 12.9 ||
 
-tena pattrarasenaiva | sādhayed gaganaṃ punaḥ |
+punas taṃ gandhakaṃ dattvā | pattralepe raviṃ haret |  
+taṃ raviṃ tāramadhye tu | triguṇaṃ vāhayet tataḥ || 12.10 ||
 
-saptadhā bhāvitaṃ tena | tryūṣaṇena sahaikataḥ |
+hemārdhe militaṃ hema | mātṛkāsamatāṃ vrajet |  
+punas taṃ gandhakaṃ sākṣād | drāvayitvā drutaṃ kuru || 12.11 ||
 
-yantre vidyādhare devi | gaganaṃ tatra jārayet || (RA\_12.6)
+rasendraṃ mardayet tena | gatadehaṃ tu kārayet |  
+lepamātreṇa tenaiva | kuṣṭhānaṣṭādaśa priye |  
+arśo bhagaṃdaraṃ lūtāṃ | śirorogāṃś ca nāśayet || 12.12 ||
 
-māsamātreṇa deveśi | jīryate tat samaṃ same |
+niśācararase bhāvyaṃ | saptavāraṃ tu tālakam |  
+tenaiva ghātayed vaṅgaṃ | vaṅgaṃ tāre tu nirvahet || 12.13 ||
 
-samajīrṇe rase devi | śatavedhī bhavedrasaḥ || (RA\_12.7)
+taṃ tāraṃ jārayet sūte | tatsūtaṃ bandhanaṃ vrajet |  
+lepamātreṇa tenaiva | catuḥṣaṣṭitamo bhavet || 12.14 ||
 
-niśācararase devi | gandhakaṃ bhāvayet tataḥ |
+catuḥṣaṣṭitame bhāge | śulvavedhaṃ tu dāpayet |  
+śulvaṃ tu dāpayet tāre | tattāraṃ kāñcanaṃ bhavet |  
+tattāraṃ jāyate śreṣṭhaṃ | dharmakāmārthamokṣadam || 12.15 ||
 
-bhāvayet saptavāraṃ tu | dvipadyāś ca rasena tu || (RA\_12.8)
+niśācarasya puṣpāṇi | sūkṣmacūrṇāni kārayet |  
+palāni daśa cūrṇasya | rasair dhātryāstu bhāvayet || 12.16 ||
 
-tārasya pattralepena | ardhārdhakāñcanottamam |
+ghṛtena madhunāloḍya | navabhāṇḍe vinikṣipet |  
+dhānyarāśau nidhātavyaṃ | trisaptāhaṃ sureśvari || 12.17 ||
 
-gandhake samajīrṇe 'smin | śatavedhī raso bhavet || (RA\_12.9)
+tena bhakṣitamātreṇa | valīpalitavarjitaḥ || 12.18 ||
 
-punas taṃ gandhakaṃ dattvā | pattralepe raviṃ haret |
+valkalaṃ sūkṣmacūrṇaṃ tu | madhunā sahitaṃ lihet |  
+ardhamāsaprayogeṇa | pratyakṣo 'yaṃ bhavet priye || 12.19 ||
 
-taṃ raviṃ tāramadhye tu | triguṇaṃ vāhayet tataḥ || (RA\_12.10)
+tasya mūtrapurīṣeṇa | śulvaṃ bhavati kāñcanam |  
+māsamātraprayogeṇa | pannagaḥ kāñcanaṃ bhavet || 12.20 ||
 
-hemārdhe militaṃ hema | mātṛkāsamatāṃ vrajet |
+grāhyaṃ tatphalatailaṃ vā | yantre pātālasaṃjñake |  
+tena tailena deveśi | rasaṃ saṃkocayed budhaḥ || 12.21 ||
 
-punas taṃ gandhakaṃ sākṣād | drāvayitvā drutaṃ kuru || (RA\_12.11)
+tatkṣaṇājjāyate devi | paṭṭabaddho mahārasaḥ || 12.22 ||
 
-rasendraṃ mardayet tena | gatadehaṃ tu kārayet |
+kaṭukaṃ kaṅkaṇaṃ kāryaṃ | rasaliṅge varānane |  
+saṃkocya māraṇaṃ tena | kartavyaṃ paramādbhutam || 12.23 ||
 
-lepamātreṇa tenaiva | kuṣṭhānaṣṭādaśa priye |
+niśācararase kṣiptaṃ | saptavāraṃ tu bhāskaram |  
+kālikārahitaṃ tena | jāyate kanakaprabham || 12.24 ||
 
-arśo bhagaṃdaraṃ lūtāṃ | śirorogāṃś ca nāśayet || (RA\_12.12)
+tattāreṇa samaṃ bāhyaṃ | tena siktaṃ tu vāpitam |  
+daśāṃśaṃ vedhayet sūtaṃ | daśa pītaṃ śatena ca || 12.25 ||
 
-niśācararase bhāvyaṃ | saptavāraṃ tu tālakam |
+śataṃ vedhayate lakṣaṃ | sahasraṃ koṭivedhakam |  
+daśāṃśaṃ koṭivedhi syāt | koṭivedhi samena ca || 12.26 ||
 
-tenaiva ghātayed vaṅgaṃ | vaṅgaṃ tāre tu nirvahet || (RA\_12.13)
+punaranyaṃ pravakṣyāmi | rasabandhaṃ sudurlabham || 12.27 ||
 
-taṃ tāraṃ jārayet sūte | tatsūtaṃ bandhanaṃ vrajet |
+trailokyajananī yā syād | oṣadhī ajanāyikā |  
+tasyāḥ samparkamātreṇa | baddhastiṣṭhati pāradaḥ || 12.28 ||
 
-lepamātreṇa tenaiva | catuḥṣaṣṭitamo bhavet || (RA\_12.14)
+saptāhaṃ marditastasyā | mahauṣadhyā rasena saḥ |  
+śatāṃśenaiva vedhena | kurute divyakāñcanam || 12.29 ||
 
-catuḥṣaṣṭitame bhāge | śulvavedhaṃ tu dāpayet |
+dvisaptāhaṃ rase tasyā | mardanādvaravarṇini |  
+lakṣavedhī rasaḥ sākṣād | aṣṭau lohāni kāñcanam || 12.30 ||
 
-śulvaṃ tu dāpayet tāre | tattāraṃ kāñcanaṃ bhavet |
+trisaptāhena deveśi | daśalakṣāṇi vidhyati |  
+caturthe caiva saptāhe | koṭivedhī mahārasaḥ || 12.31 ||
 
-tattāraṃ jāyate śreṣṭhaṃ | dharmakāmārthamokṣadam || (RA\_12.15)
+svedatāpananighṛṣṭo | mahauṣadhyā rasena tu |  
+dadāti khecarīṃ siddhim | anivāritagocaraḥ || 12.32 ||
 
-niśācarasya puṣpāṇi | sūkṣmacūrṇāni kārayet |
+kāmayet kāminīnāṃ tu | sahasraṃ divasāntare |  
+naṣṭacchāyo hy adṛśyaś ca | trailokyaṃ ca bhramedrasaiḥ || 12.33 ||
 
-palāni daśa cūrṇasya | rasair dhātryāstu bhāvayet || (RA\_12.16)
+mahauṣadhyā rasenaiva | mṛtasaṃjīvanaṃ bhavet |  
+anena ghātayet sūtaṃ | pañcāvasthaṃ kuru priye || 12.34 ||
 
-ghṛtena madhunāloḍya | navabhāṇḍe vinikṣipet |
+mṛtasya dāpayen nasyaṃ | hastapādau tu mardayet |  
+tasya tu praviśejjīvo | mṛtasyāpi varānane || 12.35 ||
 
-dhānyarāśau nidhātavyaṃ | trisaptāhaṃ sureśvari || (RA\_12.17)
+punaranyaṃ pravakṣyāmi | rasabandhaṃ sudurlabham |  
+narasārarasenaiva | kṣaṇād badhyeta sūtakaḥ || 12.36 ||
 
-tena bhakṣitamātreṇa | valīpalitavarjitaḥ || (RA\_12.18)
+narasārarasaṃ dattvā | dvipadīrajasā saha |  
+dinānte bandhamāyāti | sarvalohāni rañjayet || 12.37 ||
 
-valkalaṃ sūkṣmacūrṇaṃ tu | madhunā sahitaṃ lihet |
+narasārarasenaiva | jīrṇe ṣaḍguṇapannage |  
+tāre tāmre 'pi vā devi | bhāvayet taṃ manaḥśilām || 12.38 ||
 
-ardhamāsaprayogeṇa | pratyakṣo 'yaṃ bhavet priye || (RA\_12.19)
+nirgandhā jāyate sā tu | ghātayet tadrasāyanam |  
+dvipadīrajasā sārdhaṃ | niḥsattvaḥ pannago bhavet || 12.39 ||
 
-tasya mūtrapurīṣeṇa | śulvaṃ bhavati kāñcanam |
+narasārarasenaiva | jīrṇe ṣaḍguṇapannage |  
+tāre tāmre 'pi vā devi | koṭivedhī bhavedrasaḥ || 12.40 ||
 
-māsamātraprayogeṇa | pannagaḥ kāñcanaṃ bhavet || (RA\_12.20)
+narasārarasastanye | bhāvanāḥ saptadhā pṛthak |  
+rasendraṃ dāpayed grāsaṃ | yantre vidyādharāhvaye || 12.41 ||
 
-grāhyaṃ tatphalatailaṃ vā | yantre pātālasaṃjñake |
+jīryate gaganaṃ devi | nirmukhaṃ ca varānane |  
+narasārarasenaiva | kīṭamārīrasena ca |  
+drāvayed gaganaṃ devi | tīkṣṇaṃ lohaṃ ca pannagam || 12.42 ||
 
-tena tailena deveśi | rasaṃ saṃkocayed budhaḥ || (RA\_12.21)
+narasārarasenaiva | hanūmatyā rasena ca |  
+jāyate kāñcanaṃ divyaṃ | niṣekād bhāskarapriye || 12.43 ||
 
-tatkṣaṇājjāyate devi | paṭṭabaddho mahārasaḥ || (RA\_12.22)
+narasārarase dattvā | mañjiṣṭhāraktacandanam |  
+svarase mardayet paścāt | pannagaṃ devi secayet || 12.44 ||
 
-kaṭukaṃ kaṅkaṇaṃ kāryaṃ | rasaliṅge varānane |
+tatkṣaṇāt kāñcanaṃ divyaṃ | saptavāraṃ niṣecitam |  
+ravighṛṣṭaṃ tu taṃ devi | pannagaṃ triguṇaṃ priye || 12.45 ||
 
-saṃkocya māraṇaṃ tena | kartavyaṃ paramādbhutam || (RA\_12.23)
+tacchulvaṃ hemasaṃkāśaṃ | tārapañcāṃśayojitam |  
+aṣṭamāṃśayutaṃ hema | hemakarmaṇi cauṣadham || 12.46 ||
 
-niśācararase kṣiptaṃ | saptavāraṃ tu bhāskaram |
+narasārarase bhāvyaṃ | saptavāraṃ tu hiṅgulam |  
+tenaiva ghātayet tīkṣṇaṃ | bhasmībhūtatvamādiśet || 12.47 ||
 
-kālikārahitaṃ tena | jāyate kanakaprabham || (RA\_12.24)
+tadbhasma tāmrapiṣṭaṃ tu | triguṇaṃ tena nirvahet || 12.48 ||
 
-tattāreṇa samaṃ bāhyaṃ | tena siktaṃ tu vāpitam |
+tacchulvaṃ hemasaṃkāśaṃ | tāramaṣṭāṃśayojitam |  
+tārahema samāṃśaṃ tu | dviguṇaṃ pittalaṃ bhavet || 12.49 ||
 
-daśāṃśaṃ vedhayet sūtaṃ | daśa pītaṃ śatena ca || (RA\_12.25)
+narasārarase bhāvyaṃ | rasakaṃ saptavārataḥ |  
+taṃ rasaṃ rasakaṃ caiva | tīkṣṇaṃ lohaṃ ca pannagam ||
 
-śataṃ vedhayate lakṣaṃ | sahasraṃ koṭivedhakam |
+narasārarasenaiva | tenaivaikatra mardayet |  
+tatkṣaṇājjāyate bandho | rasasya rasakasya ca || 12.50 ||
 
-daśāṃśaṃ koṭivedhi syāt | koṭivedhi samena ca || (RA\_12.26)
+tīkṣṇaṃ nāgaṃ tathā śulvaṃ | rasakena tu rañjayet |  
+samastaṃ jāyate hema | kūṣmāṇḍakusumaprabham || 12.51 ||
 
-punaranyaṃ pravakṣyāmi | rasabandhaṃ sudurlabham || (RA\_12.27)
+punaranyaṃ pravakṣyāmi | rasabandhaṃ sudurlabham || 12.52 ||
 
-trailokyajananī yā syād | oṣadhī ajanāyikā |
+kaṅkālakhecarī nāma | oṣadhī parameśvari |  
+tasyāstailaṃ tu saṃgṛhya | māghakhecarisaṃyutam |  
+bhāvayet dinamekaṃ tu | pātre bhāskaranirmite || 12.53 ||
 
-tasyāḥ samparkamātreṇa | baddhastiṣṭhati pāradaḥ || (RA\_12.28)
+dvitīye vāsare prāpte | vajraratnaṃ tu ghātayet |  
+anale dhāmayet tat tu | sutaptajvalanaprabham || 12.54 ||
 
-saptāhaṃ marditastasyā | mahauṣadhyā rasena saḥ |
+kaṅkālakhecarītaile | vajraratnaṃ niṣecayet |  
+daśavāraṃ niṣiktaṃ tu | bhasmākāraṃ hi jāyate || 12.55 ||
 
-śatāṃśenaiva vedhena | kurute divyakāñcanam || (RA\_12.29)
+taddhemapakvabījaṃ tu | tena bhasmasamaṃ kuru |  
+tribhāgaṃ ṭaṅkaṇaṃ dattvā | andhamūṣāgataṃ dhamet |  
+tatkṣaṇānmilati dvaṃdvaṃ | vajraratnaṃ ca kāñcanam || 12.56 ||
 
-dvisaptāhaṃ rase tasyā | mardanādvaravarṇini |
+candrahema varārohe | samaṃ jārayate yadi |  
+koṭivedhī raso devi | lohānyaṣṭau ca vidhyati || 12.57 ||
 
-lakṣavedhī rasaḥ sākṣād | aṣṭau lohāni kāñcanam || (RA\_12.30)
+punaranyaṃ pravakṣyāmi | rasabandhaṃ sudurlabham || 12.58 ||
 
-trisaptāhena deveśi | daśalakṣāṇi vidhyati |
+sabījā cauṣadhī grāhyā | kācid gulmalatā priye |  
+mantrasiṃhāsanī nāma | dvitīyā devi khecarī |  
+pātālayantre tattailaṃ | gṛhṇīyāttāmrabhājane || 12.59 ||
 
-caturthe caiva saptāhe | koṭivedhī mahārasaḥ || (RA\_12.31)
+tasya tailasya madhye tu | prakṣipet khecarīrasam |  
+medinīyantramadhye tu | sthāpayet tu varānane || 12.60 ||
 
-svedatāpananighṛṣṭo | mahauṣadhyā rasena tu |
+pūrvauṣadhyā tu taddevi | gaganaṃ medinītale |  
+rasagrāsaṃ tato dattvā | mardanādgolakaṃ kuru || 12.61 ||
 
-dadāti khecarīṃ siddhim | anivāritagocaraḥ || (RA\_12.32)
+baddhvā poṭalikāṃ tena | gaganaṃ tena jārayet |  
+same tu gagane jīrṇe | baddhastiṣṭhati sūtakaḥ || 12.62 ||
 
-kāmayet kāminīnāṃ tu | sahasraṃ divasāntare |
+bhastrāphūtkārayuktena | dhāmyamānena naśyati |  
+kākaviṣṭhāsamaṃ rūpaṃ | samajīrṇasya jāyate || 12.63 ||
 
-naṣṭacchāyo hy adṛśyaś ca | trailokyaṃ ca bhramedrasaiḥ || (RA\_12.33)
+dviguṇe gagane jīrṇe | aṣṭau lohāni saṃharet || 12.64 ||
 
-mahauṣadhyā rasenaiva | mṛtasaṃjīvanaṃ bhavet |
+punaranyaṃ pravakṣyāmi | rasabandhaṃ sudurlabham || 12.65 ||
 
-anena ghātayet sūtaṃ | pañcāvasthaṃ kuru priye || (RA\_12.34)
+śivadehāt samutpannā | oṣadhī turasiṃhanī |  
+jārayed gandhakaṃ sā tu | jārayet sāpi tālakam || 12.66 ||
 
-mṛtasya dāpayen nasyaṃ | hastapādau tu mardayet |
+kāñcanaṃ jārayet sāpi | rasendraṃ sā ca baddhayet |  
+pravālaṃ jārayet sā tu | gaganaṃ drāvayet tathā |  
+vajraṃ ca ghātayet sā tu | sarvasattvaṃ ca pātayet || 12.67 ||
 
-tasya tu praviśejjīvo | mṛtasyāpi varānane || (RA\_12.35)
+jārayetsarvalohāni | sattvānyapi ca pācayet |  
+harīṃdarīrase nyasya | gośṛṅge tu varānane |  
+dhānyarāśau nidhātavyaṃ | mṛtaṃ tiṣṭhati sūtakam || 12.68 ||
 
-punaranyaṃ pravakṣyāmi | rasabandhaṃ sudurlabham |
+divyauṣadhyā rasenaiva | rasendraḥ suravandite |  
+same tu kanake jīrṇe | daśakoṭīstu vedhayet || 12.69 ||
 
-narasārarasenaiva | kṣaṇād badhyeta sūtakaḥ || (RA\_12.36)
+pañcame lakṣakoṭistu | ṣaḍguṇe sparśavedhakaḥ |  
+saptame dhūmavedhī syāt | aṣṭame tv avalokataḥ |  
+navame śabdavedhī syād | ata ūrdhvaṃ na vidyate || 12.70 ||
 
-narasārarasaṃ dattvā | dvipadīrajasā saha |
+bhramanti paśavo mūḍhāḥ | kulauṣadhivivarjitāḥ |  
+tṛṇauṣadhirasānāṃ ca | naiva siddhiḥ prajāyate || 12.71 ||
 
-dinānte bandhamāyāti | sarvalohāni rañjayet || (RA\_12.37)
+tasmāt sarvaprayatnena | jñātavyā tu kulauṣadhī || 12.72 ||
 
-narasārarasenaiva | jīrṇe ṣaḍguṇapannage |
+divyauṣadhī catuḥṣaṣṭiḥ | kulamadhye vyavasthitā |  
+naiva jānanti mūḍhāste | devamohena mohitāḥ || 12.73 ||
 
-tāre tāmre 'pi vā devi | bhāvayet taṃ manaḥśilām || (RA\_12.38)
+adivyāstu tṛṇauṣadhyo | jāyante girigahvare || 12.74 ||
 
-nirgandhā jāyate sā tu | ghātayet tadrasāyanam |
+tṛṇauṣadhyā rase sūtaṃ | naiva baddhaṃ kadācana |  
+akṣayaṃ ca varārohe | vahnimadhye na tiṣṭhati || 12.75 ||
 
-dvipadīrajasā sārdhaṃ | niḥsattvaḥ pannago bhavet || (RA\_12.39)
+na khoṭo na ca vā bhasma | naiva dravyaṃ karoti saḥ |  
+kiṃ tat dravyaṃ prakurvīta | dhāmyamāno na tiṣṭhati || 12.76 ||
 
-narasārarasenaiva | jīrṇe ṣaḍguṇapannage |
+pattre pāke kaṭe chede | naiva tiṣṭhati kāñcane |  
+na vedhaṃ ca śatād ūrdhvaṃ | karoti sa rasaḥ priye || 12.77 ||
 
-tāre tāmre 'pi vā devi | koṭivedhī bhavedrasaḥ || (RA\_12.40)
-
-narasārarasastanye | bhāvanāḥ saptadhā pṛthak |
-
-rasendraṃ dāpayed grāsaṃ | yantre vidyādharāhvaye || (RA\_12.41)
-
-jīryate gaganaṃ devi | nirmukhaṃ ca varānane |
-
-narasārarasenaiva | kīṭamārīrasena ca |
-
-drāvayed gaganaṃ devi | tīkṣṇaṃ lohaṃ ca pannagam || (RA\_12.42)
-
-narasārarasenaiva | hanūmatyā rasena ca |
-
-jāyate kāñcanaṃ divyaṃ | niṣekād bhāskarapriye || (RA\_12.43)
-
-narasārarase dattvā | mañjiṣṭhāraktacandanam |
-
-svarase mardayet paścāt | pannagaṃ devi secayet || (RA\_12.44)
-
-tatkṣaṇāt kāñcanaṃ divyaṃ | saptavāraṃ niṣecitam |
-
-ravighṛṣṭaṃ tu taṃ devi | pannagaṃ triguṇaṃ priye || (RA\_12.45)
-
-tacchulvaṃ hemasaṃkāśaṃ | tārapañcāṃśayojitam |
-
-aṣṭamāṃśayutaṃ hema | hemakarmaṇi cauṣadham || (RA\_12.46)
-
-narasārarase bhāvyaṃ | saptavāraṃ tu hiṅgulam |
-
-tenaiva ghātayet tīkṣṇaṃ | bhasmībhūtatvamādiśet || (RA\_12.47)
-
-tadbhasma tāmrapiṣṭaṃ tu | triguṇaṃ tena nirvahet || (RA\_12.48)
-
-tacchulvaṃ hemasaṃkāśaṃ | tāramaṣṭāṃśayojitam |
-
-tārahema samāṃśaṃ tu | dviguṇaṃ pittalaṃ bhavet || (RA\_12.49)
-
-narasārarase bhāvyaṃ | rasakaṃ saptavārataḥ |
-
-taṃ rasaṃ rasakaṃ caiva | tīkṣṇaṃ lohaṃ ca pannagam || (RA\_12.50:1)
-
-narasārarasenaiva | tenaivaikatra mardayet |
-
-tatkṣaṇājjāyate bandho | rasasya rasakasya ca || (RA\_12.50:2)
-
-tīkṣṇaṃ nāgaṃ tathā śulvaṃ | rasakena tu rañjayet |
-
-samastaṃ jāyate hema | kūṣmāṇḍakusumaprabham || (RA\_12.51)
-
-punaranyaṃ pravakṣyāmi | rasabandhaṃ sudurlabham || (RA\_12.52)
-
-kaṅkālakhecarī nāma | oṣadhī parameśvari |
-
-tasyāstailaṃ tu saṃgṛhya | māghakhecarisaṃyutam |
-
-bhāvayet dinamekaṃ tu | pātre bhāskaranirmite || (RA\_12.53)
-
-dvitīye vāsare prāpte | vajraratnaṃ tu ghātayet |
-
-anale dhāmayet tat tu | sutaptajvalanaprabham || (RA\_12.54)
-
-kaṅkālakhecarītaile | vajraratnaṃ niṣecayet |
-
-daśavāraṃ niṣiktaṃ tu | bhasmākāraṃ hi jāyate || (RA\_12.55)
-
-taddhemapakvabījaṃ tu | tena bhasmasamaṃ kuru |
-
-tribhāgaṃ ṭaṅkaṇaṃ dattvā | andhamūṣāgataṃ dhamet |
-
-tatkṣaṇānmilati dvaṃdvaṃ | vajraratnaṃ ca kāñcanam || (RA\_12.56)
-
-candrahema varārohe | samaṃ jārayate yadi |
-
-koṭivedhī raso devi | lohānyaṣṭau ca vidhyati || (RA\_12.57)
-
-punaranyaṃ pravakṣyāmi | rasabandhaṃ sudurlabham || (RA\_12.58)
-
-sabījā cauṣadhī grāhyā | kācid gulmalatā priye |
-
-mantrasiṃhāsanī nāma | dvitīyā devi khecarī |
-
-pātālayantre tattailaṃ | gṛhṇīyāttāmrabhājane || (RA\_12.59)
-
-tasya tailasya madhye tu | prakṣipet khecarīrasam |
-
-medinīyantramadhye tu | sthāpayet tu varānane || (RA\_12.60)
-
-pūrvauṣadhyā tu taddevi | gaganaṃ medinītale |
-
-rasagrāsaṃ tato dattvā | mardanādgolakaṃ kuru || (RA\_12.61)
-
-baddhvā poṭalikāṃ tena | gaganaṃ tena jārayet |
-
-same tu gagane jīrṇe | baddhastiṣṭhati sūtakaḥ || (RA\_12.62)
-
-bhastrāphūtkārayuktena | dhāmyamānena naśyati |
-
-kākaviṣṭhāsamaṃ rūpaṃ | samajīrṇasya jāyate || (RA\_12.63)
-
-dviguṇe gagane jīrṇe | aṣṭau lohāni saṃharet || (RA\_12.64)
-
-punaranyaṃ pravakṣyāmi | rasabandhaṃ sudurlabham || (RA\_12.65)
-
-śivadehāt samutpannā | oṣadhī turasiṃhanī |
-
-jārayed gandhakaṃ sā tu | jārayet sāpi tālakam || (RA\_12.66)
-
-kāñcanaṃ jārayet sāpi | rasendraṃ sā ca baddhayet |
-
-pravālaṃ jārayet sā tu | gaganaṃ drāvayet tathā |
-
-vajraṃ ca ghātayet sā tu | sarvasattvaṃ ca pātayet || (RA\_12.67)
-
-jārayetsarvalohāni | sattvānyapi ca pācayet |
-
-harīṃdarīrase nyasya | gośṛṅge tu varānane |
-
-dhānyarāśau nidhātavyaṃ | mṛtaṃ tiṣṭhati sūtakam || (RA\_12.68)
-
-divyauṣadhyā rasenaiva | rasendraḥ suravandite |
-
-same tu kanake jīrṇe | daśakoṭīstu vedhayet || (RA\_12.69)
-
-pañcame lakṣakoṭistu | ṣaḍguṇe sparśavedhakaḥ |
-
-saptame dhūmavedhī syāt | aṣṭame tv avalokataḥ |
-
-navame śabdavedhī syād | ata ūrdhvaṃ na vidyate || (RA\_12.70)
-
-bhramanti paśavo mūḍhāḥ | kulauṣadhivivarjitāḥ |
-
-tṛṇauṣadhirasānāṃ ca | naiva siddhiḥ prajāyate || (RA\_12.71)
-
-tasmāt sarvaprayatnena | jñātavyā tu kulauṣadhī || (RA\_12.72)
-
-divyauṣadhī catuḥṣaṣṭiḥ | kulamadhye vyavasthitā |
-
-naiva jānanti mūḍhāste | devamohena mohitāḥ || (RA\_12.73)
-
-adivyāstu tṛṇauṣadhyo | jāyante girigahvare || (RA\_12.74)
-
-tṛṇauṣadhyā rase sūtaṃ | naiva baddhaṃ kadācana |
-
-akṣayaṃ ca varārohe | vahnimadhye na tiṣṭhati || (RA\_12.75)
-
-na khoṭo na ca vā bhasma | naiva dravyaṃ karoti saḥ |
-
-kiṃ tat dravyaṃ prakurvīta | dhāmyamāno na tiṣṭhati || (RA\_12.76)
-
-pattre pāke kaṭe chede | naiva tiṣṭhati kāñcane |
-
-na vedhaṃ ca śatād ūrdhvaṃ | karoti sa rasaḥ priye || (RA\_12.77)
-
-yāvanna baddhamekaṃ tu | vikrītaṃ tat tu kāñcanam |
-
-dharmārthakāmamokṣārthaṃ | naiva dadyāt tu tat priye || (RA\_12.78)
+yāvanna baddhamekaṃ tu | vikrītaṃ tat tu kāñcanam |  
+dharmārthakāmamokṣārthaṃ | naiva dadyāt tu tat priye || 12.78 ||
 
 śrīdevyuvāca
 
-nirjīvatvaṃ gataḥ sūtaḥ | kathaṃ jīvaṃ dadāti ca |
-
-nirjīvena tu nirjīvaḥ | kathaṃ jīvati śaṃkara || (RA\_12.79)
+nirjīvatvaṃ gataḥ sūtaḥ | kathaṃ jīvaṃ dadāti ca |  
+nirjīvena tu nirjīvaḥ | kathaṃ jīvati śaṃkara || 12.79 ||
 
 śrībhairava uvāca
 
-divyauṣadhyā yadā devi | rasendro mūrchito bhavet |
+divyauṣadhyā yadā devi | rasendro mūrchito bhavet |  
+kālikārahitaḥ sūtas | tadā bhavati pārvati || 12.80 ||
 
-kālikārahitaḥ sūtas | tadā bhavati pārvati || (RA\_12.80)
+parasya harate kālaṃ | kālikārahito rasaḥ |  
+aṣṭānāṃ caiva lohānāṃ | malaṃ śamayati kṣaṇāt || 12.81 ||
 
-parasya harate kālaṃ | kālikārahito rasaḥ |
+mahāmūrchāgataṃ sūtaṃ | ko vāpi kathayen mṛtam |  
+divyauṣadhyā rasenaiva | jāyate naṣṭacetanaḥ || 12.82 ||
 
-aṣṭānāṃ caiva lohānāṃ | malaṃ śamayati kṣaṇāt || (RA\_12.81)
+pañcabhūtātmakaḥ sūtas | tiṣṭhatyeva sadāśivaḥ || 12.83 ||
 
-mahāmūrchāgataṃ sūtaṃ | ko vāpi kathayen mṛtam |
+punaranyaṃ pravakṣyāmi | rasabandhanamīśvari || 12.84 ||
 
-divyauṣadhyā rasenaiva | jāyate naṣṭacetanaḥ || (RA\_12.82)
+kṣmāpālena hataṃ vajram | anenaiva tu kāñcanam |  
+vajrabhasma hemabhasma | tadvai ekatra bandhayet || 12.85 ||
 
-pañcabhūtātmakaḥ sūtas | tiṣṭhatyeva sadāśivaḥ || (RA\_12.83)
+niśācararase jāryaṃ | narajīvena jārayet |  
+taṃ sūtaṃ mārayed bhadre | gajāridivyakauṣadhī || 12.86 ||
 
-punaranyaṃ pravakṣyāmi | rasabandhanamīśvari || (RA\_12.84)
+bhakṣitaḥ sa raso yena | so 'pi sākṣāt sadāśivaḥ |  
+bhakṣite tolakaikena | sparśavedhī bhavennaraḥ || 12.87 ||
 
-kṣmāpālena hataṃ vajram | anenaiva tu kāñcanam |
+prasvedāttasya gātrasya | rasarājaś ca vedhyate |  
+prasvedādapi mūtreṇa | aṣṭau lohāni kāñcanam || 12.88 ||
 
-vajrabhasma hemabhasma | tadvai ekatra bandhayet || (RA\_12.85)
+lakṣavarṣasahasrāṇi | sa jīvet sādhakottamaḥ |  
+prajāpatiḥ kṛṣṇatejāḥ | kṣaṇādbadhnāti sūtakam || 12.89 ||
 
-niśācararase jāryaṃ | narajīvena jārayet |
+gajārisparśanāddevi | kṣmāpālena ca badhyate || 12.90 ||
 
-taṃ sūtaṃ mārayed bhadre | gajāridivyakauṣadhī || (RA\_12.86)
+vajravallīrasenaiva | bhāvitaṃ gaganaṃ priye |  
+jārayed vālukāyantre | khoṭo bhavati tatkṣaṇāt || 12.91 ||
 
-bhakṣitaḥ sa raso yena | so 'pi sākṣāt sadāśivaḥ |
+mṛtagolakamāṣaikaṃ | māṣaikaṃ hemagolakam |  
+ekīkṛtya tu saṃmardya | luṅgāmlena dinatrayam |  
+karṣaikaṃ nāgapattrāṇi | rasakalkena lepayet || 12.92 ||
 
-bhakṣite tolakaikena | sparśavedhī bhavennaraḥ || (RA\_12.87)
+veṣṭayed vṛścikālyā ca | tatpiṇḍaṃ lepayet tataḥ |  
+mārayet pannagaṃ devi | śakragopanibhaṃ bhavet || 12.93 ||
 
-prasvedāttasya gātrasya | rasarājaś ca vedhyate |
+karṣaikaṃ tārapattrāṇi | mṛtanāgena lepayet |  
+vṛścikālyā ca tat pattraṃ | lepitaṃ veṣṭayet tataḥ || 12.94 ||
 
-prasvedādapi mūtreṇa | aṣṭau lohāni kāñcanam || (RA\_12.88)
+tattāraṃ mriyate devi | sindūrāruṇasaṃnibham |  
+sahasrāṃśena tenaiva | śulbavedhaṃ pradāpayet || 12.95 ||
 
-lakṣavarṣasahasrāṇi | sa jīvet sādhakottamaḥ |
+jāyate kanakaṃ divyaṃ | devābharaṇabhūṣaṇam || 12.96 ||
 
-prajāpatiḥ kṛṣṇatejāḥ | kṣaṇādbadhnāti sūtakam || (RA\_12.89)
+kṣīrayuktā bahuphalā | granthiyuktā ca pārvati |  
+nāmnā caṭulaparṇīti | śasyate rasabandhane || 12.97 ||
 
-gajārisparśanāddevi | kṣmāpālena ca badhyate || (RA\_12.90)
+ekavīrākandarase | mūkamūṣāgataṃ rasam |  
+dhamenmukhānilair baddho | bhakṣaṇāya praśasyate || 12.98 ||
 
-vajravallīrasenaiva | bhāvitaṃ gaganaṃ priye |
+raktakañcukikandaṃ tu | strīstanyena tu peṣitam |  
+mūṣāyāṃ pūrvayogena | kurute rasabandhanam || 12.99 ||
 
-jārayed vālukāyantre | khoṭo bhavati tatkṣaṇāt || (RA\_12.91)
+vṛścikāpattrikābījaṃ | nārīkṣīrasamanvitam |  
+dhamayet pūrvavat sūtaṃ | bhakṣaṇārthāya vārttikaḥ || 12.100 ||
 
-mṛtagolakamāṣaikaṃ | māṣaikaṃ hemagolakam |
+vajrakandaṃ samādāya | rasamadhye vinikṣipet |  
+gajendrākhyaṃ puṭaṃ dattvā | saptadhā baddhatāṃ nayet || 12.101 ||
 
-ekīkṛtya tu saṃmardya | luṅgāmlena dinatrayam |
+bhakṣayet taṃ rasaṃ prājñaḥ | ṣaṇmāsādamaro bhavet || 12.102 ||
 
-karṣaikaṃ nāgapattrāṇi | rasakalkena lepayet || (RA\_12.92)
+lāṅgalīkandamādāya | karkoṭīkandameva ca |  
+rasaṃ tanmadhyagaṃ kṛtvā | svedayen mardayetpunaḥ || 12.103 ||
 
-veṣṭayed vṛścikālyā ca | tatpiṇḍaṃ lepayet tataḥ |
+mriyate nātra saṃdeho | dhmātastīvrānalena tu |  
+śukacañcugataṃ sūtaṃ | puṭayed dhāmayet tataḥ || 12.104 ||
 
-mārayet pannagaṃ devi | śakragopanibhaṃ bhavet || (RA\_12.93)
+śatāṃśaṃ vedhakartāyaṃ | dehasiddhikaro bhavet || 12.105 ||
 
-karṣaikaṃ tārapattrāṇi | mṛtanāgena lepayet |
+haṃsapādīrasaṃ sūtaṃ | śūkakandodare kṣipet |  
+gajendrapuṭanaṃ dadyāt | mriyate nātra saṃśayaḥ || 12.106 ||
 
-vṛścikālyā ca tat pattraṃ | lepitaṃ veṣṭayet tataḥ || (RA\_12.94)
+haṃsāṅghriṃ śukatuṇḍīṃ ca | gṛhītvā mardayed rasam |  
+krauñcapādodare dattvā | tato dadyāt puṭatrayam || 12.107 ||
 
-tattāraṃ mriyate devi | sindūrāruṇasaṃnibham |
+mriyate nātra saṃdeho | lakṣavedhī mahārasaḥ || 12.108 ||
 
-sahasrāṃśena tenaiva | śulbavedhaṃ pradāpayet || (RA\_12.95)
+tṛṇajyotiriti khyātā | śṛṇu divyauṣadhī priye |  
+niśāsu prajvalennityaṃ | nāhni jvalati pārvati |  
+tasyā mūle tu nikṣiptaṃ | kṣīraṃ raktaṃ bhavet priye || 12.109 ||
 
-jāyate kanakaṃ divyaṃ | devābharaṇabhūṣaṇam || (RA\_12.96)
+tanmūlarasagandhābhrair | mātuluṅgāmlapeṣitaiḥ |  
+śulbapattraṃ viliptaṃ tu | bhaveddhema puṭatrayāt || 12.110 ||
 
-kṣīrayuktā bahuphalā | granthiyuktā ca pārvati |
+tanmūlacūrṇasaṃyukto | rasarājaḥ sureśvari |  
+mātuluṅgarase ghṛṣṭam | abhrakaṃ carati kṣaṇāt || 12.111 ||
 
-nāmnā caṭulaparṇīti | śasyate rasabandhane || (RA\_12.97)
+athoccaṭīṃ pravakṣyāmi | rasabandhakarīṃ priye |  
+ekameva bhavennālaṃ | tasya roma tu veṣṭanam || 12.112 ||
 
-ekavīrākandarase | mūkamūṣāgataṃ rasam |
+tasyāgre ca bhavet puṣpaṃ | śukatuṇḍasya saṃnibham |  
+tatpattrāṇi ca deveśi | śukapicchanibhāni ca |  
+tatkandaṃ kuṣṭhasaṃsthānaṃ | kṣīraṃ sindūrasaṃnibham || 12.113 ||
 
-dhamenmukhānilair baddho | bhakṣaṇāya praśasyate || (RA\_12.98)
+jalaṃ sravenmadhūcchiṣṭaṃ | tatsamādāya pārvati |  
+vedhayet sarvalohāni | kāñcanāni bhavanti ca || 12.114 ||
 
-raktakañcukikandaṃ tu | strīstanyena tu peṣitam |
+rasatālakatutthāni | mardayed uccaṭīrasaiḥ |  
+ātape mriyate tapto | raso divyauṣadhībalāt || 12.115 ||
 
-mūṣāyāṃ pūrvayogena | kurute rasabandhanam || (RA\_12.99)
+vedhayet sapta lohāni | lakṣāṃśena varānane || 12.116 ||
 
-vṛścikāpattrikābījaṃ | nārīkṣīrasamanvitam |
+atha raktasnuhīkalpaṃ | vakṣyāmi surasundari |  
+snuhīkṣīreṇa śulbasya | pattralepaṃ tu kārayet || 12.117 ||
 
-dhamayet pūrvavat sūtaṃ | bhakṣaṇārthāya vārttikaḥ || (RA\_12.100)
+kṣīreṇa tāpayed bhūyaḥ | saptavāraṃ varānane |  
+āvartitaṃ bhaved yāvaj | jāmbūnadasamaprabham || 12.118 ||
 
-vajrakandaṃ samādāya | rasamadhye vinikṣipet |
+athātastilatailena | pācayec ca dinatrayam |  
+tathā śulvasya pattrāṇi | vedhyaṃ jāmbunadaṃ bhavet ||
 
-gajendrākhyaṃ puṭaṃ dattvā | saptadhā baddhatāṃ nayet || (RA\_12.101)
+rasaṃ raktasnuhīkṣīraṃ | kunaṭīṃ gandhakābhrakam |  
+daradaṃ caiva lohāni | sahasrāṃśena vedhayet || 12.119 ||
 
-bhakṣayet taṃ rasaṃ prājñaḥ | ṣaṇmāsādamaro bhavet || (RA\_12.102)
+snuhīkṣīraṃ samādāya | niśārdhaṃ hema cobhayam |  
+kunaṭīṃ gandhacūrṇaṃ ca | sarvamekatra mardayet || 12.120 ||
 
-lāṅgalīkandamādāya | karkoṭīkandameva ca |
+anenaiva prakāreṇa | niśārdhaṃ hema śodhayet |  
+guṭikākṛtya tenaiva | nāgaṃ vidhyati tatkṣaṇāt || 12.121 ||
 
-rasaṃ tanmadhyagaṃ kṛtvā | svedayen mardayetpunaḥ || (RA\_12.103)
+athātaḥ sthalapadminyā | divyauṣadhyā vidhiṃ śṛṇu || 12.122 ||
 
-mriyate nātra saṃdeho | dhmātastīvrānalena tu |
+padminīsadṛśī pattraiḥ | puṣpair api ca tādṛśī |  
+bhaṅge caiva bhavet kṣīraṃ | raktavarṇaṃ suśobhanam || 12.123 ||
 
-śukacañcugataṃ sūtaṃ | puṭayed dhāmayet tataḥ || (RA\_12.104)
+ākramya vāmapādena | paśyed gaganamaṇḍalam |  
+paśyec ca tārakāyuktaṃ | grahanakṣatramaṇḍalam |  
+lakṣayojanato devi | sā jñeyā sthalapadminī || 12.124 ||
 
-śatāṃśaṃ vedhakartāyaṃ | dehasiddhikaro bhavet || (RA\_12.105)
+tasyāḥ pañcāṅgamādāya | haragaurīsamanvitam |  
+manaḥśilātālayuktaṃ | mākṣikeṇa samanvitam || 12.125 ||
 
-haṃsapādīrasaṃ sūtaṃ | śūkakandodare kṣipet |
+mardayet saptarātraṃ tu | tena śulvaṃ ca vedhayet |  
+sahasrāṃśena deveśi | viddhaṃ bhavati kāñcanam || 12.126 ||
 
-gajendrapuṭanaṃ dadyāt | mriyate nātra saṃśayaḥ || (RA\_12.106)
+tasyāḥ pañcāṅgamādāya | pūrvoktavidhinā priye |  
+cārayet sūtarājaṃ tu | mūkamūṣāgataṃ dhamet || 12.127 ||
 
-haṃsāṅghriṃ śukatuṇḍīṃ ca | gṛhītvā mardayed rasam |
+mriyate mūṣikāmadhye | saṃkocena na saṃśayaḥ |  
+tenaiva sarvalohāni | sahasrāṃśena vedhayet || 12.128 ||
 
-krauñcapādodare dattvā | tato dadyāt puṭatrayam || (RA\_12.107)
+athātaḥ sampravakṣyāmi | kumudinyā vidhiṃ priye |  
+bhittvā kāśmīripāṣāṇe | pūrṇimāyāṃ tu kārayet || 12.129 ||
 
-mriyate nātra saṃdeho | lakṣavedhī mahārasaḥ || (RA\_12.108)
+tasyāḥ pañcāṅgam ādāya | bhāvayet tu manaḥśilām |  
+kharpare dhārayitvā tu | bhāvayet tu punaḥ punaḥ || 12.130 ||
 
-tṛṇajyotiriti khyātā | śṛṇu divyauṣadhī priye |
+kharpare drāvitaṃ nāgaṃ | tatkalkena yutaṃ kuru |  
+kāśmīradravatulyaṃ hi | jāyate kanakaṃ dhruvam || 12.131 ||
 
-niśāsu prajvalennityaṃ | nāhni jvalati pārvati |
+citrakasya yathā grāhyaṃ | kathayāmi samāsataḥ || 12.132 ||
 
-tasyā mūle tu nikṣiptaṃ | kṣīraṃ raktaṃ bhavet priye || (RA\_12.109)
+citrakastrividho jñeyo | raktaḥ kṛṣṇo rasāyane |  
+śuklo vyādhipraśamane | śreṣṭho madhyaḥ kanīyasaḥ || 12.133 ||
 
-tanmūlarasagandhābhrair | mātuluṅgāmlapeṣitaiḥ |
+kṛṣṇaṃ raktaṃ sitaṃ vāpi | hemante noddharedbudhaḥ || 12.134 ||
 
-śulbapattraṃ viliptaṃ tu | bhaveddhema puṭatrayāt || (RA\_12.110)
+kṛṣṇacitrakamutpāṭya | gobhir nāghrātamīśvari |  
+kṣīramadhyasthitaṃ kṣīraṃ | kṛṣṇavarṇaṃ bhavet kṣaṇāt || 12.135 ||
 
-tanmūlacūrṇasaṃyukto | rasarājaḥ sureśvari |
+tasya pañcāṅgacūrṇena | pāradaṃ saha mardayet |  
+dhamec ca mūkamūṣāyāṃ | khoṭo bhavati tatkṣaṇāt || 12.136 ||
 
-mātuluṅgarase ghṛṣṭam | abhrakaṃ carati kṣaṇāt || (RA\_12.111)
+raktāmbaradharo bhūtvā | raktamālyānulepanaḥ |  
+kṛṣṇapakṣe tu pañcamyāṃ | raktaśālyodanena tu |  
+baliṃ dattvā mahādevi | raktacitrakamuddharet || 12.137 ||
 
-athoccaṭīṃ pravakṣyāmi | rasabandhakarīṃ priye |
+raktacitrakacūrṇena | vaṅgas tāpais tribhis tribhiḥ |  
+sarvadoṣavinirmuktaḥ | stambhamāyāti tatkṣaṇāt || 12.138 ||
 
-ekameva bhavennālaṃ | tasya roma tu veṣṭanam || (RA\_12.112)
+tanmūlaṃ sūtakaṃ cāmle | kaṅguṇītailasevanāt |  
+ekaviṃśativāreṇa | śulvaṃ śuddhaṃ bhaviṣyati || 12.139 ||
 
-tasyāgre ca bhavet puṣpaṃ | śukatuṇḍasya saṃnibham |
+raktacitrakabhallāta- | tailaliptaṃ puṭena tu |  
+candrārkapattraṃ deveśi | jāyate hema śobhanam || 12.140 ||
 
-tatpattrāṇi ca deveśi | śukapicchanibhāni ca |
+nāginīkandasūtendraṃ | raktacitrakasaṃyutam |  
+pattralepapramāṇena | candrārkaṃ kāñcanaṃ bhavet || 12.141 ||
 
-tatkandaṃ kuṣṭhasaṃsthānaṃ | kṣīraṃ sindūrasaṃnibham || (RA\_12.113)
+raktacitrakasaṃyukto | raso 'pi sarvado bhavet || 12.142 ||
 
-jalaṃ sravenmadhūcchiṣṭaṃ | tatsamādāya pārvati |
+jyotiṣmatītailavidhiṃ | vakṣyāmi śṛṇu pārvati || 12.143 ||
 
-vedhayet sarvalohāni | kāñcanāni bhavanti ca || (RA\_12.114)
+jyotiṣmatī nāma latā | yā ca kāñcanasaṃnibhā |  
+vallīvitānabahulā | hemavarṇaphalā śubhā || 12.144 ||
 
-rasatālakatutthāni | mardayed uccaṭīrasaiḥ |
+āṣāḍhapūrvapakṣe tu | gṛhītvā bījamuttamam |  
+tilavat kvāthayitvā tu | hastaiḥ pādair athāpi vā |  
+tasya tailaṃ samādāya | kumbhe tāmramaye kṣipet || 12.145 ||
 
-ātape mriyate tapto | raso divyauṣadhībalāt || (RA\_12.115)
+tāpayed bhūgataṃ kumbhaṃ | kramādūrdhvaṃ tuṣāgninā |  
+ṣaṇmāse tu vyatikrānte | sa ghaṭaḥ kāñcanaṃ bhavet || 12.146 ||
 
-vedhayet sapta lohāni | lakṣāṃśena varānane || (RA\_12.116)
+taṃ tu hemamayaṃ kṛtvā | tailamākṣikamiśritam |  
+prativāpe niṣiñcet tat | hema tāmrasamaṃ bhavet || 12.147 ||
 
-atha raktasnuhīkalpaṃ | vakṣyāmi surasundari |
+tathāca śatavedhi syād | vidyāratnamanuttamam || 12.148 ||
 
-snuhīkṣīreṇa śulbasya | pattralepaṃ tu kārayet || (RA\_12.117)
+dagdhārohāṃ pravakṣyāmi | rasabandhakarīṃ priye |  
+sparśavedhe tu sā jñeyā | sarvakāryārthasādhinī || 12.149 ||
 
-kṣīreṇa tāpayed bhūyaḥ | saptavāraṃ varānane |
+śastracchinnā mahādevi | dagdhā vā pāvakena tu |  
+prarohati kṣaṇāddivyā | dagdhā chinnā mahauṣadhī || 12.150 ||
 
-āvartitaṃ bhaved yāvaj | jāmbūnadasamaprabham || (RA\_12.118)
+raktaṃ pītaṃ sitaṃ kṛṣṇaṃ | tasyāḥ puṣpaṃ prajāyate |  
+caṇakasyeva pattrāṇi | suprasūtāni lakṣayet || 12.151 ||
 
-athātastilatailena | pācayec ca dinatrayam |
+sā sthitā gomatītīre | gaṅgāyām arbude girau |  
+ujjayinyā dakṣiṇato | vanānteṣu ca dṛśyate || 12.152 ||
 
-tathā śulvasya pattrāṇi | vedhyaṃ jāmbunadaṃ bhavet || (RA\_12.119:1)
+tasyāḥ kandarasaṃ divyaṃ | kṛṣṇarājisamanvitam |  
+tāmbūlena samaṃ kṛtvā | guṭikāṃ kārayed budhaḥ || 12.153 ||
 
-rasaṃ raktasnuhīkṣīraṃ | kunaṭīṃ gandhakābhrakam |
+sarveṣāmeva lohānāṃ | drutānāṃ vahnimadhyataḥ |  
+sahasraṃ vedhayitvā tu | kāñcanaṃ kurute kṣaṇāt || 12.154 ||
 
-daradaṃ caiva lohāni | sahasrāṃśena vedhayet || (RA\_12.119:2)
+tathaiva mriyate sūtaḥ | kāntahemābhrasaṃyutaḥ |  
+kurute kāñcanaṃ divyaṃ | devābharaṇabhūṣaṇam || 12.155 ||
 
-snuhīkṣīraṃ samādāya | niśārdhaṃ hema cobhayam |
+kaṭutumbīti vikhyātāṃ | devi divyauṣadhīṃ śṛṇu || 12.156 ||
 
-kunaṭīṃ gandhacūrṇaṃ ca | sarvamekatra mardayet || (RA\_12.120)
+tasyā bījāni saṃgṛhya | sūkṣmacūrṇāni kārayet || 12.157 ||
 
-anenaiva prakāreṇa | niśārdhaṃ hema śodhayet |
+ekaviṃśativārāṃstu | bhāvyaṃ dhātrīrasena tu |  
+payasā sahitenaiva | viśvabheṣajasaṃyutam || 12.158 ||
 
-guṭikākṛtya tenaiva | nāgaṃ vidhyati tatkṣaṇāt || (RA\_12.121)
+bījaṃ yantre vinikṣipya | tailaṃ saṃgṛhya paṇḍitaḥ |  
+rasaṃ mūrchāpayet tena | cakramardena mardayet || 12.159 ||
 
-athātaḥ sthalapadminyā | divyauṣadhyā vidhiṃ śṛṇu || (RA\_12.122)
+gopittaṃ śikhipittaṃ ca | kāṅkṣīkāsīsasaṃyutam |  
+tāratulyāni caitāni | sarveṣāṃ sūtakaḥ samaḥ || 12.160 ||
 
-padminīsadṛśī pattraiḥ | puṣpair api ca tādṛśī |
+meṣaśṛṅge nidhātavyaṃ | māsamekaṃ nirantaram |  
+lohadaṇḍena saṃsiktaṃ | sarvalohāni vedhayet || 12.161 ||
 
-bhaṅge caiva bhavet kṣīraṃ | raktavarṇaṃ suśobhanam || (RA\_12.123)
+gandhakaṃ lohadaṇḍena | ekaviṃśatibhāvitam |  
+yuktaṃ lohamanenaiva | jambīrarasasaṃyutam ||
 
-ākramya vāmapādena | paśyed gaganamaṇḍalam |
+sabījaṃ sūtakopetam | andhamūṣāniveśitam |  
+bhūgataṃ māsamekaṃ tu | tāraṃ kāñcanatāṃ nayet || 12.162 ||
 
-paśyec ca tārakāyuktaṃ | grahanakṣatramaṇḍalam |
+dalasya bhāgamekaṃ tu | tārapañcakameva ca |  
+śulvasya pañcabhāgaṃ ca | bījasyaikaṃ ca yojayet || 12.163 ||
 
-lakṣayojanato devi | sā jñeyā sthalapadminī || (RA\_12.124)
+ete dvādaśa bhāgāḥ syuḥ | sarvaṃ taddhārayet kṣitau |  
+sthānasyāsya niṣekaṃ tu | bhūdaṇḍena tu kārayet || 12.164 ||
 
-tasyāḥ pañcāṅgamādāya | haragaurīsamanvitam |
+pañcaviṃśaddinānte tu | jāyate kanakottamam || 12.165 ||
 
-manaḥśilātālayuktaṃ | mākṣikeṇa samanvitam || (RA\_12.125)
+kṣīrakandavidhiṃ vakṣye | sarvasiddhikaraṃ param |  
+caturvarṇavidhaṃ tatra | raktakandaḥ praśasyate || 12.166 ||
 
-mardayet saptarātraṃ tu | tena śulvaṃ ca vedhayet |
+bhagnam etacchravet kṣīraṃ | raktavarṇaṃ suśobhanam || 12.167 ||
 
-sahasrāṃśena deveśi | viddhaṃ bhavati kāñcanam || (RA\_12.126)
+meghānāṃ tu ninādena | saṃjātair upaśobhitaiḥ |  
+pattraiḥ snuhīsamaiḥ snigdhaiḥ | saptabhir hemasuprabhaiḥ |  
+bandhanaṃ rasarājasya | sarvasattvavaśaṃkaram || 12.168 ||
 
-tasyāḥ pañcāṅgamādāya | pūrvoktavidhinā priye |
+tasya kṣīraṃ tu saṃgṛhya | tāraṃ nirvāpayed budhaḥ |  
+dhameddhavāgninā caiva | jāyate hema śobhanam || 12.169 ||
 
-cārayet sūtarājaṃ tu | mūkamūṣāgataṃ dhamet || (RA\_12.127)
+tintiṇīpattraniryāsair | īṣattāmrarajoyutam |  
+mardayet pāradaṃ prājño | rasabandho bhaviṣyati || 12.170 ||
 
-mriyate mūṣikāmadhye | saṃkocena na saṃśayaḥ |
+toyamadhye vinikṣipya | guṭikā vajravad bhavet || 12.171 ||
 
-tenaiva sarvalohāni | sahasrāṃśena vedhayet || (RA\_12.128)
+śākavṛkṣasya deveśi | niṣpīḍya rasamuttamam |  
+raktacandanasaṃyuktaṃ | sarvalohāni jārayet || 12.172 ||
 
-athātaḥ sampravakṣyāmi | kumudinyā vidhiṃ priye |
+gandhapāṣāṇagandhena | āyase viniyojayet |  
+milanti sarvalohāni | dravanti salilaṃ yathā || 12.173 ||
 
-bhittvā kāśmīripāṣāṇe | pūrṇimāyāṃ tu kārayet || (RA\_12.129)
+gandhakaṃ rasakaṃ tāpyaṃ | pāradaṃ raktacandanam |  
+rudantyā rasasaṃyuktaṃ | tāramāyāti kāñcanam || 12.174 ||
 
-tasyāḥ pañcāṅgam ādāya | bhāvayet tu manaḥśilām |
+śākavṛkṣasya niryāsaṃ | pattre tasya ca gālayet |  
+śigrumūlasya cūrṇaṃ tu | tadrasena vimardayet || 12.175 ||
 
-kharpare dhārayitvā tu | bhāvayet tu punaḥ punaḥ || (RA\_12.130)
+pralipya śulvapattrāṇi | puṭe kṣiptvā vipācayet |  
+taddrutaṃ kāñcanaṃ divyaṃ | bhavellakṣaṇasaṃyutam || 12.176 ||
 
-kharpare drāvitaṃ nāgaṃ | tatkalkena yutaṃ kuru |
+phalāni śākavṛkṣasya | paripakvāni saṃgṛhet |  
+tadrasena yutaṃ prājñaḥ | saptarātraṃ tu bhāvayet || 12.177 ||
 
-kāśmīradravatulyaṃ hi | jāyate kanakaṃ dhruvam || (RA\_12.131)
+tadrasena samāyuktaṃ | mañjiṣṭhāmiśritaṃ tathā |  
+lepayet tārapattrāṇi | dhmātaṃ bhavati kāñcanam || 12.178 ||
 
-citrakasya yathā grāhyaṃ | kathayāmi samāsataḥ || (RA\_12.132)
+devadālyā mahauṣadhyā | vidhiṃ vakṣyāmi tatparam |  
+sā śvetā vyādhināśe ca | kṛṣṇā pītā rasāyane || 12.179 ||
 
-citrakastrividho jñeyo | raktaḥ kṛṣṇo rasāyane |
+paurṇamāsyāṃ trayodaśyāṃ | rāhugraste divākare |  
+athavā kṛṣṇapañcamyām | imāṃ vidhivaduddharet || 12.180 ||
 
-śuklo vyādhipraśamane | śreṣṭho madhyaḥ kanīyasaḥ || (RA\_12.133)
+devadālīphalaṃ devi | viṣṇukrāntā ca sūtakam |  
+mūrchayed bandhayet kṣipraṃ | śulvaṃ hema karoti ca || 12.181 ||
 
-kṛṣṇaṃ raktaṃ sitaṃ vāpi | hemante noddharedbudhaḥ || (RA\_12.134)
+devadālīphalaṃ mūlam | īśvarīrasa eva ca |  
+toyena marditaṃ kṛtvā | vaṅgaṃ stambhayati kṣaṇāt || 12.182 ||
 
-kṛṣṇacitrakamutpāṭya | gobhir nāghrātamīśvari |
+ataḥ paraṃ pravakṣyāmi | śvetaguñjāvidhiṃ priye || 12.183 ||
 
-kṣīramadhyasthitaṃ kṣīraṃ | kṛṣṇavarṇaṃ bhavet kṣaṇāt || (RA\_12.135)
+kṛṣṇapakṣe caturdaśyām | aṣṭamyāṃ vā surārcite |  
+kapāle mṛttikāṃ nyasya | secayet salilena tu || 12.184 ||
 
-tasya pañcāṅgacūrṇena | pāradaṃ saha mardayet |
+bījāni sitaguñjāyāḥ | puṣpayogena vāpayet |  
+vakṣyamāṇena mantreṇa | kuryāt saṃgrahaṇaṃ tathā || 12.185 ||
 
-dhamec ca mūkamūṣāyāṃ | khoṭo bhavati tatkṣaṇāt || (RA\_12.136)
+namo bhagavati śvetavalli śvetaparvatavāsini sarvakāryāṇi kuru kuru apratihate namo namaḥ svāhā |  
+anena manunā proktā | siddhirbhavati nānyathā |  
+ṣaṇmāsena tathā vallīṃ | mantrapūtena rakṣayet || 12.186 ||
 
-raktāmbaradharo bhūtvā | raktamālyānulepanaḥ |
+śuddhaśulvaṃ tu saṃgṛhya | mūṣāmadhye tu saṃsthitam |  
+tripañcapalasaṃkhyaṃ tu | karṣārdhasitaguñjayā || 12.187 ||
 
-kṛṣṇapakṣe tu pañcamyāṃ | raktaśālyodanena tu |
+sahaikatra bhavet tāraṃ | tasya gandhavivarjitam |  
+brahmarītisamāyuktaṃ | guñjācūrṇaṃ sahaikataḥ |  
+devānāṃ bhūṣaṇaṃ devi | jāyate hema śobhanam || 12.188 ||
 
-baliṃ dattvā mahādevi | raktacitrakamuddharet || (RA\_12.137)
+candrodakena deveśi | vakṣyāmi rasabandhanam || 12.189 ||
 
-raktacitrakacūrṇena | vaṅgas tāpais tribhis tribhiḥ |
+śuklapakṣe pūrṇamāsyāṃ | dṛṣṭvā pūrṇendumaṇḍalam |  
+nirgacchanti mahīṃ bhittvā | candratoyānyanekadhā || 12.190 ||
 
-sarvadoṣavinirmuktaḥ | stambhamāyāti tatkṣaṇāt || (RA\_12.138)
+kānicinmṛttivarṇāni | rasena lavaṇāni tu |  
+kāniciccandratulyāni | vyomabhāsāni kānicit |  
+candravṛddhyābhivardheran | kṣīyeran tatkṣayeṇa tu || 12.191 ||
 
-tanmūlaṃ sūtakaṃ cāmle | kaṅguṇītailasevanāt |
+dṛṣṭvā candrodakaṃ mantrī | paurṇamāsyāṃ viśeṣataḥ |  
+nirgacchati mahīṃ bhittvā | candravṛddhyā vivardhate || 12.192 ||
 
-ekaviṃśativāreṇa | śulvaṃ śuddhaṃ bhaviṣyati || (RA\_12.139)
+kṣetrabandhaṃ purā kṛtvā | devamabhyarcya śaṃkaram |  
+caturdaśyāṃ ca tatkṣetraṃ | pūjayitvā vicakṣaṇaḥ |  
+ahorātroṣito bhūtvā | baliṃ tatra nivedayet || 12.193 ||
 
-raktacitrakabhallāta- | tailaliptaṃ puṭena tu |
+pūrṇamāsyāṃ ca rātrau ca | gatvā tasya samīpataḥ |  
+candrodakaṃ tu saṃgṛhya | mantrayuktaṃ sumantritam |  
+āloḍya madhusarpirbhyāṃ | pibettat tu samāhitaḥ || 12.194 ||
 
-candrārkapattraṃ deveśi | jāyate hema śobhanam || (RA\_12.140)
+pītamātreṇa tenaiva | mūrchā bhavati tatkṣaṇāt |  
+candrodaye tato dṛṣṭe | kṣīraṃ tasya tu dāpayet |  
+saptarātraprayogeṇa | candravannirmalo bhavet || 12.195 ||
 
-nāginīkandasūtendraṃ | raktacitrakasaṃyutam |
+ekaviṃśatirātreṇa | jīvedbrahmadinatrayam |  
+ekamāsaprayogeṇa | brahmāyuḥ sa bhavennaraḥ || 12.196 ||
 
-pattralepapramāṇena | candrārkaṃ kāñcanaṃ bhavet || (RA\_12.141)
+candrodakena gaganaṃ | rasaṃ hema ca mardayet |  
+mūṣāmadhyagataṃ dhmātaṃ | tatkṣaṇādguṭikā bhavet || 12.197 ||
 
-raktacitrakasaṃyukto | raso 'pi sarvado bhavet || (RA\_12.142)
+ayaṃ ca sparśamātreṇa | lohānyaṣṭau ca vedhayet || 12.198 ||
 
-jyotiṣmatītailavidhiṃ | vakṣyāmi śṛṇu pārvati || (RA\_12.143)
+tadrasena rasaṃ bhāvyaṃ | vajreṇa samajāritam |  
+catuḥṣaṣṭyaṃśataḥ piṇḍe | dviguṇe tu sahasrakam || 12.199 ||
 
-jyotiṣmatī nāma latā | yā ca kāñcanasaṃnibhā |
+daśasaṃkalikābaddhaṃ | guñjāmātraṃ rasaṃ naraḥ |  
+trilohaveṣṭitaṃ vaktre | dhṛtvā cādṛśyatāṃ vrajet || 12.200 ||
 
-vallīvitānabahulā | hemavarṇaphalā śubhā || (RA\_12.144)
+oṃ namo rudrāya daṃṣṭrotkaṭāya vighnanāśāya diśāṃ rakṣa rakṣa vidiśāṃ rakṣa rakṣa rudro vijñāpayati huṃ phaṭ svāhā |  
+oṃ namo bhagavate rudrāya triśūlahastāya amṛtodbhavāya rakṣa rakṣa phaṭ svāhā |  
+athātaḥ sampravakṣyāmi | kartarīrasabandhanam || 12.201 ||
 
-āṣāḍhapūrvapakṣe tu | gṛhītvā bījamuttamam |
+asurāṇāṃ samāyoge | krodhāviṣṭena cetasā |  
+sudarśanaṃ mahācakraṃ | preritaṃ muravairiṇā || 12.202 ||
 
-tilavat kvāthayitvā tu | hastaiḥ pādair athāpi vā |
+bhālapaṭṭāttatastasya | nipetuḥ svedabindavaḥ |  
+te bhūmau patitā divyāḥ | saṃjātāḥ kartarīrasaḥ || 12.203 ||
 
-tasya tailaṃ samādāya | kumbhe tāmramaye kṣipet || (RA\_12.145)
+rakṣārthaṃ sthāpitaṃ tatra | viṣṇunā ca sudarśanam |  
+cakratulyaṃ bhramatyetad | āyudhāni nikṛntati || 12.204 ||
 
-tāpayed bhūgataṃ kumbhaṃ | kramādūrdhvaṃ tuṣāgninā |
+kurute garjitaṃ nādaṃ | dhūmaṃ jvālāṃ vimuñcati |  
+kartarī dṛṣṭimātreṇa | tathānyā śabdakartarī || 12.205 ||
 
-ṣaṇmāse tu vyatikrānte | sa ghaṭaḥ kāñcanaṃ bhavet || (RA\_12.146)
+sā sparśakartarī chāyā- | kartarī dhūmakartarī |  
+sā jvālākartarī caiva | śaktirghorasya kartarī || 12.206 ||
 
-taṃ tu hemamayaṃ kṛtvā | tailamākṣikamiśritam |
+lokānāṃ tu hitārthāya | ghoraśaktir vyavasthitā |  
+rasarūpā mahāghorā | asiddhānāṃ tu chedinī || 12.207 ||
 
-prativāpe niṣiñcet tat | hema tāmrasamaṃ bhavet || (RA\_12.147)
+tasyāḥ kṣetraṃ yadā gacchet | aghorāstraṃ japettadā |  
+punarghoraṃ nyasettatra | athāstraṃ vinyasedbudhaḥ || 12.208 ||
 
-tathāca śatavedhi syād | vidyāratnamanuttamam || (RA\_12.148)
+anulomavilomena | dehe 'dhiṣṭhāpya kartarīm |  
+mudrayā mudrayet tāṃ tu | aghorāstreṇa yojitām || 12.209 ||
 
-dagdhārohāṃ pravakṣyāmi | rasabandhakarīṃ priye |
+dīpenārādhayet tāṃ tu | stambhayed dhūpanena ca |  
+viṣṭarāmudrayā tāṃ tu | sthānayogaṃ niyojayet || 12.210 ||
 
-sparśavedhe tu sā jñeyā | sarvakāryārthasādhinī || (RA\_12.149)
+kañcukī tu śilā krāntā | kumārī vajrakandakam |  
+yoṣidraktaṃ gavāṃ mūtraṃ | tilakaḥ sarvavaśyakṛt || 12.211 ||
 
-śastracchinnā mahādevi | dagdhā vā pāvakena tu |
+athātaḥ sampravakṣyāmi | viṣodarasabandhanam || 12.212 ||
 
-prarohati kṣaṇāddivyā | dagdhā chinnā mahauṣadhī || (RA\_12.150)
+viṣodakaṃ viṣasamaṃ | ghṛtavac ca ghṛtodakam |  
+sitapītādivarṇāḍhyaṃ | tac ca devi rasottamam || 12.213 ||
 
-raktaṃ pītaṃ sitaṃ kṛṣṇaṃ | tasyāḥ puṣpaṃ prajāyate |
+tatra gatvā vanoddeśe | smaredghorasahasrakam |  
+keśāḥ kṣiptāḥ sphuṭantyasmin | ātmacchāyā na dṛśyate || 12.214 ||
 
-caṇakasyeva pattrāṇi | suprasūtāni lakṣayet || (RA\_12.151)
+tailaṃ ca golakākāraṃ | ghṛtaṃ caiva visarpati |  
+gandhakasya haredgandhaṃ | lavaṇāmlaṃ ca jāyate || 12.215 ||
 
-sā sthitā gomatītīre | gaṅgāyām arbude girau |
+āptvā pālāśapattreṇa | kaṭukālābuke kṣipet |  
+viṣodakaṃ gandhakaṃ ca | harabījaṃ ca tatsamam || 12.216 ||
 
-ujjayinyā dakṣiṇato | vanānteṣu ca dṛśyate || (RA\_12.152)
+ajākṣīreṇa piṣṭvā tu | śulvapattrāṇi lepayet |  
+tat puṭena ca deveśi | sindūrāruṇasaṃnibham |  
+śatāṃśenaiva deveśi | sarvalohāni vedhayet || 12.217 ||
 
-tasyāḥ kandarasaṃ divyaṃ | kṛṣṇarājisamanvitam |
+anena vidhinā devi | nāgaḥ sindūratāṃ vrajet |  
+sahasrāṃśena tasyaivaṃ | tāraṃ vedhaṃ pradāpayet || 12.218 ||
 
-tāmbūlena samaṃ kṛtvā | guṭikāṃ kārayed budhaḥ || (RA\_12.153)
+raktaṃ pītaṃ tathā kṛṣṇam | uttarottarakāryakṛt || 12.219 ||
 
-sarveṣāmeva lohānāṃ | drutānāṃ vahnimadhyataḥ |
+tripalaṃ kāntapātre vā | pātre 'lābumaye 'pi vā |  
+gṛhītvā pūrvavat pattraiḥ | pālāśair veṣṭayed bahiḥ || 12.220 ||
 
-sahasraṃ vedhayitvā tu | kāñcanaṃ kurute kṣaṇāt || (RA\_12.154)
+sthāpayed dhānyarāśau tu | divasānekaviṃśatim |  
+mahiṣīkṣīramadhye tu | bindumekaṃ tu sādhayet || 12.221 ||
 
-tathaiva mriyate sūtaḥ | kāntahemābhrasaṃyutaḥ |
+pāyasaṃ bhakṣayed yas tu | madhvājyena tu saṃyutam |  
+yāvaccūrṇapalaṃ devi | jīvettadbindusaṃkhyayā || 12.222 ||
 
-kurute kāñcanaṃ divyaṃ | devābharaṇabhūṣaṇam || (RA\_12.155)
+lāṅgalī gṛhadhūmaṃ ca | sindūraṃ rajanīdvayam |  
+meṣaśṛṅgīṃ ca śṛṅgīṃ ca | kṛṣṇonmattaṃ ca mārakam ||
 
-kaṭutumbīti vikhyātāṃ | devi divyauṣadhīṃ śṛṇu || (RA\_12.156)
+sabījaṃ sūtakaṃ caiva | viṣatoyena marditam |  
+viṣatoyena medhāvī | saptavārāṃś ca bhāvayet || 12.223 ||
 
-tasyā bījāni saṃgṛhya | sūkṣmacūrṇāni kārayet || (RA\_12.157)
+athavā bhāvayet tat tu | yāvaccūrṇaṃ tu tadbhavet |  
+tena nāgaṃ pratīvāpya | ṣoḍaśāṃśena sambhavet || 12.224 ||
 
-ekaviṃśativārāṃstu | bhāvyaṃ dhātrīrasena tu |
+mūṣākhye veṇuyantre ca | trivāram api bhāvayet |  
+dhūmaṃ pariharet tasya | aṅgavyādhikaraṃ param || 12.225 ||
 
-payasā sahitenaiva | viśvabheṣajasaṃyutam || (RA\_12.158)
+sthāpayen nāgasindūraṃ | pātre 'lābumaye tataḥ |  
+taccūrṇaṃ tu śatāṃśena | tārapattrāṇi vedhayet || 12.226 ||
 
-bījaṃ yantre vinikṣipya | tailaṃ saṃgṛhya paṇḍitaḥ |
+viṣapānīyamādāya | yavāgau vartitaṃ śubham |  
+niṣiktaṃ tac ca varte 'yaṃ | tāraṃ bhavati śobhanam || 12.227 ||
 
-rasaṃ mūrchāpayet tena | cakramardena mardayet || (RA\_12.159)
+viṣapānīyamādāya | prakṣipec ca rasottame |  
+kunaṭīgandhapāṣāṇa- | viṣaṭaṅkaṇalāṅgalī ||
 
-gopittaṃ śikhipittaṃ ca | kāṅkṣīkāsīsasaṃyutam |
+naṣṭapiṣṭīkṛtaṃ khalle | tārapattrāṇi lepayet |  
+andhamūṣāgataṃ dhmātaṃ | nirbījaṃ kanakaṃ bhavet || 12.228 ||
 
-tāratulyāni caitāni | sarveṣāṃ sūtakaḥ samaḥ || (RA\_12.160)
+oṃ śrīnīlakaṇṭhāya ṭha ṭhaḥ |  
+asyāyutaṃ japet |  
+viṣatṛṇavidhiṃ vakṣye | samāhitamanāḥ śṛṇu || 12.229 ||
 
-meṣaśṛṅge nidhātavyaṃ | māsamekaṃ nirantaram |
+gandhamākṣīkadaradaṃ | kunaṭyā rasasaṃyutam |  
+viṣatṛṇasamāyuktaṃ | mātuluṅgāmlamarditam || 12.230 ||
 
-lohadaṇḍena saṃsiktaṃ | sarvalohāni vedhayet || (RA\_12.161)
+etat kalkaṃ palamātraṃ | cauṣadhyā lepanaṃ kuru |  
+niryāse tu puṭaṃ kuryāt | trivāraṃ hema śobhanam || 12.231 ||
 
-gandhakaṃ lohadaṇḍena | ekaviṃśatibhāvitam |
+saṃjīvanījalasyātha | vidhiṃ vakṣyāmi pārvati || 12.232 ||
 
-yuktaṃ lohamanenaiva | jambīrarasasaṃyutam || (RA\_12.162:1)
+śukreṇārādhito devi | prāgahaṃ suravandite |  
+dānavānāṃ hitārthāya | mṛtānāṃ devasaṃgare || 12.233 ||
 
-sabījaṃ sūtakopetam | andhamūṣāniveśitam |
+mayā saṃjīvanī vidyā | dattā codakarūpiṇī |  
+tayā saṃjīvitā daityā | ye mṛtā devasaṃgare || 12.234 ||
 
-bhūgataṃ māsamekaṃ tu | tāraṃ kāñcanatāṃ nayet || (RA\_12.162:2)
+nikṣiptā martyaloke sā | samyak te kathayāmyaham || 12.235 ||
 
-dalasya bhāgamekaṃ tu | tārapañcakameva ca |
+asti martye mahāpuṇyā | pavitrā dakṣiṇāpathe |  
+nadī godāvarī nāma | prasiddhā jāhnavī yathā || 12.236 ||
 
-śulvasya pañcabhāgaṃ ca | bījasyaikaṃ ca yojayet || (RA\_12.163)
+dakṣiṇe ca taṭe tasyāḥ | kadalīnagaraṃ param |  
+tasya dakṣiṇataḥ śailaḥ | sarvalokeṣu viśrutaḥ || 12.237 ||
 
-ete dvādaśa bhāgāḥ syuḥ | sarvaṃ taddhārayet kṣitau |
+nāmnā kṛṣṇagiriśceti | dṛśyate sarvamaṅgale |  
+suprasiddhāmbikā nāma | grāmastasyāsti saṃnidhau || 12.238 ||
 
-sthānasyāsya niṣekaṃ tu | bhūdaṇḍena tu kārayet || (RA\_12.164)
+tatrāpyudakamālokya | parīkṣyeta surārcite || 12.239 ||
 
-pañcaviṃśaddinānte tu | jāyate kanakottamam || (RA\_12.165)
+gṛhītvā śuṣkavaṃśaṃ tu | kṣipettoyasya madhyataḥ |  
+jāyate haritaṃ snigdham | ahorātreṇa niścitam |  
+muñcatyaṅkurapattrāṇi | dṛśyate tanmanoharam || 12.240 ||
 
-kṣīrakandavidhiṃ vakṣye | sarvasiddhikaraṃ param |
+balipuṣpopahāreṇa | tato devīṃ samarcayet |  
+kṣetrādhipaṃ gaṇeśaṃca | caṇḍayonīśvaraṃ tathā || 12.241 ||
 
-caturvarṇavidhaṃ tatra | raktakandaḥ praśasyate || (RA\_12.166)
+tasya mantraṃ pravakṣyāmi | triṣu lokeṣu durlabham || 12.242 ||
 
-bhagnam etacchravet kṣīraṃ | raktavarṇaṃ suśobhanam || (RA\_12.167)
+oṃ caṇḍāya pinākine śūlahastāya oṃ diśāṃ bandhaya vidiśāṃ bandhaya ṭhaṭhaḥ |  
+tilāṃś ca taṇḍulāṃścaiva | mantreṇānena sarṣapān |  
+saptābhimantritānkṛtvā | sādhako dikṣu nikṣipet || 12.243 ||
 
-meghānāṃ tu ninādena | saṃjātair upaśobhitaiḥ |
+kaṭukālābuke toyaṃ | kṛtarakṣaṃ samāhitaḥ |  
+gṛhītvā tatprayatnena | nijasthānaṃ samāśrayet || 12.244 ||
 
-pattraiḥ snuhīsamaiḥ snigdhaiḥ | saptabhir hemasuprabhaiḥ |
+oṃ namo 'mṛte 'mṛtarūpiṇi amṛtaṃ me kuru kuru evaṃ rudra ājñāpayati svāhā |  
+saptābhimantritaṃ kṛtvā | mantreṇānena tajjalam |  
+dinamekaṃ tathā sūtaṃ | svarṇamāṣadvayānvitam |  
+mardayet tena toyena | pibettat tu vicakṣaṇaḥ || 12.245 ||
 
-bandhanaṃ rasarājasya | sarvasattvavaśaṃkaram || (RA\_12.168)
+ekaviṃśatirātreṇa | kṣīrāhāro 'tha yatnataḥ |  
+jīvet kalpāyutaṃ sāgraṃ | kāmarūpo mahābalaḥ || 12.246 ||
 
-tasya kṣīraṃ tu saṃgṛhya | tāraṃ nirvāpayed budhaḥ |
+yojanānāṃ śataṃ gatvā | punareva nivartate |  
+avadhyaḥ sarvabhūtānāṃ | svec chācāraḥ sa khecaraḥ || 12.247 ||
 
-dhameddhavāgninā caiva | jāyate hema śobhanam || (RA\_12.169)
+kanakaṃ pāradaṃ vyoma | samamekatra yojayet |  
+mardayet tena toyena | saptavāraṃ tu svedayet || 12.248 ||
 
-tintiṇīpattraniryāsair | īṣattāmrarajoyutam |
+sa rasaḥ sarvalohāni | ṣaṣṭyaṃśena tu vedhayet || 12.249 ||
 
-mardayet pāradaṃ prājño | rasabandho bhaviṣyati || (RA\_12.170)
+athavā taṃ rasaṃ divyaṃ | madhunā saha bhakṣayet |  
+māsamātraprayogeṇa | jīvedbrahmadināyutam || 12.250 ||
 
-toyamadhye vinikṣipya | guṭikā vajravad bhavet || (RA\_12.171)
+tasya mūtramalasvedaiḥ | śulvaṃ bhavati kāñcanam || 12.251 ||
 
-śākavṛkṣasya deveśi | niṣpīḍya rasamuttamam |
+nirvāte toyamādāya | añjalitritayaṃ pibet |  
+pītamātre bhavenmūrchā | svāsthyaṃ syāt praharatrayāt || 12.252 ||
 
-raktacandanasaṃyuktaṃ | sarvalohāni jārayet || (RA\_12.172)
+ekaviṃśaddinānyevaṃ | kṣīrāhāro bhavet tataḥ |  
+aṣṭavarṣākṛtiḥ prājñaḥ | kāmarūpo mahābalaḥ || 12.253 ||
 
-gandhapāṣāṇagandhena | āyase viniyojayet |
+paśyec chidrāṃ mahīṃ sarvāṃ | saptapātālasaṃyutām |  
+avadhyo devadaityānāṃ | kalpāyuś ca prajāyate || 12.254 ||
 
-milanti sarvalohāni | dravanti salilaṃ yathā || (RA\_12.173)
+athavodakamādāya | pāradaṃ ca manaḥśilām |  
+mardayet khallapāṣāṇe | naṣṭapiṣṭaṃ bhavet tataḥ || 12.255 ||
 
-gandhakaṃ rasakaṃ tāpyaṃ | pāradaṃ raktacandanam |
+svedayet saptarātraṃ tu | trilohena ca veṣṭayet || 12.256 ||
 
-rudantyā rasasaṃyuktaṃ | tāramāyāti kāñcanam || (RA\_12.174)
+antardhānaṃ kṣaṇādgacchet | vidyādharapatirbhavet |  
+siddhakanyāśatavṛto | yāvat kalpān caturdaśa || 12.257 ||
 
-śākavṛkṣasya niryāsaṃ | pattre tasya ca gālayet |
+dineṣu teṣu sarveṣu | dadyāc chālyodanaṃ ghṛtam |  
+payasā ca samāyuktaṃ | nityamevaṃ tu kārayet || 12.258 ||
 
-śigrumūlasya cūrṇaṃ tu | tadrasena vimardayet || (RA\_12.175)
+uṣṇodakavidhiṃ vakṣye | samāhitamanāḥ śṛṇu |  
+paśyed uṣṇodakaṃ yatra | vāsaṃ tatraiva kārayet || 12.259 ||
 
-pralipya śulvapattrāṇi | puṭe kṣiptvā vipācayet |
+asti godāvarī nāma | mahārāṣṭre 'tiviśrutā |  
+tasyā uttarabhāge tu | sahyādriḥ puṇyaparvataḥ || 12.260 ||
 
-taddrutaṃ kāñcanaṃ divyaṃ | bhavellakṣaṇasaṃyutam || (RA\_12.176)
+tatra mātāpuraṃ nāma | prasiddhaṃ devatāgṛham |  
+tasmāduttarato devi | kampākhyaṃ nagaraṃ param || 12.261 ||
 
-phalāni śākavṛkṣasya | paripakvāni saṃgṛhet |
+tatra kampeśvaro devas | tatrāstyuṣṇodakaṃ dhruvam |  
+praṇītākhyā nadī tatra | snātvā vai sādhakottamaḥ |  
+paścāduṣṇodake kuṇḍe | vidhiṃ kuryād yathoditaḥ || 12.262 ||
 
-tadrasena yutaṃ prājñaḥ | saptarātraṃ tu bhāvayet || (RA\_12.177)
+śarvarīm uṣitastatra | dhanavāṃś ca dine dine |  
+bhakṣayen māsamātraṃ tu | jīved varṣaśatāṣṭakam || 12.263 ||
 
-tadrasena samāyuktaṃ | mañjiṣṭhāmiśritaṃ tathā |
+varṣamekaṃ prayuñjīta | jīvedvarṣāyutaṃ sukhī |  
+valīpalitanirmukto | bhogī caiva puraṃdaraḥ || 12.264 ||
 
-lepayet tārapattrāṇi | dhmātaṃ bhavati kāñcanam || (RA\_12.178)
+varṣamekaṃ pibet toyaṃ | jīvec candrārkatārakam |  
+tasya mūtrapurīṣeṇa | śulvaṃ bhavati kāñcanam || 12.265 ||
 
-devadālyā mahauṣadhyā | vidhiṃ vakṣyāmi tatparam |
+uṣṇodakaṃ ca kāsīsaṃ | gandhapāṣāṇasaṃyutam |  
+caturthāṃśena rasakaṃ | daśabhāgaṃ vinikṣipet || 12.266 ||
 
-sā śvetā vyādhināśe ca | kṛṣṇā pītā rasāyane || (RA\_12.179)
+śulvaṃ ca mardayet sarvaṃ | naṣṭapiṣṭaṃ kṣaṇena tu |  
+tena lepitamātreṇa | śulvaṃ bhavati kāñcanam || 12.267 ||
 
-paurṇamāsyāṃ trayodaśyāṃ | rāhugraste divākare |
+niṣiktaṃ tena toyena | prativāpaṃ daded budhaḥ |  
+śulvaṃ ca jāyate hema | taruṇādityavarcasam || 12.268 ||
 
-athavā kṛṣṇapañcamyām | imāṃ vidhivaduddharet || (RA\_12.180)
+tajjalena niṣiktaṃ ca | hema bījārthasaṃyutam |  
+tāraṃ cānena mārgeṇa | niṣiktaṃ hematāṃ vrajet || 12.269 ||
 
-devadālīphalaṃ devi | viṣṇukrāntā ca sūtakam |
+uṣṇodakena bhallātaṃ | tilapiṣṭaṃ ca bhakṣayet |  
+māsadvayaprayogeṇa | jīvedvarṣaśatatrayam || 12.270 ||
 
-mūrchayed bandhayet kṣipraṃ | śulvaṃ hema karoti ca || (RA\_12.181)
+rasagandhāśmarasakaṃ | tutthaṃ daradamākṣikam |  
+yāmamuṣṇāmbhasā ghṛṣṭaṃ | tārapattrāṇi lepayet || 12.271 ||
 
-devadālīphalaṃ mūlam | īśvarīrasa eva ca |
+dvivāraṃ tu dhameddevi | syāccaturdaśavarṇakam |  
+krameṇānena deveśi | śulvaṃ ṣoḍaśavarṇakam || 12.272 ||
 
-toyena marditaṃ kṛtvā | vaṅgaṃ stambhayati kṣaṇāt || (RA\_12.182)
+ekaikaṃ hematārāṃśaṃ | dvaṃdvaṃ kāntābhrayoḥ pṛthak |  
+uṣṇodakena saṃmardya | dhamanāt khoṭatāṃ vrajet || 12.273 ||
 
-ataḥ paraṃ pravakṣyāmi | śvetaguñjāvidhiṃ priye || (RA\_12.183)
+tanmukhe dhārayen māsaṃ | vajrakāyo bhavennaraḥ |  
+taccūrṇaṃ yavamātraṃ tu | bhakṣayen madhusarpiṣā |  
+yāvat palaṃ tasya malaiḥ | śulvaṃ bhavati kāñcanam || 12.274 ||
 
-kṛṣṇapakṣe caturdaśyām | aṣṭamyāṃ vā surārcite |
+uṣṇodapācitān khādet | kulatthān kṣīrapo bhavet |  
+snānamuṣṇāmbhasā kuryāt | varṣādvarṣaśatāyuṣam || 12.275 ||
 
-kapāle mṛttikāṃ nyasya | secayet salilena tu || (RA\_12.184)
+kṣīramuṣṇodakaṃ kvāthaṃ | triphalāyāś ca pācayet |  
+pāyasaṃ kāntapātre tan | māsam ekaṃ tu bhakṣayet |  
+bhuktvā jīvet kalpaśataṃ | vaiṣṇavāyur bhavennaraḥ || 12.276 ||
 
-bījāni sitaguñjāyāḥ | puṣpayogena vāpayet |
+ataḥ paraṃ pravakṣyāmi | śailodakavidhiṃ priye |  
+kardamāpo mahīśailaṃ | śilaṃ ceti caturvidham || 12.277 ||
 
-vakṣyamāṇena mantreṇa | kuryāt saṃgrahaṇaṃ tathā || (RA\_12.185)
+kānicit kṣaṇavedhīni | dinavedhīni kānicit |  
+pakṣamāsādiṣaṇmāsa- | vedhanāni mahītale || 12.278 ||
 
-namo bhagavati śvetavalli śvetaparvatavāsini sarvakāryāṇi kuru kuru apratihate namo namaḥ svāhā |
+kṣiptaṃ yadā bhavet kāṣṭhaṃ | śailībhūtaṃ ca dṛśyate |  
+bahirantaś ca deveśi | vedhakaṃ tat prakīrtitam || 12.279 ||
 
-anena manunā proktā | siddhirbhavati nānyathā |
+hiṅgulaṃ haritālaṃ ca | gandhakaṃ ca manaḥśilā |  
+eṣāṃ gandhāpahāraṃ yat | kurute tac ca vedhakam || 12.280 ||
 
-ṣaṇmāsena tathā vallīṃ | mantrapūtena rakṣayet || (RA\_12.186)
+gandhakaṃ tālakaṃ caiva | toyapūrṇe ghaṭe kṣipet |  
+yadā tadbudbudākāraṃ | tadā śailodakaṃ bhavet |  
+anyathā veṣṭakaṃ devi | tadagrāhyaṃ nirarthakam || 12.281 ||
 
-śuddhaśulvaṃ tu saṃgṛhya | mūṣāmadhye tu saṃsthitam |
+śrīśaile śrīvanaprānte | paryaṅkākhye śilātale |  
+tatrasthaṃ kṣaṇavedhi syāt | nadībhagavatītaṭe |  
+ekāhe vedhakaṃ tatra | gokarṇe tu dinatrayam || 12.282 ||
 
-tripañcapalasaṃkhyaṃ tu | karṣārdhasitaguñjayā || (RA\_12.187)
+bhadrāṅge dinavedhi syāt | tristhalānte trivāsaram |  
+dhāreśvare pākṣikaṃ syāt | varṣāpuryāṃ dinaikataḥ || 12.283 ||
 
-sahaikatra bhavet tāraṃ | tasya gandhavivarjitam |
+brahmeśvare māsikaṃ syāt | vyāghrapuryāṃ tu vāsaram |  
+aghoreśe māsikaṃ tu | siṃhadvīpe tathā punaḥ |  
+dinamekaṃ brahmagirau | vindhye tu kṣaṇavedhakam || 12.284 ||
 
-brahmarītisamāyuktaṃ | guñjācūrṇaṃ sahaikataḥ |
+vāsaraṃ mālyavanteṣu | kṣaṇavedhi śilodakam || 12.285 ||
 
-devānāṃ bhūṣaṇaṃ devi | jāyate hema śobhanam || (RA\_12.188)
+kiṣkindhyāparvate ramye | pampātīre tṛṇodakam |  
+tasya paścimato devi | yojanadvitaye punaḥ |  
+bhūśailamasti tatraiva | tridinaṃ vedhi parvate || 12.286 ||
 
-candrodakena deveśi | vakṣyāmi rasabandhanam || (RA\_12.189)
+sahyācale pure devyāḥ | kṣīrakṣetrasya saṃnidhau |  
+śailodakaṃ koṭivedhi | durjadeśe 'pi vāsaram |  
+lakṣavedhi nṛsiṃhasya | nagare gokulābhidhe || 12.287 ||
 
-śuklapakṣe pūrṇamāsyāṃ | dṛṣṭvā pūrṇendumaṇḍalam |
+anyatra yatra tatrāpi | brahmaviṣṇuśivodbhavam |  
+amṛtaṃ tatra tatrāpi | vajrīkaraṇam uttamam || 12.288 ||
 
-nirgacchanti mahīṃ bhittvā | candratoyānyanekadhā || (RA\_12.190)
+tasyotpattiṃ pravakṣyāmi | yathā jānanti sādhakāḥ || 12.289 ||
 
-kānicinmṛttivarṇāni | rasena lavaṇāni tu |
+mahīṃ samuddhṛtavato | varāhasya kalevarāt |  
+yaḥ svedaḥ patitastasmāj | jātaṃ śailodakaṃ param || 12.290 ||
 
-kāniciccandratulyāni | vyomabhāsāni kānicit |
+tanmukhe kṣaṇikaṃ jātaṃ | kroḍadeśe tu vāsaram |  
+bāhubhyāṃ tryahavedhi syāt | māsavedhi tu pārśvayoḥ |  
+ṣaṇmāsamaparāṅge ca | sarvaṃ samaphalaṃ bhavet || 12.291 ||
 
-candravṛddhyābhivardheran | kṣīyeran tatkṣayeṇa tu || (RA\_12.191)
+aghorāstreṇa tatkṣetra- | rakṣāṃ kṛtvā diśāṃ balim |  
+dattvā lakṣaṃ japitvā tu | gṛhṇīyādamṛtaṃ param || 12.292 ||
 
-dṛṣṭvā candrodakaṃ mantrī | paurṇamāsyāṃ viśeṣataḥ |
+śaradgrīṣmavasanteṣu | hemante vā surārcite |  
+āyase tāmrapātre vā | pātre 'lābumaye 'thavā |  
+śailāmbupalamaṣṭau tu | palaṃ kṣīrasya nikṣipet || 12.293 ||
 
-nirgacchati mahīṃ bhittvā | candravṛddhyā vivardhate || (RA\_12.192)
+kṣīrāvaśeṣaṃ saṃkvāthya | trisaptāhaṃ pibennaraḥ |  
+jīved varṣasahasraṃ tu | valīpalitavarjitaḥ || 12.294 ||
 
-kṣetrabandhaṃ purā kṛtvā | devamabhyarcya śaṃkaram |
+athavāṣṭapalaṃ kṣīraṃ | palaikenāmbunā yutam |  
+kṣīrāvaśeṣaṃ seveta | pūrvoktaṃ labhate phalam || 12.295 ||
 
-caturdaśyāṃ ca tatkṣetraṃ | pūjayitvā vicakṣaṇaḥ |
+kulatthāṣṭaguṇaṃ vāri | pacedaṣṭāvaśeṣitam |  
+caturguṇena tenājyaṃ | pācayed dhṛtaśeṣitam || 12.296 ||
 
-ahorātroṣito bhūtvā | baliṃ tatra nivedayet || (RA\_12.193)
+lihyānmadhusamopetaṃ | trisaptāhaṃ bṛhaspatiḥ |  
+māsena śāstrasampattiṃ | jñātvā devi balābalam |  
+dvir aṣṭavarṣakākāraḥ | sahasrāyur na saṃśayaḥ || 12.297 ||
 
-pūrṇamāsyāṃ ca rātrau ca | gatvā tasya samīpataḥ |
+avaśiṣṭakulatthaṃ tu | pādāṃśaṃ madhusarpiṣā |  
+bhakṣayed varṣam ekaṃ tu | māsenāyutajīvitaḥ || 12.298 ||
 
-candrodakaṃ tu saṃgṛhya | mantrayuktaṃ sumantritam |
+tatsiddhatailenābhyaṅgaṃ | mardanaṃ cāpi kārayet |  
+māsamekaṃ tato mardyaṃ | dehasiddhiṃ karoti ca || 12.299 ||
 
-āloḍya madhusarpirbhyāṃ | pibettat tu samāhitaḥ || (RA\_12.194)
+pāmāvicarcikādadru- | kuṣṭhāni sahasā jayet |  
+valīpalitanirmuktaḥ | sahasrāyuś ca jāyate || 12.300 ||
 
-pītamātreṇa tenaiva | mūrchā bhavati tatkṣaṇāt |
+yaḥ pibet prātarutthāya | śailāmbuculukatrayam |  
+ṣaṇmāsāt syāt sahasrāyur | valīpalitavarjitaḥ || 12.301 ||
 
-candrodaye tato dṛṣṭe | kṣīraṃ tasya tu dāpayet |
+athavā sūtakaṃ devi | vāriṇā saha mardayet |  
+māsenaikena deveśi | naṣṭapiṣṭaṃ bhaviṣyati || 12.302 ||
 
-saptarātraprayogeṇa | candravannirmalo bhavet || (RA\_12.195)
+māsamātraṃ samaśnīyāt | sa bhavedajarāmaraḥ || 12.303 ||
 
-ekaviṃśatirātreṇa | jīvedbrahmadinatrayam |
+athavā taṃ rasaṃ hemnā | hemabhasma tato balī |  
+mardayet tena toyena | dhāmayet khadirāgninā || 12.304 ||
 
-ekamāsaprayogeṇa | brahmāyuḥ sa bhavennaraḥ || (RA\_12.196)
+guṭikā sundarī nāma | sarvāyudhanivāraṇī |  
+kartā hartā svayaṃ siddho | jīvec candrārkatārakam || 12.305 ||
 
-candrodakena gaganaṃ | rasaṃ hema ca mardayet |
+kunaṭī cābhramākṣīkaṃ | hema tāraṃ tathaiva ca |  
+tat sarvaṃ payasā kṣīrair | madyaṃ pācyaṃ dinatrayam |  
+māsamātraprayogeṇa | valīpalitavarjitaḥ || 12.306 ||
 
-mūṣāmadhyagataṃ dhmātaṃ | tatkṣaṇādguṭikā bhavet || (RA\_12.197)
+atha tenodakenaiva | kṣīrārdhaṃ pāyasaṃ pacet |  
+māsamātraprayogeṇa | valīpalitanāśanam || 12.307 ||
 
-ayaṃ ca sparśamātreṇa | lohānyaṣṭau ca vedhayet || (RA\_12.198)
+paktvā tenāmbhasā pathyāḥ | ṣaṣṭiṃ trīṇi śatāni ca |  
+madhu saṃyojya bhāṇḍasthaṃ | bhūmau sarvaṃ nidhāpayet || 12.308 ||
 
-tadrasena rasaṃ bhāvyaṃ | vajreṇa samajāritam |
+dine dine tathaikaikaṃ | bhakṣayet prātarutthitaḥ |  
+valīpalitanirmukto | jīvedvarṣasahasrakam || 12.309 ||
 
-catuḥṣaṣṭyaṃśataḥ piṇḍe | dviguṇe tu sahasrakam || (RA\_12.199)
+śailībhūtaṃ kulatthaṃ vā | bhakṣayen madhusarpiṣā |  
+ṣaṇmāsena prāśanena | jīvedvarṣasahasrakam || 12.310 ||
 
-daśasaṃkalikābaddhaṃ | guñjāmātraṃ rasaṃ naraḥ |
+kūṣmāṇḍaṃ māritaṃ kṛtvā | yāni kāni phalāni ca |  
+jale kṣiptāni lohāni | śailībhūtāni bhakṣayet |  
+kṣīrāhāraś ca jīrṇānte | vajrakāyo bhavennaraḥ || 12.311 ||
 
-trilohaveṣṭitaṃ vaktre | dhṛtvā cādṛśyatāṃ vrajet || (RA\_12.200)
+tenodakena saṃmardya | abhrakaṃ kvāthayet priye |  
+kaṭutrayayutaṃ khādet | jīvedvarṣasahasrakam || 12.312 ||
 
-oṃ namo rudrāya daṃṣṭrotkaṭāya vighnanāśāya diśāṃ rakṣa rakṣa vidiśāṃ rakṣa rakṣa rudro vijñāpayati huṃ phaṭ svāhā |
+athavā rasakarṣaikaṃ | tajjalena tu mardayet |  
+iṅgudīphalamadhyasthaṃ | tacchailodakamadhyagam |  
+kālena triguṇenaiva | kāṭhinyaṃ tasya jāyate || 12.313 ||
 
-oṃ namo bhagavate rudrāya triśūlahastāya amṛtodbhavāya rakṣa rakṣa phaṭ svāhā |
+ṣaṇmāsaṃ tanmukhe dhāryaṃ | vajrakāyaṃ karoti ca |  
+daśanāgasamaprāṇo | devaiḥ saha ca modate || 12.314 ||
 
-athātaḥ sampravakṣyāmi | kartarīrasabandhanam || (RA\_12.201)
+gṛhītvā triphalāṃ tatra | śailavāriṇi nikṣipet |  
+yadā bhavati tacchailaṃ | gṛhītvā cūrṇayet tataḥ || 12.315 ||
 
-asurāṇāṃ samāyoge | krodhāviṣṭena cetasā |
+kāntajīrṇarasaṃ tena | sārdhaṃ ghṛtamadhuplutam |  
+bhakṣayed varṣamekaṃ tu | tataḥ kṣīrāśano bhavet || 12.316 ||
 
-sudarśanaṃ mahācakraṃ | preritaṃ muravairiṇā || (RA\_12.202)
+udayādityasaṃkāśo | medhāvī priyadarśanaḥ |  
+nīlakuñcitakeśaś ca | jīvec candrārkatārakam || 12.317 ||
 
-bhālapaṭṭāttatastasya | nipetuḥ svedabindavaḥ |
+pāradaṃ haritālaṃ ca | śilā mākṣikameva ca |  
+daradaṃ ca viṣaṃ caiva | sarvamekatra kārayet || 12.318 ||
 
-te bhūmau patitā divyāḥ | saṃjātāḥ kartarīrasaḥ || (RA\_12.203)
+mardayet khallapāṣāṇe | mātuluṅgarasena ca |  
+golakaṃ kārayitvā tu | vārimadhye nidhāpayet || 12.319 ||
 
-rakṣārthaṃ sthāpitaṃ tatra | viṣṇunā ca sudarśanam |
+tena tāraṃ ca śulvaṃ ca | kāñcanaṃ bhavati dhruvam || 12.320 ||
 
-cakratulyaṃ bhramatyetad | āyudhāni nikṛntati || (RA\_12.204)
+upayuñjīta māsaikaṃ | valīpalitavarjitaḥ |  
+sahasraṃ jīvitaṃ tasya | mahābalaparākramaḥ || 12.321 ||
 
-kurute garjitaṃ nādaṃ | dhūmaṃ jvālāṃ vimuñcati |
+śailībhūtāṃ haridrāṃ tu | taccūrṇavāpamātrataḥ |  
+hematvaṃ labhate nāgo | bālārkasadṛśaprabham || 12.322 ||
 
-kartarī dṛṣṭimātreṇa | tathānyā śabdakartarī || (RA\_12.205)
+śailodake vinikṣipya | bhūśaile kardame 'pi vā |  
+jñātvā kālapramāṇena | bandhayet pāradaṃ tataḥ || 12.323 ||
 
-sā sparśakartarī chāyā- | kartarī dhūmakartarī |
+raktakṣārayutaṃ dhmātaṃ | suvarṇaṃ samasāritam |  
+śatāṃśena tu lohānāṃ | sarveṣāṃ hemakārakam || 12.324 ||
 
-sā jvālākartarī caiva | śaktirghorasya kartarī || (RA\_12.206)
+dvitīyasāraṇāṃ prāpya | bhakṣayen madhusarpiṣā |  
+tatkālaṃ cittajātānām | ūrdhvaṃ bhavati cānilaḥ || 12.325 ||
 
-lokānāṃ tu hitārthāya | ghoraśaktir vyavasthitā |
+kālajñānaṃ bhavet tasya | jīvedayutapañcakam || 12.326 ||
 
-rasarūpā mahāghorā | asiddhānāṃ tu chedinī || (RA\_12.207)
+dvitīyasāraṇāṃ prāpya | sahasrāṃśena vidhyati |  
+taṃ khoṭaṃ dhārayed vaktre | divyatvaṃ labhate dhruvam || 12.327 ||
 
-tasyāḥ kṣetraṃ yadā gacchet | aghorāstraṃ japettadā |
+nicule kakubhe caiva | kiṃśuke madhuke 'pi vā |  
+iṅgudīphalamadhye vā | rajanīdvayamadhyataḥ || 12.328 ||
 
-punarghoraṃ nyasettatra | athāstraṃ vinyasedbudhaḥ || (RA\_12.208)
+pāradaṃ gandhakaṃ caiva | mardayet gulikākṛti |  
+pācayed dinamekaṃ tu | hemnā saṃveṣṭya dhārayet || 12.329 ||
 
-anulomavilomena | dehe 'dhiṣṭhāpya kartarīm |
+triphalāvyoṣakalkena | veṣṭayitvā prayatnataḥ |  
+pādena kanakaṃ dattvā | pāradaṃ tatra yojayet |  
+kṣipec chailāmbumadhyasthaṃ | gulikā vajravadbhavet || 12.330 ||
 
-mudrayā mudrayet tāṃ tu | aghorāstreṇa yojitām || (RA\_12.209)
+pūrvavat sāraṇā kāryā | pūrvavat siddhidā bhavet |  
+dhāryamāṇā mukhe sā tu | sahasrāyuṣkarī bhavet || 12.331 ||
 
-dīpenārādhayet tāṃ tu | stambhayed dhūpanena ca |
+dvitīyasāraṇāyogād | ayutaṃ vedhayet tu sā |  
+dhāryamāṇā mukhe seyam | ayutāyuḥpradā bhavet || 12.332 ||
 
-viṣṭarāmudrayā tāṃ tu | sthānayogaṃ niyojayet || (RA\_12.210)
+tṛtīyasāraṇāyogāj | jāyate lakṣavedhinī |  
+taṃ khoṭaṃ dhārayed vaktre | lakṣāyurjāyate naraḥ || 12.333 ||
 
-kañcukī tu śilā krāntā | kumārī vajrakandakam |
+caturthīṃ sāraṇāṃ prāpya | koṭivedho na saṃśayaḥ |  
+koṭyāyurjīvitaṃ tasya | khecaratvaṃ ca labhyate || 12.334 ||
 
-yoṣidraktaṃ gavāṃ mūtraṃ | tilakaḥ sarvavaśyakṛt || (RA\_12.211)
+pañcabhir daśakoṭiḥ syāt | ṣaḍbhiḥ koṭiśataṃ bhavet |  
+yāvaccandrārkajīvitvam | anantabalavīryavān || 12.335 ||
 
-athātaḥ sampravakṣyāmi | viṣodarasabandhanam || (RA\_12.212)
+dadāti saptamīṃ sāpi | sāraṇāṃ guṭikā parā |  
+khecarī nāma vikhyātā | bhairaveṇa pracoditā || 12.336 ||
 
-viṣodakaṃ viṣasamaṃ | ghṛtavac ca ghṛtodakam |
+yas tu tadrājikāmātraṃ | māsamekaṃ tu bhakṣayet |  
+vajradehaḥ sa siddhaḥ syāt | divyastrījanavallabhaḥ |  
+krīḍate khecarair bhogaiḥ | svec chayā śivatāṃ vrajet || 12.337 ||
 
-sitapītādivarṇāḍhyaṃ | tac ca devi rasottamam || (RA\_12.213)
+nānāvidhaphalaṃ ca syāt | tadrasair bījatailataḥ |  
+tadbaddhaṃ pāradaṃ caiva | guṭikāṃ śṛṇu sundari || 12.338 ||
 
-tatra gatvā vanoddeśe | smaredghorasahasrakam |
+śuddhabaddharasendras tu | gandhakaṃ tatra jārayet |  
+triguṇe gandhake jīrṇe | tena hema tu kārayet || 12.339 ||
 
-keśāḥ kṣiptāḥ sphuṭantyasmin | ātmacchāyā na dṛśyate || (RA\_12.214)
+kārayed bhasma sūtaṃ tu | kāñcanaṃ tatra sūtakam |  
+tadbhasma sūtake jāryaṃ | rasendrasya same samam || 12.340 ||
 
-tailaṃ ca golakākāraṃ | ghṛtaṃ caiva visarpati |
+tena sūtakajīrṇena | vajraratnaṃ tu jārayet |  
+tadvajraṃ jāyate bhasma | sindūrāruṇasaṃnibham || 12.341 ||
 
-gandhakasya haredgandhaṃ | lavaṇāmlaṃ ca jāyate || (RA\_12.215)
+tadbhasma jārayate sūte | triguṇe tu surārcite |  
+hāṭake sārayet taṃ tu | guṭikāṃ tena kārayet || 12.342 ||
 
-āptvā pālāśapattreṇa | kaṭukālābuke kṣipet |
+trilohāveṣṭitaṃ taṃ tu | mukhe prakṣipya sādhakaḥ |  
+naṣṭacchāyo bhavet so 'yam | adṛśyo devadānavaiḥ || 12.343 ||
 
-viṣodakaṃ gandhakaṃ ca | harabījaṃ ca tatsamam || (RA\_12.216)
+tat kṣaṇād vedhayed devi | sarvalohāni kāñcanam |  
+bahuvarṣasahasrāṇi | nirvalīpalito bhavet || 12.344 ||
 
-ajākṣīreṇa piṣṭvā tu | śulvapattrāṇi lepayet |
+śūlinaṃ śaktisaṃyuktaṃ | ratnādiguṇabhūṣitam |  
+vaktre kare ca bibhṛyāt | sarvāyudhanivāraṇāt || 12.345 ||
 
-tat puṭena ca deveśi | sindūrāruṇasaṃnibham |
+vyoma mākṣikasattvaṃ ca | tārāmātraṃ surāyudham |  
+vaikrāntaṃ tālakaṃ sūtaṃ | ratnādiguṇabhūṣitam || 12.346 ||
 
-śatāṃśenaiva deveśi | sarvalohāni vedhayet || (RA\_12.217)
+guṭikā sā varārohe | madhuratrayasaṃyutā |  
+vaktrasthā nāśayet sākṣāt | palitaṃ nātra saṃśayaḥ |  
+śivaśaktiś ca deveśi | ratnādiśivagā yathā || 12.347 ||
 
-anena vidhinā devi | nāgaḥ sindūratāṃ vrajet |
+hema tāraṃ tathā bhānuṃ | samabhāgāni kārayet |  
+strīrajo vyāghramadhyasthaṃ | padmasūtreṇa veṣṭayet || 12.348 ||
 
-sahasrāṃśena tasyaivaṃ | tāraṃ vedhaṃ pradāpayet || (RA\_12.218)
+secayet tat tathāveṣṭya | guhyasthāne nidhāpayet |  
+raṇe rājakule dyūte | divye kāmye jayo bhavet |  
+yanmukhe caiva tadgolaṃ | sa sarvarañjako bhavet || 12.349 ||
 
-raktaṃ pītaṃ tathā kṛṣṇam | uttarottarakāryakṛt || (RA\_12.219)
+vaikrāntābhrakakāntaṃ tu | sasyakaṃ tu surāyudham |  
+vibhītakādisambhūta- | kāñcikasya samaṃ bhavet || 12.350 ||
 
-tripalaṃ kāntapātre vā | pātre 'lābumaye 'pi vā |
+rājāvartaṃ tataḥ sūte | yojayet pādayogataḥ |  
+kumārīrasasaṃghṛṣṭā | kṛtaikā guṭikā śubhā |  
+rogamṛtyujarā hanti | vaktrasthā nātra saṃśayaḥ || 12.351 ||
 
-gṛhītvā pūrvavat pattraiḥ | pālāśair veṣṭayed bahiḥ || (RA\_12.220)
+pañcatāraṃ varārohe | sūtakaṃ dvayameva ca |  
+trayo gaganabhāgāḥ syur | ekaikaṃ hemakāntayoḥ || 12.352 ||
 
-sthāpayed dhānyarāśau tu | divasānekaviṃśatim |
+ardhaśulvavidhānena | guṭikāmarasundari |  
+akṣayo hy ajaraścaiva | bhavet tena mahābalaḥ |  
+sarvarogavinirmukto | jīvedvaktre vidhāraṇāt || 12.353 ||
 
-mahiṣīkṣīramadhye tu | bindumekaṃ tu sādhayet || (RA\_12.221)
+bhasmasūtapalaikaṃ ca | mṛtakāntapalaṃ tathā |  
+mākṣikasya palaṃ caiva | śilājatupalaṃ punaḥ || 12.354 ||
 
-pāyasaṃ bhakṣayed yas tu | madhvājyena tu saṃyutam |
+palamekaṃ viḍaṅgasya | pathyācūrṇapalaṃ tathā |  
+ekīkṛtyātha tat sarvaṃ | madhvājyena tu peṣayet || 12.355 ||
 
-yāvaccūrṇapalaṃ devi | jīvettadbindusaṃkhyayā || (RA\_12.222)
+guṭikāḥ kārayed devi | ṣaṣṭyadhikaśatatrayam |  
+ekaikaṃ bhakṣayen nityaṃ | varṣamekaṃ nirantaram || 12.356 ||
 
-lāṅgalī gṛhadhūmaṃ ca | sindūraṃ rajanīdvayam |
+jīvedvarṣasahasrāṇi | rudratulyo mahābalaḥ || 12.357 ||
 
-meṣaśṛṅgīṃ ca śṛṅgīṃ ca | kṛṣṇonmattaṃ ca mārakam || (RA\_12.223:1)
+ataḥ paraṃ pravakṣyāmi | rasabhasmarasāyanam |  
+vijñeyaṃ niṣparīhāraṃ | sākṣāddivyauṣadhaṃ param || 12.358 ||
 
-sabījaṃ sūtakaṃ caiva | viṣatoyena marditam |
+āmalakyādi kāntaṃ ca | pāradaṃ ca manaḥśilām |  
+vākucīsaptabhāgaṃ ca | kṣīriṇīrasapeṣitam |  
+meghanādarasopetaṃ | mūkamūṣāgataṃ puṭet || 12.359 ||
 
-viṣatoyena medhāvī | saptavārāṃś ca bhāvayet || (RA\_12.223:2)
+māṣaṃ trimāṣaṃ triguṇaṃ | bhakṣayet tu krameṇa tu |  
+varṣatrayaparaṃ devi | pādaniṣkārdhakaṃ kramāt || 12.360 ||
 
-athavā bhāvayet tat tu | yāvaccūrṇaṃ tu tadbhavet |
+ṣaṭ saptāṣṭau ca varṣāṇi | kramān niṣkapramāṇataḥ |  
+bhuñjīta sa ca divyānnaṃ | jarāvairūpyavarjitaḥ || 12.361 ||
 
-tena nāgaṃ pratīvāpya | ṣoḍaśāṃśena sambhavet || (RA\_12.224)
+kiṃcit kāñcanasaṃyuktaṃ | niṣkaṃ niṣkārdhameva ca |  
+yo bhakṣayet tribhirvarṣaiḥ | sarvavyādhīn jayatyalam || 12.362 ||
 
-mūṣākhye veṇuyantre ca | trivāram api bhāvayet |
+aṣṭavarṣe sahasrāyuḥ | dvādaśe lakṣavedhakaḥ |  
+ṣoḍaśe vatsare devi | divyarūpaḥ sa jāyate || 12.363 ||
 
-dhūmaṃ pariharet tasya | aṅgavyādhikaraṃ param || (RA\_12.225)
+śatapalam abhayānām akṣadhātryos tathaiva | kvathitajalaśatāṣṭau bhāgamaṣṭāvaśeṣam |  
+ghṛtamadhusitayāḍhyaṃ vyoṣacitraṃ daśāṃśaṃ | rasaphalarasasiddhaṃ lohajīrṇaṃ mṛtaṃ ca || 12.364 ||
 
-sthāpayen nāgasindūraṃ | pātre 'lābumaye tataḥ |
+girijatusamamabhraṃ kāntabhṛṅgaṃ viḍaṅgaṃ | rasasahitasubhāvyaṃ taṇḍulair divyamukhyaiḥ |  
+ahimarakṛtakalkaṃ lohapātrasthamāṣaṃ | tridinatanususiddhaṃ kalkametadvariṣṭham || 12.365 ||
 
-taccūrṇaṃ tu śatāṃśena | tārapattrāṇi vedhayet || (RA\_12.226)
+lihati śayanakāle vāmanetrāvasevī | ghananibiḍasumadhyo mattamātaṃgadarpaḥ |  
+vigatasakaladoṣaḥ sarvadigdivyacakṣuḥ | madana iva sukāntiḥ kāminīnāṃ pravīraḥ || 12.366 ||
 
-viṣapānīyamādāya | yavāgau vartitaṃ śubham |
+jaladalavavapuṣmān kuñcitānīlakeśaḥ | suragururiva śuddhaḥ satkaviścitrakārī |  
+vṛṣabhagativiceṣṭaḥ snigdhagambhīraghoṣaḥ | suragaja iva loke śrāntihantāśu nityam || 12.367 ||
 
-niṣiktaṃ tac ca varte 'yaṃ | tāraṃ bhavati śobhanam || (RA\_12.227)
+prabhavati khalu loke somatārārkajīvī | kamalasadanasuśrīr nyāyaśāstrādivettā |  
+sujanasamayapātā dharmadīkṣānumātā | hariharamagabhīraḥ sūryasomābdhidhīraḥ || 12.368 ||
 
-viṣapānīyamādāya | prakṣipec ca rasottame |
+kāntahemaravicandramabhrakaṃ | golakaṃ nihitamiṅgudīphale |  
+śailavārivarasiddhagolakaṃ | sundaraṃ hy amararañjakaṃ śubham || 12.369 ||
 
-kunaṭīgandhapāṣāṇa- | viṣaṭaṅkaṇalāṅgalī || (RA\_12.228:1)
+kāntahemaravicandram abhrakaṃ | vajraratnam ahirājagolakam |  
+kṣiptam āmalakakāṣṭhakoṭare | bhūmiśailanihitaṃ samuddhṛtam |  
+śailatāṃ gatamathāhitaṃ mukhe | vajrakāyakaram alpavāsaraiḥ || 12.370 ||
 
-naṣṭapiṣṭīkṛtaṃ khalle | tārapattrāṇi lepayet |
+tālahemavaraśulbasūtakaiḥ | golakaṃ varaṇakāṣṭhayantritam |  
+śailavārikṛtasundarīrasaṃ | khecarīti guṭikā nigadyate || 12.371 ||
 
-andhamūṣāgataṃ dhmātaṃ | nirbījaṃ kanakaṃ bhavet || (RA\_12.228:2)
+śailāmbunikṣiptapalāśabījaṃ | śailīkṛtaṃ kṣaudraghṛtena khādet |  
+triḥsaptarātraṃ dinamekamekaṃ | sahasrajīvī vijayī naraḥ syāt || 12.372 ||
 
-oṃ śrīnīlakaṇṭhāya ṭha ṭhaḥ |
+sūtakaṃ cābhrakaṃ caiva | vajrīkṣīrasamanvitam |  
+hāṭakena samāyuktaṃ | guṭikā khecarī bhavet || 12.373 ||
 
-asyāyutaṃ japet |
+karañjaphalamadhyasthaṃ | sūtakaṃ tatra nikṣipet |  
+ghṛtaśailāmbumadhyasthaṃ | sahasrāyuḥ prayacchati || 12.374 ||
 
-viṣatṛṇavidhiṃ vakṣye | samāhitamanāḥ śṛṇu || (RA\_12.229)
+tinduke dvisahasrāyuḥ | jambīre trisahasrakam |  
+mātuluṅge ca nāraṅge | catuḥpañcasahasrakam || 12.375 ||
 
-gandhamākṣīkadaradaṃ | kunaṭyā rasasaṃyutam |
+rambhāphale ṣaṭsahasraṃ | panase saptasaṃkhyakam |  
+vibhītakaphale caiva | daśasāhasrasaṃkhyakam || 12.376 ||
 
-viṣatṛṇasamāyuktaṃ | mātuluṅgāmlamarditam || (RA\_12.230)
+nārikele mahābhāge | sahasrāṇi caturdaśa |  
+triṃśatsahasraṃ padme ca | lakṣamāmalake punaḥ || 12.377 ||
 
-etat kalkaṃ palamātraṃ | cauṣadhyā lepanaṃ kuru |
+abhrapattradrave kvātham | ahorātraṃ śilodake |  
+tasmāt tu coddhṛtaṃ sūtaṃ | mṛtyudāridryanāśanam || 12.378 ||
 
-niryāse tu puṭaṃ kuryāt | trivāraṃ hema śobhanam || (RA\_12.231)
+sāraṇākramayogena | navīnaṃ jāyate vapuḥ |  
+rase rasāyane caiva | lakṣavedhī na saṃśayaḥ || 12.379 ||
 
-saṃjīvanījalasyātha | vidhiṃ vakṣyāmi pārvati || (RA\_12.232)
+kardamaṃ ca kumāryāś ca | rasena kṛtagolakam |  
+dhamanāt patate sattvaṃ | mukhe tad dhārayen naraḥ /  
+ṣaṇmāsena prayogeṇa | hy ajarāmaratāṃ vrajet || 12.380 ||
 
-śukreṇārādhito devi | prāgahaṃ suravandite |
+srotoñjanayutaṃ dhmātaṃ | sattvaṃ pāradamiśritam |  
+taṃ khoṭaṃ dhārayed vaktre | adṛśyo bhavati dhruvam || 12.381 ||
 
-dānavānāṃ hitārthāya | mṛtānāṃ devasaṃgare || (RA\_12.233)
-
-mayā saṃjīvanī vidyā | dattā codakarūpiṇī |
-
-tayā saṃjīvitā daityā | ye mṛtā devasaṃgare || (RA\_12.234)
-
-nikṣiptā martyaloke sā | samyak te kathayāmyaham || (RA\_12.235)
-
-asti martye mahāpuṇyā | pavitrā dakṣiṇāpathe |
-
-nadī godāvarī nāma | prasiddhā jāhnavī yathā || (RA\_12.236)
-
-dakṣiṇe ca taṭe tasyāḥ | kadalīnagaraṃ param |
-
-tasya dakṣiṇataḥ śailaḥ | sarvalokeṣu viśrutaḥ || (RA\_12.237)
-
-nāmnā kṛṣṇagiriśceti | dṛśyate sarvamaṅgale |
-
-suprasiddhāmbikā nāma | grāmastasyāsti saṃnidhau || (RA\_12.238)
-
-tatrāpyudakamālokya | parīkṣyeta surārcite || (RA\_12.239)
-
-gṛhītvā śuṣkavaṃśaṃ tu | kṣipettoyasya madhyataḥ |
-
-jāyate haritaṃ snigdham | ahorātreṇa niścitam |
-
-muñcatyaṅkurapattrāṇi | dṛśyate tanmanoharam || (RA\_12.240)
-
-balipuṣpopahāreṇa | tato devīṃ samarcayet |
-
-kṣetrādhipaṃ gaṇeśaṃca | caṇḍayonīśvaraṃ tathā || (RA\_12.241)
-
-tasya mantraṃ pravakṣyāmi | triṣu lokeṣu durlabham || (RA\_12.242)
-
-oṃ caṇḍāya pinākine śūlahastāya oṃ diśāṃ bandhaya vidiśāṃ bandhaya ṭhaṭhaḥ |
-
-tilāṃś ca taṇḍulāṃścaiva | mantreṇānena sarṣapān |
-
-saptābhimantritānkṛtvā | sādhako dikṣu nikṣipet || (RA\_12.243)
-
-kaṭukālābuke toyaṃ | kṛtarakṣaṃ samāhitaḥ |
-
-gṛhītvā tatprayatnena | nijasthānaṃ samāśrayet || (RA\_12.244)
-
-oṃ namo 'mṛte 'mṛtarūpiṇi amṛtaṃ me kuru kuru evaṃ rudra ājñāpayati svāhā |
-
-saptābhimantritaṃ kṛtvā | mantreṇānena tajjalam |
-
-dinamekaṃ tathā sūtaṃ | svarṇamāṣadvayānvitam |
-
-mardayet tena toyena | pibettat tu vicakṣaṇaḥ || (RA\_12.245)
-
-ekaviṃśatirātreṇa | kṣīrāhāro 'tha yatnataḥ |
-
-jīvet kalpāyutaṃ sāgraṃ | kāmarūpo mahābalaḥ || (RA\_12.246)
-
-yojanānāṃ śataṃ gatvā | punareva nivartate |
-
-avadhyaḥ sarvabhūtānāṃ | svec chācāraḥ sa khecaraḥ || (RA\_12.247)
-
-kanakaṃ pāradaṃ vyoma | samamekatra yojayet |
-
-mardayet tena toyena | saptavāraṃ tu svedayet || (RA\_12.248)
-
-sa rasaḥ sarvalohāni | ṣaṣṭyaṃśena tu vedhayet || (RA\_12.249)
-
-athavā taṃ rasaṃ divyaṃ | madhunā saha bhakṣayet |
-
-māsamātraprayogeṇa | jīvedbrahmadināyutam || (RA\_12.250)
-
-tasya mūtramalasvedaiḥ | śulvaṃ bhavati kāñcanam || (RA\_12.251)
-
-nirvāte toyamādāya | añjalitritayaṃ pibet |
-
-pītamātre bhavenmūrchā | svāsthyaṃ syāt praharatrayāt || (RA\_12.252)
-
-ekaviṃśaddinānyevaṃ | kṣīrāhāro bhavet tataḥ |
-
-aṣṭavarṣākṛtiḥ prājñaḥ | kāmarūpo mahābalaḥ || (RA\_12.253)
-
-paśyec chidrāṃ mahīṃ sarvāṃ | saptapātālasaṃyutām |
-
-avadhyo devadaityānāṃ | kalpāyuś ca prajāyate || (RA\_12.254)
-
-athavodakamādāya | pāradaṃ ca manaḥśilām |
-
-mardayet khallapāṣāṇe | naṣṭapiṣṭaṃ bhavet tataḥ || (RA\_12.255)
-
-svedayet saptarātraṃ tu | trilohena ca veṣṭayet || (RA\_12.256)
-
-antardhānaṃ kṣaṇādgacchet | vidyādharapatirbhavet |
-
-siddhakanyāśatavṛto | yāvat kalpān caturdaśa || (RA\_12.257)
-
-dineṣu teṣu sarveṣu | dadyāc chālyodanaṃ ghṛtam |
-
-payasā ca samāyuktaṃ | nityamevaṃ tu kārayet || (RA\_12.258)
-
-uṣṇodakavidhiṃ vakṣye | samāhitamanāḥ śṛṇu |
-
-paśyed uṣṇodakaṃ yatra | vāsaṃ tatraiva kārayet || (RA\_12.259)
-
-asti godāvarī nāma | mahārāṣṭre 'tiviśrutā |
-
-tasyā uttarabhāge tu | sahyādriḥ puṇyaparvataḥ || (RA\_12.260)
-
-tatra mātāpuraṃ nāma | prasiddhaṃ devatāgṛham |
-
-tasmāduttarato devi | kampākhyaṃ nagaraṃ param || (RA\_12.261)
-
-tatra kampeśvaro devas | tatrāstyuṣṇodakaṃ dhruvam |
-
-praṇītākhyā nadī tatra | snātvā vai sādhakottamaḥ |
-
-paścāduṣṇodake kuṇḍe | vidhiṃ kuryād yathoditaḥ || (RA\_12.262)
-
-śarvarīm uṣitastatra | dhanavāṃś ca dine dine |
-
-bhakṣayen māsamātraṃ tu | jīved varṣaśatāṣṭakam || (RA\_12.263)
-
-varṣamekaṃ prayuñjīta | jīvedvarṣāyutaṃ sukhī |
-
-valīpalitanirmukto | bhogī caiva puraṃdaraḥ || (RA\_12.264)
-
-varṣamekaṃ pibet toyaṃ | jīvec candrārkatārakam |
-
-tasya mūtrapurīṣeṇa | śulvaṃ bhavati kāñcanam || (RA\_12.265)
-
-uṣṇodakaṃ ca kāsīsaṃ | gandhapāṣāṇasaṃyutam |
-
-caturthāṃśena rasakaṃ | daśabhāgaṃ vinikṣipet || (RA\_12.266)
-
-śulvaṃ ca mardayet sarvaṃ | naṣṭapiṣṭaṃ kṣaṇena tu |
-
-tena lepitamātreṇa | śulvaṃ bhavati kāñcanam || (RA\_12.267)
-
-niṣiktaṃ tena toyena | prativāpaṃ daded budhaḥ |
-
-śulvaṃ ca jāyate hema | taruṇādityavarcasam || (RA\_12.268)
-
-tajjalena niṣiktaṃ ca | hema bījārthasaṃyutam |
-
-tāraṃ cānena mārgeṇa | niṣiktaṃ hematāṃ vrajet || (RA\_12.269)
-
-uṣṇodakena bhallātaṃ | tilapiṣṭaṃ ca bhakṣayet |
-
-māsadvayaprayogeṇa | jīvedvarṣaśatatrayam || (RA\_12.270)
-
-rasagandhāśmarasakaṃ | tutthaṃ daradamākṣikam |
-
-yāmamuṣṇāmbhasā ghṛṣṭaṃ | tārapattrāṇi lepayet || (RA\_12.271)
-
-dvivāraṃ tu dhameddevi | syāccaturdaśavarṇakam |
-
-krameṇānena deveśi | śulvaṃ ṣoḍaśavarṇakam || (RA\_12.272)
-
-ekaikaṃ hematārāṃśaṃ | dvaṃdvaṃ kāntābhrayoḥ pṛthak |
-
-uṣṇodakena saṃmardya | dhamanāt khoṭatāṃ vrajet || (RA\_12.273)
-
-tanmukhe dhārayen māsaṃ | vajrakāyo bhavennaraḥ |
-
-taccūrṇaṃ yavamātraṃ tu | bhakṣayen madhusarpiṣā |
-
-yāvat palaṃ tasya malaiḥ | śulvaṃ bhavati kāñcanam || (RA\_12.274)
-
-uṣṇodapācitān khādet | kulatthān kṣīrapo bhavet |
-
-snānamuṣṇāmbhasā kuryāt | varṣādvarṣaśatāyuṣam || (RA\_12.275)
-
-kṣīramuṣṇodakaṃ kvāthaṃ | triphalāyāś ca pācayet |
-
-pāyasaṃ kāntapātre tan | māsam ekaṃ tu bhakṣayet |
-
-bhuktvā jīvet kalpaśataṃ | vaiṣṇavāyur bhavennaraḥ || (RA\_12.276)
-
-ataḥ paraṃ pravakṣyāmi | śailodakavidhiṃ priye |
-
-kardamāpo mahīśailaṃ | śilaṃ ceti caturvidham || (RA\_12.277)
-
-kānicit kṣaṇavedhīni | dinavedhīni kānicit |
-
-pakṣamāsādiṣaṇmāsa- | vedhanāni mahītale || (RA\_12.278)
-
-kṣiptaṃ yadā bhavet kāṣṭhaṃ | śailībhūtaṃ ca dṛśyate |
-
-bahirantaś ca deveśi | vedhakaṃ tat prakīrtitam || (RA\_12.279)
-
-hiṅgulaṃ haritālaṃ ca | gandhakaṃ ca manaḥśilā |
-
-eṣāṃ gandhāpahāraṃ yat | kurute tac ca vedhakam || (RA\_12.280)
-
-gandhakaṃ tālakaṃ caiva | toyapūrṇe ghaṭe kṣipet |
-
-yadā tadbudbudākāraṃ | tadā śailodakaṃ bhavet |
-
-anyathā veṣṭakaṃ devi | tadagrāhyaṃ nirarthakam || (RA\_12.281)
-
-śrīśaile śrīvanaprānte | paryaṅkākhye śilātale |
-
-tatrasthaṃ kṣaṇavedhi syāt | nadībhagavatītaṭe |
-
-ekāhe vedhakaṃ tatra | gokarṇe tu dinatrayam || (RA\_12.282)
-
-bhadrāṅge dinavedhi syāt | tristhalānte trivāsaram |
-
-dhāreśvare pākṣikaṃ syāt | varṣāpuryāṃ dinaikataḥ || (RA\_12.283)
-
-brahmeśvare māsikaṃ syāt | vyāghrapuryāṃ tu vāsaram |
-
-aghoreśe māsikaṃ tu | siṃhadvīpe tathā punaḥ |
-
-dinamekaṃ brahmagirau | vindhye tu kṣaṇavedhakam || (RA\_12.284)
-
-vāsaraṃ mālyavanteṣu | kṣaṇavedhi śilodakam || (RA\_12.285)
-
-kiṣkindhyāparvate ramye | pampātīre tṛṇodakam |
-
-tasya paścimato devi | yojanadvitaye punaḥ |
-
-bhūśailamasti tatraiva | tridinaṃ vedhi parvate || (RA\_12.286)
-
-sahyācale pure devyāḥ | kṣīrakṣetrasya saṃnidhau |
-
-śailodakaṃ koṭivedhi | durjadeśe 'pi vāsaram |
-
-lakṣavedhi nṛsiṃhasya | nagare gokulābhidhe || (RA\_12.287)
-
-anyatra yatra tatrāpi | brahmaviṣṇuśivodbhavam |
-
-amṛtaṃ tatra tatrāpi | vajrīkaraṇam uttamam || (RA\_12.288)
-
-tasyotpattiṃ pravakṣyāmi | yathā jānanti sādhakāḥ || (RA\_12.289)
-
-mahīṃ samuddhṛtavato | varāhasya kalevarāt |
-
-yaḥ svedaḥ patitastasmāj | jātaṃ śailodakaṃ param || (RA\_12.290)
-
-tanmukhe kṣaṇikaṃ jātaṃ | kroḍadeśe tu vāsaram |
-
-bāhubhyāṃ tryahavedhi syāt | māsavedhi tu pārśvayoḥ |
-
-ṣaṇmāsamaparāṅge ca | sarvaṃ samaphalaṃ bhavet || (RA\_12.291)
-
-aghorāstreṇa tatkṣetra- | rakṣāṃ kṛtvā diśāṃ balim |
-
-dattvā lakṣaṃ japitvā tu | gṛhṇīyādamṛtaṃ param || (RA\_12.292)
-
-śaradgrīṣmavasanteṣu | hemante vā surārcite |
-
-āyase tāmrapātre vā | pātre 'lābumaye 'thavā |
-
-śailāmbupalamaṣṭau tu | palaṃ kṣīrasya nikṣipet || (RA\_12.293)
-
-kṣīrāvaśeṣaṃ saṃkvāthya | trisaptāhaṃ pibennaraḥ |
-
-jīved varṣasahasraṃ tu | valīpalitavarjitaḥ || (RA\_12.294)
-
-athavāṣṭapalaṃ kṣīraṃ | palaikenāmbunā yutam |
-
-kṣīrāvaśeṣaṃ seveta | pūrvoktaṃ labhate phalam || (RA\_12.295)
-
-kulatthāṣṭaguṇaṃ vāri | pacedaṣṭāvaśeṣitam |
-
-caturguṇena tenājyaṃ | pācayed dhṛtaśeṣitam || (RA\_12.296)
-
-lihyānmadhusamopetaṃ | trisaptāhaṃ bṛhaspatiḥ |
-
-māsena śāstrasampattiṃ | jñātvā devi balābalam |
-
-dvir aṣṭavarṣakākāraḥ | sahasrāyur na saṃśayaḥ || (RA\_12.297)
-
-avaśiṣṭakulatthaṃ tu | pādāṃśaṃ madhusarpiṣā |
-
-bhakṣayed varṣam ekaṃ tu | māsenāyutajīvitaḥ || (RA\_12.298)
-
-tatsiddhatailenābhyaṅgaṃ | mardanaṃ cāpi kārayet |
-
-māsamekaṃ tato mardyaṃ | dehasiddhiṃ karoti ca || (RA\_12.299)
-
-pāmāvicarcikādadru- | kuṣṭhāni sahasā jayet |
-
-valīpalitanirmuktaḥ | sahasrāyuś ca jāyate || (RA\_12.300)
-
-yaḥ pibet prātarutthāya | śailāmbuculukatrayam |
-
-ṣaṇmāsāt syāt sahasrāyur | valīpalitavarjitaḥ || (RA\_12.301)
-
-athavā sūtakaṃ devi | vāriṇā saha mardayet |
-
-māsenaikena deveśi | naṣṭapiṣṭaṃ bhaviṣyati || (RA\_12.302)
-
-māsamātraṃ samaśnīyāt | sa bhavedajarāmaraḥ || (RA\_12.303)
-
-athavā taṃ rasaṃ hemnā | hemabhasma tato balī |
-
-mardayet tena toyena | dhāmayet khadirāgninā || (RA\_12.304)
-
-guṭikā sundarī nāma | sarvāyudhanivāraṇī |
-
-kartā hartā svayaṃ siddho | jīvec candrārkatārakam || (RA\_12.305)
-
-kunaṭī cābhramākṣīkaṃ | hema tāraṃ tathaiva ca |
-
-tat sarvaṃ payasā kṣīrair | madyaṃ pācyaṃ dinatrayam |
-
-māsamātraprayogeṇa | valīpalitavarjitaḥ || (RA\_12.306)
-
-atha tenodakenaiva | kṣīrārdhaṃ pāyasaṃ pacet |
-
-māsamātraprayogeṇa | valīpalitanāśanam || (RA\_12.307)
-
-paktvā tenāmbhasā pathyāḥ | ṣaṣṭiṃ trīṇi śatāni ca |
-
-madhu saṃyojya bhāṇḍasthaṃ | bhūmau sarvaṃ nidhāpayet || (RA\_12.308)
-
-dine dine tathaikaikaṃ | bhakṣayet prātarutthitaḥ |
-
-valīpalitanirmukto | jīvedvarṣasahasrakam || (RA\_12.309)
-
-śailībhūtaṃ kulatthaṃ vā | bhakṣayen madhusarpiṣā |
-
-ṣaṇmāsena prāśanena | jīvedvarṣasahasrakam || (RA\_12.310)
-
-kūṣmāṇḍaṃ māritaṃ kṛtvā | yāni kāni phalāni ca |
-
-jale kṣiptāni lohāni | śailībhūtāni bhakṣayet |
-
-kṣīrāhāraś ca jīrṇānte | vajrakāyo bhavennaraḥ || (RA\_12.311)
-
-tenodakena saṃmardya | abhrakaṃ kvāthayet priye |
-
-kaṭutrayayutaṃ khādet | jīvedvarṣasahasrakam || (RA\_12.312)
-
-athavā rasakarṣaikaṃ | tajjalena tu mardayet |
-
-iṅgudīphalamadhyasthaṃ | tacchailodakamadhyagam |
-
-kālena triguṇenaiva | kāṭhinyaṃ tasya jāyate || (RA\_12.313)
-
-ṣaṇmāsaṃ tanmukhe dhāryaṃ | vajrakāyaṃ karoti ca |
-
-daśanāgasamaprāṇo | devaiḥ saha ca modate || (RA\_12.314)
-
-gṛhītvā triphalāṃ tatra | śailavāriṇi nikṣipet |
-
-yadā bhavati tacchailaṃ | gṛhītvā cūrṇayet tataḥ || (RA\_12.315)
-
-kāntajīrṇarasaṃ tena | sārdhaṃ ghṛtamadhuplutam |
-
-bhakṣayed varṣamekaṃ tu | tataḥ kṣīrāśano bhavet || (RA\_12.316)
-
-udayādityasaṃkāśo | medhāvī priyadarśanaḥ |
-
-nīlakuñcitakeśaś ca | jīvec candrārkatārakam || (RA\_12.317)
-
-pāradaṃ haritālaṃ ca | śilā mākṣikameva ca |
-
-daradaṃ ca viṣaṃ caiva | sarvamekatra kārayet || (RA\_12.318)
-
-mardayet khallapāṣāṇe | mātuluṅgarasena ca |
-
-golakaṃ kārayitvā tu | vārimadhye nidhāpayet || (RA\_12.319)
-
-tena tāraṃ ca śulvaṃ ca | kāñcanaṃ bhavati dhruvam || (RA\_12.320)
-
-upayuñjīta māsaikaṃ | valīpalitavarjitaḥ |
-
-sahasraṃ jīvitaṃ tasya | mahābalaparākramaḥ || (RA\_12.321)
-
-śailībhūtāṃ haridrāṃ tu | taccūrṇavāpamātrataḥ |
-
-hematvaṃ labhate nāgo | bālārkasadṛśaprabham || (RA\_12.322)
-
-śailodake vinikṣipya | bhūśaile kardame 'pi vā |
-
-jñātvā kālapramāṇena | bandhayet pāradaṃ tataḥ || (RA\_12.323)
-
-raktakṣārayutaṃ dhmātaṃ | suvarṇaṃ samasāritam |
-
-śatāṃśena tu lohānāṃ | sarveṣāṃ hemakārakam || (RA\_12.324)
-
-dvitīyasāraṇāṃ prāpya | bhakṣayen madhusarpiṣā |
-
-tatkālaṃ cittajātānām | ūrdhvaṃ bhavati cānilaḥ || (RA\_12.325)
-
-kālajñānaṃ bhavet tasya | jīvedayutapañcakam || (RA\_12.326)
-
-dvitīyasāraṇāṃ prāpya | sahasrāṃśena vidhyati |
-
-taṃ khoṭaṃ dhārayed vaktre | divyatvaṃ labhate dhruvam || (RA\_12.327)
-
-nicule kakubhe caiva | kiṃśuke madhuke 'pi vā |
-
-iṅgudīphalamadhye vā | rajanīdvayamadhyataḥ || (RA\_12.328)
-
-pāradaṃ gandhakaṃ caiva | mardayet gulikākṛti |
-
-pācayed dinamekaṃ tu | hemnā saṃveṣṭya dhārayet || (RA\_12.329)
-
-triphalāvyoṣakalkena | veṣṭayitvā prayatnataḥ |
-
-pādena kanakaṃ dattvā | pāradaṃ tatra yojayet |
-
-kṣipec chailāmbumadhyasthaṃ | gulikā vajravadbhavet || (RA\_12.330)
-
-pūrvavat sāraṇā kāryā | pūrvavat siddhidā bhavet |
-
-dhāryamāṇā mukhe sā tu | sahasrāyuṣkarī bhavet || (RA\_12.331)
-
-dvitīyasāraṇāyogād | ayutaṃ vedhayet tu sā |
-
-dhāryamāṇā mukhe seyam | ayutāyuḥpradā bhavet || (RA\_12.332)
-
-tṛtīyasāraṇāyogāj | jāyate lakṣavedhinī |
-
-taṃ khoṭaṃ dhārayed vaktre | lakṣāyurjāyate naraḥ || (RA\_12.333)
-
-caturthīṃ sāraṇāṃ prāpya | koṭivedho na saṃśayaḥ |
-
-koṭyāyurjīvitaṃ tasya | khecaratvaṃ ca labhyate || (RA\_12.334)
-
-pañcabhir daśakoṭiḥ syāt | ṣaḍbhiḥ koṭiśataṃ bhavet |
-
-yāvaccandrārkajīvitvam | anantabalavīryavān || (RA\_12.335)
-
-dadāti saptamīṃ sāpi | sāraṇāṃ guṭikā parā |
-
-khecarī nāma vikhyātā | bhairaveṇa pracoditā || (RA\_12.336)
-
-yas tu tadrājikāmātraṃ | māsamekaṃ tu bhakṣayet |
-
-vajradehaḥ sa siddhaḥ syāt | divyastrījanavallabhaḥ |
-
-krīḍate khecarair bhogaiḥ | svec chayā śivatāṃ vrajet || (RA\_12.337)
-
-nānāvidhaphalaṃ ca syāt | tadrasair bījatailataḥ |
-
-tadbaddhaṃ pāradaṃ caiva | guṭikāṃ śṛṇu sundari || (RA\_12.338)
-
-śuddhabaddharasendras tu | gandhakaṃ tatra jārayet |
-
-triguṇe gandhake jīrṇe | tena hema tu kārayet || (RA\_12.339)
-
-kārayed bhasma sūtaṃ tu | kāñcanaṃ tatra sūtakam |
-
-tadbhasma sūtake jāryaṃ | rasendrasya same samam || (RA\_12.340)
-
-tena sūtakajīrṇena | vajraratnaṃ tu jārayet |
-
-tadvajraṃ jāyate bhasma | sindūrāruṇasaṃnibham || (RA\_12.341)
-
-tadbhasma jārayate sūte | triguṇe tu surārcite |
-
-hāṭake sārayet taṃ tu | guṭikāṃ tena kārayet || (RA\_12.342)
-
-trilohāveṣṭitaṃ taṃ tu | mukhe prakṣipya sādhakaḥ |
-
-naṣṭacchāyo bhavet so 'yam | adṛśyo devadānavaiḥ || (RA\_12.343)
-
-tat kṣaṇād vedhayed devi | sarvalohāni kāñcanam |
-
-bahuvarṣasahasrāṇi | nirvalīpalito bhavet || (RA\_12.344)
-
-śūlinaṃ śaktisaṃyuktaṃ | ratnādiguṇabhūṣitam |
-
-vaktre kare ca bibhṛyāt | sarvāyudhanivāraṇāt || (RA\_12.345)
-
-vyoma mākṣikasattvaṃ ca | tārāmātraṃ surāyudham |
-
-vaikrāntaṃ tālakaṃ sūtaṃ | ratnādiguṇabhūṣitam || (RA\_12.346)
-
-guṭikā sā varārohe | madhuratrayasaṃyutā |
-
-vaktrasthā nāśayet sākṣāt | palitaṃ nātra saṃśayaḥ |
-
-śivaśaktiś ca deveśi | ratnādiśivagā yathā || (RA\_12.347)
-
-hema tāraṃ tathā bhānuṃ | samabhāgāni kārayet |
-
-strīrajo vyāghramadhyasthaṃ | padmasūtreṇa veṣṭayet || (RA\_12.348)
-
-secayet tat tathāveṣṭya | guhyasthāne nidhāpayet |
-
-raṇe rājakule dyūte | divye kāmye jayo bhavet |
-
-yanmukhe caiva tadgolaṃ | sa sarvarañjako bhavet || (RA\_12.349)
-
-vaikrāntābhrakakāntaṃ tu | sasyakaṃ tu surāyudham |
-
-vibhītakādisambhūta- | kāñcikasya samaṃ bhavet || (RA\_12.350)
-
-rājāvartaṃ tataḥ sūte | yojayet pādayogataḥ |
-
-kumārīrasasaṃghṛṣṭā | kṛtaikā guṭikā śubhā |
-
-rogamṛtyujarā hanti | vaktrasthā nātra saṃśayaḥ || (RA\_12.351)
-
-pañcatāraṃ varārohe | sūtakaṃ dvayameva ca |
-
-trayo gaganabhāgāḥ syur | ekaikaṃ hemakāntayoḥ || (RA\_12.352)
-
-ardhaśulvavidhānena | guṭikāmarasundari |
-
-akṣayo hy ajaraścaiva | bhavet tena mahābalaḥ |
-
-sarvarogavinirmukto | jīvedvaktre vidhāraṇāt || (RA\_12.353)
-
-bhasmasūtapalaikaṃ ca | mṛtakāntapalaṃ tathā |
-
-mākṣikasya palaṃ caiva | śilājatupalaṃ punaḥ || (RA\_12.354)
-
-palamekaṃ viḍaṅgasya | pathyācūrṇapalaṃ tathā |
-
-ekīkṛtyātha tat sarvaṃ | madhvājyena tu peṣayet || (RA\_12.355)
-
-guṭikāḥ kārayed devi | ṣaṣṭyadhikaśatatrayam |
-
-ekaikaṃ bhakṣayen nityaṃ | varṣamekaṃ nirantaram || (RA\_12.356)
-
-jīvedvarṣasahasrāṇi | rudratulyo mahābalaḥ || (RA\_12.357)
-
-ataḥ paraṃ pravakṣyāmi | rasabhasmarasāyanam |
-
-vijñeyaṃ niṣparīhāraṃ | sākṣāddivyauṣadhaṃ param || (RA\_12.358)
-
-āmalakyādi kāntaṃ ca | pāradaṃ ca manaḥśilām |
-
-vākucīsaptabhāgaṃ ca | kṣīriṇīrasapeṣitam |
-
-meghanādarasopetaṃ | mūkamūṣāgataṃ puṭet || (RA\_12.359)
-
-māṣaṃ trimāṣaṃ triguṇaṃ | bhakṣayet tu krameṇa tu |
-
-varṣatrayaparaṃ devi | pādaniṣkārdhakaṃ kramāt || (RA\_12.360)
-
-ṣaṭ saptāṣṭau ca varṣāṇi | kramān niṣkapramāṇataḥ |
-
-bhuñjīta sa ca divyānnaṃ | jarāvairūpyavarjitaḥ || (RA\_12.361)
-
-kiṃcit kāñcanasaṃyuktaṃ | niṣkaṃ niṣkārdhameva ca |
-
-yo bhakṣayet tribhirvarṣaiḥ | sarvavyādhīn jayatyalam || (RA\_12.362)
-
-aṣṭavarṣe sahasrāyuḥ | dvādaśe lakṣavedhakaḥ |
-
-ṣoḍaśe vatsare devi | divyarūpaḥ sa jāyate || (RA\_12.363)
-
-śatapalam abhayānām akṣadhātryos tathaiva | kvathitajalaśatāṣṭau bhāgamaṣṭāvaśeṣam |
-
-ghṛtamadhusitayāḍhyaṃ vyoṣacitraṃ daśāṃśaṃ | rasaphalarasasiddhaṃ lohajīrṇaṃ mṛtaṃ ca || Ras\_12.364 ||
-
-girijatusamamabhraṃ kāntabhṛṅgaṃ viḍaṅgaṃ | rasasahitasubhāvyaṃ taṇḍulair divyamukhyaiḥ |
-
-ahimarakṛtakalkaṃ lohapātrasthamāṣaṃ | tridinatanususiddhaṃ kalkametadvariṣṭham || Ras\_12.365 ||
-
-lihati śayanakāle vāmanetrāvasevī | ghananibiḍasumadhyo mattamātaṃgadarpaḥ |
-
-vigatasakaladoṣaḥ sarvadigdivyacakṣuḥ | madana iva sukāntiḥ kāminīnāṃ pravīraḥ || Ras\_12.366 ||
-
-jaladalavavapuṣmān kuñcitānīlakeśaḥ | suragururiva śuddhaḥ satkaviścitrakārī |
-
-vṛṣabhagativiceṣṭaḥ snigdhagambhīraghoṣaḥ | suragaja iva loke śrāntihantāśu nityam || Ras\_12.367 ||
-
-prabhavati khalu loke somatārārkajīvī | kamalasadanasuśrīr nyāyaśāstrādivettā |
-
-sujanasamayapātā dharmadīkṣānumātā | hariharamagabhīraḥ sūryasomābdhidhīraḥ || Ras\_12.368 ||
-
-kāntahemaravicandramabhrakaṃ | golakaṃ nihitamiṅgudīphale |
-
-śailavārivarasiddhagolakaṃ | sundaraṃ hy amararañjakaṃ śubham || (RA\_12.369)
-
-kāntahemaravicandram abhrakaṃ | vajraratnam ahirājagolakam |
-
-kṣiptam āmalakakāṣṭhakoṭare | bhūmiśailanihitaṃ samuddhṛtam |
-
-śailatāṃ gatamathāhitaṃ mukhe | vajrakāyakaram alpavāsaraiḥ || (RA\_12.370)
-
-tālahemavaraśulbasūtakaiḥ | golakaṃ varaṇakāṣṭhayantritam |
-
-śailavārikṛtasundarīrasaṃ | khecarīti guṭikā nigadyate || (RA\_12.371)
-
-śailāmbunikṣiptapalāśabījaṃ | śailīkṛtaṃ kṣaudraghṛtena khādet |
-
-triḥsaptarātraṃ dinamekamekaṃ | sahasrajīvī vijayī naraḥ syāt || (RA\_12.372)
-
-sūtakaṃ cābhrakaṃ caiva | vajrīkṣīrasamanvitam |
-
-hāṭakena samāyuktaṃ | guṭikā khecarī bhavet || (RA\_12.373)
-
-karañjaphalamadhyasthaṃ | sūtakaṃ tatra nikṣipet |
-
-ghṛtaśailāmbumadhyasthaṃ | sahasrāyuḥ prayacchati || (RA\_12.374)
-
-tinduke dvisahasrāyuḥ | jambīre trisahasrakam |
-
-mātuluṅge ca nāraṅge | catuḥpañcasahasrakam || (RA\_12.375)
-
-rambhāphale ṣaṭsahasraṃ | panase saptasaṃkhyakam |
-
-vibhītakaphale caiva | daśasāhasrasaṃkhyakam || (RA\_12.376)
-
-nārikele mahābhāge | sahasrāṇi caturdaśa |
-
-triṃśatsahasraṃ padme ca | lakṣamāmalake punaḥ || (RA\_12.377)
-
-abhrapattradrave kvātham | ahorātraṃ śilodake |
-
-tasmāt tu coddhṛtaṃ sūtaṃ | mṛtyudāridryanāśanam || (RA\_12.378)
-
-sāraṇākramayogena | navīnaṃ jāyate vapuḥ |
-
-rase rasāyane caiva | lakṣavedhī na saṃśayaḥ || (RA\_12.379)
-
-kardamaṃ ca kumāryāś ca | rasena kṛtagolakam |
-
-dhamanāt patate sattvaṃ | mukhe tad dhārayen naraḥ /
-
-ṣaṇmāsena prayogeṇa | hy ajarāmaratāṃ vrajet || (RA\_12.380)
-
-srotoñjanayutaṃ dhmātaṃ | sattvaṃ pāradamiśritam |
-
-taṃ khoṭaṃ dhārayed vaktre | adṛśyo bhavati dhruvam || (RA\_12.381)
-
-yasya yo vidhir āmnāta | udakasya śivāgame |
-
-rasenaiva tu kāle tu | kuryād eva rasāyanam || (RA\_12.382)
+yasya yo vidhir āmnāta | udakasya śivāgame |  
+rasenaiva tu kāle tu | kuryād eva rasāyanam || 12.382 ||
 
 ## 13
 
-śrīdevyuvāca / (RA\_13.1.1)
+śrīdevyuvāca /
 
-deva tvaṃ pāradendrasya proktā me bālajāraṇā / (RA\_13.1.2)
+deva tvaṃ pāradendrasya proktā me bālajāraṇā /  
+ataḥ paraṃ samācakṣva samyagbaddhasya jāraṇām // 13.1 //
 
-ataḥ paraṃ samācakṣva samyagbaddhasya jāraṇām // (RA\_13.1.3)
+śrībhairava uvāca /
 
-śrībhairava uvāca / (2.1)
+yā pūrvaṃ varṇitā seyamadhamā bālajāraṇā /  
+uttamā durlabhā caiva śrūyatāṃ baddhajāraṇā // 13.2 //
 
-yā pūrvaṃ varṇitā seyamadhamā bālajāraṇā / (2.2)
+abaddhaṃ jārayed yas tu jīryamāṇaḥ kṣayaṃ vrajet /  
+baddhasya jīryate grāso jīrṇasya ca mukhaṃ bhavet // 13.3 //
 
-uttamā durlabhā caiva śrūyatāṃ baddhajāraṇā // (RA\_13.2.3)
+sumukho nirmukho dhatte sampūrṇottamalakṣaṇe /  
+sāmānyo 'gnisahatvena mahāratnāni jārakaḥ // 13.4 //
 
-abaddhaṃ jārayed yas tu jīryamāṇaḥ kṣayaṃ vrajet / (RA\_13.3.1)
+sāmānyaḥ prathamaṃ kāryaḥ sagrāsas tu susaṃmataḥ /  
+vasudehakaro devi sāmānyo hi bhavedayam // 13.5 //
 
-baddhasya jīryate grāso jīrṇasya ca mukhaṃ bhavet // (RA\_13.3.2)
+grāsahīnas tu yo baddho divyasiddhikaro bhavet // 13.6 //
 
-sumukho nirmukho dhatte sampūrṇottamalakṣaṇe / (RA\_13.4.1)
+uttamo mūlabandhas tu madhyamaṃ rasabandhanam /  
+adhamaḥ pākabandhaḥ syādevaṃ trividhabandhanam // 13.7 //
 
-sāmānyo 'gnisahatvena mahāratnāni jārakaḥ // (RA\_13.4.2)
+mūlabandhana mūlabandhas tu yo bandho vāsanābandha ucyate /  
+syāc catuḥṣaṣṭimūlebhyaḥ kiṃcin mūlena bandhanam // 13.8 //
 
-sāmānyaḥ prathamaṃ kāryaḥ sagrāsas tu susaṃmataḥ / (5.1)
+prāṇyaṅgamasurādīnāṃ mūlāṅgaṃ devatāmatam /  
+pāṣāṇaṃ caiva siddhānāṃ mānuṣāṇāṃ ca pūjitam // 13.9 //
 
-vasudehakaro devi sāmānyo hi bhavedayam // (RA\_13.5.2)
+piṇḍikādrutisaṃkocais trividhaṃ bandhanaṃ bhavet /  
+divyābhiroṣadhībhiś ca prāguktaṃ śuddhabandhanam // 13.10 //
 
-grāsahīnas tu yo baddho divyasiddhikaro bhavet // (RA\_13.6)
+kṣaṇabandha drutibhirbadhyate sūtaḥ kṣaṇabandha udāhṛtaḥ // 13.11 //
 
-uttamo mūlabandhas tu madhyamaṃ rasabandhanam / (7.1)
+abhrakaṃ harabījaṃ ca ṣoḍaśāṃśena kāñcanam /  
+dhmātaṃ prakāśamūṣāyāṃ śodhayet kācaṭaṅkaṇaiḥ // 13.12 //
 
-adhamaḥ pākabandhaḥ syādevaṃ trividhabandhanam // (RA\_13.7.2)
+dakṣiṇāvartitaṃ dhmātaṃ harabījena melakam /  
+mūṣāṃ tyaktvā varārohe tiṣṭhate baddhavadrasaḥ // 13.13 //
 
-mūlabandhana mūlabandhas tu yo bandho vāsanābandha ucyate / (8.1)
+raktikārdhārdhamātreṇa parvatānapi vedhayet /  
+bhakṣaṇāttasya deveśi rudratulyo bhavennaraḥ /  
+krīḍate saptalokeṣu śivatulyaparākramaḥ // 13.14 //
 
-syāc catuḥṣaṣṭimūlebhyaḥ kiṃcin mūlena bandhanam // (RA\_13.8.2)
+drutimelana mit divyauṣadhis drutīnāṃ melanaṃ devi divyauṣadhiparaṃ śṛṇu // 13.15 //
 
-prāṇyaṅgamasurādīnāṃ mūlāṅgaṃ devatāmatam / (RA\_13.9.1)
+vajrakandaṃ lāṅgalī ca uccāṭena samanvitam /  
+abhrakaṃ kramate śīghram anyathā nāsti saṃkramaḥ // 13.16 //
 
-pāṣāṇaṃ caiva siddhānāṃ mānuṣāṇāṃ ca pūjitam // (RA\_13.9.2)
+melana von druti und rasa kṛṣṇāguruśaṅkhanābhīrasonasitarāmaṭhaiḥ /  
+nārīkusumapālāśabījatailasamanvitaiḥ /  
+soṣṇair milanti kvathitā drutayaḥ sakalā rasaiḥ // 13.17 //
 
-piṇḍikādrutisaṃkocais trividhaṃ bandhanaṃ bhavet / (RA\_13.10.1)
+sarvadvandvamelāpana mākṣikaṃ ca viṣaṃ guñjā ṭaṅkaṇaṃ strīrajastathā /  
+strīstanyena viliptaṃ ca sarvadvaṃdvāni melayet // 13.18 //
 
-divyābhiroṣadhībhiś ca prāguktaṃ śuddhabandhanam // (10.2)
+loha-, drutimelāpana jīvāhivyomapāṣāṇaiḥ kroṣṭujihvāsubhāvitam /  
+krāmaṇaṃ sarvalohānāṃ drutīnām api melakam // 13.19 //
 
-kṣaṇabandha drutibhirbadhyate sūtaḥ kṣaṇabandha udāhṛtaḥ // (11)
+koṭivedhirasa aśvasya lālā laśunamārdrakaṃ nimbapallavam /  
+ṭaṅkaṇaṃ ca rasaṃ vyoma vajraṃ cāpi praveśayet // 13.20 //
 
-abhrakaṃ harabījaṃ ca ṣoḍaśāṃśena kāñcanam / (12.1)
+abhraṃ hemadrutiṃ sūtaṃ trayamekatra melayet /  
+krāmaṇena tu mūṣāyāṃ lepaṃ dattvā vicakṣaṇaḥ /  
+tuṣakarṣvagninā bhūmau svedena milati kṣaṇāt // 13.21 //
 
-dhmātaṃ prakāśamūṣāyāṃ śodhayet kācaṭaṅkaṇaiḥ // (RA\_13.12.2)
+śatavedhī bhavet so'yamāratāre ca śulvake /  
+tasya madhye tathā deyā abhrahemadrutiḥ punaḥ // 13.22 //
 
-dakṣiṇāvartitaṃ dhmātaṃ harabījena melakam / (RA\_13.13.1)
+tuṣakarṣvagninā svedyaṃ yāvat sūtāvaśeṣitam /  
+sahasravedhī sa bhavet nātra kāryā vicāraṇā // 13.23 //
 
-mūṣāṃ tyaktvā varārohe tiṣṭhate baddhavadrasaḥ // (RA\_13.13.2)
+saṃkalaiḥ saṃkalair bandhe vedhaṃ daśaguṇottaram /  
+saptasaṃkalikābaddhaḥ koṭivedhī mahārasaḥ // 13.24 //
 
-raktikārdhārdhamātreṇa parvatānapi vedhayet / (RA\_13.14.1)
+śarīrārthaṃ yadā bhakṣet guñjāmātraṃ vicakṣaṇaḥ /  
+trikaṭutriphalāyuktaṃ ghṛtena madhunā saha /  
+jīrṇe jīrṇe tu saṃgrāhyaṃ yāvat syādaṣṭaraktikāḥ // 13.25 //
 
-bhakṣaṇāttasya deveśi rudratulyo bhavennaraḥ / (RA\_13.14.2)
+śatādikoṭiparyantaṃ saṃkalair yo hato rasaḥ /  
+jīvet tena pramāṇena vajravallī yathā rasaḥ // 13.26 //
 
-krīḍate saptalokeṣu śivatulyaparākramaḥ // (RA\_13.14.3)
+Erlangen von viṣṇutva durch drutis hemābhraśulbadrutibhiḥ pāradastu samanvitaḥ /  
+vedhayet pūrvayogena bhakṣayet sarvayogataḥ /  
+labhate vaiṣṇavaṃ sthānaṃ viṣṇutulyaparākramaḥ // 13.27 //
 
-drutimelana mit divyauṣadhis drutīnāṃ melanaṃ devi divyauṣadhiparaṃ śṛṇu // (15)
+stambhana verschiedener Metalle ārābhrahemadrutayaḥ pāradena samanvitāḥ /  
+vaṅgasya prativāpena śatāṃśe stambhanaṃ dhruvam // 13.28 //
 
-vajrakandaṃ lāṅgalī ca uccāṭena samanvitam / (RA\_13.16.1)
+tīkṣṇamāraṃ tathā hema pāradena samanvitam /  
+nāgasya prativāpena śatāṃśe stambhanaṃ bhavet // 13.29 //
 
-abhrakaṃ kramate śīghram anyathā nāsti saṃkramaḥ // (16.2)
+tīkṣṇaṃ ghoṣaṃ tathā tāraṃ pāradena samanvitam /  
+vaṅgasya prativāpena stambhanaṃ syāc chatāṃśataḥ // 13.30 //
 
-melana von druti und rasa kṛṣṇāguruśaṅkhanābhīrasonasitarāmaṭhaiḥ / (17.1)
-
-nārīkusumapālāśabījatailasamanvitaiḥ / (RA\_13.17.2)
-
-soṣṇair milanti kvathitā drutayaḥ sakalā rasaiḥ // (RA\_13.17.3)
-
-sarvadvandvamelāpana mākṣikaṃ ca viṣaṃ guñjā ṭaṅkaṇaṃ strīrajastathā / (18.1)
-
-strīstanyena viliptaṃ ca sarvadvaṃdvāni melayet // (RA\_13.18.2)
-
-loha-, drutimelāpana jīvāhivyomapāṣāṇaiḥ kroṣṭujihvāsubhāvitam / (19.1)
-
-krāmaṇaṃ sarvalohānāṃ drutīnām api melakam // (RA\_13.19.2)
-
-koṭivedhirasa aśvasya lālā laśunamārdrakaṃ nimbapallavam / (20.1)
-
-ṭaṅkaṇaṃ ca rasaṃ vyoma vajraṃ cāpi praveśayet // (RA\_13.20.2)
-
-abhraṃ hemadrutiṃ sūtaṃ trayamekatra melayet / (RA\_13.21.1)
-
-krāmaṇena tu mūṣāyāṃ lepaṃ dattvā vicakṣaṇaḥ / (RA\_13.21.2)
-
-tuṣakarṣvagninā bhūmau svedena milati kṣaṇāt // (RA\_13.21.3)
-
-śatavedhī bhavet so'yamāratāre ca śulvake / (RA\_13.22.1)
-
-tasya madhye tathā deyā abhrahemadrutiḥ punaḥ // (RA\_13.22.2)
-
-tuṣakarṣvagninā svedyaṃ yāvat sūtāvaśeṣitam / (RA\_13.23.1)
-
-sahasravedhī sa bhavet nātra kāryā vicāraṇā // (RA\_13.23.2)
-
-saṃkalaiḥ saṃkalair bandhe vedhaṃ daśaguṇottaram / (RA\_13.24.1)
-
-saptasaṃkalikābaddhaḥ koṭivedhī mahārasaḥ // (RA\_13.24.2)
-
-śarīrārthaṃ yadā bhakṣet guñjāmātraṃ vicakṣaṇaḥ / (RA\_13.25.1)
-
-trikaṭutriphalāyuktaṃ ghṛtena madhunā saha / (RA\_13.25.2)
-
-jīrṇe jīrṇe tu saṃgrāhyaṃ yāvat syādaṣṭaraktikāḥ // (25.3)
-
-śatādikoṭiparyantaṃ saṃkalair yo hato rasaḥ / (RA\_13.26.1)
-
-jīvet tena pramāṇena vajravallī yathā rasaḥ // (RA\_13.26.2)
-
-Erlangen von viṣṇutva durch drutis hemābhraśulbadrutibhiḥ pāradastu samanvitaḥ / (27.1)
-
-vedhayet pūrvayogena bhakṣayet sarvayogataḥ / (RA\_13.27.2)
-
-labhate vaiṣṇavaṃ sthānaṃ viṣṇutulyaparākramaḥ // (RA\_13.27.3)
-
-stambhana verschiedener Metalle ārābhrahemadrutayaḥ pāradena samanvitāḥ / (28.1)
-
-vaṅgasya prativāpena śatāṃśe stambhanaṃ dhruvam // (RA\_13.28.2)
-
-tīkṣṇamāraṃ tathā hema pāradena samanvitam / (RA\_13.29.1)
-
-nāgasya prativāpena śatāṃśe stambhanaṃ bhavet // (RA\_13.29.2)
-
-tīkṣṇaṃ ghoṣaṃ tathā tāraṃ pāradena samanvitam / (RA\_13.30.1)
-
-vaṅgasya prativāpena stambhanaṃ syāc chatāṃśataḥ // (30.2)
-
-evaṃ hi drutiyogās tu vijñātavyā vidhānataḥ / (RA\_13.31.1)
-
-anena drutiyogena dehalohakaro rasaḥ // (RA\_13.31.2)
+evaṃ hi drutiyogās tu vijñātavyā vidhānataḥ /  
+anena drutiyogena dehalohakaro rasaḥ // 13.31 //
 
 ## 14
 
-śrībhairava uvāca / (1.1)
+śrībhairava uvāca /
 
-punar anyaṃ pravakṣyāmi vajrabandhaṃ sureśvari // (RA\_14.1.2)
+punar anyaṃ pravakṣyāmi vajrabandhaṃ sureśvari // 14.1 //
 
-rasabandhana, -jāraṇa mit strīrajas gandhakaṃ bhakṣayen nārī dinānāmekaviṃśatim / (2.1)
+rasabandhana, -jāraṇa mit strīrajas gandhakaṃ bhakṣayen nārī dinānāmekaviṃśatim /  
+tadrajo rasarājasya bandhane jāraṇe hitam // 14.2 //
 
-tadrajo rasarājasya bandhane jāraṇe hitam // (RA\_14.2.2)
+vajrabhasma tu bhāgaikaṃ bhāgāḥ śuddharasās trayaḥ /  
+dvipadī rajasāmardya yāvat tat kalkatāṃ gatam // 14.3 //
 
-vajrabhasma tu bhāgaikaṃ bhāgāḥ śuddharasās trayaḥ / (3.1)
+pādāṃśena suvarṇasya pattralepaṃ tu kārayet // 14.4 //
 
-dvipadī rajasāmardya yāvat tat kalkatāṃ gatam // (RA\_14.3.2)
+vyomavallīrasaṃ kāntaṃ ṭaṅkaṇaṃ ca sucūrṇitam /  
+abhrakamaṣṭamāṃśena khalle kṛtvā vimardayet // 14.5 //
 
-pādāṃśena suvarṇasya pattralepaṃ tu kārayet // (RA\_14.4)
+naṣṭapiṣṭaṃ catuṣkaṃ tadandhayitvā puṭettataḥ /  
+andhamūṣāgataṃ dhmātaṃ krāmaṇena samanvitam /  
+khoṭas tu jāyate devi śatavedhī mahārasaḥ // 14.6 //
 
-vyomavallīrasaṃ kāntaṃ ṭaṅkaṇaṃ ca sucūrṇitam / (RA\_14.5.1)
+sauvīraṃ ṭaṅkaṇaṃ kācaṃ dattvā dattvā viśodhayet /  
+ajīrṇe milite hemnā samāvartas tu jāyate // 14.7 //
 
-abhrakamaṣṭamāṃśena khalle kṛtvā vimardayet // (RA\_14.5.2)
+ekottarakrame vṛddhyā saṃkalaiḥ krāmayet tataḥ // 14.8 //
 
-naṣṭapiṣṭaṃ catuṣkaṃ tadandhayitvā puṭettataḥ / (RA\_14.6.1)
+saṃkalikā ekaguṇena sūtena ekā saṃkalikocyate /  
+triguṇena tu sūtena dvitīyā saṃkalī bhavet // 14.9 //
 
-andhamūṣāgataṃ dhmātaṃ krāmaṇena samanvitam / (RA\_14.6.2)
+ṣaḍguṇena tu sūtena tṛtīyā saṃkalī bhavet /  
+daśaguṇena sūtena caturthī saṃkalī bhavet // 14.10 //
 
-khoṭas tu jāyate devi śatavedhī mahārasaḥ // (RA\_14.6.3)
+pañcadaśaguṇeneśi pañcamī saṃkalī bhavet /  
+ekaviṃśadguṇeneśi ṣaṣṭhī saṃkalikā matā // 14.11 //
 
-sauvīraṃ ṭaṅkaṇaṃ kācaṃ dattvā dattvā viśodhayet / (RA\_14.7.1)
+aṣṭāviṃśadguṇeneśi saptamī saṃkalī smṛtā /  
+ṣaṭtriṃśadguṇasambaddhā bhavet saṃkalikāṣṭamī // 14.12 //
 
-ajīrṇe milite hemnā samāvartas tu jāyate // (RA\_14.7.2)
+pañcacatvāriṃśadguṇaiḥ saṃkalī navamī matā /  
+pañcapañcāśadguṇena daśamī saṃkalī smṛtā // 14.13 //
 
-ekottarakrame vṛddhyā saṃkalaiḥ krāmayet tataḥ // (RA\_14.8)
+evaṃ ca kramavṛddhyāsya saṃkalīdaśabandhanam // 14.14 //
 
-saṃkalikā ekaguṇena sūtena ekā saṃkalikocyate / (9.1)
+vedhitva prathame daśavedhī syāt śatavedhī dvitīyake /  
+tṛtīye sahasravedhī ca caturthe 'yutavedhakaḥ // 14.15 //
 
-triguṇena tu sūtena dvitīyā saṃkalī bhavet // (RA\_14.9.2)
+pañcame lakṣavedhī syāt daśalakṣaṃ tu ṣaṣṭhake /  
+saptame koṭivedhī ca daśakoṭi tathāṣṭame // 14.16 //
 
-ṣaḍguṇena tu sūtena tṛtīyā saṃkalī bhavet / (RA\_14.10.1)
+dhūmāvaloko navame daśame śabdavedhakaḥ /  
+saṃkalaiḥ saṃkalair baddho vedho daśaguṇo bhavet // 14.17 //
 
-daśaguṇena sūtena caturthī saṃkalī bhavet // (RA\_14.10.2)
+daśasaṃkalikābaddhaḥ śabdavedhī mahārasaḥ /  
+yathā lohe tathā dehe kramate nātra saṃśayaḥ // 14.18 //
 
-pañcadaśaguṇeneśi pañcamī saṃkalī bhavet / (RA\_14.11.1)
+vedhayet tatpramāṇena dhātūṃś caiva śarīrakam /  
+kārayed guṭikāṃ divyāṃ badarāsthipramāṇataḥ // 14.19 //
 
-ekaviṃśadguṇeneśi ṣaṣṭhī saṃkalikā matā // (RA\_14.11.2)
+mahākālīṃ pūjayitvā dhārayet satataṃ budhaḥ /  
+tasya mantraṃ pravakṣyāmi tridaśair api durlabham // 14.20 //
 
-aṣṭāviṃśadguṇeneśi saptamī saṃkalī smṛtā / (RA\_14.12.1)
+praṇavo bhuvaneśībījaṃ lakṣmībījaṃ tataḥ param // 14.21 //
 
-ṣaṭtriṃśadguṇasambaddhā bhavet saṃkalikāṣṭamī // (RA\_14.12.2)
+oṃ hrīṃ śrīṃ kālikā kāli mahākāli māṃsaśoṇitabhojini /  
+hrīṃ hrīṃ huṃ raktakṛṣṇamukhe devi rasasiddhiṃ dadasva me // 14.22 //
 
-pañcacatvāriṃśadguṇaiḥ saṃkalī navamī matā / (RA\_14.13.1)
+śrīṃ hrīṃ aiṃ ramā śaktiś ca tārākhyo mantro'yaṃ sarvasiddhidaḥ // 14.23 //
 
-pañcapañcāśadguṇena daśamī saṃkalī smṛtā // (RA\_14.13.2)
+pūjayitvā tato devīṃ siddhacakraṃ viśeṣataḥ /  
+tāṃ kṣiped vaktramadhye tu guṭikāṃ divyarūpiṇīm // 14.24 //
 
-evaṃ ca kramavṛddhyāsya saṃkalīdaśabandhanam // (RA\_14.14)
+śatavedhena yā baddhā rasena guṭikā priye /  
+māsamekaṃ tu vaktrasthā jīveccaiva yugāvadhi // 14.25 //
 
-vedhitva prathame daśavedhī syāt śatavedhī dvitīyake / (15.1)
+tathā sahasravedhena yā baddhā guṭikā śubhā /  
+māsadvayaṃ tu vaktrasthā jīveccandrārkatārakam // 14.26 //
 
-tṛtīye sahasravedhī ca caturthe 'yutavedhakaḥ // (RA\_14.15.2)
+daśasahasravedhena baddhā ca guṭikā yadi /  
+śakratulyaṃ tadāyuḥ syāt tribhir māsair varānane // 14.27 //
 
-pañcame lakṣavedhī syāt daśalakṣaṃ tu ṣaṣṭhake / (RA\_14.16.1)
+lakṣavedhena yā baddhā guṭikā divyarūpiṇī /  
+caturmāsaṃ tu vaktrasthā brahmāyuṣaṃ prayacchati // 14.28 //
 
-saptame koṭivedhī ca daśakoṭi tathāṣṭame // (RA\_14.16.2)
+daśalakṣeṇa yā baddhā guṭikā divyarūpiṇī /  
+pañcamāsaṃ tu vaktrasthā viṣṇutulyāyuṣaṃ labhet // 14.29 //
 
-dhūmāvaloko navame daśame śabdavedhakaḥ / (RA\_14.17.1)
+koṭivedhena yā baddhā guṭikā divyarūpiṇī /  
+ṣaṇmāsaṃ saṃsthitā vaktre sākṣādvai rudratāṃ nayet // 14.30 //
 
-saṃkalaiḥ saṃkalair baddho vedho daśaguṇo bhavet // (17.2)
+śatakoṭiprabhedena guṭikā divyarūpiṇī /  
+saptamāsaṃ tu vaktrasthā sa labhedaiśvaraṃ padam // 14.31 //
 
-daśasaṃkalikābaddhaḥ śabdavedhī mahārasaḥ / (RA\_14.18.1)
+dhūmāvalokane baddhā guṭikā śivarūpiṇī /  
+aṣṭamāsaṃ tu vaktrasthā īśānasya phalaṃ labhet // 14.32 //
 
-yathā lohe tathā dehe kramate nātra saṃśayaḥ // (RA\_14.18.2)
+śabdavedhena yā baddhā guṭikā śivarūpiṇī /  
+navamāsaṃ tu vaktrasthā sa bhavedvyāpako naraḥ // 14.33 //
 
-vedhayet tatpramāṇena dhātūṃś caiva śarīrakam / (RA\_14.19.1)
+navasaṃkalikābaddhaḥ svayambhurvā maheśvaraḥ /  
+kartā hartā svayaṃ bhoktā śāpānugrahakārakaḥ // 14.34 //
 
-kārayed guṭikāṃ divyāṃ badarāsthipramāṇataḥ // (19.2)
+sarvajñaḥ sarvakartā ca sūkṣmarūpo nirañjanaḥ /  
+icchayā kurute sṛṣṭimicchayā saṃharejjagat // 14.35 //
 
-mahākālīṃ pūjayitvā dhārayet satataṃ budhaḥ / (RA\_14.20.1)
+svacchandagamano bhūtvā viśvarūpo bhavennaraḥ /  
+pūjyate sarvadevaiś ca brahmaviṣṇumaheśvaraiḥ // 14.36 //
 
-tasya mantraṃ pravakṣyāmi tridaśair api durlabham // (20.2)
+punar anyaṃ pravakṣyāmi vajrabandhaṃ sudurlabham // 14.37 //
 
-praṇavo bhuvaneśībījaṃ lakṣmībījaṃ tataḥ param // (RA\_14.21)
+vajrabandha samāṃśaṃ bhakṣaṇaṃ hema śuddhasūtena kārayet /  
+mṛtavajraṃ palāṃśena mardayed dvipadīrasaiḥ // 14.38 //
 
-oṃ hrīṃ śrīṃ kālikā kāli mahākāli māṃsaśoṇitabhojini / (22.1)
+prāgvaccheṣaṃ purājātaṃ haṃsapādyā vimarditam /  
+bhāvitaṃ puṭitaṃ ratnaiḥ pūrvavat saphalaṃ bhavet // 14.39 //
 
-hrīṃ hrīṃ huṃ raktakṛṣṇamukhe devi rasasiddhiṃ dadasva me // (22.2)
+vajrabaddho bhavet siddho devadānavadurjayaḥ /  
+caturviṃśatisiddhānāṃ nāyakaḥ sarvasiddhidaḥ // 14.40 //
 
-śrīṃ hrīṃ aiṃ ramā śaktiś ca tārākhyo mantro'yaṃ sarvasiddhidaḥ // (23)
+vajracūrṇasamaṃ sūtaṃ haṃsapādyā vimardayet /  
+puṭitvā mārayet taṃ tu punas tulyaṃ rasaṃ kṣipet // 14.41 //
 
-pūjayitvā tato devīṃ siddhacakraṃ viśeṣataḥ / (RA\_14.24.1)
+dhmātaḥ khoṭo bhavatyāśu śodhitaḥ kācaṭaṅkaṇaiḥ /  
+yāvacchakrodayaprakhyo jāyate sa rasaḥ priye // 14.42 //
 
-tāṃ kṣiped vaktramadhye tu guṭikāṃ divyarūpiṇīm // (RA\_14.24.2)
+vajrasattvaṃ ca gaganaṃ rasaṃ hema ca melayet /  
+amaratvamavāpnoti vaktrasthena surādhipe // 14.43 //
 
-śatavedhena yā baddhā rasena guṭikā priye / (RA\_14.25.1)
+jārayitvā rasaṃ taddhi punas tenaiva jārayet /  
+koṭivedhī na saṃdeho vaktrasthaḥ khecaraṃ padam // 14.44 //
 
-māsamekaṃ tu vaktrasthā jīveccaiva yugāvadhi // (RA\_14.25.2)
+vedhayet tatpramāṇena dhātuṃ caiva śarīrakam /  
+kārayed guṭikāṃ divyāṃ vajrasiddhena kāñcane // 14.45 //
 
-tathā sahasravedhena yā baddhā guṭikā śubhā / (RA\_14.26.1)
+anena kramayogena yāvacchakyaṃ tu mārayet /  
+tadbhasmasūtakaṃ devi sarvaroganibarhaṇam // 14.46 //
 
-māsadvayaṃ tu vaktrasthā jīveccandrārkatārakam // (RA\_14.26.2)
+lohadehakrāmakaguṭikā hemnā ca sārayitvādau candrārkaṃ lepayet tataḥ /  
+dvātriṃśāṃśena hemārdhaṃ mātrikābhyadhikaṃ bhavet // 14.47 //
 
-daśasahasravedhena baddhā ca guṭikā yadi / (RA\_14.27.1)
+badarāsthipramāṇena kārayed guṭikāṃ budhaḥ /  
+yathā lohe tathā dehe kramate nānyathā kvacit // 14.48 //
 
-śakratulyaṃ tadāyuḥ syāt tribhir māsair varānane // (27.2)
+rasabandhana vajreṇa dvaṃdvitaṃ hema kāntaśulvakayojitam /  
+rañjayet saptavārāṇi taṃ khoṭaṃ sūkṣmacūrṇitam // 14.49 //
 
-lakṣavedhena yā baddhā guṭikā divyarūpiṇī / (RA\_14.28.1)
+bhāvitaṃ strīrajasyeva guñjāpañcamitaṃ yutam /  
+bhūrjapattre niveśyātha baddhvā vastreṇa poṭalīm /  
+svedayed devadeveśi yāvad bhavati golakam // 14.50 //
 
-caturmāsaṃ tu vaktrasthā brahmāyuṣaṃ prayacchati // (28.2)
+lāṅgalī jīvakaś caiva mustāyuktendravāruṇī /  
+eteṣāṃ nikṣipet piṇḍe vajragolaṃ tu veṣṭayet // 14.51 //
 
-daśalakṣeṇa yā baddhā guṭikā divyarūpiṇī / (RA\_14.29.1)
+mūṣāmadhye tu nikṣipya andhayitvā prayatnataḥ /  
+bhūmau mūṣāṃ vinikṣipya puṭaṃ mūrdhni pradāpayet // 14.52 //
 
-pañcamāsaṃ tu vaktrasthā viṣṇutulyāyuṣaṃ labhet // (RA\_14.29.2)
+anenaiva pradānena bandhameti mahārasaḥ // 14.53 //
 
-koṭivedhena yā baddhā guṭikā divyarūpiṇī / (RA\_14.30.1)
+golakaṃ dhārayed vaktre varṣamekaṃ yadi priye /  
+jīvet kalpasahasrāṇi yathā nāgo mahābalaḥ // 14.54 //
 
-ṣaṇmāsaṃ saṃsthitā vaktre sākṣādvai rudratāṃ nayet // (30.2)
+varṣair dvādaśabhiḥ sākṣāt rudrarūpas tu jāyate /  
+gātrasya tasya prasvedāt aṣṭau lohās tu kāñcanam // 14.55 //
 
-śatakoṭiprabhedena guṭikā divyarūpiṇī / (RA\_14.31.1)
+Entfernen von grauen Haaren durch vajrabhasma vajrabhasma tathā sūtaṃ kāñcanena samanvitam /  
+vaktrasthaṃ kurute yas tu so 'bdāt palitavarjitaḥ // 14.56 //
 
-saptamāsaṃ tu vaktrasthā sa labhedaiśvaraṃ padam // (31.2)
+khoṭa aus abhraka usw. -> Langlebigkeit kṛṣṇābhrakasya sattvaṃ ca tāraṃ tāmraṃ ca hāṭakam /  
+mākṣikaṃ kāntatīkṣṇaṃ ca samabhāgāni kārayet // 14.57 //
 
-dhūmāvalokane baddhā guṭikā śivarūpiṇī / (RA\_14.32.1)
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt /  
+taṃ khoṭaṃ sūkṣmacūrṇaṃ tu drutasūtena golakam // 14.58 //
 
-aṣṭamāsaṃ tu vaktrasthā īśānasya phalaṃ labhet // (RA\_14.32.2)
+mṛtavajrasya bhāgaikaṃ bhāgāś catvāri golakam /  
+mardayet taptakhallena bhasmībhavati sūtakaḥ // 14.59 //
 
-śabdavedhena yā baddhā guṭikā śivarūpiṇī / (RA\_14.33.1)
+mārayed bhūdhare yantre saptasaṃkalikākramāt /  
+guñjāmātraṃ tu tadbhasma madhvājyena tu lehayet // 14.60 //
 
-navamāsaṃ tu vaktrasthā sa bhavedvyāpako naraḥ // (RA\_14.33.2)
+saṃvatsaraprayogeṇa hy ayutāyur bhavennaraḥ /  
+valīpalitanirmukto mahābalaparākramaḥ // 14.61 //
 
-navasaṃkalikābaddhaḥ svayambhurvā maheśvaraḥ / (RA\_14.34.1)
+tadbhasmapalam ekaṃ tu palaikaṃ gandhakasya ca /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 14.62 //
 
-kartā hartā svayaṃ bhoktā śāpānugrahakārakaḥ // (RA\_14.34.2)
+jīvet kalpasahasrāṇi yathānaṅgo mahābalaḥ /  
+tasya mūtrapurīṣeṇa lohānyaṣṭau ca kāñcanam // 14.63 //
 
-sarvajñaḥ sarvakartā ca sūkṣmarūpo nirañjanaḥ / (RA\_14.35.1)
+taṃ khoṭaṃ rañjayet paścāt vaṅgābhrakakapālinā /  
+rañjayet saptavārāṇi bhavet kuṅkumasaṃnibham // 14.64 //
 
-icchayā kurute sṛṣṭimicchayā saṃharejjagat // (RA\_14.35.2)
+hemnā saha samāvartya sāraṇātrayasāritam /  
+sahasrāṃśena tenaiva sarvalohāni vedhayet // 14.65 //
 
-svacchandagamano bhūtvā viśvarūpo bhavennaraḥ / (RA\_14.36.1)
+kṛṣṇābhrakasya sattvaṃ ca tāraṃ tāmraṃ ca hāṭakam /  
+tīkṣṇaṃ ca baddhasūtaṃ ca mākṣikaṃ ca samanvitam // 14.66 //
 
-pūjyate sarvadevaiś ca brahmaviṣṇumaheśvaraiḥ // (RA\_14.36.2)
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt /  
+hemnā saha samāvartya sāraṇātrayasāritam // 14.67 //
 
-punar anyaṃ pravakṣyāmi vajrabandhaṃ sudurlabham // (RA\_14.37)
+śatāṃśena tu tenaiva śulvavedhaṃ pradāpayet /  
+jāyate kanakaṃ divyaṃ devābharaṇabhūṣaṇam // 14.68 //
 
-vajrabandha samāṃśaṃ bhakṣaṇaṃ hema śuddhasūtena kārayet / (38.1)
+baddhasūtasya bhāgaikaṃ bhāgaikaṃ pannagasya ca /  
+hāṭakasya ca bhāgaikaṃ bhāgaikaṃ cābhrakāntayoḥ // 14.69 //
 
-mṛtavajraṃ palāṃśena mardayed dvipadīrasaiḥ // (RA\_14.38.2)
+ekīkṛtya tu taddhāmyaṃ rase jīrṇe tu jārayet /  
+śatāṃśena tu tenaiva śulvavedhaṃ pradāpayet // 14.70 //
 
-prāgvaccheṣaṃ purājātaṃ haṃsapādyā vimarditam / (RA\_14.39.1)
+baddhasūtasya bhāgaikaṃ bhāgaikaṃ kuṭilasya ca /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 14.71 //
 
-bhāvitaṃ puṭitaṃ ratnaiḥ pūrvavat saphalaṃ bhavet // (39.2)
+tasya khoṭasya bhāgaikaṃ bhāgaikaṃ gandhakasya ca /  
+andhamūṣāgataṃ dhmātaṃ yāvad vaṅgāvaśeṣitam // 14.72 //
 
-vajrabaddho bhavet siddho devadānavadurjayaḥ / (RA\_14.40.1)
+anena kramayogena vaṅgaṃ nirvāpya ṣaḍguṇam /  
+anena kramayogena vahennāgaṃ ca ṣaḍguṇam // 14.73 //
 
-caturviṃśatisiddhānāṃ nāyakaḥ sarvasiddhidaḥ // (RA\_14.40.2)
+tadrasaṃ rañjayetpaścāt tīkṣṇaśulvakapālinā /  
+rañjayet tat prayatnena yāvat kuṅkumasaṃnibham // 14.74 //
 
-vajracūrṇasamaṃ sūtaṃ haṃsapādyā vimardayet / (41.1)
+hemnā saha samāvartya sāraṇātrayasāritam /  
+śatāṃśe vedhayet śulvaṃ divyaṃ hema prajāyate // 14.75 //
 
-puṭitvā mārayet taṃ tu punas tulyaṃ rasaṃ kṣipet // (41.2)
+punar anyaṃ pravakṣyāmi dravasaṃskāram uttamam // 14.76 //
 
-dhmātaḥ khoṭo bhavatyāśu śodhitaḥ kācaṭaṅkaṇaiḥ / (RA\_14.42.1)
+rañjayet śuddhakanakaṃ tīkṣṇaśulvakapālinā /  
+pakvabījasya bhāgaikaṃ bhāgaikaṃ drutasūtakam /  
+mardayen madhyamāmlena golakaṃ bhavati kṣaṇāt // 14.77 //
 
-yāvacchakrodayaprakhyo jāyate sa rasaḥ priye // (RA\_14.42.2)
+mṛtavajrasya bhāgaikaṃ bhāgāś catvāri golakam /  
+mardayet taptakhallena bhasmībhavati sūtakam // 14.78 //
 
-vajrasattvaṃ ca gaganaṃ rasaṃ hema ca melayet / (RA\_14.43.1)
+mārayed bhūdhare yantre saptasaṃkalikākramāt /  
+tadbhasma tu punaḥ paścāt madhyamāmlena mardayet // 14.79 //
 
-amaratvamavāpnoti vaktrasthena surādhipe // (RA\_14.43.2)
+puṭaṃ dadyāt prayatnena ṣaṣṭyādhikaśatatrayam /  
+tadbhasma jāyate divyaṃ sindūrāruṇasaṃnibham // 14.80 //
 
-jārayitvā rasaṃ taddhi punas tenaiva jārayet / (44.1)
+tenaiva vedhayet tāraṃ sahasrāṃśena kāñcanam /  
+mṛtavajrasya bhāgaikaṃ bhāgāḥ ṣoḍaśa sūtakam // 14.81 //
 
-koṭivedhī na saṃdeho vaktrasthaḥ khecaraṃ padam // (RA\_14.44.2)
+devadālīśaṅkhapuṣpīrasena marditaṃ kramāt /  
+mārayed bhūdhare yantre bhasmībhavati tatkṣaṇāt // 14.82 //
 
-vedhayet tatpramāṇena dhātuṃ caiva śarīrakam / (RA\_14.45.1)
+phūtkārāṇāṃ sahasreṇa dhāmyamāno na gacchati /  
+īdṛśaṃ bhasmasūtaṃ ca dehe lohe ca yojayet // 14.83 //
 
-kārayed guṭikāṃ divyāṃ vajrasiddhena kāñcane // (45.2)
+Einsatz dieses bhasmasūtas f￼r śulbavedha tadbhasmapalam ekaṃ tu palam ekaṃ tu gandhakam /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 14.84 //
 
-anena kramayogena yāvacchakyaṃ tu mārayet / (RA\_14.46.1)
+taṃ khoṭaṃ rañjayet paścāt kāpālikramayogataḥ /  
+sāraṇātrayayogeṇa śulvavedhaṃ pradāpayet // 14.85 //
 
-tadbhasmasūtakaṃ devi sarvaroganibarhaṇam // (RA\_14.46.2)
+melana von bhasmasūta und nāga bhasmasūtapalaikaṃ ca palaikaṃ pannagasya ca /  
+puṭena jāyeta bhasma sindūrāruṇasaṃnibham // 14.86 //
 
-lohadehakrāmakaguṭikā hemnā ca sārayitvādau candrārkaṃ lepayet tataḥ / (47.1)
+tadbhasma tu punaḥ paścād gopittena tu mardayet /  
+tāmrapātreṇa tat kṛtvā mardayellohamuṣṭinā // 14.87 //
 
-dvātriṃśāṃśena hemārdhaṃ mātrikābhyadhikaṃ bhavet // (47.2)
+mṛdvagninā tataḥ pācyaṃ yāvannāgena melanam // 14.88 //
 
-badarāsthipramāṇena kārayed guṭikāṃ budhaḥ / (RA\_14.48.1)
+mit diesem Produkt: śulba -> kanaka tadbhasmabhāgamekaṃ tu bhāgaikaṃ hemagolakam /  
+ekīkṛtyātha saṃmardya krāmaṇena sahaikataḥ // 14.89 //
 
-yathā lohe tathā dehe kramate nānyathā kvacit // (RA\_14.48.2)
+tārāriṣṭaṃ tu tenaiva sahasrāṃśena kāñcanam /  
+anena kramayogeṇa vaṅgabhasma prajāyate // 14.90 //
 
-rasabandhana vajreṇa dvaṃdvitaṃ hema kāntaśulvakayojitam / (49.1)
+sahasrāṃśena tenaiva śulvavedhaṃ pradāpayet /  
+tacchulvaṃ jāyate tāraṃ śaṅkhakundendusaṃnibham // 14.91 //
 
-rañjayet saptavārāṇi taṃ khoṭaṃ sūkṣmacūrṇitam // (RA\_14.49.2)
+śulbavedha mit mṛtapārada śvetābhrakasya sattvaṃ ca kāntākāntaṃ tathāyasam /  
+vaṅgaṃ tāraṃ tathā śvetaṃ vaikrāntaṃ ca kadambakam // 14.92 //
 
-bhāvitaṃ strīrajasyeva guñjāpañcamitaṃ yutam / (RA\_14.50.1)
+andhamūṣāgataṃ dhmātaṃ khoṭaṃ kundendusaṃnibham /  
+taṃ khoṭaṃ sūkṣmacūrṇaṃ tu drutasūtena golakam // 14.93 //
 
-bhūrjapattre niveśyātha baddhvā vastreṇa poṭalīm / (RA\_14.50.2)
+mṛtavajrasya bhāgaikaṃ bhāgāś catvāri golakam /  
+mardayet taptakhallena bhasmībhavati sūtakaḥ // 14.94 //
 
-svedayed devadeveśi yāvad bhavati golakam // (RA\_14.50.3)
+mārayed bhūdhare yantre saptasaṃkalikākramāt /  
+tataś ca jāyate bhasma śaṅkhakundendusaṃnibham // 14.95 //
 
-lāṅgalī jīvakaś caiva mustāyuktendravāruṇī / (RA\_14.51.1)
+tadbhasma palamekaṃ tu palamekaṃ tu gandhakam /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 14.96 //
 
-eteṣāṃ nikṣipet piṇḍe vajragolaṃ tu veṣṭayet // (RA\_14.51.2)
+tāreṇa ca samāvartya sāraṇātrayasāritam /  
+sahasrāṃśena tenaiva śulvavedhaṃ pradāpayet // 14.97 //
 
-mūṣāmadhye tu nikṣipya andhayitvā prayatnataḥ / (RA\_14.52.1)
+vaṅgavedha mit sūtabhasma (1) tīkṣṇasūtapalānyaṣṭau drutasūtapalāṣṭakam /  
+mardayet taptakhallena kuṣṭhachallīrasena ca // 14.98 //
 
-bhūmau mūṣāṃ vinikṣipya puṭaṃ mūrdhni pradāpayet // (52.2)
+tatkṣaṇājjāyate piṇḍaṃ tīkṣṇena saha golakam /  
+mardayet taptakhallena bhasmībhavati tatkṣaṇāt // 14.99 //
 
-anenaiva pradānena bandhameti mahārasaḥ // (RA\_14.53)
+mārayed bhūdhare yantre saptasaṃkalikākramāt /  
+ṣoḍaśāṃśena tenaiva vaṅgavedhaṃ pradāpayet // 14.100 //
 
-golakaṃ dhārayed vaktre varṣamekaṃ yadi priye / (RA\_14.54.1)
+tadbhasmapalamekaṃ tu palaikaṃ gandhakasya ca /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 14.101 //
 
-jīvet kalpasahasrāṇi yathā nāgo mahābalaḥ // (RA\_14.54.2)
+tasya khoṭasya bhāgaṃ ca tīkṣṇacūrṇaṃ ca tatsamam /  
+dvau bhāgau drutasūtasya sarvam ekatra mardayet // 14.102 //
 
-varṣair dvādaśabhiḥ sākṣāt rudrarūpas tu jāyate / (RA\_14.55.1)
+taptakhalle tu saṃmardya golako bhavati kṣaṇāt /  
+mārayed bhūdhare yantre saptasaṃkalikākramāt // 14.103 //
 
-gātrasya tasya prasvedāt aṣṭau lohās tu kāñcanam // (55.2)
+tat sarvaṃ jāyate bhasma śaṅkhakundendusaṃnibham /  
+tadbhasma kārayet khoṭaṃ tīkṣṇena dvaṃdvitaṃ saha // 14.104 //
 
-Entfernen von grauen Haaren durch vajrabhasma vajrabhasma tathā sūtaṃ kāñcanena samanvitam / (56.1)
+anena kramayogeṇa saptasaṃkalikākramāt /  
+tadbhasma jārayet paścāt sāraṇātrayasāritam // 14.105 //
 
-vaktrasthaṃ kurute yas tu so 'bdāt palitavarjitaḥ // (56.2)
+lakṣāṃśena tu tenaiva vaṅgavedhaṃ pradāpayet /  
+bhasmasūtapalaikaṃ tu śuddhaṃ vaṅgaṃ pralepayet // 14.106 //
 
-khoṭa aus abhraka usw. -&gt; Langlebigkeit kṛṣṇābhrakasya sattvaṃ ca tāraṃ tāmraṃ ca hāṭakam / (57.1)
+mardayed āyase pātre vaṅgaṃ tu mriyate kṣaṇāt /  
+śulbavedha mit mṛtavaṅga dvipalaṃ mṛtavaṅgasya tāracūrṇapaladvayam // 14.107 //
 
-mākṣikaṃ kāntatīkṣṇaṃ ca samabhāgāni kārayet // (RA\_14.57.2)
+dvipalaṃ gandhakaṃ dadyāt palaikaṃ ṭaṅkaṇasya ca /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 14.108 //
 
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt / (RA\_14.58.1)
+palaikaṃ khoṭacūrṇasya palaikaṃ drutasūtakam /  
+mardayen mātuluṅgāmlaiḥ golako bhavati kṣaṇāt // 14.109 //
 
-taṃ khoṭaṃ sūkṣmacūrṇaṃ tu drutasūtena golakam // (RA\_14.58.2)
+ṣoḍaśāṃśena tenaiva śulvavedhaṃ pradāpayet /  
+vaṅgasthāne dadennāgaṃ tārasthāne tu kāñcanam // 14.110 //
 
-mṛtavajrasya bhāgaikaṃ bhāgāś catvāri golakam / (RA\_14.59.1)
+tārāriṣṭavedha pūrvavat kramayogeṇa rasaṃ khoṭaṃ tu kārayet /  
+taṃ khoṭaṃ sūkṣmacūrṇaṃ tu drutasūtena golakam // 14.111 //
 
-mardayet taptakhallena bhasmībhavati sūtakaḥ // (RA\_14.59.2)
+ṣoḍaśāṃśena tenaiva tārāriṣṭaṃ tu vedhayet // 14.112 //
 
-mārayed bhūdhare yantre saptasaṃkalikākramāt / (RA\_14.60.1)
+mṛtavaṅgapalaikaṃ tu palaikaṃ sūtakasya ca /  
+sattvacūrṇapalaikaṃ tu trayamekatra melayet // 14.113 //
 
-guñjāmātraṃ tu tadbhasma madhvājyena tu lehayet // (RA\_14.60.2)
+mardayen mātuluṅgāmlaiḥ golako bhavati kṣaṇāt // 14.114 //
 
-saṃvatsaraprayogeṇa hy ayutāyur bhavennaraḥ / (RA\_14.61.1)
+vaṅgastambhana mit mṛtavajra mṛtavajrasya bhāgaikaṃ bhāgāś catvāri golakam /  
+ekatra mardayet khalle oṣadhīdravasaṃyutam // 14.115 //
 
-valīpalitanirmukto mahābalaparākramaḥ // (RA\_14.61.2)
+mārayed bhūdhare yantre puṭānāṃ saptakena tu /  
+tat sarvaṃ jāyate bhasma vajrasyaiva prabhāvataḥ // 14.116 //
 
-tadbhasmapalam ekaṃ tu palaikaṃ gandhakasya ca / (62.1)
+sāmudraṃ triphalaṃ devi bhasmamadhye pradāpayet /  
+ekīkṛtyātha saṃmardya vajrīkṣīre dinatrayam // 14.117 //
 
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (RA\_14.62.2)
+viśvāmitrakapālasthaṃ puṭaṃ dadyāt tu bhūdhare /  
+tat sarvaṃ jāyate bhasma śaṅkhakundendusaṃnibham // 14.118 //
 
-jīvet kalpasahasrāṇi yathānaṅgo mahābalaḥ / (RA\_14.63.1)
+tenaiva yavamātreṇa vaṅgaṃ stambhayati kṣaṇāt /  
+vaṅgaṃ tāraṃ tathā sattvaṃ samasūtena golakam // 14.119 //
 
-tasya mūtrapurīṣeṇa lohānyaṣṭau ca kāñcanam // (RA\_14.63.2)
+anena kramayogeṇa mārayec ca pṛthak pṛthak /  
+tat sarvaṃ jāyate bhasma vajrasyaiva prabhāvataḥ // 14.120 //
 
-taṃ khoṭaṃ rañjayet paścāt vaṅgābhrakakapālinā / (64.1)
+siddharasa (?) bhasmasūtapalaikaṃ ca vaṅgabhasmapaladvayam /  
+dve pale mṛtatārasya sattvabhasmapaladvayam // 14.121 //
 
-rañjayet saptavārāṇi bhavet kuṅkumasaṃnibham // (RA\_14.64.2)
+śaṅkhacūrṇapalaṃ pañca sāmudrasya palāṣṭakam /  
+ṭaṅkaṇasya palānyaṣṭau sarvam ekatra mardayet // 14.122 //
 
-hemnā saha samāvartya sāraṇātrayasāritam / (RA\_14.65.1)
+vajrīkṣīreṇa saṃpeṣya puṭaṃ dadyāccaturdaśa /  
+eṣa siddharasaḥ sākṣāt durlabhastridaśair api // 14.123 //
 
-sahasrāṃśena tenaiva sarvalohāni vedhayet // (RA\_14.65.2)
+vaṅgaṃ tu drāvayet paścāt bhāṇḍe caiva tu mṛnmaye /  
+siddhaṃ bhasma bhavellohaśalākena ca cālayet // 14.124 //
 
-kṛṣṇābhrakasya sattvaṃ ca tāraṃ tāmraṃ ca hāṭakam / (66.1)
+vāpayec ca prayatnena yāvat kaṭhinatāṃ vrajet /  
+andhamūṣāgataṃ dhmātaṃ tāraṃ bhavati śobhanam // 14.125 //
 
-tīkṣṇaṃ ca baddhasūtaṃ ca mākṣikaṃ ca samanvitam // (66.2)
+Herstellung von gutem Silber durch Beimischung von Zinn kadācit puṭite tāre punarvaṅgaṃ pradāpayet /  
+pattre dāhe kaṣe chede tattāraṃ śāśvataṃ bhavet // 14.126 //
 
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt / (RA\_14.67.1)
+stambhitaṃ tat tu golaṃ ca ṣoḍaśāṃśasamanvitam /  
+mṛtavajrasya bhāgaikam ekatraiva tu mardayet // 14.127 //
 
-hemnā saha samāvartya sāraṇātrayasāritam // (RA\_14.67.2)
+devadālī śaṅkhapuṣpī tadrasena tu mardayet /  
+mārayed bhūdhare yantre puṭānāṃ saptakena tu // 14.128 //
 
-śatāṃśena tu tenaiva śulvavedhaṃ pradāpayet / (RA\_14.68.1)
+tadbhasma tu punaḥ paścāt dīpayantreṇa pācayet // 14.129 //
 
-jāyate kanakaṃ divyaṃ devābharaṇabhūṣaṇam // (RA\_14.68.2)
+vaṅgastambhana mit bhasmasūta bhasmasūtapalaikaṃ ca śvetābhrakapaladvayam /  
+śaṅkhacūrṇapalaikaṃ tu palaikaṃ ṭaṅkaṇasya ca /  
+ekīkṛtyātha tat sarvaṃ vajrīkṣīreṇa peṣayet // 14.130 //
 
-baddhasūtasya bhāgaikaṃ bhāgaikaṃ pannagasya ca / (69.1)
+āraṇyopalakaiḥ paścāt puṭaṃ dadyāc caturdaśa /  
+raso'yaṃ yavamātreṇa vaṅgaṃ stambhayati kṣaṇāt // 14.131 //
 
-hāṭakasya ca bhāgaikaṃ bhāgaikaṃ cābhrakāntayoḥ // (RA\_14.69.2)
+nāgavedha mit mṛtasūta kṛṣṇābhrakapalaikaṃ tu dve pale mṛtasūtakam /  
+gandhakasya palaṃ caikam ekīkṛtyātha mardayet // 14.132 //
 
-ekīkṛtya tu taddhāmyaṃ rase jīrṇe tu jārayet / (RA\_14.70.1)
+mardyamānaṃ prayatnena golakaṃ bhavati kṣaṇāt // 14.133 //
 
-śatāṃśena tu tenaiva śulvavedhaṃ pradāpayet // (RA\_14.70.2)
+mṛtavajrasya bhāgaikaṃ caturbhāgaṃ ca golakam /  
+mardayet praharaikaṃ tu bhasmībhavati sūtakaḥ // 14.134 //
 
-baddhasūtasya bhāgaikaṃ bhāgaikaṃ kuṭilasya ca / (71.1)
+āraṇyagomayenaiva puṭaṃ dadyāt tu bhūdhare /  
+anena kramayogeṇa saptasaṃkalikāṃ kuru // 14.135 //
 
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (RA\_14.71.2)
+śatāṃśena tu tenaiva nāgavedhaṃ pradāpayet /  
+taṃ khoṭaṃ rañjayet paścāt śulvābhrakakapālinā // 14.136 //
 
-tasya khoṭasya bhāgaikaṃ bhāgaikaṃ gandhakasya ca / (72.1)
+punas taṃ rañjayet paścāt tīkṣṇaśulvakapālinā /  
+punas taṃ rañjayet paścāt nāgābhrākakapālinā // 14.137 //
 
-andhamūṣāgataṃ dhmātaṃ yāvad vaṅgāvaśeṣitam // (RA\_14.72.2)
+hemnā saha samāvartya sāraṇātrayasāritam /  
+sahasrāṃśena tenaiva śulvavedhaṃ pradāpayet // 14.138 //
 
-anena kramayogena vaṅgaṃ nirvāpya ṣaḍguṇam / (RA\_14.73.1)
+jāyate kanakaṃ divyaṃ devābharaṇam uttamam // 14.139 //
 
-anena kramayogena vahennāgaṃ ca ṣaḍguṇam // (RA\_14.73.2)
+candrārkarañjana mit vajrabhasma vajrabhasma snuhīkṣīre puṭitaṃ daśabhiḥ puṭaiḥ /  
+tattulyaṃ mardayet sūtaṃ devadālyā rasaiḥ puṭet // 14.140 //
 
-tadrasaṃ rañjayetpaścāt tīkṣṇaśulvakapālinā / (RA\_14.74.1)
+tattulyaṃ ca puṭettīkṣṇaṃ triphalāyā rasena tu /  
+tattulyaṃ puṭayen nāgamahimārāṭarūṣakaiḥ // 14.141 //
 
-rañjayet tat prayatnena yāvat kuṅkumasaṃnibham // (RA\_14.74.2)
+hemavarṇapradaṃ taddhi viṃśatyaṃśena yojitam /  
+catuḥṣaṣṭyaṃśakenedaṃ śuddhatāraṃ ca rañjayet // 14.142 //
 
-hemnā saha samāvartya sāraṇātrayasāritam / (RA\_14.75.1)
+aṣṭamāṃśena tenaiva nāgapattrāṇi lepayet /  
+puṭayen mārayen nāgaṃ sindūrāruṇasaṃnibham // 14.143 //
 
-śatāṃśe vedhayet śulvaṃ divyaṃ hema prajāyate // (RA\_14.75.2)
+tattulyaṃ mārayed dhema kāñcanārarase puṭet /  
+tattulyaṃ mārayecchulvaṃ gṛhakanyārasena ca // 14.144 //
 
-punar anyaṃ pravakṣyāmi dravasaṃskāram uttamam // (76)
+paścādamlena puṭayed yāvat sindūrasaṃnibham /  
+candrārkaṃ rañjayet tena śatāṃśena tu vedhayet // 14.145 //
 
-rañjayet śuddhakanakaṃ tīkṣṇaśulvakapālinā / (RA\_14.77.1)
+sabījaṃ bījavarjaṃ vā vajreṇa saha sūtakam /  
+tadbhasma mardayet paścāt svarṇapattrarasena tu // 14.146 //
 
-pakvabījasya bhāgaikaṃ bhāgaikaṃ drutasūtakam / (RA\_14.77.2)
+tenaiva vedhayecchulvaṃ śulvaṃ tāre tu yojayet // 14.147 //
 
-mardayen madhyamāmlena golakaṃ bhavati kṣaṇāt // (RA\_14.77.3)
+vajreṇa dvaṃdvayed dhema hemnā ca dvaṃdvayed rasam /  
+rasena dvaṃdvayed dehaṃ sa deho hy ajarāmaraḥ // 14.148 //
 
-mṛtavajrasya bhāgaikaṃ bhāgāś catvāri golakam / (RA\_14.78.1)
+sarvadvandvamelāpana kadalīkandasauvīraṃ kaṇṭakārīrasaplutam /  
+krāmaṇaṃ sarvadhātūnāṃ sarvadvaṃdveṣu melanam // 14.149 //
 
-mardayet taptakhallena bhasmībhavati sūtakam // (RA\_14.78.2)
+hemadvandva timirasya tu pañcāṅgaṃ mārjārībījasaṃyutam /  
+ekīkṛtyātha saṃmardya vajraṃ tenaiva vedhayet // 14.150 //
 
-mārayed bhūdhare yantre saptasaṃkalikākramāt / (RA\_14.79.1)
+vajramūṣāgataṃ dhmātaṃ hemadvaṃdvaṃ tu kārayet // 14.151 //
 
-tadbhasma tu punaḥ paścāt madhyamāmlena mardayet // (79.2)
+vajramelāpaka, tejaspuṅkha (?) kāntapāṣāṇacūrṇaṃ tu bhūlatā rāmaṭhaṃ madhu /  
+guñjāṭaṅkaṇakācaṃ ca karkaṭāsthi snuhīpayaḥ // 14.152 //
 
-puṭaṃ dadyāt prayatnena ṣaṣṭyādhikaśatatrayam / (RA\_14.80.1)
+etat sarvaṃ samaṃ yojyaṃ strīstanyena ca mardayet /  
+mūṣālepagataṃ prānte vajramelāpakaḥ sukhī // 14.153 //
 
-tadbhasma jāyate divyaṃ sindūrāruṇasaṃnibham // (RA\_14.80.2)
+haṭhāgnau vajramūṣāyāṃ dṛḍhavajrā milanti ca /  
+susūkṣmā rajakā bhūtvā hy ekībhāvaṃ vrajanti te // 14.154 //
 
-tenaiva vedhayet tāraṃ sahasrāṃśena kāñcanam / (RA\_14.81.1)
+kācaṭaṅkaṇayogena dhmātaḥ śuddhimavāpnuyāt /  
+bahubhiś caiva mūṣābhistejaḥpuñjo 'bhijāyate // 14.155 //
 
-mṛtavajrasya bhāgaikaṃ bhāgāḥ ṣoḍaśa sūtakam // (81.2)
+vajrahemamelana mṛtavajrasya bhāgaikaṃ bhāgāḥ ṣoḍaśa hāṭakam /  
+śvetakācasya cūrṇaṃ tu bhāgān ṣoḍaśa dāpayet // 14.156 //
 
-devadālīśaṅkhapuṣpīrasena marditaṃ kramāt / (RA\_14.82.1)
+andhamūṣāgataṃ dhmātaṃ vajrabandhaṃ tu kārayet /  
+anena kramayogeṇa saptavārāṃś ca dāpayet /  
+milate tatkṣaṇaṃ vajraṃ hemnā tu salilaṃ yathā // 14.157 //
 
-mārayed bhūdhare yantre bhasmībhavati tatkṣaṇāt // (RA\_14.82.2)
+vajrahemamelana cūrṇe narakapālasya mṛtavajraṃ tu dāpayet /  
+andhamūṣāgataṃ dhmātaṃ hemnā milati tatkṣaṇāt // 14.158 //
 
-phūtkārāṇāṃ sahasreṇa dhāmyamāno na gacchati / (RA\_14.83.1)
+vajrahemamelana bhṛṅgapakṣaṃ nṛkeśaṃ ca mṛtakāntaṃ saṭaṅkaṇam /  
+bālavatsapurīṣaṃ ca strīstanyena ca peṣayet // 14.159 //
 
-īdṛśaṃ bhasmasūtaṃ ca dehe lohe ca yojayet // (RA\_14.83.2)
+mūṣālepaṃ tataḥ kṛtvā vajre hema ca dāpayet /  
+andhamūṣāgataṃ dhmātaṃ vajraṃ milati nānyathā // 14.160 //
 
-Einsatz dieses bhasmasūtas f￼r śulbavedha tadbhasmapalam ekaṃ tu palam ekaṃ tu gandhakam / (84.1)
+vajrahemamelana kāntaṃ vajraṃ tathā guñjā gandhakaṃ ca catuṣṭayam /  
+stanakṣīreṇa piṣṭaṃ tu mūṣālepaṃ tu kārayet // 14.161 //
 
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (RA\_14.84.2)
+andhamūṣāgataṃ dhmātaṃ vajraṃ milati tatkṣaṇāt // 14.162 //
 
-taṃ khoṭaṃ rañjayet paścāt kāpālikramayogataḥ / (RA\_14.85.1)
+drutabandha kṣīreṇottaravāruṇyā mṛtavajraṃ tu bhāvayet /  
+hemapiṣṭikayā madhye vajraṃ tatraiva nikṣipet // 14.163 //
 
-sāraṇātrayayogeṇa śulvavedhaṃ pradāpayet // (RA\_14.85.2)
+veṣṭayed bhūrjapattreṇa bahirvastreṇa veṣṭayet /  
+dhānyamadhye tu saṃsthāpyaṃ pakṣamekaṃ nirantaram // 14.164 //
 
-melana von bhasmasūta und nāga bhasmasūtapalaikaṃ ca palaikaṃ pannagasya ca / (86.1)
+uddhṛtaṃ tat prayatnena vajrabandhaṃ tu kārayet /  
+drutā vajrās tu tenaiva melanīyās tu pārvati // 14.165 //
 
-puṭena jāyeta bhasma sindūrāruṇasaṃnibham // (RA\_14.86.2)
+drutabandhaḥ sa vijñeyaḥ śatasāhasravedhakaḥ // 14.166 //
 
-tadbhasma tu punaḥ paścād gopittena tu mardayet / (RA\_14.87.1)
+ratnānāṃ tu tathā sarvān vedhayitvā yathāvidhi /  
+śatasāhasravedhī ca dehasiddhipradāyakaḥ // 14.167 //
 
-tāmrapātreṇa tat kṛtvā mardayellohamuṣṭinā // (RA\_14.87.2)
+ratnadruti-rasa-melana musalī citrakaṃ vandhyākarkoṭī kandapadminī /  
+kañcukī nīlasindūrī vāsā nāgabalā tathā // 14.168 //
 
-mṛdvagninā tataḥ pācyaṃ yāvannāgena melanam // (RA\_14.88)
+kāṃsyapātre rasāścāsāṃ ratnānāṃ drutayastathā /  
+ātape dhārayitvā tu adhaḥ kuryādathānalam // 14.169 //
 
-mit diesem Produkt: śulba -&gt; kanaka tadbhasmabhāgamekaṃ tu bhāgaikaṃ hemagolakam / (89.1)
+oṣadhīnāṃ rasaṃ kṛtvā svacchaṃ kṛtvā punaḥ punaḥ /  
+yāmamātraṃ ca gharme tu drutirmilati vai rasam // 14.170 //
 
-ekīkṛtyātha saṃmardya krāmaṇena sahaikataḥ // (RA\_14.89.2)
+na teṣāṃ krāmaṇaṃ śakyaṃ vaktuṃ varṣaśatair api // 14.171 //
 
-tārāriṣṭaṃ tu tenaiva sahasrāṃśena kāñcanam / (RA\_14.90.1)
+saindhavaṃ nimbapattrāṇi vākucī veṣṭitā nale /  
+drutābhrasya rasenaiva melanaṃ paramaṃ matam // 14.172 //
 
-anena kramayogeṇa vaṅgabhasma prajāyate // (90.2)
+vajraṃ dvaṃdvanamīśāni vajreṇa rasamāraṇam /  
+sabījaṃ māraṇaṃ proktaṃ khoṭabandhanameva ca // 14.173 //
 
-sahasrāṃśena tenaiva śulvavedhaṃ pradāpayet / (RA\_14.91.1)
-
-tacchulvaṃ jāyate tāraṃ śaṅkhakundendusaṃnibham // (RA\_14.91.2)
-
-śulbavedha mit mṛtapārada śvetābhrakasya sattvaṃ ca kāntākāntaṃ tathāyasam / (92.1)
-
-vaṅgaṃ tāraṃ tathā śvetaṃ vaikrāntaṃ ca kadambakam // (92.2)
-
-andhamūṣāgataṃ dhmātaṃ khoṭaṃ kundendusaṃnibham / (RA\_14.93.1)
-
-taṃ khoṭaṃ sūkṣmacūrṇaṃ tu drutasūtena golakam // (RA\_14.93.2)
-
-mṛtavajrasya bhāgaikaṃ bhāgāś catvāri golakam / (RA\_14.94.1)
-
-mardayet taptakhallena bhasmībhavati sūtakaḥ // (RA\_14.94.2)
-
-mārayed bhūdhare yantre saptasaṃkalikākramāt / (RA\_14.95.1)
-
-tataś ca jāyate bhasma śaṅkhakundendusaṃnibham // (RA\_14.95.2)
-
-tadbhasma palamekaṃ tu palamekaṃ tu gandhakam / (RA\_14.96.1)
-
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (RA\_14.96.2)
-
-tāreṇa ca samāvartya sāraṇātrayasāritam / (RA\_14.97.1)
-
-sahasrāṃśena tenaiva śulvavedhaṃ pradāpayet // (RA\_14.97.2)
-
-vaṅgavedha mit sūtabhasma (1) tīkṣṇasūtapalānyaṣṭau drutasūtapalāṣṭakam / (98.1)
-
-mardayet taptakhallena kuṣṭhachallīrasena ca // (RA\_14.98.2)
-
-tatkṣaṇājjāyate piṇḍaṃ tīkṣṇena saha golakam / (RA\_14.99.1)
-
-mardayet taptakhallena bhasmībhavati tatkṣaṇāt // (RA\_14.99.2)
-
-mārayed bhūdhare yantre saptasaṃkalikākramāt / (RA\_14.100.1)
-
-ṣoḍaśāṃśena tenaiva vaṅgavedhaṃ pradāpayet // (RA\_14.100.2)
-
-tadbhasmapalamekaṃ tu palaikaṃ gandhakasya ca / (101.1)
-
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (101.2)
-
-tasya khoṭasya bhāgaṃ ca tīkṣṇacūrṇaṃ ca tatsamam / (102.1)
-
-dvau bhāgau drutasūtasya sarvam ekatra mardayet // (102.2)
-
-taptakhalle tu saṃmardya golako bhavati kṣaṇāt / (RA\_14.103.1)
-
-mārayed bhūdhare yantre saptasaṃkalikākramāt // (RA\_14.103.2)
-
-tat sarvaṃ jāyate bhasma śaṅkhakundendusaṃnibham / (104.1)
-
-tadbhasma kārayet khoṭaṃ tīkṣṇena dvaṃdvitaṃ saha // (104.2)
-
-anena kramayogeṇa saptasaṃkalikākramāt / (RA\_14.105.1)
-
-tadbhasma jārayet paścāt sāraṇātrayasāritam // (RA\_14.105.2)
-
-lakṣāṃśena tu tenaiva vaṅgavedhaṃ pradāpayet / (RA\_14.106.1)
-
-bhasmasūtapalaikaṃ tu śuddhaṃ vaṅgaṃ pralepayet // (106.2)
-
-mardayed āyase pātre vaṅgaṃ tu mriyate kṣaṇāt / (RA\_14.107.1)
-
-śulbavedha mit mṛtavaṅga dvipalaṃ mṛtavaṅgasya tāracūrṇapaladvayam // (107.2)
-
-dvipalaṃ gandhakaṃ dadyāt palaikaṃ ṭaṅkaṇasya ca / (108.1)
-
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (108.2)
-
-palaikaṃ khoṭacūrṇasya palaikaṃ drutasūtakam / (RA\_14.109.1)
-
-mardayen mātuluṅgāmlaiḥ golako bhavati kṣaṇāt // (RA\_14.109.2)
-
-ṣoḍaśāṃśena tenaiva śulvavedhaṃ pradāpayet / (RA\_14.110.1)
-
-vaṅgasthāne dadennāgaṃ tārasthāne tu kāñcanam // (RA\_14.110.2)
-
-tārāriṣṭavedha pūrvavat kramayogeṇa rasaṃ khoṭaṃ tu kārayet / (111.1)
-
-taṃ khoṭaṃ sūkṣmacūrṇaṃ tu drutasūtena golakam // (111.2)
-
-ṣoḍaśāṃśena tenaiva tārāriṣṭaṃ tu vedhayet // (RA\_14.112)
-
-mṛtavaṅgapalaikaṃ tu palaikaṃ sūtakasya ca / (RA\_14.113.1)
-
-sattvacūrṇapalaikaṃ tu trayamekatra melayet // (RA\_14.113.2)
-
-mardayen mātuluṅgāmlaiḥ golako bhavati kṣaṇāt // (RA\_14.114)
-
-vaṅgastambhana mit mṛtavajra mṛtavajrasya bhāgaikaṃ bhāgāś catvāri golakam / (115.1)
-
-ekatra mardayet khalle oṣadhīdravasaṃyutam // (RA\_14.115.2)
-
-mārayed bhūdhare yantre puṭānāṃ saptakena tu / (RA\_14.116.1)
-
-tat sarvaṃ jāyate bhasma vajrasyaiva prabhāvataḥ // (116.2)
-
-sāmudraṃ triphalaṃ devi bhasmamadhye pradāpayet / (117.1)
-
-ekīkṛtyātha saṃmardya vajrīkṣīre dinatrayam // (RA\_14.117.2)
-
-viśvāmitrakapālasthaṃ puṭaṃ dadyāt tu bhūdhare / (RA\_14.118.1)
-
-tat sarvaṃ jāyate bhasma śaṅkhakundendusaṃnibham // (118.2)
-
-tenaiva yavamātreṇa vaṅgaṃ stambhayati kṣaṇāt / (RA\_14.119.1)
-
-vaṅgaṃ tāraṃ tathā sattvaṃ samasūtena golakam // (119.2)
-
-anena kramayogeṇa mārayec ca pṛthak pṛthak / (RA\_14.120.1)
-
-tat sarvaṃ jāyate bhasma vajrasyaiva prabhāvataḥ // (120.2)
-
-siddharasa (?) bhasmasūtapalaikaṃ ca vaṅgabhasmapaladvayam / (121.1)
-
-dve pale mṛtatārasya sattvabhasmapaladvayam // (RA\_14.121.2)
-
-śaṅkhacūrṇapalaṃ pañca sāmudrasya palāṣṭakam / (RA\_14.122.1)
-
-ṭaṅkaṇasya palānyaṣṭau sarvam ekatra mardayet // (RA\_14.122.2)
-
-vajrīkṣīreṇa saṃpeṣya puṭaṃ dadyāccaturdaśa / (RA\_14.123.1)
-
-eṣa siddharasaḥ sākṣāt durlabhastridaśair api // (RA\_14.123.2)
-
-vaṅgaṃ tu drāvayet paścāt bhāṇḍe caiva tu mṛnmaye / (124.1)
-
-siddhaṃ bhasma bhavellohaśalākena ca cālayet // (RA\_14.124.2)
-
-vāpayec ca prayatnena yāvat kaṭhinatāṃ vrajet / (RA\_14.125.1)
-
-andhamūṣāgataṃ dhmātaṃ tāraṃ bhavati śobhanam // (RA\_14.125.2)
-
-Herstellung von gutem Silber durch Beimischung von Zinn kadācit puṭite tāre punarvaṅgaṃ pradāpayet / (126.1)
-
-pattre dāhe kaṣe chede tattāraṃ śāśvataṃ bhavet // (126.2)
-
-stambhitaṃ tat tu golaṃ ca ṣoḍaśāṃśasamanvitam / (127.1)
-
-mṛtavajrasya bhāgaikam ekatraiva tu mardayet // (RA\_14.127.2)
-
-devadālī śaṅkhapuṣpī tadrasena tu mardayet / (RA\_14.128.1)
-
-mārayed bhūdhare yantre puṭānāṃ saptakena tu // (RA\_14.128.2)
-
-tadbhasma tu punaḥ paścāt dīpayantreṇa pācayet // (RA\_14.129)
-
-vaṅgastambhana mit bhasmasūta bhasmasūtapalaikaṃ ca śvetābhrakapaladvayam / (130.1)
-
-śaṅkhacūrṇapalaikaṃ tu palaikaṃ ṭaṅkaṇasya ca / (RA\_14.130.2)
-
-ekīkṛtyātha tat sarvaṃ vajrīkṣīreṇa peṣayet // (RA\_14.130.3)
-
-āraṇyopalakaiḥ paścāt puṭaṃ dadyāc caturdaśa / (RA\_14.131.1)
-
-raso'yaṃ yavamātreṇa vaṅgaṃ stambhayati kṣaṇāt // (131.2)
-
-nāgavedha mit mṛtasūta kṛṣṇābhrakapalaikaṃ tu dve pale mṛtasūtakam / (132.1)
-
-gandhakasya palaṃ caikam ekīkṛtyātha mardayet // (RA\_14.132.2)
-
-mardyamānaṃ prayatnena golakaṃ bhavati kṣaṇāt // (RA\_14.133)
-
-mṛtavajrasya bhāgaikaṃ caturbhāgaṃ ca golakam / (RA\_14.134.1)
-
-mardayet praharaikaṃ tu bhasmībhavati sūtakaḥ // (RA\_14.134.2)
-
-āraṇyagomayenaiva puṭaṃ dadyāt tu bhūdhare / (RA\_14.135.1)
-
-anena kramayogeṇa saptasaṃkalikāṃ kuru // (RA\_14.135.2)
-
-śatāṃśena tu tenaiva nāgavedhaṃ pradāpayet / (RA\_14.136.1)
-
-taṃ khoṭaṃ rañjayet paścāt śulvābhrakakapālinā // (136.2)
-
-punas taṃ rañjayet paścāt tīkṣṇaśulvakapālinā / (RA\_14.137.1)
-
-punas taṃ rañjayet paścāt nāgābhrākakapālinā // (RA\_14.137.2)
-
-hemnā saha samāvartya sāraṇātrayasāritam / (RA\_14.138.1)
-
-sahasrāṃśena tenaiva śulvavedhaṃ pradāpayet // (RA\_14.138.2)
-
-jāyate kanakaṃ divyaṃ devābharaṇam uttamam // (RA\_14.139)
-
-candrārkarañjana mit vajrabhasma vajrabhasma snuhīkṣīre puṭitaṃ daśabhiḥ puṭaiḥ / (140.1)
-
-tattulyaṃ mardayet sūtaṃ devadālyā rasaiḥ puṭet // (140.2)
-
-tattulyaṃ ca puṭettīkṣṇaṃ triphalāyā rasena tu / (RA\_14.141.1)
-
-tattulyaṃ puṭayen nāgamahimārāṭarūṣakaiḥ // (RA\_14.141.2)
-
-hemavarṇapradaṃ taddhi viṃśatyaṃśena yojitam / (RA\_14.142.1)
-
-catuḥṣaṣṭyaṃśakenedaṃ śuddhatāraṃ ca rañjayet // (RA\_14.142.2)
-
-aṣṭamāṃśena tenaiva nāgapattrāṇi lepayet / (RA\_14.143.1)
-
-puṭayen mārayen nāgaṃ sindūrāruṇasaṃnibham // (RA\_14.143.2)
-
-tattulyaṃ mārayed dhema kāñcanārarase puṭet / (RA\_14.144.1)
-
-tattulyaṃ mārayecchulvaṃ gṛhakanyārasena ca // (RA\_14.144.2)
-
-paścādamlena puṭayed yāvat sindūrasaṃnibham / (RA\_14.145.1)
-
-candrārkaṃ rañjayet tena śatāṃśena tu vedhayet // (145.2)
-
-sabījaṃ bījavarjaṃ vā vajreṇa saha sūtakam / (146.1)
-
-tadbhasma mardayet paścāt svarṇapattrarasena tu // (146.2)
-
-tenaiva vedhayecchulvaṃ śulvaṃ tāre tu yojayet // (RA\_14.147)
-
-vajreṇa dvaṃdvayed dhema hemnā ca dvaṃdvayed rasam / (148.1)
-
-rasena dvaṃdvayed dehaṃ sa deho hy ajarāmaraḥ // (RA\_14.148.2)
-
-sarvadvandvamelāpana kadalīkandasauvīraṃ kaṇṭakārīrasaplutam / (149.1)
-
-krāmaṇaṃ sarvadhātūnāṃ sarvadvaṃdveṣu melanam // (RA\_14.149.2)
-
-hemadvandva timirasya tu pañcāṅgaṃ mārjārībījasaṃyutam / (150.1)
-
-ekīkṛtyātha saṃmardya vajraṃ tenaiva vedhayet // (RA\_14.150.2)
-
-vajramūṣāgataṃ dhmātaṃ hemadvaṃdvaṃ tu kārayet // (RA\_14.151)
-
-vajramelāpaka, tejaspuṅkha (?) kāntapāṣāṇacūrṇaṃ tu bhūlatā rāmaṭhaṃ madhu / (152.1)
-
-guñjāṭaṅkaṇakācaṃ ca karkaṭāsthi snuhīpayaḥ // (RA\_14.152.2)
-
-etat sarvaṃ samaṃ yojyaṃ strīstanyena ca mardayet / (153.1)
-
-mūṣālepagataṃ prānte vajramelāpakaḥ sukhī // (RA\_14.153.2)
-
-haṭhāgnau vajramūṣāyāṃ dṛḍhavajrā milanti ca / (RA\_14.154.1)
-
-susūkṣmā rajakā bhūtvā hy ekībhāvaṃ vrajanti te // (154.2)
-
-kācaṭaṅkaṇayogena dhmātaḥ śuddhimavāpnuyāt / (RA\_14.155.1)
-
-bahubhiś caiva mūṣābhistejaḥpuñjo 'bhijāyate // (RA\_14.155.2)
-
-vajrahemamelana mṛtavajrasya bhāgaikaṃ bhāgāḥ ṣoḍaśa hāṭakam / (156.1)
-
-śvetakācasya cūrṇaṃ tu bhāgān ṣoḍaśa dāpayet // (RA\_14.156.2)
-
-andhamūṣāgataṃ dhmātaṃ vajrabandhaṃ tu kārayet / (RA\_14.157.1)
-
-anena kramayogeṇa saptavārāṃś ca dāpayet / (RA\_14.157.2)
-
-milate tatkṣaṇaṃ vajraṃ hemnā tu salilaṃ yathā // (157.3)
-
-vajrahemamelana cūrṇe narakapālasya mṛtavajraṃ tu dāpayet / (158.1)
-
-andhamūṣāgataṃ dhmātaṃ hemnā milati tatkṣaṇāt // (RA\_14.158.2)
-
-vajrahemamelana bhṛṅgapakṣaṃ nṛkeśaṃ ca mṛtakāntaṃ saṭaṅkaṇam / (159.1)
-
-bālavatsapurīṣaṃ ca strīstanyena ca peṣayet // (RA\_14.159.2)
-
-mūṣālepaṃ tataḥ kṛtvā vajre hema ca dāpayet / (RA\_14.160.1)
-
-andhamūṣāgataṃ dhmātaṃ vajraṃ milati nānyathā // (RA\_14.160.2)
-
-vajrahemamelana kāntaṃ vajraṃ tathā guñjā gandhakaṃ ca catuṣṭayam / (161.1)
-
-stanakṣīreṇa piṣṭaṃ tu mūṣālepaṃ tu kārayet // (RA\_14.161.2)
-
-andhamūṣāgataṃ dhmātaṃ vajraṃ milati tatkṣaṇāt // (RA\_14.162)
-
-drutabandha kṣīreṇottaravāruṇyā mṛtavajraṃ tu bhāvayet / (163.1)
-
-hemapiṣṭikayā madhye vajraṃ tatraiva nikṣipet // (RA\_14.163.2)
-
-veṣṭayed bhūrjapattreṇa bahirvastreṇa veṣṭayet / (RA\_14.164.1)
-
-dhānyamadhye tu saṃsthāpyaṃ pakṣamekaṃ nirantaram // (164.2)
-
-uddhṛtaṃ tat prayatnena vajrabandhaṃ tu kārayet / (165.1)
-
-drutā vajrās tu tenaiva melanīyās tu pārvati // (RA\_14.165.2)
-
-drutabandhaḥ sa vijñeyaḥ śatasāhasravedhakaḥ // (RA\_14.166)
-
-ratnānāṃ tu tathā sarvān vedhayitvā yathāvidhi / (RA\_14.167.1)
-
-śatasāhasravedhī ca dehasiddhipradāyakaḥ // (RA\_14.167.2)
-
-ratnadruti-rasa-melana musalī citrakaṃ vandhyākarkoṭī kandapadminī / (168.1)
-
-kañcukī nīlasindūrī vāsā nāgabalā tathā // (RA\_14.168.2)
-
-kāṃsyapātre rasāścāsāṃ ratnānāṃ drutayastathā / (RA\_14.169.1)
-
-ātape dhārayitvā tu adhaḥ kuryādathānalam // (RA\_14.169.2)
-
-oṣadhīnāṃ rasaṃ kṛtvā svacchaṃ kṛtvā punaḥ punaḥ / (170.1)
-
-yāmamātraṃ ca gharme tu drutirmilati vai rasam // (170.2)
-
-na teṣāṃ krāmaṇaṃ śakyaṃ vaktuṃ varṣaśatair api // (RA\_14.171)
-
-saindhavaṃ nimbapattrāṇi vākucī veṣṭitā nale / (RA\_14.172.1)
-
-drutābhrasya rasenaiva melanaṃ paramaṃ matam // (RA\_14.172.2)
-
-vajraṃ dvaṃdvanamīśāni vajreṇa rasamāraṇam / (RA\_14.173.1)
-
-sabījaṃ māraṇaṃ proktaṃ khoṭabandhanameva ca // (RA\_14.173.2)
-
-tan mam ācakṣva deveśi kim anyac chrotum icchasi // (RA\_14.174)
+tan mam ācakṣva deveśi kim anyac chrotum icchasi // 14.174 //
 
 ## 15
 
-śrīdevyuvāca / (1.1)
+śrīdevyuvāca /
 
-mahārasair uparasair lohaiś ca parameśvara / (RA\_15.1.2)
+mahārasair uparasair lohaiś ca parameśvara /  
+ājñāpaya samastaṃ tu rasarājasya bandhanam // 15.1 //
 
-ājñāpaya samastaṃ tu rasarājasya bandhanam // (RA\_15.1.3)
+śrībhairava uvāca /
 
-śrībhairava uvāca / (2.1)
+vedha mit vaikrānta vaikrāntasya tu bhāgaikaṃ cāṣṭabhāgaṃ tu sūtakam /  
+kanakasya tu saptāṃśaṃ dvipadīrasaṭaṅkaṇam // 15.2 //
 
-vedha mit vaikrānta vaikrāntasya tu bhāgaikaṃ cāṣṭabhāgaṃ tu sūtakam / (2.2)
+naṣṭapiṣṭaṃ ca śuṣkaṃ ca dhmātaṃ khoṭo bhavet priye /  
+sauvīraṃ ṭaṅkaṇaṃ kācaṃ dattvā dattvā tu śodhayet // 15.3 //
 
-kanakasya tu saptāṃśaṃ dvipadīrasaṭaṅkaṇam // (RA\_15.2.3)
+samahemni samāvartya sūtaṃ mūṣāgataṃ tataḥ /  
+samāṃśabhakṣaṇaṃ taṃ tu śuddhasūtena kārayet // 15.4 //
 
-naṣṭapiṣṭaṃ ca śuṣkaṃ ca dhmātaṃ khoṭo bhavet priye / (3.1)
+vaikrāntaṃ ṣoḍaśāṃśena pūrvayogena dhāmayet /  
+daśasaṃkalikāyogāt vedho daśaguṇottaraḥ // 15.5 //
 
-sauvīraṃ ṭaṅkaṇaṃ kācaṃ dattvā dattvā tu śodhayet // (RA\_15.3.2)
+saptasaṃkalikāyogo vedho daśaguṇottaraḥ /  
+vaikrānto vajravat jñeyo nātra kāryā vicāraṇā /  
+punar anyaṃ pravakṣyāmi prayogaṃ bhuvi durlabham // 15.6 //
 
-samahemni samāvartya sūtaṃ mūṣāgataṃ tataḥ / (RA\_15.4.1)
+vaikrāntajāraṇa (?) vaikrāntasattvaṃ deveśi pāradena samanvitam /  
+jāritaṃ samahemnā tu śilābhāṇḍe nidhāpayet // 15.7 //
 
-samāṃśabhakṣaṇaṃ taṃ tu śuddhasūtena kārayet // (RA\_15.4.2)
+māsamātroṣitaṃ bhūmau samuddhṛtya prayatnataḥ /  
+eṣa devi raso divyo dehadravyakaro bhavet // 15.8 //
 
-vaikrāntaṃ ṣoḍaśāṃśena pūrvayogena dhāmayet / (RA\_15.5.1)
+vaikrāntakās tu ye kecit triphalāyā rasena ca /  
+bhūmyāmalakasāreṇa vasuhaṭṭarasena ca // 15.9 //
 
-daśasaṃkalikāyogāt vedho daśaguṇottaraḥ // (RA\_15.5.2)
+ekaikaṃ devi saptāhaṃ sveditā marditāstathā /  
+sudhmātā mūkamūṣāyāṃ khoṭo bhavati cākṣayaḥ // 15.10 //
 
-saptasaṃkalikāyogo vedho daśaguṇottaraḥ / (RA\_15.6.1)
+kāntaṃ rūpyaṃ sakanakaṃ pāradaṃ caiva yojayet /  
+śulvaṃ tṛtīyabhāgaṃ tu srotoñjanasamanvitam /  
+tat dhmātaṃ khoṭatāṃ yāti dehalohakaraṃ bhavet // 15.11 //
 
-vaikrānto vajravat jñeyo nātra kāryā vicāraṇā / (RA\_15.6.2)
+śvetavaikrānta -> agnisaharasa -> vedha, gegen jarā etc. śvetavaikrāntacūrṇaṃ tu hayamūtreṇa mardayet /  
+ādau susvinnam ādāya pale palaśataṃ kṣipet // 15.12 //
 
-punar anyaṃ pravakṣyāmi prayogaṃ bhuvi durlabham // (RA\_15.6.3)
+tārasya jāyate bhasma viśuddhasphaṭikākṛti /  
+tadbhasma melayet sūte samabhāge vicakṣaṇaḥ // 15.13 //
 
-vaikrāntajāraṇa (?) vaikrāntasattvaṃ deveśi pāradena samanvitam / (7.1)
+cārayet rajataṃ sūte hayamūtreṇa mardayet /  
+puṭayed andhamūṣāyāṃ krameṇa mṛduvahninā // 15.14 //
 
-jāritaṃ samahemnā tu śilābhāṇḍe nidhāpayet // (RA\_15.7.2)
+krāmaṇena samāyuktaṃ mūṣāmadhye vicakṣaṇaḥ /  
+ahorātraṃ trirātraṃ vā bhavedagnisaho rasaḥ // 15.15 //
 
-māsamātroṣitaṃ bhūmau samuddhṛtya prayatnataḥ / (RA\_15.8.1)
+sparśanāt sarvalohāni rajataṃ ca kariṣyati /  
+bhakṣite vakṣyamāṇena jarādāridranāśanam // 15.16 //
 
-eṣa devi raso divyo dehadravyakaro bhavet // (RA\_15.8.2)
+raktasya vakṣyate karma jarādāridranāśanam /  
+saptadhā bhāvayet tasya vyāghrīkandāmbhasā rajaḥ // 15.17 //
 
-vaikrāntakās tu ye kecit triphalāyā rasena ca / (9.1)
+palaṃ tasya palaṃ hemnaḥ palaṃ śuddharasasya ca /  
+śuddhaṃ bhasma bhavet sarvaṃ punarhemaśataṃ kṣipet /  
+tadbhasma jāyate kṣipraṃ śuddhahemasamaprabham // 15.18 //
 
-bhūmyāmalakasāreṇa vasuhaṭṭarasena ca // (RA\_15.9.2)
+tadbhasma rasarāje tu punarhemnā ca melayet /  
+bhavedagnisaho devi tato rasavaro bhavet // 15.19 //
 
-ekaikaṃ devi saptāhaṃ sveditā marditāstathā / (RA\_15.10.1)
+sparśavedhī bhavet sūtaḥ koṭivedhī mahārasaḥ // 15.20 //
 
-sudhmātā mūkamūṣāyāṃ khoṭo bhavati cākṣayaḥ // (RA\_15.10.2)
+raktavaikrāntasattvaṃ ca hemnā tu saha melayet /  
+samaṃ taṃ jārayet sūtaṃ sārayitvā samena tu /  
+sahasrāṃśena lohāni vedhayen nātra saṃśayaḥ // 15.21 //
 
-kāntaṃ rūpyaṃ sakanakaṃ pāradaṃ caiva yojayet / (RA\_15.11.1)
+kṛṣṇavaikrānta -> khoṭa -> sarvalohavedha kṛṣṇavaikrāntabhāgaikaṃ śuddhasūtapalāṃśakam /  
+ekatra mardayet khalle cūrṇaṃ ca bhavati dvayam // 15.22 //
 
-śulvaṃ tṛtīyabhāgaṃ tu srotoñjanasamanvitam / (RA\_15.11.2)
+asya cūrṇasya bhāgaikaṃ hemabhāgasahasrakam /  
+ekatra mardayet tāvad yāvad bhasma tu jāyate // 15.23 //
 
-tat dhmātaṃ khoṭatāṃ yāti dehalohakaraṃ bhavet // (RA\_15.11.3)
+dhamettaccāndhamūṣāyāṃ yāvat khoṭo bhaviṣyati // 15.24 //
 
-śvetavaikrānta -&gt; agnisaharasa -&gt; vedha, gegen jarā etc. śvetavaikrāntacūrṇaṃ tu hayamūtreṇa mardayet / (12.1)
+samāṃśabhakṣaṇaṃ tasya śuddhasūtaṃ tu kārayet /  
+vedhayet sarvalohāni sparśamātreṇa pārvati // 15.25 //
 
-ādau susvinnam ādāya pale palaśataṃ kṣipet // (RA\_15.12.2)
+eben hergestellter Stoff -> sarvalohavedha taccūrṇam abhrakaṃ caiva rasena saha mardayet /  
+ekatra mardayet tāvad yāvad bhasma prajāyate // 15.26 //
 
-tārasya jāyate bhasma viśuddhasphaṭikākṛti / (RA\_15.13.1)
+dhamet tad andhamūṣāyāṃ yāvat khoṭo bhaviṣyati /  
+samāṃśaṃ bhakṣaṇaṃ tasya piṣṭikāṃ kārayed budhaḥ // 15.27 //
 
-tadbhasma melayet sūte samabhāge vicakṣaṇaḥ // (RA\_15.13.2)
+vedhayet sarvalohāni sparśamātreṇa hematā /  
+eben hergestellter Stoff -> sarvalohavedha taccūrṇam abhrakaṃ caiva rasena saha mardayet // 15.28 //
 
-cārayet rajataṃ sūte hayamūtreṇa mardayet / (RA\_15.14.1)
+svedayejjārayeccaiva tato vahnisaho bhavet /  
+sa rasaḥ sāritaś caiva sarvalohāni vidhyati // 15.29 //
 
-puṭayed andhamūṣāyāṃ krameṇa mṛduvahninā // (RA\_15.14.2)
+pīta = rakta, kṛṣṇa pītavarṇe'pi vaikrānte raktakṛṣṇavidhir mataḥ // 15.30 //
 
-krāmaṇena samāyuktaṃ mūṣāmadhye vicakṣaṇaḥ / (RA\_15.15.1)
+pītavaikrāntacūrṇaṃ tu hemacūrṇasamanvitam /  
+pītābhrakasya cūrṇena melayitvā mahārasaḥ /  
+svedito marditaś caiva māsādagnisaho rasaḥ // 15.31 //
 
-ahorātraṃ trirātraṃ vā bhavedagnisaho rasaḥ // (RA\_15.15.2)
+śvetaṃ pītaṃ tathā kṛṣṇaṃ raktavarṇaṃ tathaiva ca /  
+evaṃ caturvidhā varṇā vaikrānte varavarṇini // 15.32 //
 
-sparśanāt sarvalohāni rajataṃ ca kariṣyati / (RA\_15.16.1)
+vajrasthāne tu vaikrānto melanaṃ paramaṃ matam /  
+dehalohakaro yaś ca pārado lauhavat priye // 15.33 //
 
-bhakṣite vakṣyamāṇena jarādāridranāśanam // (RA\_15.16.2)
+nīlavarṇas tu vaikrānto mriyate rasasaṃyutaḥ // 15.34 //
 
-raktasya vakṣyate karma jarādāridranāśanam / (17.1)
+sahitaṃ madhusarpiryutaṃ ca yat /  
+bhakṣayen maṇḍalaṃ devi jīvec candrārkatārakam // 15.35 //
 
-saptadhā bhāvayet tasya vyāghrīkandāmbhasā rajaḥ // (17.2)
+yasya yasya hi yo yogaḥ tasya tasya prayogataḥ /  
+melayitvā rasaṃ guñjāmānaṃ trimadhusaṃyutam // 15.36 //
 
-palaṃ tasya palaṃ hemnaḥ palaṃ śuddharasasya ca / (RA\_15.18.1)
+pathyaṃ kṣīrājyaśālyannaṃ bhojyamanyac ca varjayet // 15.37 //
 
-śuddhaṃ bhasma bhavet sarvaṃ punarhemaśataṃ kṣipet / (18.2)
+ekānte mañcikāmadhye nirvāsaḥ saṃsthito naraḥ /  
+rasamṛtyuṃjayo mantraḥ sadā japyo hṛdantare /  
+paśūnāṃ vimukhastatra strīṇāṃ caiva na darśanam /  
+bhasmoddhūlitasarvāṅgo mantradhyānaparāyaṇaḥ /  
+vatsaraṃ kramate martyastasya siddhirna saṃśayaḥ /  
+rasabandhana -> bhūmicchidradarśana vaikrāntasattvasaṃyuktaṃ luṅgāmle mardayed rasam /  
+tāpayet koṣṇatāpena jalena paripūrayet // 15.38 //
 
-tadbhasma jāyate kṣipraṃ śuddhahemasamaprabham // (RA\_15.18.3)
+sattvaṃ sūtaṃ ca saṃmiśrya dhamet syād rasabandhanam /  
+baddhaṃ rasaṃ mukhe kṣiptvā bhūmichidrāṇi paśyati // 15.39 //
 
-tadbhasma rasarāje tu punarhemnā ca melayet / (RA\_15.19.1)
+niṣkam ekaṃ ca vaikrāntam aśvamūtreṇa mardayet /  
+dinamekamidaṃ devi mardayitvā mṛto bhavet // 15.40 //
 
-bhavedagnisaho devi tato rasavaro bhavet // (RA\_15.19.2)
+caturdinamidaṃ kṛtvā samaṃ sūtaṃ samānayet /  
+mardanaṃ svedanaṃ caiva pūrvavacchuddhamānasaḥ // 15.41 //
 
-sparśavedhī bhavet sūtaḥ koṭivedhī mahārasaḥ // (RA\_15.20)
+saptadvaṃdvanamekaikaṃ saptāṣṭamapalaṃ bhavet /  
+mardayen mātuluṅgāmlaiḥ catuḥṣaṣṭipuṭaṃ dadet /  
+udayāruṇasaṃkāśaḥ sarvalohāni vedhayet // 15.42 //
 
-raktavaikrāntasattvaṃ ca hemnā tu saha melayet / (21.1)
+kṛṣṇābhrakasya sattvaṃ ca rasaṃ hemasamaṃ bhavet /  
+nikṣipya vajramūṣāyāṃ dhamitvā khoṭatāṃ nayet // 15.43 //
 
-samaṃ taṃ jārayet sūtaṃ sārayitvā samena tu / (RA\_15.21.2)
+baddhaṃ rasaṃ mukhe kṣiptvā hy ajarāmaratāṃ vrajet // 15.44 //
 
-sahasrāṃśena lohāni vedhayen nātra saṃśayaḥ // (RA\_15.21.3)
+tenaiva bhasma saṃmiśrya kṛṣṇābhrakasamaṃ bhavet /  
+eben hergest. Produkt (?) -> bandhana, Verzehr -> koṭivedhirasa śalyāviśalyāmūlasya vāriṇā mardayed dinam // 15.45 //
 
-kṛṣṇavaikrānta -&gt; khoṭa -&gt; sarvalohavedha kṛṣṇavaikrāntabhāgaikaṃ śuddhasūtapalāṃśakam / (22.1)
+bhramarāyantramadhyasthaṃ puṭaṃ saptadinaṃ bhavet /  
+tacchuddhaṃ bhasma sevyaṃ syāt guñjāmānaṃ tu maṇḍalam // 15.46 //
 
-ekatra mardayet khalle cūrṇaṃ ca bhavati dvayam // (RA\_15.22.2)
+ekādyaṃ pañcamaṃ madhyaṃ punarekaṃ praśasyate /  
+pūrvavadbandhanāddevi koṭivedhī mahārasaḥ // 15.47 //
 
-asya cūrṇasya bhāgaikaṃ hemabhāgasahasrakam / (RA\_15.23.1)
+vedha mit kānta raktavarṇamayaskāntaṃ lākṣārasasamaprabham /  
+bhinnaṃ strīraktasaṃkāśaṃ taccūrṇaṃ sūtasaṃyutam /  
+mardayecchāgaraktena dhmātaṃ khoṭo bhavet priye // 15.48 //
 
-ekatra mardayet tāvad yāvad bhasma tu jāyate // (RA\_15.23.2)
+sa sūtaḥ śatavedhī tu sarvavyādhiharo bhavet /  
+guṭikāṃ dhārayed vaktre jīvedvarṣasahasrakam // 15.49 //
 
-dhamettaccāndhamūṣāyāṃ yāvat khoṭo bhaviṣyati // (RA\_15.24)
+pītavarṇamayaskāntaṃ bhinnaṃ hemasamaprabham /  
+vedhayet sarvalohāni sparśamātreṇa sundari // 15.50 //
 
-samāṃśabhakṣaṇaṃ tasya śuddhasūtaṃ tu kārayet / (RA\_15.25.1)
+rasakhoṭa -> schrittweiser vedha bis hin zu Gold lāṅgalī karavīraṃ ca citrakaṃ girikarṇikā /  
+strīstanyaṃ ṭaṅkasauvīraṃ mūṣālepaṃ tu kārayet // 15.51 //
 
-vedhayet sarvalohāni sparśamātreṇa pārvati // (RA\_15.25.2)
+capalāddviguṇaṃ sūtaṃ sūtāddviguṇakāñcanam /  
+naṣṭapiṣṭaṃ tu tat kuryāt andhamūṣāgataṃ dhamet // 15.52 //
 
-eben hergestellter Stoff -&gt; sarvalohavedha taccūrṇam abhrakaṃ caiva rasena saha mardayet / (26.1)
+tatra sthito rasendro'yaṃ khoṭo bhavati śobhanaḥ /  
+śatāṃśaṃ vedhayen nāgaṃ guñjāvarṇas tu jāyate // 15.53 //
 
-ekatra mardayet tāvad yāvad bhasma prajāyate // (RA\_15.26.2)
+tena nāgaśatāṃśena śulvaṃ raktanibhaṃ bhavet /  
+tena śulvaśatāṃśena tāraṃ vidhyati kāñcanam // 15.54 //
 
-dhamet tad andhamūṣāyāṃ yāvat khoṭo bhaviṣyati / (RA\_15.27.1)
+capalasya tu ṣaḍbhāgāḥ tārabhāgās tu sapta ca /  
+aṣṭau kanakabhāgās tu nava bhāgā rasasya tu // 15.55 //
 
-samāṃśaṃ bhakṣaṇaṃ tasya piṣṭikāṃ kārayed budhaḥ // (27.2)
+triṃśadbhāgā militvā tu bhavanti suravandite // 15.56 //
 
-vedhayet sarvalohāni sparśamātreṇa hematā / (RA\_15.28.1)
+citrakaṃ karavīraṃ ca lāṅgalī gṛdhraviṭ tathā /  
+marditaṃ mātuluṅgāmle mūṣālepaṃ tu kārayet // 15.57 //
 
-eben hergestellter Stoff -&gt; sarvalohavedha taccūrṇam abhrakaṃ caiva rasena saha mardayet // (28.2)
+andhayitvā dhameddevi khoṭo bhavati śobhanaḥ /  
+tena khoṭaśatāṃśena viddho nāgo'ruṇo bhavet // 15.58 //
 
-svedayejjārayeccaiva tato vahnisaho bhavet / (RA\_15.29.1)
+tena nāgena viddhaṃ tu śulvaṃ guñjānibhaṃ bhavet /  
+tena śulvena tāraṃ tu viddhaṃ bhavati kāñcanam // 15.59 //
 
-sa rasaḥ sāritaś caiva sarvalohāni vidhyati // (RA\_15.29.2)
+hemābhaṃ capalaṃ devi pādārdhena tu saṃyutam /  
+pādena kanakaṃ dattvā kunaṭyā mardayet kṣaṇam // 15.60 //
 
-pīta = rakta, kṛṣṇa pītavarṇe'pi vaikrānte raktakṛṣṇavidhir mataḥ // (30)
+lāṅgalī citrakaṃ caiva strīstanyaṃ karavīrakam /  
+gṛdhraviṣṭhā tathā sarvaṃ mūṣālepaṃ tu kārayet // 15.61 //
 
-pītavaikrāntacūrṇaṃ tu hemacūrṇasamanvitam / (RA\_15.31.1)
+tanmadhye tu sthitaṃ dhmātaṃ khoṭo bhavati śobhanaḥ /  
+pūrvoktaṃ vedhayed etaṃ nirbījaṃ kanakaṃ bhavet // 15.62 //
 
-pītābhrakasya cūrṇena melayitvā mahārasaḥ / (RA\_15.31.2)
+rasabandha sutapte lohapātre ca kṣipec ca palapūrṇakam /  
+sabījaṃ pāradaṃ kṛtvā capalasya tu vāpayet /  
+lākṣābho badhyate sūto gajeneva mahāgajaḥ /  
+śuddhasūtapalaikaṃ tu palaikaṃ gandhakasya ca /  
+ekīkṛtyātha saṃmardya dhuttūrasya rasena ca /  
+bhāvayec cakrayogena bhasmībhavati sūtakam // 15.63 //
 
-svedito marditaś caiva māsādagnisaho rasaḥ // (RA\_15.31.3)
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati śobhanaḥ /  
+sūtaṃ hema ca nāgaṃ ca candrārkau cāpi vedhayet // 15.64 //
 
-śvetaṃ pītaṃ tathā kṛṣṇaṃ raktavarṇaṃ tathaiva ca / (32.1)
+palaikaṃ śuddhasūtasya karṣaikaṃ gandhakasya ca /  
+mardayet snigdhakhalle tu devadālīrasaplutam /  
+mardayet tu karāṅgulyā gandhapiṣṭis tu jāyate // 15.65 //
 
-evaṃ caturvidhā varṇā vaikrānte varavarṇini // (RA\_15.32.2)
+jambīrārdrarasenaiva dinamekaṃ tu mardayet /  
+palāśamūlakvāthena mardayet tridinaṃ tataḥ // 15.66 //
 
-vajrasthāne tu vaikrānto melanaṃ paramaṃ matam / (RA\_15.33.1)
+pañcadrāvakasaṃyuktāṃ vaṭikāṃ kārayet śubhām /  
+palāśamūlakalkena vaṭikāṃ tāṃ pralepayet // 15.67 //
 
-dehalohakaro yaś ca pārado lauhavat priye // (RA\_15.33.2)
+dhamet khoṭo bhavecchvetaḥ kācaṭaṅkaṇayogataḥ /  
+śodhayet tat prayatnena yāvannirmalatāṃ vrajet // 15.68 //
 
-nīlavarṇas tu vaikrānto mriyate rasasaṃyutaḥ // (RA\_15.34)
+tatkhoṭaṃ rañjayed devi triguṇaṃ pannagaṃ tataḥ /  
+śataśo rañjayet paścāt śuddhābhrakakapālinā // 15.69 //
 
-sahitaṃ madhusarpiryutaṃ ca yat / (35.1)
+śulve tāre ca khoṭo'yaṃ sahasrāṃśena vedhakaḥ /  
+ghoṣavedha gandhakena hate sūte mṛtalohāni vāhayet // 15.70 //
 
-bhakṣayen maṇḍalaṃ devi jīvec candrārkatārakam // (RA\_15.35.2)
+punarhema samāvartya samāṃśaṃ bhakṣaṇaṃ kuru /  
+jārite śulvatāre ca ghoṣaṃ vidhyati sūtakaḥ // 15.71 //
 
-yasya yasya hi yo yogaḥ tasya tasya prayogataḥ / (36.1)
+??? rasaṃ hemasamaṃ kṛtvā piṣṭikārdhena gandhakam /  
+dvipadīrajasā yuktaṃ mardayeṭṭaṅkaṇānvitam // 15.72 //
 
-melayitvā rasaṃ guñjāmānaṃ trimadhusaṃyutam // (RA\_15.36.2)
+naṣṭapiṣṭaṃ ca tat śulvaṃ dhmātaṃ khoṭo bhavet tataḥ /  
+sauvīraṃ ṭaṅkaṇaṃ kācaṃ dattvā dattvā tu śodhayet // 15.73 //
 
-pathyaṃ kṣīrājyaśālyannaṃ bhojyamanyac ca varjayet // (RA\_15.37)
+akṣīṇo milate hemni samāvartas tu jāyate /  
+samāṃśaṃ bhakṣaṇaṃ hemni śuddhasūtena kārayet // 15.74 //
 
-ekānte mañcikāmadhye nirvāsaḥ saṃsthito naraḥ / (RA\_15.38.1)
+naṣṭapiṣṭaṃ ca tacchulvaṃ dhmātaṃ khoṭo bhavet tataḥ /  
+dvipadīrajasā yuktaṃ mardayet ṭaṅkaṇānvitam // 15.75 //
 
-rasamṛtyuṃjayo mantraḥ sadā japyo hṛdantare / (38.2)
+candrārkaṣoḍaśāṃśena viddhaṃ bhavati kāñcanam /  
+hemārdhaṃ militaṃ tat tu mātṛkāsamatāṃ vrajet // 15.76 //
 
-paśūnāṃ vimukhastatra strīṇāṃ caiva na darśanam / (RA\_15.38.3)
+kuryāt saṃkalikāyogāt vedhaṃ daśaguṇottaram /  
+yathā hemni tathā tāre'pyādibījāni yojayet // 15.77 //
 
-bhasmoddhūlitasarvāṅgo mantradhyānaparāyaṇaḥ / (RA\_15.38.4)
+aṣṭaloha-kanaka-vedha tṛtīyasaṃkalābaddhaṃ ṣaṭśatāṃśena vedhayet /  
+caturguṇena tenaiva sahasrāṃśena kāñcanam // 15.78 //
 
-vatsaraṃ kramate martyastasya siddhirna saṃśayaḥ / (RA\_15.38.5)
+anena kramayogeṇa sapta saṃkalikā yadi /  
+kurute kāñcanaṃ divyamaṣṭau lohāni sundari // 15.79 //
 
-rasabandhana -&gt; bhūmicchidradarśana vaikrāntasattvasaṃyuktaṃ luṅgāmle mardayed rasam / (38.6)
+Weiterverarbeitung des Prod. -> Langlebigkeit, G￶ttlichkeit taṃ punaś cūrṇayitvā tu puṭedbhasma prajāyate /  
+sarvavyādhiharo devi palaike tasya bhakṣite // 15.80 //
 
-tāpayet koṣṇatāpena jalena paripūrayet // (RA\_15.38.7)
+dvipale brāhmamāyuṣyaṃ tripale vaiṣṇavaṃ bhavet /  
+catuḥpale tu rudratvam īśaḥ pañcapale bhavet // 15.81 //
 
-sattvaṃ sūtaṃ ca saṃmiśrya dhamet syād rasabandhanam / (39.1)
+ṣaṭpale bhakṣite devi sadāśivatanurbhavet // 15.82 //
 
-baddhaṃ rasaṃ mukhe kṣiptvā bhūmichidrāṇi paśyati // (39.2)
+vaṅgastambhana sūtakaṃ gandhakaṃ tāraṃ meṣavallīrasena ca /  
+tridinaṃ mardayet tīkṣṇaṃ vaṅgapādena melayet /  
+andhamūṣāgataṃ dhmātaṃ vaṅgaṃ stambhayati kṣaṇāt // 15.83 //
 
-niṣkam ekaṃ ca vaikrāntam aśvamūtreṇa mardayet / (40.1)
+cūrṇitaṃ gandhakaṃ devi markaṭīrasabhāvitam /  
+bhāvayec chatavārāṃs tu jīvabhasma tu gacchati // 15.84 //
 
-dinamekamidaṃ devi mardayitvā mṛto bhavet // (RA\_15.40.2)
+dīpayen mṛnmaye pātre rasena saha saṃyutam /  
+tāpayed ravitāpena markaṭīrasasaṃyutam /  
+gandhakaṃ grasate sūtaḥ piṣṭikā bhavati kṣaṇāt // 15.85 //
 
-caturdinamidaṃ kṛtvā samaṃ sūtaṃ samānayet / (RA\_15.41.1)
+gandhapiṣṭikā tilaparṇīrasenaiva gandhakaṃ bhāvayet priye /  
+sapta vārāṃs tu deveśi chāyāśuṣkaṃ punaḥ punaḥ // 15.86 //
 
-mardanaṃ svedanaṃ caiva pūrvavacchuddhamānasaḥ // (RA\_15.41.2)
+śodhitaṃ pātitaṃ sūtaṃ palaikapramitaṃ priye /  
+mūṣāmadhye vinikṣipya narendrarasasaṃyutam /  
+jārayed vālukāyantre bhāvitaṃ gandhakaṃ punaḥ // 15.87 //
 
-saptadvaṃdvanamekaikaṃ saptāṣṭamapalaṃ bhavet / (RA\_15.42.1)
+truṭitruṭi pradātavyaṃ gandhakaṃ ca punaḥ punaḥ /  
+anena kramayogeṇa jāyate gandhapiṣṭikā // 15.88 //
 
-mardayen mātuluṅgāmlaiḥ catuḥṣaṣṭipuṭaṃ dadet / (RA\_15.42.2)
+gandhapiṣṭikā gandhapāṣāṇacūrṇaṃ tu kanakasya rasena tu /  
+ekīkṛtya tathā khalle mardayitvā yathāvidhi /  
+ātape sthāpayed devi kanakasya rasena tat // 15.89 //
 
-udayāruṇasaṃkāśaḥ sarvalohāni vedhayet // (RA\_15.42.3)
+bhāvayet saptavārāṃs tu strīpuṣpeṇa tu saptadhā /  
+śuddhasūtapalaikaṃ ca kharpare dāpayet tataḥ // 15.90 //
 
-kṛṣṇābhrakasya sattvaṃ ca rasaṃ hemasamaṃ bhavet / (43.1)
+bhāvitaṃ gandhakaṃ dadyānnarapittena saṃyutam /  
+dolayed ravitāpena piṣṭikā bhavati kṣaṇāt // 15.91 //
 
-nikṣipya vajramūṣāyāṃ dhamitvā khoṭatāṃ nayet // (RA\_15.43.2)
+gandhakaṃ sūkṣmacūrṇaṃ tu caṇakāmlena bhairavi /  
+bhāvayet saptavārāṃs tu strīpuṣpena ca saptadhā // 15.92 //
 
-baddhaṃ rasaṃ mukhe kṣiptvā hy ajarāmaratāṃ vrajet // (RA\_15.44)
+drutasūtakamadhye tu karpūraṃ gandhakaṃ samam /  
+dāpayen nikṣipedgoṣṭhe saptāhād gandhapiṣṭikā // 15.93 //
 
-tenaiva bhasma saṃmiśrya kṛṣṇābhrakasamaṃ bhavet / (RA\_15.45.1)
+kaṭukośātakībījaṃ caṇḍālīkandameva ca /  
+stanakṣīreṇa saṃpeṣya piṣṭikāṃ tena lepayet // 15.94 //
 
-eben hergest. Produkt (?) -&gt; bandhana, Verzehr -&gt; koṭivedhirasa śalyāviśalyāmūlasya vāriṇā mardayed dinam // (45.2)
+puṭayed bhūdhare yantre stambhate nātra saṃśayaḥ /  
+hemasampuṭamadhye tu samāvartaṃ tu kārayet // 15.95 //
 
-bhramarāyantramadhyasthaṃ puṭaṃ saptadinaṃ bhavet / (46.1)
+aṣṭamāṃśena tenaiva nāgavedhaṃ pradāpayet /  
+tannāgaṃ jāyate divyaṃ sindūrāruṇasaṃnibham // 15.96 //
 
-tacchuddhaṃ bhasma sevyaṃ syāt guñjāmānaṃ tu maṇḍalam // (46.2)
+tannāgenāṣṭamāṃśena śulvavedhaṃ pradāpayet /  
+ṣoḍaśāṃśena tenaiva tāravedhaṃ pradāpayet // 15.97 //
 
-ekādyaṃ pañcamaṃ madhyaṃ punarekaṃ praśasyate / (RA\_15.47.1)
+tattāraṃ jāyate hema siddhayogeśvarīmatam // 15.98 //
 
-pūrvavadbandhanāddevi koṭivedhī mahārasaḥ // (RA\_15.47.2)
+nāgamāraṇa mit gandhapiṣṭi gandhapiṣṭipalaikaṃ tu nāgapiṣṭipalāṣṭakam /  
+lepayen nāgapattrāṇi chāyāyāṃ śoṣayet tataḥ // 15.99 //
 
-vedha mit kānta raktavarṇamayaskāntaṃ lākṣārasasamaprabham / (48.1)
+āṭarūṣakapiṇḍena nāgapattrāṇi lepayet /  
+āraṇyopalake devi dāpayec ca puṭatrayam // 15.100 //
 
-bhinnaṃ strīraktasaṃkāśaṃ taccūrṇaṃ sūtasaṃyutam / (RA\_15.48.2)
+tannāgaṃ mriyate divyaṃ sindūrāruṇasaṃnibham // 15.101 //
 
-mardayecchāgaraktena dhmātaṃ khoṭo bhavet priye // (RA\_15.48.3)
+Weiterverarbeitung von nāgabhasma -> kanaka tannāgapalamekaṃ tu śulvacūrṇapalāṣṭakam /  
+vāsakasya rasenaiva praharaikaṃ tu mardayet /  
+mārayet pātanāyantre śulvaṃ tanmriyate kṣaṇāt // 15.102 //
 
-sa sūtaḥ śatavedhī tu sarvavyādhiharo bhavet / (RA\_15.49.1)
+ṣoḍaśāṃśena tenaiva tāravedhaṃ pradāpayet /  
+jāyate kanakaṃ divyaṃ devābharaṇam uttamam // 15.103 //
 
-guṭikāṃ dhārayed vaktre jīvedvarṣasahasrakam // (RA\_15.49.2)
+yā kācid gandhapiṣṭī tu ādau nāgaṃ tu mārayet /  
+nāgaṃ tu vedhayecchulvaṃ śulvaṃ tāraṃ tu vedhayet /  
+kanakaṃ jāyate divyaṃ siddhayoga udāhṛtaḥ // 15.104 //
 
-pītavarṇamayaskāntaṃ bhinnaṃ hemasamaprabham / (RA\_15.50.1)
+gandhakaṃ madhusaṃyuktaṃ harabījena marditam /  
+bhūmisthaṃ māsaṣaṭkaṃ tu tāramāyāti kāñcanam // 15.105 //
 
-vedhayet sarvalohāni sparśamātreṇa sundari // (RA\_15.50.2)
+udvartanaṃ tu tenaiva kuṣṭharogasya nāśanam /  
+ghṛtena saha saṃyuktaṃ vraṇarogavināśanam /  
+saṃvatsaraprayogeṇa sahasrāyurbhavennaraḥ // 15.106 //
 
-rasakhoṭa -&gt; schrittweiser vedha bis hin zu Gold lāṅgalī karavīraṃ ca citrakaṃ girikarṇikā / (51.1)
+kramavedha mit mṛtarasa śuddhasūtapalaikaṃ ca palaikaṃ tālakasya ca /  
+ekīkṛtyātha saṃmardya unmattakarasena ca /  
+mārayeccakrayantreṇa bhasmībhavati sūtakam // 15.107 //
 
-strīstanyaṃ ṭaṅkasauvīraṃ mūṣālepaṃ tu kārayet // (RA\_15.51.2)
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati śobhanaḥ /  
+vaṅgaṃ tāraṃ ca śulvaṃ ca kramaśo vedhayed rasaḥ // 15.108 //
 
-capalāddviguṇaṃ sūtaṃ sūtāddviguṇakāñcanam / (RA\_15.52.1)
+śuddhavaṅgapalaikaṃ ca palaikaṃ sūtakasya ca /  
+dvipalaṃ tālakaṃ caiva unmattarasamarditam /  
+mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // 15.109 //
 
-naṣṭapiṣṭaṃ tu tat kuryāt andhamūṣāgataṃ dhamet // (RA\_15.52.2)
+piṣṭī aus haritāla und gandha -> khoṭa tālapiṣṭīpalaikaṃ tu palaikaṃ gandhakasya ca /  
+dve pale śuddhasūtasya dinamekaṃ tu tena vai // 15.110 //
 
-tatra sthito rasendro'yaṃ khoṭo bhavati śobhanaḥ / (RA\_15.53.1)
+ekīkṛtyātha saṃmardya unmattakarasena ca /  
+mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // 15.111 //
 
-śatāṃśaṃ vedhayen nāgaṃ guñjāvarṇas tu jāyate // (RA\_15.53.2)
+piṣṭī aus nāga, sūta und manaḥśilā -> khoṭa śuddhanāgapalaikaṃ ca palaikaṃ sūtakasya ca /  
+paladvayaṃ kunaṭyāś ca sarvamekatra mardayet /  
+mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // 15.112 //
 
-tena nāgaśatāṃśena śulvaṃ raktanibhaṃ bhavet / (RA\_15.54.1)
+piṣṭī aus heman und gandha -> khoṭa hemapiṣṭipalaikaṃ tu palaikaṃ gandhakasya ca /  
+ekīkṛtyātha saṃmardya dhuttūrakarasena ca /  
+mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // 15.113 //
 
-tena śulvaśatāṃśena tāraṃ vidhyati kāñcanam // (RA\_15.54.2)
+kṛṣṇābhrakasya sattvaṃ ca kāntaṃ tīkṣṇaṃ ca hāṭakam /  
+śuddhaśulvaṃ ca tāraṃ ca mākṣikaṃ samabhāgikam /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 15.114 //
 
-capalasya tu ṣaḍbhāgāḥ tārabhāgās tu sapta ca / (55.1)
+Weiterverarbeitung dieses khoṭas -> khoṭa tatkhoṭapalamekaṃ tu palaikaṃ sūtakasya ca /  
+paladvayaṃ kunaṭyāś ca sarvam ekatra mardayet /  
+mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // 15.115 //
 
-aṣṭau kanakabhāgās tu nava bhāgā rasasya tu // (RA\_15.55.2)
+kṛṣṇābhrakapalaikaṃ tu rasakasya palaṃ tathā /  
+sūtakasya palaikaṃ tu sarvamekīkṛtaṃ priye // 15.116 //
 
-triṃśadbhāgā militvā tu bhavanti suravandite // (RA\_15.56)
+unmattakarasenaiva mardayet praharadvayam /  
+mardayed dinamekaṃ tu ṭaṅkaṇena samanvitam // 15.117 //
 
-citrakaṃ karavīraṃ ca lāṅgalī gṛdhraviṭ tathā / (RA\_15.57.1)
+guṭikāṃ kārayed devi chāyāśuṣkāṃ tu kārayet /  
+mahāvahnigataṃ dhmātaṃ khoṭo bhavati sūtakam // 15.118 //
 
-marditaṃ mātuluṅgāmle mūṣālepaṃ tu kārayet // (RA\_15.57.2)
+Weiterverarbeitung dieses khoṭas -> koṭivedhirasa taṃ khoṭaṃ śodhayec chvetakācaṭaṅkaṇayogataḥ /  
+hemnā saha samāvartya sāraṇātrayasāritam // 15.119 //
 
-andhayitvā dhameddevi khoṭo bhavati śobhanaḥ / (RA\_15.58.1)
+sahasrāṃśena tenaiva śulvavedhaṃ pradāpayet /  
+anena kramayogeṇa koṭivedhī bhavedrasaḥ // 15.120 //
 
-tena khoṭaśatāṃśena viddho nāgo'ruṇo bhavet // (RA\_15.58.2)
+bījadvayaṃ palāśasya palamekaṃ tu sūtakam /  
+jambīrāmlena saṃmardya chāyāśuṣkaṃ tu kārayet // 15.121 //
 
-tena nāgena viddhaṃ tu śulvaṃ guñjānibhaṃ bhavet / (RA\_15.59.1)
+tumbī ca meghanādā ca kākajaṅghā ca cūlikā /  
+strīstanyena praliptāyāṃ mūṣāyāṃ ca vinikṣipet // 15.122 //
 
-tena śulvena tāraṃ tu viddhaṃ bhavati kāñcanam // (RA\_15.59.2)
+dhamayet khadirāṅgāraiḥ khoṭo bhavati cākṣayaḥ // 15.123 //
 
-hemābhaṃ capalaṃ devi pādārdhena tu saṃyutam / (60.1)
+rasakhoṭa mit palāśa-ￖl palāśatailaṃ saṃmardya yāvat syād rasapiṣṭikā /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 15.124 //
 
-pādena kanakaṃ dattvā kunaṭyā mardayet kṣaṇam // (RA\_15.60.2)
+vedha nach piṣṭīstambhana pūrvaśuddhena sūtena saha hemnā ca pārvati /  
+golakaṃ kārayet tena mardayitvā drutaṃ kṛtam // 15.125 //
 
-lāṅgalī citrakaṃ caiva strīstanyaṃ karavīrakam / (RA\_15.61.1)
+brahmavṛkṣasya bījāni kārpāsāsthi vibhītakam /  
+yavaciñcā tu vandhyā ca rājikā ca samanvitam // 15.126 //
 
-gṛdhraviṣṭhā tathā sarvaṃ mūṣālepaṃ tu kārayet // (RA\_15.61.2)
+sūkṣmapiṇḍīkṛtaṃ sarvaṃ tena liptvā tu golakam /  
+puṭanaiḥ saptabhirdevi piṣṭikāstambhanaṃ bhavet // 15.127 //
 
-tanmadhye tu sthitaṃ dhmātaṃ khoṭo bhavati śobhanaḥ / (62.1)
+bṛhatpuṭaṃ tato dattvā mūṣāyāṃ tat tu bhāvayet /  
+samāvartaṃ tu taṃ sūtaṃ samahemnā niyojitam /  
+śatāṃśena tu candrārkaṃ vedhayet suravandite // 15.128 //
 
-pūrvoktaṃ vedhayed etaṃ nirbījaṃ kanakaṃ bhavet // (RA\_15.62.2)
+punas tenaiva yogena piṣṭīstambhaṃ tu kārayet /  
+sārayitvā tato hemnā vedhayec ca sahasrakam // 15.129 //
 
-rasabandha sutapte lohapātre ca kṣipec ca palapūrṇakam / (63.1)
+evaṃ lakṣāṇi koṭiṃ ca vedhayet kramayogataḥ /  
+saptasaṃkalikād ūrdhvaṃ kṛtvā vaktre tu golakam /  
+varṣeṇaikena sa bhavet valīpalitavarjitaḥ // 15.130 //
 
-sabījaṃ pāradaṃ kṛtvā capalasya tu vāpayet / (RA\_15.63.2)
+cāṇḍālī rākṣasī caiva kuṇḍagolodbhavo rasaḥ /  
+bījaṃ sūtaṃ ca vaikrāntaṃ mardayet praharatrayam // 15.131 //
 
-lākṣābho badhyate sūto gajeneva mahāgajaḥ / (RA\_15.63.3)
+viśuddhaṃ golakaṃ kṛtvā mūkamūṣāgataṃ puṭet /  
+khoṭas tu jāyate devi sudhmātaḥ khadirāgninā // 15.132 //
 
-śuddhasūtapalaikaṃ tu palaikaṃ gandhakasya ca / (63.4)
+khoṭa aus versch. Stoffen cāṇḍālīrākṣasīpuṣparasamadhvājyaṭaṅkaṇaiḥ /  
+mahārasāṣṭamadhyaikam abhrakaṃ cāpi yojayet // 15.133 //
 
-ekīkṛtyātha saṃmardya dhuttūrasya rasena ca / (RA\_15.63.5)
+nāgaṃ vaṅgaṃ samaṃ sūtaṃ hema tāramathāpi vā /  
+abhrakaṃ drutisattvaṃ vā mardayet praharadvayam // 15.134 //
 
-bhāvayec cakrayogena bhasmībhavati sūtakam // (RA\_15.63.6)
+chāyāśuṣkaṃ tato golaṃ mūkamūṣāgataṃ dhamet /  
+dattvā laghupuṭaṃ devi khoṭo bhavati śobhanaḥ // 15.135 //
 
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati śobhanaḥ / (RA\_15.64.1)
+rambhā vīrā snuhīkṣīraṃ kañcukī yavaciñcikā /  
+vārāhī caiva gorambhā mīnākṣī kākamācikā // 15.136 //
 
-sūtaṃ hema ca nāgaṃ ca candrārkau cāpi vedhayet // (RA\_15.64.2)
+ebhir marditasūtasya punarjanma na vidyate /  
+pūrvavat kramayogeṇa khoṭo bhavati śobhanaḥ // 15.137 //
 
-palaikaṃ śuddhasūtasya karṣaikaṃ gandhakasya ca / (65.1)
+viṣṇukrāntā ca cakrāṅkā balā ca tulasī tathā /  
+mahāsomāhivallī ca sūryāvartaś ca sundari /  
+ebhis tu marditaḥ sūtaḥ pūrvavat khoṭatāṃ vrajet // 15.138 //
 
-mardayet snigdhakhalle tu devadālīrasaplutam / (RA\_15.65.2)
+mukhena grasate grāsaṃ jāraṇā tena sundari /  
+rasonarājikāmūlair marditaṃ varavarṇini /  
+divyauṣadhipuṭaṃ pācyaṃ rasakhoṭasya lakṣaṇam // 15.139 //
 
-mardayet tu karāṅgulyā gandhapiṣṭis tu jāyate // (RA\_15.65.3)
+etatte kathitaṃ guhyaṃ vijñeyaṃ rasavādibhiḥ /  
+matprasādena deveśi tasya siddhirna saṃśayaḥ // 15.140 //
 
-jambīrārdrarasenaiva dinamekaṃ tu mardayet / (RA\_15.66.1)
+snuhīkṣīraṃ sakāñjīkaṃ bījāni kanakasya ca /  
+kañcukī lāṅgalī cendravāruṇī viṣamuṣṭikā /  
+palāśamūlatoyaṃ ca mardayet tena sūtakam // 15.141 //
 
-palāśamūlakvāthena mardayet tridinaṃ tataḥ // (RA\_15.66.2)
+same hemni samaṃ sūtaṃ piṣṭikāṃ kārayed budhaḥ /  
+mahārasān piṣṭikārthaṃ mardayed auṣadhīrasaiḥ // 15.142 //
 
-pañcadrāvakasaṃyuktāṃ vaṭikāṃ kārayet śubhām / (RA\_15.67.1)
+yāmatrayaṃ mardayitvā golakaṃ kārayed budhaḥ /  
+piṣṭikāṃ bandhayitvā tu gandhataile vipācayet // 15.143 //
 
-palāśamūlakalkena vaṭikāṃ tāṃ pralepayet // (RA\_15.67.2)
+andhamūṣāgataṃ golaṃ chāyāśuṣkaṃ tu kārayet /  
+tato laghupuṭaṃ dattvā khadirāgnau tu dhāmayet /  
+khoṭas tu jāyate hemni saha hemnā tu sārayet /  
+akṣīṇo milate hemni samāvartaś ca jāyate // 15.144 //
 
-dhamet khoṭo bhavecchvetaḥ kācaṭaṅkaṇayogataḥ / (RA\_15.68.1)
+bhakṣaṇādeva sūtasya divyadeho bhavennaraḥ /  
+vedhayet sarvalohāni rañjitaḥ kramito rasaḥ // 15.145 //
 
-śodhayet tat prayatnena yāvannirmalatāṃ vrajet // (RA\_15.68.2)
+vedha samāṃśabhakṣaṇaṃ sūtaṃ mardayed oṣadhīrasaiḥ /  
+naṣṭapiṣṭaṃ tu taṃ kṛtvā pūrvayogena dhāmayet // 15.146 //
 
-tatkhoṭaṃ rañjayed devi triguṇaṃ pannagaṃ tataḥ / (RA\_15.69.1)
+khoṭas tu jāyate divyaḥ ṣoḍaśāṃśena vedhayet /  
+baddhaḥ saṃkalikāyogād vidhyed daśaguṇottaram // 15.147 //
 
-śataśo rañjayet paścāt śuddhābhrakakapālinā // (RA\_15.69.2)
+rasapiṣṭikā mṛgadūrvā candravallī pakvā ciñcā tathaiva ca /  
+kokilā karavīraṃ ca bījaṃ conmattakasya ca /  
+kākāṇḍīphalasaṃyuktaṃ mardayet surasundari // 15.148 //
 
-śulve tāre ca khoṭo'yaṃ sahasrāṃśena vedhakaḥ / (RA\_15.70.1)
+samahemni samaṃ sūtaṃ piṣṭikāṃ kārayed budhaḥ // 15.149 //
 
-ghoṣavedha gandhakena hate sūte mṛtalohāni vāhayet // (70.2)
+rasakhoṭa athavā sārayitvā tu samena saha sūtakam /  
+mahārasaṃ piṣṭikārthaṃ mardayed oṣadhīrasaiḥ // 15.150 //
 
-punarhema samāvartya samāṃśaṃ bhakṣaṇaṃ kuru / (RA\_15.71.1)
+yāmatrayaṃ mardayitvā golakaṃ kārayet tataḥ /  
+andhamūṣāgataṃ golaṃ chāyāśuṣkaṃ tu kārayet // 15.151 //
 
-jārite śulvatāre ca ghoṣaṃ vidhyati sūtakaḥ // (RA\_15.71.2)
+tato laghupuṭaṃ dattvā dhmātaḥ khoṭo bhavet priye // 15.152 //
 
-??? rasaṃ hemasamaṃ kṛtvā piṣṭikārdhena gandhakam / (72.1)
+mṛgadūrvātamāsomarasaiḥ sūtakacāraṇam /  
+mūlaistrayāṇāṃ lāṅgalyā rāmaṭhena ca hanyate // 15.153 //
 
-dvipadīrajasā yuktaṃ mardayeṭṭaṅkaṇānvitam // (RA\_15.72.2)
+samena hemnā saṃyuktāṃ piṣṭikāṃ kārayed budhaḥ /  
+atha tārakapiṣṭaṃ ca samasūtena kārayet // 15.154 //
 
-naṣṭapiṣṭaṃ ca tat śulvaṃ dhmātaṃ khoṭo bhavet tataḥ / (73.1)
+pūrvavat kramayogeṇa khoṭo bhavati śobhanaḥ /  
+andhamūṣāgataṃ bhūmau svedayet kariṣāgninā // 15.155 //
 
-sauvīraṃ ṭaṅkaṇaṃ kācaṃ dattvā dattvā tu śodhayet // (73.2)
+ahorātraṃ trirātraṃ vā cūrṇabandho bhavet tataḥ /  
+taccūrṇabandhaḥ kurute vedhaṃ daśaguṇottaram // 15.156 //
 
-akṣīṇo milate hemni samāvartas tu jāyate / (RA\_15.74.1)
+rasakhoṭa śūlinīrasasūtaṃ ca srotoñjanasamanvitam /  
+pūrvavat piṣṭikāyogāt khoṭo bhavati śobhanaḥ // 15.157 //
 
-samāṃśaṃ bhakṣaṇaṃ hemni śuddhasūtena kārayet // (RA\_15.74.2)
+srotoñjanaṃ satagaraṃ piṣṭitrayayutaṃ rasam /  
+dhamayed vahnisaṃkṣiptaṃ sūtakaḥ sarvakarmakṛt // 15.158 //
 
-naṣṭapiṣṭaṃ ca tacchulvaṃ dhmātaṃ khoṭo bhavet tataḥ / (75.1)
+hemābhraṃ caiva tārābhraṃ śulvābhraṃ cābhratīkṣṇakam /  
+vaṅgābhraṃ caiva nāgābhraṃ samasūtena vedhayet // 15.159 //
 
-dvipadīrajasā yuktaṃ mardayet ṭaṅkaṇānvitam // (RA\_15.75.2)
+yathālābhauṣadhīghṛṣṭaṃ mahārasasamanvitam /  
+hemnā tāreṇa śulvena tīkṣṇavaṅgoragaistathā // 15.160 //
 
-candrārkaṣoḍaśāṃśena viddhaṃ bhavati kāñcanam / (RA\_15.76.1)
+ebhir vyastaiḥ samastair vā piṣṭīṃ kṛtvā same samām /  
+mārayet pūrvavidhinā garbhayantre tuṣāgninā // 15.161 //
 
-hemārdhaṃ militaṃ tat tu mātṛkāsamatāṃ vrajet // (RA\_15.76.2)
+samāṃśaṃ sūtakaṃ dattvā vāraṃ vāraṃ punaḥ punaḥ /  
+jāyante vividhāḥ khoṭāḥ kāntabaddho mahārasaḥ // 15.162 //
 
-kuryāt saṃkalikāyogāt vedhaṃ daśaguṇottaram / (RA\_15.77.1)
+bhavet saṃkalikāyogāt vedho daśaguṇottaraḥ // 15.163 //
 
-yathā hemni tathā tāre'pyādibījāni yojayet // (RA\_15.77.2)
+khoṭaḥ poṭastathā bhasma dhūliḥ kalkaś ca pañcamaḥ /  
+ete nigalagolābhyāṃ sarvabandhaphalodayāḥ // 15.164 //
 
-aṣṭaloha-kanaka-vedha tṛtīyasaṃkalābaddhaṃ ṣaṭśatāṃśena vedhayet / (78.1)
+nigalabandha śigrusarjabhavaṃ kṣāraṃ brahmabījāni gugguluḥ /  
+saindhavaṃ dviguṇaṃ dattvā mardayitvā vicakṣaṇaḥ // 15.165 //
 
-caturguṇena tenaiva sahasrāṃśena kāñcanam // (RA\_15.78.2)
+piṣṭikāveṣṭanaṃ kṛtvā kalkenānena sundari /  
+bilvapramāṇaṃ kṛtvā tu mūṣāmatidṛḍhāṃ śubhām // 15.166 //
 
-anena kramayogeṇa sapta saṃkalikā yadi / (RA\_15.79.1)
+ūrdhvādho lavaṇaṃ dattvā mūṣāmadhye rasaṃ kṣipet /  
+mūṣālepaḥ pradātavyo dagdhaśaṅkhādicūrṇakaḥ // 15.167 //
 
-kurute kāñcanaṃ divyamaṣṭau lohāni sundari // (RA\_15.79.2)
+mukhaṃ tasyā dṛḍhaṃ baddhvā loṇamṛttikayā punaḥ /  
+kārayec ca sudhālepaṃ chāyāśuṣkaṃ ca kārayet // 15.168 //
 
-Weiterverarbeitung des Prod. -&gt; Langlebigkeit, G￶ttlichkeit taṃ punaś cūrṇayitvā tu puṭedbhasma prajāyate / (80.1)
+ukto nigalabandho 'yaṃ putrasyāpi na kathyate // 15.169 //
 
-sarvavyādhiharo devi palaike tasya bhakṣite // (RA\_15.80.2)
+tuṣakarṣāgninā bhūmau mṛdusvedaṃ tu kārayet /  
+ahorātrapramāṇena puṭaṃ dattvā prayatnataḥ // 15.170 //
 
-dvipale brāhmamāyuṣyaṃ tripale vaiṣṇavaṃ bhavet / (RA\_15.81.1)
+evaṃ mūṣā maheśāni rasasya khoṭatāṃ nayet /  
+sudhmātaḥ khadirāṅgāraiḥ rasendraḥ khoṭatāṃ vrajet // 15.171 //
 
-catuḥpale tu rudratvam īśaḥ pañcapale bhavet // (RA\_15.81.2)
+sauvīraṃ ṭaṅkaṇaṃ kācaṃ dattvā khoṭaṃ tu śodhayet /  
+akṣīṇo milate hemni samāvartas tu jāyate // 15.172 //
 
-ṣaṭpale bhakṣite devi sadāśivatanurbhavet // (RA\_15.82)
+samāṃśabhakṣaṇaṃ taṃ tu śuddhasūtena kārayet /  
+dhamayet pūrvayogena rasendraṃ khoṭatāṃ nayet // 15.173 //
 
-vaṅgastambhana sūtakaṃ gandhakaṃ tāraṃ meṣavallīrasena ca / (83.1)
+bhavet saṃkalikāyogād vedho daśaguṇottaraḥ // 15.174 //
 
-tridinaṃ mardayet tīkṣṇaṃ vaṅgapādena melayet / (RA\_15.83.2)
+palāśabījaniryāsaṃ kokilonmattavāruṇi /  
+śūlinīrasasaṃyuktaṃ peṣayet saindhavānvitam // 15.175 //
 
-andhamūṣāgataṃ dhmātaṃ vaṅgaṃ stambhayati kṣaṇāt // (83.3)
+piṣṭikāveṣṭanaṃ kṛtvā nigalena tu bandhayet // 15.176 //
 
-cūrṇitaṃ gandhakaṃ devi markaṭīrasabhāvitam / (84.1)
+mūṣāyāṃ nigalo devi lepitaḥ śivaśāsanāt /  
+rasasya pariṇāmāya mahadagnisthito bhavet // 15.177 //
 
-bhāvayec chatavārāṃs tu jīvabhasma tu gacchati // (RA\_15.84.2)
+nigala abhrakasya tu pattreṇa vajrārkakṣīrasindhunā /  
+tāpyena lohakiṭṭena sikatāmṛnmayena ca // 15.178 //
 
-dīpayen mṛnmaye pātre rasena saha saṃyutam / (RA\_15.85.1)
+ebhis tu nigalair baddhaḥ pāradīyo mahārasaḥ /  
+nātikrāmati maryādāṃ velāmiva mahodadhiḥ // 15.179 //
 
-tāpayed ravitāpena markaṭīrasasaṃyutam / (RA\_15.85.2)
+versch. Arten von nigala tailārkakṣīravārāhīlāṅgalyo nigalottamaḥ /  
+kākaviḍ brahmabījāni lāṅgalī nigalo varaḥ // 15.180 //
 
-gandhakaṃ grasate sūtaḥ piṣṭikā bhavati kṣaṇāt // (RA\_15.85.3)
+vākucī brahmabījāni karkaṭāsthīni sundari /  
+sāmudraṃ sāmbaraṃ caiva lavaṇaṃ nigalottamaḥ // 15.181 //
 
-gandhapiṣṭikā tilaparṇīrasenaiva gandhakaṃ bhāvayet priye / (86.1)
+snuhyarkasambhavaṃ kṣīraṃ brahmabījāni kokilā /  
+karakasya tu bījāni lohāṣṭāṃśena mardayet // 15.182 //
 
-sapta vārāṃs tu deveśi chāyāśuṣkaṃ punaḥ punaḥ // (RA\_15.86.2)
+nigalo'nyas tu gojihvāmūlāni strīrajo'paraḥ /  
+vākucī brahmabījāni snuhyarkakṣīrasaindhavam /  
+jvālinī kākaviṣṭhā ca praśasto nigalottamaḥ // 15.183 //
 
-śodhitaṃ pātitaṃ sūtaṃ palaikapramitaṃ priye / (RA\_15.87.1)
+lavaṇaṃ ṭaṅkaṇaṃ kṣāraṃ śilā tālakagandhakam /  
+tathāmlavetasaṃ tāpyaṃ hiṅgulaṃ samabhāgikam /  
+snuhyarkapayasā yuktaṃ peṣayen nigalottamam // 15.184 //
 
-mūṣāmadhye vinikṣipya narendrarasasaṃyutam / (RA\_15.87.2)
+piṣṭikāṃ veṣṭayed eṣāmekena nigalena tu /  
+lohamūṣāgataṃ prāgvat khoṭaṃ kṛtvā tu vedhayet // 15.185 //
 
-jārayed vālukāyantre bhāvitaṃ gandhakaṃ punaḥ // (RA\_15.87.3)
+dvitīyaṃ golakaṃ vakṣye piṣṭikāstambham uttamam // 15.186 //
 
-truṭitruṭi pradātavyaṃ gandhakaṃ ca punaḥ punaḥ / (RA\_15.88.1)
+dvipadīrajamūtrāṇi saindhavābhraṃ ca gugguluḥ /  
+piṣṭīṃ saṃveṣṭya kalkena mṛdā tu punar aṣṭadhā // 15.187 //
 
-anena kramayogeṇa jāyate gandhapiṣṭikā // (RA\_15.88.2)
+tuṣakarṣāgninā bhūmau mṛdusvedaṃ tu kārayet /  
+ahorātraṃ trirātraṃ vā pūrvavat khoṭatāṃ nayet // 15.188 //
 
-gandhapiṣṭikā gandhapāṣāṇacūrṇaṃ tu kanakasya rasena tu / (89.1)
+vākucī brahmabījāni gaganaṃ vimalaṃ maṇim /  
+sauvarcalaṃ saindhavaṃ ca ṭaṅkaṇaṃ gugguluṃ tathā // 15.189 //
 
-ekīkṛtya tathā khalle mardayitvā yathāvidhi / (RA\_15.89.2)
+dvipadīrajasā mūtraṃ suślakṣṇaṃ tac ca mardayet /  
+piṣṭīṃ saṃveṣṭya kalkena pūrvavat khoṭatāṃ nayet // 15.190 //
 
-ātape sthāpayed devi kanakasya rasena tat // (RA\_15.89.3)
+viṣabījaṃ brahmabījaṃ bījāni kanakasya ca /  
+mūlāni yavaciñcāyāḥ lāṅgalī cendravāruṇī // 15.191 //
 
-bhāvayet saptavārāṃs tu strīpuṣpeṇa tu saptadhā / (RA\_15.90.1)
+kokilārkasnuhīkṣīraṃ saindhavābhrakaguggulu /  
+piṣṭīṃ saṃveṣṭya kalkena pūrvavat khoṭatāṃ nayet // 15.192 //
 
-śuddhasūtapalaikaṃ ca kharpare dāpayet tataḥ // (RA\_15.90.2)
+lāṅgalī brahmabījāni viṣṭhā kākasya gugguluḥ /  
+śvetāśvamāramūlāni mūlaṃ kanakavāruṇī // 15.193 //
 
-bhāvitaṃ gandhakaṃ dadyānnarapittena saṃyutam / (RA\_15.91.1)
+tailaṃ saindhavasaṃyuktaṃ mardayet tadvicakṣaṇaḥ /  
+piṣṭīṃ saṃveṣṭya kalkena pūrvavat khoṭatāṃ nayet // 15.194 //
 
-dolayed ravitāpena piṣṭikā bhavati kṣaṇāt // (RA\_15.91.2)
+vākucī brahmabījāni jīrakadvayaguggulu /  
+saindhavābhraṃ kulīrāsthi ṭaṅkaṇaṃ jvālinīrasaḥ // 15.195 //
 
-gandhakaṃ sūkṣmacūrṇaṃ tu caṇakāmlena bhairavi / (92.1)
+piṣṭīṃ saṃveṣṭya kalkena mṛdā tu punar aṣṭadhā /  
+tuṣakarṣāgninā bhūmau mṛdusvedaṃ tu kārayet // 15.196 //
 
-bhāvayet saptavārāṃs tu strīpuṣpena ca saptadhā // (RA\_15.92.2)
+ahorātraṃ trirātraṃ vā rasendraṃ khoṭatāṃ nayet /  
+daśasaṃkalikāyogāt śabdavedhī mahārasaḥ // 15.197 //
 
-drutasūtakamadhye tu karpūraṃ gandhakaṃ samam / (RA\_15.93.1)
+śaṃkarasya dvibhāgaṃ tu pāradasya trayaṃ tathā /  
+piṣṭikāṃ kārayet tena taptakhalle tu kāñjike // 15.198 //
 
-dāpayen nikṣipedgoṣṭhe saptāhād gandhapiṣṭikā // (RA\_15.93.2)
+pūrvavannigalopetaṃ khoṭaṃ kṛtvā tu vedhayet /  
+daśasaṃkalikāyogāt śabdavedhī mahārasaḥ // 15.199 //
 
-kaṭukośātakībījaṃ caṇḍālīkandameva ca / (RA\_15.94.1)
+Herstellung eines bubhukṣitarasas baddhasūtakarājendraśilāgandhakamākṣikaiḥ /  
+kāntapāṣāṇacūrṇena bhūlatābhiḥ samanvitaḥ // 15.200 //
 
-stanakṣīreṇa saṃpeṣya piṣṭikāṃ tena lepayet // (RA\_15.94.2)
+dhmāto mūṣāgataś caiva raso'yaṃ suravandite /  
+rasāṃścoparasān lohān ratnāni ca maṇīṃstathā /  
+prakāśamūṣāgarbhe ca grasate vaḍavānalaḥ // 15.201 //
 
-puṭayed bhūdhare yantre stambhate nātra saṃśayaḥ / (RA\_15.95.1)
+mākṣikaṃ daradaṃ caiva gandhakaṃ ca manaḥśilā /  
+rājāvartaṃ pravālaṃ ca kaṅkuṣṭhaṃ tutthakaṃ tathā // 15.202 //
 
-hemasampuṭamadhye tu samāvartaṃ tu kārayet // (RA\_15.95.2)
+pītaraktagaṇair bhāvyaṃ kaṅguṇītailamiśritam /  
+khoṭaṃ haṇḍikayā pakvaṃ drutaṃ hi nalike kṣipet // 15.203 //
 
-aṣṭamāṃśena tenaiva nāgavedhaṃ pradāpayet / (RA\_15.96.1)
+haṇḍyāṃ tu sikatāṃ dattvā trirātram api dhāmayet // 15.204 //
 
-tannāgaṃ jāyate divyaṃ sindūrāruṇasaṃnibham // (RA\_15.96.2)
+āranālena tat svinnaṃ dolāyāṃ dhṛtameva ca /  
+evaṃ saṃrañjitaḥ sūtaḥ śarīradhanakṛd bhavet // 15.205 //
 
-tannāgenāṣṭamāṃśena śulvavedhaṃ pradāpayet / (RA\_15.97.1)
+udghāṭa udghāṭaḥ paramaḥ proktaḥ sarvakarmahitaḥ paraḥ /  
+chattrī pataṃgī durdrāvī durmelī naiva jāyate /  
+varṇānyatvaṃ ca kurute sphoṭayed varavarṇini // 15.206 //
 
-ṣoḍaśāṃśena tenaiva tāravedhaṃ pradāpayet // (RA\_15.97.2)
-
-tattāraṃ jāyate hema siddhayogeśvarīmatam // (RA\_15.98)
-
-nāgamāraṇa mit gandhapiṣṭi gandhapiṣṭipalaikaṃ tu nāgapiṣṭipalāṣṭakam / (99.1)
-
-lepayen nāgapattrāṇi chāyāyāṃ śoṣayet tataḥ // (RA\_15.99.2)
-
-āṭarūṣakapiṇḍena nāgapattrāṇi lepayet / (RA\_15.100.1)
-
-āraṇyopalake devi dāpayec ca puṭatrayam // (RA\_15.100.2)
-
-tannāgaṃ mriyate divyaṃ sindūrāruṇasaṃnibham // (RA\_15.101)
-
-Weiterverarbeitung von nāgabhasma -&gt; kanaka tannāgapalamekaṃ tu śulvacūrṇapalāṣṭakam / (102.1)
-
-vāsakasya rasenaiva praharaikaṃ tu mardayet / (RA\_15.102.2)
-
-mārayet pātanāyantre śulvaṃ tanmriyate kṣaṇāt // (RA\_15.102.3)
-
-ṣoḍaśāṃśena tenaiva tāravedhaṃ pradāpayet / (RA\_15.103.1)
-
-jāyate kanakaṃ divyaṃ devābharaṇam uttamam // (RA\_15.103.2)
-
-yā kācid gandhapiṣṭī tu ādau nāgaṃ tu mārayet / (104.1)
-
-nāgaṃ tu vedhayecchulvaṃ śulvaṃ tāraṃ tu vedhayet / (104.2)
-
-kanakaṃ jāyate divyaṃ siddhayoga udāhṛtaḥ // (RA\_15.104.3)
-
-gandhakaṃ madhusaṃyuktaṃ harabījena marditam / (105.1)
-
-bhūmisthaṃ māsaṣaṭkaṃ tu tāramāyāti kāñcanam // (RA\_15.105.2)
-
-udvartanaṃ tu tenaiva kuṣṭharogasya nāśanam / (RA\_15.106.1)
-
-ghṛtena saha saṃyuktaṃ vraṇarogavināśanam / (RA\_15.106.2)
-
-saṃvatsaraprayogeṇa sahasrāyurbhavennaraḥ // (RA\_15.106.3)
-
-kramavedha mit mṛtarasa śuddhasūtapalaikaṃ ca palaikaṃ tālakasya ca / (107.1)
-
-ekīkṛtyātha saṃmardya unmattakarasena ca / (RA\_15.107.2)
-
-mārayeccakrayantreṇa bhasmībhavati sūtakam // (RA\_15.107.3)
-
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati śobhanaḥ / (RA\_15.108.1)
-
-vaṅgaṃ tāraṃ ca śulvaṃ ca kramaśo vedhayed rasaḥ // (108.2)
-
-śuddhavaṅgapalaikaṃ ca palaikaṃ sūtakasya ca / (109.1)
-
-dvipalaṃ tālakaṃ caiva unmattarasamarditam / (RA\_15.109.2)
-
-mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // (RA\_15.109.3)
-
-piṣṭī aus haritāla und gandha -&gt; khoṭa tālapiṣṭīpalaikaṃ tu palaikaṃ gandhakasya ca / (110.1)
-
-dve pale śuddhasūtasya dinamekaṃ tu tena vai // (RA\_15.110.2)
-
-ekīkṛtyātha saṃmardya unmattakarasena ca / (RA\_15.111.1)
-
-mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // (RA\_15.111.2)
-
-piṣṭī aus nāga, sūta und manaḥśilā -&gt; khoṭa śuddhanāgapalaikaṃ ca palaikaṃ sūtakasya ca / (112.1)
-
-paladvayaṃ kunaṭyāś ca sarvamekatra mardayet / (RA\_15.112.2)
-
-mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // (RA\_15.112.3)
-
-piṣṭī aus heman und gandha -&gt; khoṭa hemapiṣṭipalaikaṃ tu palaikaṃ gandhakasya ca / (113.1)
-
-ekīkṛtyātha saṃmardya dhuttūrakarasena ca / (RA\_15.113.2)
-
-mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // (RA\_15.113.3)
-
-kṛṣṇābhrakasya sattvaṃ ca kāntaṃ tīkṣṇaṃ ca hāṭakam / (114.1)
-
-śuddhaśulvaṃ ca tāraṃ ca mākṣikaṃ samabhāgikam / (RA\_15.114.2)
-
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (114.3)
-
-Weiterverarbeitung dieses khoṭas -&gt; khoṭa tatkhoṭapalamekaṃ tu palaikaṃ sūtakasya ca / (115.1)
-
-paladvayaṃ kunaṭyāś ca sarvam ekatra mardayet / (RA\_15.115.2)
-
-mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // (RA\_15.115.3)
-
-kṛṣṇābhrakapalaikaṃ tu rasakasya palaṃ tathā / (116.1)
-
-sūtakasya palaikaṃ tu sarvamekīkṛtaṃ priye // (RA\_15.116.2)
-
-unmattakarasenaiva mardayet praharadvayam / (RA\_15.117.1)
-
-mardayed dinamekaṃ tu ṭaṅkaṇena samanvitam // (RA\_15.117.2)
-
-guṭikāṃ kārayed devi chāyāśuṣkāṃ tu kārayet / (RA\_15.118.1)
-
-mahāvahnigataṃ dhmātaṃ khoṭo bhavati sūtakam // (RA\_15.118.2)
-
-Weiterverarbeitung dieses khoṭas -&gt; koṭivedhirasa taṃ khoṭaṃ śodhayec chvetakācaṭaṅkaṇayogataḥ / (119.1)
-
-hemnā saha samāvartya sāraṇātrayasāritam // (RA\_15.119.2)
-
-sahasrāṃśena tenaiva śulvavedhaṃ pradāpayet / (RA\_15.120.1)
-
-anena kramayogeṇa koṭivedhī bhavedrasaḥ // (RA\_15.120.2)
-
-bījadvayaṃ palāśasya palamekaṃ tu sūtakam / (121.1)
-
-jambīrāmlena saṃmardya chāyāśuṣkaṃ tu kārayet // (RA\_15.121.2)
-
-tumbī ca meghanādā ca kākajaṅghā ca cūlikā / (RA\_15.122.1)
-
-strīstanyena praliptāyāṃ mūṣāyāṃ ca vinikṣipet // (122.2)
-
-dhamayet khadirāṅgāraiḥ khoṭo bhavati cākṣayaḥ // (RA\_15.123)
-
-rasakhoṭa mit palāśa-ￖl palāśatailaṃ saṃmardya yāvat syād rasapiṣṭikā / (124.1)
-
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (124.2)
-
-vedha nach piṣṭīstambhana pūrvaśuddhena sūtena saha hemnā ca pārvati / (125.1)
-
-golakaṃ kārayet tena mardayitvā drutaṃ kṛtam // (RA\_15.125.2)
-
-brahmavṛkṣasya bījāni kārpāsāsthi vibhītakam / (RA\_15.126.1)
-
-yavaciñcā tu vandhyā ca rājikā ca samanvitam // (RA\_15.126.2)
-
-sūkṣmapiṇḍīkṛtaṃ sarvaṃ tena liptvā tu golakam / (RA\_15.127.1)
-
-puṭanaiḥ saptabhirdevi piṣṭikāstambhanaṃ bhavet // (127.2)
-
-bṛhatpuṭaṃ tato dattvā mūṣāyāṃ tat tu bhāvayet / (RA\_15.128.1)
-
-samāvartaṃ tu taṃ sūtaṃ samahemnā niyojitam / (RA\_15.128.2)
-
-śatāṃśena tu candrārkaṃ vedhayet suravandite // (RA\_15.128.3)
-
-punas tenaiva yogena piṣṭīstambhaṃ tu kārayet / (129.1)
-
-sārayitvā tato hemnā vedhayec ca sahasrakam // (RA\_15.129.2)
-
-evaṃ lakṣāṇi koṭiṃ ca vedhayet kramayogataḥ / (RA\_15.130.1)
-
-saptasaṃkalikād ūrdhvaṃ kṛtvā vaktre tu golakam / (130.2)
-
-varṣeṇaikena sa bhavet valīpalitavarjitaḥ // (RA\_15.130.3)
-
-cāṇḍālī rākṣasī caiva kuṇḍagolodbhavo rasaḥ / (RA\_15.131.1)
-
-bījaṃ sūtaṃ ca vaikrāntaṃ mardayet praharatrayam // (131.2)
-
-viśuddhaṃ golakaṃ kṛtvā mūkamūṣāgataṃ puṭet / (RA\_15.132.1)
-
-khoṭas tu jāyate devi sudhmātaḥ khadirāgninā // (RA\_15.132.2)
-
-khoṭa aus versch. Stoffen cāṇḍālīrākṣasīpuṣparasamadhvājyaṭaṅkaṇaiḥ / (133.1)
-
-mahārasāṣṭamadhyaikam abhrakaṃ cāpi yojayet // (RA\_15.133.2)
-
-nāgaṃ vaṅgaṃ samaṃ sūtaṃ hema tāramathāpi vā / (RA\_15.134.1)
-
-abhrakaṃ drutisattvaṃ vā mardayet praharadvayam // (134.2)
-
-chāyāśuṣkaṃ tato golaṃ mūkamūṣāgataṃ dhamet / (RA\_15.135.1)
-
-dattvā laghupuṭaṃ devi khoṭo bhavati śobhanaḥ // (RA\_15.135.2)
-
-rambhā vīrā snuhīkṣīraṃ kañcukī yavaciñcikā / (136.1)
-
-vārāhī caiva gorambhā mīnākṣī kākamācikā // (RA\_15.136.2)
-
-ebhir marditasūtasya punarjanma na vidyate / (RA\_15.137.1)
-
-pūrvavat kramayogeṇa khoṭo bhavati śobhanaḥ // (RA\_15.137.2)
-
-viṣṇukrāntā ca cakrāṅkā balā ca tulasī tathā / (138.1)
-
-mahāsomāhivallī ca sūryāvartaś ca sundari / (RA\_15.138.2)
-
-ebhis tu marditaḥ sūtaḥ pūrvavat khoṭatāṃ vrajet // (138.3)
-
-mukhena grasate grāsaṃ jāraṇā tena sundari / (139.1)
-
-rasonarājikāmūlair marditaṃ varavarṇini / (RA\_15.139.2)
-
-divyauṣadhipuṭaṃ pācyaṃ rasakhoṭasya lakṣaṇam // (RA\_15.139.3)
-
-etatte kathitaṃ guhyaṃ vijñeyaṃ rasavādibhiḥ / (RA\_15.140.1)
-
-matprasādena deveśi tasya siddhirna saṃśayaḥ // (RA\_15.140.2)
-
-snuhīkṣīraṃ sakāñjīkaṃ bījāni kanakasya ca / (141.1)
-
-kañcukī lāṅgalī cendravāruṇī viṣamuṣṭikā / (RA\_15.141.2)
-
-palāśamūlatoyaṃ ca mardayet tena sūtakam // (RA\_15.141.3)
-
-same hemni samaṃ sūtaṃ piṣṭikāṃ kārayed budhaḥ / (RA\_15.142.1)
-
-mahārasān piṣṭikārthaṃ mardayed auṣadhīrasaiḥ // (RA\_15.142.2)
-
-yāmatrayaṃ mardayitvā golakaṃ kārayed budhaḥ / (RA\_15.143.1)
-
-piṣṭikāṃ bandhayitvā tu gandhataile vipācayet // (RA\_15.143.2)
-
-andhamūṣāgataṃ golaṃ chāyāśuṣkaṃ tu kārayet / (RA\_15.144.1)
-
-tato laghupuṭaṃ dattvā khadirāgnau tu dhāmayet / (RA\_15.144.2)
-
-khoṭas tu jāyate hemni saha hemnā tu sārayet / (RA\_15.144.3)
-
-akṣīṇo milate hemni samāvartaś ca jāyate // (RA\_15.144.4)
-
-bhakṣaṇādeva sūtasya divyadeho bhavennaraḥ / (RA\_15.145.1)
-
-vedhayet sarvalohāni rañjitaḥ kramito rasaḥ // (RA\_15.145.2)
-
-vedha samāṃśabhakṣaṇaṃ sūtaṃ mardayed oṣadhīrasaiḥ / (146.1)
-
-naṣṭapiṣṭaṃ tu taṃ kṛtvā pūrvayogena dhāmayet // (RA\_15.146.2)
-
-khoṭas tu jāyate divyaḥ ṣoḍaśāṃśena vedhayet / (RA\_15.147.1)
-
-baddhaḥ saṃkalikāyogād vidhyed daśaguṇottaram // (RA\_15.147.2)
-
-rasapiṣṭikā mṛgadūrvā candravallī pakvā ciñcā tathaiva ca / (148.1)
-
-kokilā karavīraṃ ca bījaṃ conmattakasya ca / (RA\_15.148.2)
-
-kākāṇḍīphalasaṃyuktaṃ mardayet surasundari // (RA\_15.148.3)
-
-samahemni samaṃ sūtaṃ piṣṭikāṃ kārayed budhaḥ // (RA\_15.149)
-
-rasakhoṭa athavā sārayitvā tu samena saha sūtakam / (150.1)
-
-mahārasaṃ piṣṭikārthaṃ mardayed oṣadhīrasaiḥ // (RA\_15.150.2)
-
-yāmatrayaṃ mardayitvā golakaṃ kārayet tataḥ / (RA\_15.151.1)
-
-andhamūṣāgataṃ golaṃ chāyāśuṣkaṃ tu kārayet // (RA\_15.151.2)
-
-tato laghupuṭaṃ dattvā dhmātaḥ khoṭo bhavet priye // (RA\_15.152)
-
-mṛgadūrvātamāsomarasaiḥ sūtakacāraṇam / (153.1)
-
-mūlaistrayāṇāṃ lāṅgalyā rāmaṭhena ca hanyate // (RA\_15.153.2)
-
-samena hemnā saṃyuktāṃ piṣṭikāṃ kārayed budhaḥ / (RA\_15.154.1)
-
-atha tārakapiṣṭaṃ ca samasūtena kārayet // (RA\_15.154.2)
-
-pūrvavat kramayogeṇa khoṭo bhavati śobhanaḥ / (RA\_15.155.1)
-
-andhamūṣāgataṃ bhūmau svedayet kariṣāgninā // (RA\_15.155.2)
-
-ahorātraṃ trirātraṃ vā cūrṇabandho bhavet tataḥ / (156.1)
-
-taccūrṇabandhaḥ kurute vedhaṃ daśaguṇottaram // (RA\_15.156.2)
-
-rasakhoṭa śūlinīrasasūtaṃ ca srotoñjanasamanvitam / (157.1)
-
-pūrvavat piṣṭikāyogāt khoṭo bhavati śobhanaḥ // (RA\_15.157.2)
-
-srotoñjanaṃ satagaraṃ piṣṭitrayayutaṃ rasam / (RA\_15.158.1)
-
-dhamayed vahnisaṃkṣiptaṃ sūtakaḥ sarvakarmakṛt // (158.2)
-
-hemābhraṃ caiva tārābhraṃ śulvābhraṃ cābhratīkṣṇakam / (159.1)
-
-vaṅgābhraṃ caiva nāgābhraṃ samasūtena vedhayet // (159.2)
-
-yathālābhauṣadhīghṛṣṭaṃ mahārasasamanvitam / (RA\_15.160.1)
-
-hemnā tāreṇa śulvena tīkṣṇavaṅgoragaistathā // (RA\_15.160.2)
-
-ebhir vyastaiḥ samastair vā piṣṭīṃ kṛtvā same samām / (161.1)
-
-mārayet pūrvavidhinā garbhayantre tuṣāgninā // (RA\_15.161.2)
-
-samāṃśaṃ sūtakaṃ dattvā vāraṃ vāraṃ punaḥ punaḥ / (162.1)
-
-jāyante vividhāḥ khoṭāḥ kāntabaddho mahārasaḥ // (RA\_15.162.2)
-
-bhavet saṃkalikāyogāt vedho daśaguṇottaraḥ // (RA\_15.163)
-
-khoṭaḥ poṭastathā bhasma dhūliḥ kalkaś ca pañcamaḥ / (164.1)
-
-ete nigalagolābhyāṃ sarvabandhaphalodayāḥ // (RA\_15.164.2)
-
-nigalabandha śigrusarjabhavaṃ kṣāraṃ brahmabījāni gugguluḥ / (165.1)
-
-saindhavaṃ dviguṇaṃ dattvā mardayitvā vicakṣaṇaḥ // (165.2)
-
-piṣṭikāveṣṭanaṃ kṛtvā kalkenānena sundari / (RA\_15.166.1)
-
-bilvapramāṇaṃ kṛtvā tu mūṣāmatidṛḍhāṃ śubhām // (RA\_15.166.2)
-
-ūrdhvādho lavaṇaṃ dattvā mūṣāmadhye rasaṃ kṣipet / (167.1)
-
-mūṣālepaḥ pradātavyo dagdhaśaṅkhādicūrṇakaḥ // (RA\_15.167.2)
-
-mukhaṃ tasyā dṛḍhaṃ baddhvā loṇamṛttikayā punaḥ / (168.1)
-
-kārayec ca sudhālepaṃ chāyāśuṣkaṃ ca kārayet // (RA\_15.168.2)
-
-ukto nigalabandho 'yaṃ putrasyāpi na kathyate // (RA\_15.169)
-
-tuṣakarṣāgninā bhūmau mṛdusvedaṃ tu kārayet / (RA\_15.170.1)
-
-ahorātrapramāṇena puṭaṃ dattvā prayatnataḥ // (RA\_15.170.2)
-
-evaṃ mūṣā maheśāni rasasya khoṭatāṃ nayet / (RA\_15.171.1)
-
-sudhmātaḥ khadirāṅgāraiḥ rasendraḥ khoṭatāṃ vrajet // (171.2)
-
-sauvīraṃ ṭaṅkaṇaṃ kācaṃ dattvā khoṭaṃ tu śodhayet / (172.1)
-
-akṣīṇo milate hemni samāvartas tu jāyate // (RA\_15.172.2)
-
-samāṃśabhakṣaṇaṃ taṃ tu śuddhasūtena kārayet / (RA\_15.173.1)
-
-dhamayet pūrvayogena rasendraṃ khoṭatāṃ nayet // (RA\_15.173.2)
-
-bhavet saṃkalikāyogād vedho daśaguṇottaraḥ // (RA\_15.174)
-
-palāśabījaniryāsaṃ kokilonmattavāruṇi / (175.1)
-
-śūlinīrasasaṃyuktaṃ peṣayet saindhavānvitam // (RA\_15.175.2)
-
-piṣṭikāveṣṭanaṃ kṛtvā nigalena tu bandhayet // (RA\_15.176)
-
-mūṣāyāṃ nigalo devi lepitaḥ śivaśāsanāt / (RA\_15.177.1)
-
-rasasya pariṇāmāya mahadagnisthito bhavet // (RA\_15.177.2)
-
-nigala abhrakasya tu pattreṇa vajrārkakṣīrasindhunā / (178.1)
-
-tāpyena lohakiṭṭena sikatāmṛnmayena ca // (RA\_15.178.2)
-
-ebhis tu nigalair baddhaḥ pāradīyo mahārasaḥ / (RA\_15.179.1)
-
-nātikrāmati maryādāṃ velāmiva mahodadhiḥ // (RA\_15.179.2)
-
-versch. Arten von nigala tailārkakṣīravārāhīlāṅgalyo nigalottamaḥ / (180.1)
-
-kākaviḍ brahmabījāni lāṅgalī nigalo varaḥ // (RA\_15.180.2)
-
-vākucī brahmabījāni karkaṭāsthīni sundari / (RA\_15.181.1)
-
-sāmudraṃ sāmbaraṃ caiva lavaṇaṃ nigalottamaḥ // (RA\_15.181.2)
-
-snuhyarkasambhavaṃ kṣīraṃ brahmabījāni kokilā / (182.1)
-
-karakasya tu bījāni lohāṣṭāṃśena mardayet // (RA\_15.182.2)
-
-nigalo'nyas tu gojihvāmūlāni strīrajo'paraḥ / (RA\_15.183.1)
-
-vākucī brahmabījāni snuhyarkakṣīrasaindhavam / (RA\_15.183.2)
-
-jvālinī kākaviṣṭhā ca praśasto nigalottamaḥ // (RA\_15.183.3)
-
-lavaṇaṃ ṭaṅkaṇaṃ kṣāraṃ śilā tālakagandhakam / (184.1)
-
-tathāmlavetasaṃ tāpyaṃ hiṅgulaṃ samabhāgikam / (RA\_15.184.2)
-
-snuhyarkapayasā yuktaṃ peṣayen nigalottamam // (RA\_15.184.3)
-
-piṣṭikāṃ veṣṭayed eṣāmekena nigalena tu / (RA\_15.185.1)
-
-lohamūṣāgataṃ prāgvat khoṭaṃ kṛtvā tu vedhayet // (185.2)
-
-dvitīyaṃ golakaṃ vakṣye piṣṭikāstambham uttamam // (186)
-
-dvipadīrajamūtrāṇi saindhavābhraṃ ca gugguluḥ / (RA\_15.187.1)
-
-piṣṭīṃ saṃveṣṭya kalkena mṛdā tu punar aṣṭadhā // (187.2)
-
-tuṣakarṣāgninā bhūmau mṛdusvedaṃ tu kārayet / (RA\_15.188.1)
-
-ahorātraṃ trirātraṃ vā pūrvavat khoṭatāṃ nayet // (188.2)
-
-vākucī brahmabījāni gaganaṃ vimalaṃ maṇim / (RA\_15.189.1)
-
-sauvarcalaṃ saindhavaṃ ca ṭaṅkaṇaṃ gugguluṃ tathā // (189.2)
-
-dvipadīrajasā mūtraṃ suślakṣṇaṃ tac ca mardayet / (190.1)
-
-piṣṭīṃ saṃveṣṭya kalkena pūrvavat khoṭatāṃ nayet // (190.2)
-
-viṣabījaṃ brahmabījaṃ bījāni kanakasya ca / (191.1)
-
-mūlāni yavaciñcāyāḥ lāṅgalī cendravāruṇī // (RA\_15.191.2)
-
-kokilārkasnuhīkṣīraṃ saindhavābhrakaguggulu / (RA\_15.192.1)
-
-piṣṭīṃ saṃveṣṭya kalkena pūrvavat khoṭatāṃ nayet // (192.2)
-
-lāṅgalī brahmabījāni viṣṭhā kākasya gugguluḥ / (193.1)
-
-śvetāśvamāramūlāni mūlaṃ kanakavāruṇī // (RA\_15.193.2)
-
-tailaṃ saindhavasaṃyuktaṃ mardayet tadvicakṣaṇaḥ / (194.1)
-
-piṣṭīṃ saṃveṣṭya kalkena pūrvavat khoṭatāṃ nayet // (194.2)
-
-vākucī brahmabījāni jīrakadvayaguggulu / (195.1)
-
-saindhavābhraṃ kulīrāsthi ṭaṅkaṇaṃ jvālinīrasaḥ // (195.2)
-
-piṣṭīṃ saṃveṣṭya kalkena mṛdā tu punar aṣṭadhā / (RA\_15.196.1)
-
-tuṣakarṣāgninā bhūmau mṛdusvedaṃ tu kārayet // (RA\_15.196.2)
-
-ahorātraṃ trirātraṃ vā rasendraṃ khoṭatāṃ nayet / (197.1)
-
-daśasaṃkalikāyogāt śabdavedhī mahārasaḥ // (RA\_15.197.2)
-
-śaṃkarasya dvibhāgaṃ tu pāradasya trayaṃ tathā / (198.1)
-
-piṣṭikāṃ kārayet tena taptakhalle tu kāñjike // (RA\_15.198.2)
-
-pūrvavannigalopetaṃ khoṭaṃ kṛtvā tu vedhayet / (RA\_15.199.1)
-
-daśasaṃkalikāyogāt śabdavedhī mahārasaḥ // (RA\_15.199.2)
-
-Herstellung eines bubhukṣitarasas baddhasūtakarājendraśilāgandhakamākṣikaiḥ / (200.1)
-
-kāntapāṣāṇacūrṇena bhūlatābhiḥ samanvitaḥ // (RA\_15.200.2)
-
-dhmāto mūṣāgataś caiva raso'yaṃ suravandite / (RA\_15.201.1)
-
-rasāṃścoparasān lohān ratnāni ca maṇīṃstathā / (RA\_15.201.2)
-
-prakāśamūṣāgarbhe ca grasate vaḍavānalaḥ // (RA\_15.201.3)
-
-mākṣikaṃ daradaṃ caiva gandhakaṃ ca manaḥśilā / (202.1)
-
-rājāvartaṃ pravālaṃ ca kaṅkuṣṭhaṃ tutthakaṃ tathā // (202.2)
-
-pītaraktagaṇair bhāvyaṃ kaṅguṇītailamiśritam / (RA\_15.203.1)
-
-khoṭaṃ haṇḍikayā pakvaṃ drutaṃ hi nalike kṣipet // (203.2)
-
-haṇḍyāṃ tu sikatāṃ dattvā trirātram api dhāmayet // (RA\_15.204)
-
-āranālena tat svinnaṃ dolāyāṃ dhṛtameva ca / (RA\_15.205.1)
-
-evaṃ saṃrañjitaḥ sūtaḥ śarīradhanakṛd bhavet // (RA\_15.205.2)
-
-udghāṭa udghāṭaḥ paramaḥ proktaḥ sarvakarmahitaḥ paraḥ / (206.1)
-
-chattrī pataṃgī durdrāvī durmelī naiva jāyate / (RA\_15.206.2)
-
-varṇānyatvaṃ ca kurute sphoṭayed varavarṇini // (RA\_15.206.3)
-
-bandham evaṃ drutaṃ kṛtvā kurute vajrajāraṇam / (RA\_15.207.1)
-
-tan mam ācakṣva deveśi kimanyac chrotum icchasi // (207.2)
+bandham evaṃ drutaṃ kṛtvā kurute vajrajāraṇam /  
+tan mam ācakṣva deveśi kimanyac chrotum icchasi // 15.207 //
 
 ## 16
 
-śrīdevyuvāca / (1.2)
+śrīdevyuvāca /
 
-baddhasya rasarājasya kathaṃ drāvaṇamīśvara / (RA\_16.1.3)
+baddhasya rasarājasya kathaṃ drāvaṇamīśvara /  
+vajrādijāraṇaṃ cāpi kathamājñāpaya prabho // 16.1 //
 
-vajrādijāraṇaṃ cāpi kathamājñāpaya prabho // (RA\_16.1.4)
+śrībhairava uvāca /
 
-śrībhairava uvāca / (2.1)
+pāradadrāvaṇa taṃ khoṭaṃ sūkṣmacūrṇaṃ tu strīrajobhis tu bhāvayet // 16.2 //
 
-pāradadrāvaṇa taṃ khoṭaṃ sūkṣmacūrṇaṃ tu strīrajobhis tu bhāvayet // (2.2)
+punarnavā ca mīnākṣī rambhākandaḥ striyorajaḥ /  
+maṇimanthaṃ śilādhātuṃ sarvamekatra peṣayet // 16.3 //
 
-punarnavā ca mīnākṣī rambhākandaḥ striyorajaḥ / (RA\_16.3.1)
+kalkenānena saṃchannamāroṭarasasaṃyutam /  
+taṃ rasaṃ bhūrjapattre tu baddhvā poṭalikāṃ tataḥ // 16.4 //
 
-maṇimanthaṃ śilādhātuṃ sarvamekatra peṣayet // (RA\_16.3.2)
+dolāyantre sureśāni svedayed divasatrayam /  
+anena kramayogeṇa mṛtaḥ sūto bhaveddrutaḥ // 16.5 //
 
-kalkenānena saṃchannamāroṭarasasaṃyutam / (RA\_16.4.1)
+rasadrāvaṇa und -jāraṇa ārdrakaṃ mūlakaṃ śuṇṭhī laśunaṃ hiṅgu mākṣikam /  
+trikṣāraṃ pañcalavaṇaṃ kāṅkṣī kāsīsagandhakam /  
+amlavargasamāyuktaṃ golakaṃ kārayet priye // 16.6 //
 
-taṃ rasaṃ bhūrjapattre tu baddhvā poṭalikāṃ tataḥ // (RA\_16.4.2)
+tasya madhyagatā piṣṭī dolāyāṃ svedanena tu /  
+dravate nātra saṃdeho drutaṃ jārayate rasam // 16.7 //
 
-dolāyantre sureśāni svedayed divasatrayam / (RA\_16.5.1)
+baddhaṃ mahārasaṃ devi drāvayet pādayogataḥ /  
+drutapāde tato deyaṃ drāvayitvā punardravet // 16.8 //
 
-anena kramayogeṇa mṛtaḥ sūto bhaveddrutaḥ // (RA\_16.5.2)
+evaṃ baddhaṃ drutaṃ kṛtvā samadvitriguṇādikam /  
+tasmin drute jāraṇā ca kartavyā karmavedibhiḥ // 16.9 //
 
-rasadrāvaṇa und -jāraṇa ārdrakaṃ mūlakaṃ śuṇṭhī laśunaṃ hiṅgu mākṣikam / (6.1)
+sūtajāraṇa kukkuṭīkandamārjārī uccaṭāpīśvarī tathā /  
+kṣīrakañcukayā yuktaṃ sveditaṃ ca drutaṃ rasam // 16.10 //
 
-trikṣāraṃ pañcalavaṇaṃ kāṅkṣī kāsīsagandhakam / (RA\_16.6.2)
+drutaṃ dolādisaṃbhinnaṃ kukkuṭyādyair dinatrayam /  
+ārdrakādyair drutaṃ caiva tatsūtaṃ svedyatāṃ vrajet // 16.11 //
 
-amlavargasamāyuktaṃ golakaṃ kārayet priye // (RA\_16.6.3)
+vajraṃ drutaṃ yathā sūtaṃ jārayetsuravandite /  
+īśvarastasya vijñeyo devadevo jagadguruḥ // 16.12 //
 
-tasya madhyagatā piṣṭī dolāyāṃ svedanena tu / (RA\_16.7.1)
+vidhāya khoṭaṃ yat kiṃcit mṛtakotthāpite rase /  
+ṣaḍguṇaṃ hema jāryaṃ tu sārayet sāraṇātrayam // 16.13 //
 
-dravate nātra saṃdeho drutaṃ jārayate rasam // (RA\_16.7.2)
+koṭyaṃśena tu tenaiva śulvavedhaṃ pradāpayet /  
+jāyate kanakaṃ divyaṃ devābharaṇabhūṣaṇam // 16.14 //
 
-baddhaṃ mahārasaṃ devi drāvayet pādayogataḥ / (RA\_16.8.1)
+punas tat tu rasendrasya vajraratnāni jārayet /  
+prakāśamūṣāgarbhe ca haṭhāgnau jarate kṣaṇāt // 16.15 //
 
-drutapāde tato deyaṃ drāvayitvā punardravet // (RA\_16.8.2)
+drāvaṇa von Juwelen uccaṭāmīnanayanāsarpākṣīraktacitrakaiḥ /  
+etaiḥ ratnaṃ dravatyāśu nīlamāṇikyamauktikam // 16.16 //
 
-evaṃ baddhaṃ drutaṃ kṛtvā samadvitriguṇādikam / (RA\_16.9.1)
+sūtajāraṇa viṣṇukrāntā ca cakrāṅkā kumārī yavaciñcikā /  
+vajrāṇi padmarāgāś ca rājāvartādisasyakam /  
+oṣadhīnāṃ dravaṃ dattvā tapte sūte vinikṣipet // 16.17 //
 
-tasmin drute jāraṇā ca kartavyā karmavedibhiḥ // (RA\_16.9.2)
+paścādratnāni deyāni dravanti salilaṃ yathā // 16.18 //
 
-sūtajāraṇa kukkuṭīkandamārjārī uccaṭāpīśvarī tathā / (10.1)
+dolāyāṃ svedayed devi viḍayogena jārayet /  
+prakāśamūṣāgarbhe ca haṭhāgnau jārayet kṣaṇāt // 16.19 //
 
-kṣīrakañcukayā yuktaṃ sveditaṃ ca drutaṃ rasam // (RA\_16.10.2)
+khoṭajāraṇa śaṅkhenaivārkadugdhena puṭena śatavāpitam /  
+tadbījaṃ kṣārasaṃyuktam amlavargeṇa bhāvayet // 16.20 //
 
-drutaṃ dolādisaṃbhinnaṃ kukkuṭyādyair dinatrayam / (RA\_16.11.1)
+viḍahiṅgulasaṃyuktarājāvartapravālakaiḥ /  
+gandhakaḥ śilayā yuktaḥ khoṭānāṃ jāraṇe hitaḥ // 16.21 //
 
-ārdrakādyair drutaṃ caiva tatsūtaṃ svedyatāṃ vrajet // (11.2)
+baddhahemajāraṇa mūṣālepādisaṃyogāt baddhahemno hi jāraṇam /  
+tat kṣepāj jāyate devi viḍayogena jāraṇam // 16.22 //
 
-vajraṃ drutaṃ yathā sūtaṃ jārayetsuravandite / (RA\_16.12.1)
+paścād dhema pradātavyaṃ ṣaṭtriṃśāṃśadraveṇa ca // 16.23 //
 
-īśvarastasya vijñeyo devadevo jagadguruḥ // (RA\_16.12.2)
+tato vai sūtarājasya jāyate raśmimaṇḍalam /  
+tiryagūrdhvam adhovyāpitejaḥpuñjena pūritam // 16.24 //
 
-vidhāya khoṭaṃ yat kiṃcit mṛtakotthāpite rase / (13.1)
+itthaṃ śuddho bhavet sūtaḥ cintāmaṇiriva svayam /  
+sadevaiḥ pūjyate siddhaiḥ dvitīya iva śaṃkaraḥ // 16.25 //
 
-ṣaḍguṇaṃ hema jāryaṃ tu sārayet sāraṇātrayam // (RA\_16.13.2)
+lokānugrahakartā ca bhuktimuktipradāyakaḥ /  
+jārayec ca mahānīlaṃ tattvasaṃkhyākrameṇa tu // 16.26 //
 
-koṭyaṃśena tu tenaiva śulvavedhaṃ pradāpayet / (RA\_16.14.1)
+bhramate dakṣiṇāvartas tadāsau khecaro rasaḥ /  
+vedhayet sarvalohāni bhārasaṃkhyāni pārvati // 16.27 //
 
-jāyate kanakaṃ divyaṃ devābharaṇabhūṣaṇam // (RA\_16.14.2)
+kāpālirañjana evaṃ jīrṇasya sūtasya śṛṇu kāpālirañjanam // 16.28 //
 
-punas tat tu rasendrasya vajraratnāni jārayet / (RA\_16.15.1)
+śulvapattrapalaikaṃ tu palārdhaṃ gandhakasya ca /  
+ṭaṅkaṇaṃ karṣamekaṃ tu karṣaikāṃ rasakajjalīm // 16.29 //
 
-prakāśamūṣāgarbhe ca haṭhāgnau jarate kṣaṇāt // (RA\_16.15.2)
+mākṣikaṃ karṣamekaṃ tu sarvamekatra kārayet /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 16.30 //
 
-drāvaṇa von Juwelen uccaṭāmīnanayanāsarpākṣīraktacitrakaiḥ / (16.1)
+Weiterverarbeitung: Transformation in Gold (kāpālikayoga) taṃ khoṭaṃ sūkṣmacūrṇaṃ tu caṇakāmlena mardayet /  
+āraṇyagomayenaiva puṭān dadyāccaturdaśa // 16.31 //
 
-etaiḥ ratnaṃ dravatyāśu nīlamāṇikyamauktikam // (RA\_16.16.2)
+indragopakasaṃkāśaṃ jāyate nātra saṃśayaḥ // 16.32 //
 
-sūtajāraṇa viṣṇukrāntā ca cakrāṅkā kumārī yavaciñcikā / (17.1)
+taccūrṇaṃ madhunā yuktaṃ śuddhatāraṃ tu rañjayet /  
+rañjayet trīṇi vārāṇi śobhanaṃ hema jāyate // 16.33 //
 
-vajrāṇi padmarāgāś ca rājāvartādisasyakam / (RA\_16.17.2)
+eṣa kāpāliko yogaḥ sarvalohāni rañjayet /  
+rañjayed baddhasūtaṃ ca vajrabandhaṃ ca rañjayet // 16.34 //
 
-oṣadhīnāṃ dravaṃ dattvā tapte sūte vinikṣipet // (RA\_16.17.3)
+rañjana nach verschiedenen Methoden āracūrṇapalaikaṃ vā mṛtanāgapalaṃ tu vā /  
+vaṅgābhrakapalaikaṃ vā tīkṣṇacūrṇapalaṃ tu vā // 16.35 //
 
-paścādratnāni deyāni dravanti salilaṃ yathā // (RA\_16.18)
+triśulvaṃ nāgavaṅgau vā ekaikāṃśasamanvitam /  
+triśulvaṃ gairikaikaikamathavā tīkṣṇamākṣikam // 16.36 //
 
-dolāyāṃ svedayed devi viḍayogena jārayet / (RA\_16.19.1)
+athavā tīkṣṇabhāgau dvau trayo ghoṣā navoragāḥ /  
+tāmrasya nava bhāgāḥ syur ārabhāgacatuṣṭayam // 16.37 //
 
-prakāśamūṣāgarbhe ca haṭhāgnau jārayet kṣaṇāt // (RA\_16.19.2)
+athavā devadeveśi mākṣikasya paladvayam /  
+mayūragrīvatutthaikaṃ mṛtanāgapalaṃ tathā // 16.38 //
 
-khoṭajāraṇa śaṅkhenaivārkadugdhena puṭena śatavāpitam / (20.1)
+athavā vaṅganāgāṃśamekaikaṃ suravandite /  
+tīkṣṇadvayaṃ triśulvaṃ ca hematāpyacatuṣṭayam // 16.39 //
 
-tadbījaṃ kṣārasaṃyuktam amlavargeṇa bhāvayet // (RA\_16.20.2)
+yadvā vimalavaikrāntavaṅganāgāni rītikā /  
+saśulvāpyathavā hema vimalaṃ ca bhujaṃgamaḥ // 16.40 //
 
-viḍahiṅgulasaṃyuktarājāvartapravālakaiḥ / (RA\_16.21.1)
+eṣāmanyatamaṃ devi pūrvakalpasamanvitam /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 16.41 //
 
-gandhakaḥ śilayā yuktaḥ khoṭānāṃ jāraṇe hitaḥ // (RA\_16.21.2)
+puṭayet pūrvayogena rañjayet pūrvayogataḥ // 16.42 //
 
-baddhahemajāraṇa mūṣālepādisaṃyogāt baddhahemno hi jāraṇam / (22.1)
+nāgaśulvaṃ tathā tīkṣṇaṃ kāpālikramam uttamam /  
+tenaiva rañjayet tāraṃ saptavāraṃ punaḥ punaḥ // 16.43 //
 
-tat kṣepāj jāyate devi viḍayogena jāraṇam // (RA\_16.22.2)
+tenaiva rañjayed dhema saptavāraṃ punaḥ punaḥ /  
+pakvabījamidaṃ śreṣṭhaṃ sarvakarmasu yojayet // 16.44 //
 
-paścād dhema pradātavyaṃ ṣaṭtriṃśāṃśadraveṇa ca // (RA\_16.23)
+tārarañjana vaṅgatīkṣṇaṃ kapālī ca śulvaṃ tāraṃ tu rañjayet /  
+rañjayet sarvalohāni yāvat kuṅkumasaṃnibham // 16.45 //
 
-tato vai sūtarājasya jāyate raśmimaṇḍalam / (24.1)
+vaikrāntanāgakāpālī śuddhatāraṃ tu rañjayet /  
+rañjayet saha hemnā tu bhavet kuṅkumasannibham // 16.46 //
 
-tiryagūrdhvam adhovyāpitejaḥpuñjena pūritam // (RA\_16.24.2)
+hemarañjana raktatailaniṣiktaṃ tu lohasaṃkrāntināśanam /  
+ārakāpālicūrṇaṃ tu śuddhatāraṃ tu rañjayet // 16.47 //
 
-itthaṃ śuddho bhavet sūtaḥ cintāmaṇiriva svayam / (RA\_16.25.1)
+vimalena ca nāgena kāpālī parameśvarī /  
+rañjayet sarvalohāni tāraṃ hema viśeṣataḥ // 16.48 //
 
-sadevaiḥ pūjyate siddhaiḥ dvitīya iva śaṃkaraḥ // (RA\_16.25.2)
+rañjayet trīṇi vārāṇi jāyate hema śobhanam /  
+tenaiva rañjayed dhema saptavāraṃ punaḥ punaḥ // 16.49 //
 
-lokānugrahakartā ca bhuktimuktipradāyakaḥ / (RA\_16.26.1)
+hemarañjana lavaṇodaniṣiktaṃ tu lohasaṃkrāntināśanam /  
+vaṅganāgaṃ tathā kāntaṃ śulvaṃ tīkṣṇaṃ ca mākṣikam // 16.50 //
 
-jārayec ca mahānīlaṃ tattvasaṃkhyākrameṇa tu // (RA\_16.26.2)
+ravināgakapālī tu śuddhatāraṃ tu rañjayet /  
+rañjayet trīṇi vārāṇi tārāriṣṭaṃ tu jāyate /  
+tenaiva rañjayed dhema saptavārāṇi pārvati // 16.51 //
 
-bhramate dakṣiṇāvartas tadāsau khecaro rasaḥ / (RA\_16.27.1)
+raktavarganiṣiktaṃ ca lohasaṃkrāntināśanam /  
+vaṅganāgaṃ tathā śulvaṃ kapālī suravandite // 16.52 //
 
-vedhayet sarvalohāni bhārasaṃkhyāni pārvati // (RA\_16.27.2)
+guḍena nīlakācena tutthāmlalavaṇena ca /  
+viṣapittāmlapiṣṭena hanyāt saṃkrāntikālikām // 16.53 //
 
-kāpālirañjana evaṃ jīrṇasya sūtasya śṛṇu kāpālirañjanam // (28)
+gairikaṃ gandhakaṃ sūtaṃ tilatailena peṣayet /  
+lepayet tārapatrāṇi dattvā śulvakapālikām // 16.54 //
 
-śulvapattrapalaikaṃ tu palārdhaṃ gandhakasya ca / (RA\_16.29.1)
+ūrdhvādhas tv andhamūṣāyāṃ śubhraṃ hemadalaṃ bhavet // 16.55 //
 
-ṭaṅkaṇaṃ karṣamekaṃ tu karṣaikāṃ rasakajjalīm // (RA\_16.29.2)
+bhāgaikaṃ haritālasya bhāgaikaṃ gairikasya ca /  
+mākṣikakalkabhāgaikaṃ catvāro golakasya ca /  
+andhamūṣāgataṃ dhmātaṃ hema rañjayati kṣaṇāt // 16.56 //
 
-mākṣikaṃ karṣamekaṃ tu sarvamekatra kārayet / (RA\_16.30.1)
+anena kramayogeṇa caturvāraṃ tu rañjayet /  
+pakvabījamidaṃ śreṣṭhaṃ bālārkasadṛśaprabham // 16.57 //
 
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (RA\_16.30.2)
+tena varṇadvayotkarṣaḥ ṣoḍaśāṃśena jāyate // 16.58 //
 
-Weiterverarbeitung: Transformation in Gold (kāpālikayoga) taṃ khoṭaṃ sūkṣmacūrṇaṃ tu caṇakāmlena mardayet / (31.1)
+raktataile niṣiktaṃ ca lohasaṃkrāntināśanam /  
+rasakasya tu kāpālī candrārkaṃ tu śatāṃśataḥ /  
+andhamūṣāgataṃ dhmātaṃ śobhanaṃ hema jāyate // 16.59 //
 
-āraṇyagomayenaiva puṭān dadyāccaturdaśa // (RA\_16.31.2)
+Herstellung eines khoṭas, rañjana śuddhanāgapalaikaṃ tu karṣaikaṃ drutasūtakam /  
+sārayet sāraṇāyantre khoṭo bhavati sūtakaḥ // 16.60 //
 
-indragopakasaṃkāśaṃ jāyate nātra saṃśayaḥ // (RA\_16.32)
+khoṭasya palamekaṃ tu mākṣikasya palaṃ tathā /  
+ekīkṛtyātha saṃmardya kanakasya rasena ca /  
+pācayen mṛnmaye pātre bhavet kuṅkumasannibham // 16.61 //
 
-taccūrṇaṃ madhunā yuktaṃ śuddhatāraṃ tu rañjayet / (RA\_16.33.1)
+pūrvakalkena saṃyuktaṃ khoṭaṃ kurvīta pūrvataḥ /  
+etat kāpālikāyogāccūrṇamamlena mardayet // 16.62 //
 
-rañjayet trīṇi vārāṇi śobhanaṃ hema jāyate // (RA\_16.33.2)
+puṭayet pūrvayogena rañjayet pūrvayogataḥ // 16.63 //
 
-eṣa kāpāliko yogaḥ sarvalohāni rañjayet / (RA\_16.34.1)
+yena kena rasaṃ baddhvā hemagandhaśiloragaiḥ /  
+krameṇa veṣṭitaṃ dhmātaṃ śatavārāṇi vedhayet // 16.64 //
 
-rañjayed baddhasūtaṃ ca vajrabandhaṃ ca rañjayet // (34.2)
+ādau tu baddhasūtaṃ ca vaṅgaṃ tāraṃ manaḥśilā /  
+krameṇa veṣṭayet dhmātaṃ śatavedhī na saṃśayaḥ // 16.65 //
 
-rañjana nach verschiedenen Methoden āracūrṇapalaikaṃ vā mṛtanāgapalaṃ tu vā / (35.1)
+anena kurute tāraṃ kanakena tu kāñcanam // 16.66 //
 
-vaṅgābhrakapalaikaṃ vā tīkṣṇacūrṇapalaṃ tu vā // (RA\_16.35.2)
+sūto mṛto hanti samena vaṅgaṃ tenaiva hanyād dviguṇaṃ ca tāram /  
+tāraṃ catuḥṣaṣṭiraviṃ karoti hemāpi tadvat phaṇihemayogāt // 16.67 //
 
-triśulvaṃ nāgavaṅgau vā ekaikāṃśasamanvitam / (RA\_16.36.1)
+Herstellung von koṭivedhirasa (?) mṛtarasapalamekaṃ pañcanāgaṃ ca dadyāt kanakapalavimiśraṃ dhmātasūtāvaśeṣam /  
+punar api śatavārānevameva krameṇa bhavati ca rasarājaḥ koṭivedhī krameṇa // 16.68 //
 
-triśulvaṃ gairikaikaikamathavā tīkṣṇamākṣikam // (RA\_16.36.2)
+mṛtasūtapalaikaṃ tu dve pale daradasya ca /  
+catuḥpalaṃ gandhakasya kaṅkuṣṭhasya palatrayam /  
+śilāyāḥ pañcakaṃ caiva gopittena tu mardayet // 16.69 //
 
-athavā tīkṣṇabhāgau dvau trayo ghoṣā navoragāḥ / (RA\_16.37.1)
+palaikanāgapatrāṇi tena kalkena lepayet /  
+mārayet puṭayogena nāgo'yaṃ mriyate kṣaṇāt // 16.70 //
 
-tāmrasya nava bhāgāḥ syur ārabhāgacatuṣṭayam // (RA\_16.37.2)
+vaṭikāṃ kārayetpaścāt ṣaṣṭiṃ trīṇi śatāni ca /  
+ekaikāṃ vaṭikāṃ paścādgopittena tu mardayet // 16.71 //
 
-athavā devadeveśi mākṣikasya paladvayam / (RA\_16.38.1)
+anena kramayogeṇa śataṃ dadyāt puṭāni ca /  
+nāgo'yaṃ jāyate devi sindūrāruṇasaṃnibhaḥ // 16.72 //
 
-mayūragrīvatutthaikaṃ mṛtanāgapalaṃ tathā // (RA\_16.38.2)
+śatāṃśena ca tenaiva tāre vedhaṃ pradāpayet /  
+tattāraṃ jāyate devi devābharaṇam uttamam // 16.73 //
 
-athavā vaṅganāgāṃśamekaikaṃ suravandite / (RA\_16.39.1)
+mṛtanāgapalaikaṃ tu hemapattraṃ tu tatsamam /  
+mārayet puṭayogena mriyate hema tatkṣaṇāt // 16.74 //
 
-tīkṣṇadvayaṃ triśulvaṃ ca hematāpyacatuṣṭayam // (RA\_16.39.2)
+tadbhasma nāgaikayutaṃ hemapattraṃ tu tatsamam /  
+mārayet puṭayogena mriyate hema tatkṣaṇāt // 16.75 //
 
-yadvā vimalavaikrāntavaṅganāgāni rītikā / (RA\_16.40.1)
+anena kramayogeṇa trīṇi vārāṇi kārayet /  
+sahasrāṃśena tenaiva tāraṃ vedhaṃ pradāpayet // 16.76 //
 
-saśulvāpyathavā hema vimalaṃ ca bhujaṃgamaḥ // (RA\_16.40.2)
+sukhasādhyaprayogena tattāraṃ kanakaṃ bhavet /  
+kalkavedha kalkavedhamato vakṣye sukhasādhyaṃ sureśvari // 16.77 //
 
-eṣāmanyatamaṃ devi pūrvakalpasamanvitam / (RA\_16.41.1)
+palāśanimbabilvākṣakārpāsakaṭutumbinī /  
+kaṅguṇīkaṭutailaṃ ca ekaikaṃ rasamārakam // 16.78 //
 
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (RA\_16.41.2)
+same hemni samaṃ sūtaṃ tāraṃ tāmramathāpi vā /  
+mahārasāṣṭamadhye tu catvāra uparasās tathā // 16.79 //
 
-puṭayet pūrvayogena rañjayet pūrvayogataḥ // (RA\_16.42)
+phalāmlakāñjikair madhyaniraṅgāre tu khallayet /  
+taptāyase'thavā lohamuṣṭinā mṛduvahninā // 16.80 //
 
-nāgaśulvaṃ tathā tīkṣṇaṃ kāpālikramam uttamam / (43.1)
+prāguktavālukāyantre tailaṃ dattvā vicakṣaṇaḥ /  
+mardayet pakṣamekaṃ tu divārātramatandritaḥ // 16.81 //
 
-tenaiva rañjayet tāraṃ saptavāraṃ punaḥ punaḥ // (RA\_16.43.2)
+tatkalkaṃ jāyate śreṣṭhaṃ dharmakāmārthamokṣadam /  
+vedhayed aṣṭalohāni devānām api durlabham // 16.82 //
 
-tenaiva rañjayed dhema saptavāraṃ punaḥ punaḥ / (RA\_16.44.1)
+nāśayet sakalān rogān palaikena na saṃśayaḥ /  
+trikaṭutriphalāyuktaṃ madhvājyena tu bhakṣayet // 16.83 //
 
-pakvabījamidaṃ śreṣṭhaṃ sarvakarmasu yojayet // (RA\_16.44.2)
+hemnā tu baddhaṃ guñjaikaṃ tāreṇa dve sureśvari /  
+tāmreṇa guñjātritayaṃ varṣāt syād ajarāmaraḥ // 16.84 //
 
-tārarañjana vaṅgatīkṣṇaṃ kapālī ca śulvaṃ tāraṃ tu rañjayet / (45.1)
+sevante candravadanāḥ sarvābharaṇabhūṣitāḥ /  
+triphalābījamadhvājyaṃ nasyaṃ kṛtvā niśāsu ca // 16.85 //
 
-rañjayet sarvalohāni yāvat kuṅkumasaṃnibham // (RA\_16.45.2)
+rasaṃ tu bhakṣayet prātarajīrṇaṃ naiva jāyate /  
+gandhakaṃ pānamālepaṃ kaṅkuṣṭhaṃ bhakṣayed budhaḥ // 16.86 //
 
-vaikrāntanāgakāpālī śuddhatāraṃ tu rañjayet / (RA\_16.46.1)
+palena bhakṣayet sūtaṃ surāsuranamaskṛtam /  
+taptahemanibhākāro bālārkasadṛśaprabhaḥ // 16.87 //
 
-rañjayet saha hemnā tu bhavet kuṅkumasannibham // (RA\_16.46.2)
+vedhayet sarvalohāni chede dāhe na saṃśayaḥ /  
+baddhā tu saṃkalābandhair vaṭikā khecarī bhavet // 16.88 //
 
-hemarañjana raktatailaniṣiktaṃ tu lohasaṃkrāntināśanam / (47.1)
+mahālatāḥ kākajaṅghā ca bṛhatī śarapuṅkhājaśṛṅgike /  
+śivā śakralatā kanyā saptaitās tu mahālatāḥ // 16.89 //
 
-ārakāpālicūrṇaṃ tu śuddhatāraṃ tu rañjayet // (RA\_16.47.2)
+guhyād guhyaṃ samākhyātaṃ vātārisnehasaṃyutam /  
+same hemni samaṃ sūtaṃ tāre tāmre 'thavā priye // 16.90 //
 
-vimalena ca nāgena kāpālī parameśvarī / (RA\_16.48.1)
+mahārasāṣṭamadhyaikaṃ dadyāttūparasāṃstathā /  
+mardayet khallapāṣāṇe yāvanniścetanaṃ bhavet // 16.91 //
 
-rañjayet sarvalohāni tāraṃ hema viśeṣataḥ // (RA\_16.48.2)
+svedayed āranālena mardayet pūrvakalkavat /  
+tac ca lohasya dehasya tattatkarmasu yojayet // 16.92 //
 
-rañjayet trīṇi vārāṇi jāyate hema śobhanam / (RA\_16.49.1)
+hemābhrakasya caikaikaṃ sūtakasya dvayaṃ tathā /  
+tārābhrakasya caikaikaṃ sūtakasya dvayaṃ tathā // 16.93 //
 
-tenaiva rañjayed dhema saptavāraṃ punaḥ punaḥ // (RA\_16.49.2)
+piṣṭikāṃ kārayet tena nigalena ca bandhayet /  
+puṭeṣu piṣṭikābandho golena nigalena ca // 16.94 //
 
-hemarañjana lavaṇodaniṣiktaṃ tu lohasaṃkrāntināśanam / (50.1)
+punar anyaṃ pravakṣyāmi cūrṇabandhaṃ sureśvari // 16.95 //
 
-vaṅganāgaṃ tathā kāntaṃ śulvaṃ tīkṣṇaṃ ca mākṣikam // (50.2)
+piṣṭikāṃ ṭaṅkaṇaṃ dattvā dvipadīrasamarditam /  
+naṣṭapiṣṭaṃ ca śuṣkaṃ tat dhāmayitvā puṭe pacet // 16.96 //
 
-ravināgakapālī tu śuddhatāraṃ tu rañjayet / (RA\_16.51.1)
+veṣṭayed devadeveśi golena nigalena ca /  
+tuṣakarṣāgninā bhūmau mṛdusvedaṃ tu kārayet // 16.97 //
 
-rañjayet trīṇi vārāṇi tārāriṣṭaṃ tu jāyate / (RA\_16.51.2)
+ahorātraṃ trirātraṃ vā cūrṇaṃ bhavati śobhanam /  
+baddhasaṃkalikābhāvāt bhaveddvedhā tu vedhakam // 16.98 //
 
-tenaiva rañjayed dhema saptavārāṇi pārvati // (RA\_16.51.3)
+punar anyaṃ pravakṣyāmi paṭṭabandhaṃ sudurlabham // 16.99 //
 
-raktavarganiṣiktaṃ ca lohasaṃkrāntināśanam / (52.1)
+kāsīsaṃ ṭaṅkaṇaṃ kṣāraṃ saindhavaṃ gandhamabhrakam /  
+sūtakaṃ mātuluṅgena marditaṃ yāmamātrakam // 16.100 //
 
-vaṅganāgaṃ tathā śulvaṃ kapālī suravandite // (RA\_16.52.2)
+vaṅgatārābhrarasakasnukkṣīrakṛtagolakam /  
+veṣṭayed bhūrjapattreṇa vastrasūtreṇa veṣṭayet // 16.101 //
 
-guḍena nīlakācena tutthāmlalavaṇena ca / (RA\_16.53.1)
+ūrdhvādho gomayaṃ dattvā bhūmadhye svedayet tataḥ /  
+mardanaṃ svedanaṃ kuryāttrivārānevameva ca // 16.102 //
 
-viṣapittāmlapiṣṭena hanyāt saṃkrāntikālikām // (RA\_16.53.2)
+lepayed deśadharmāc ca mardayed guḍakāñjikaiḥ /  
+dhattūrarasaliptāyāṃ mūṣāyāṃ saṃniveśayet // 16.103 //
 
-gairikaṃ gandhakaṃ sūtaṃ tilatailena peṣayet / (54.1)
+baddhvā mūṣāmukhaṃ devi saṃdhilepaṃ tu kārayet /  
+loṇamadhye kṣipenmūṣāṃ bṛhanmūṣāṃ ca bāhyataḥ // 16.104 //
 
-lepayet tārapatrāṇi dattvā śulvakapālikām // (RA\_16.54.2)
+mukhaṃ tasyāś ca mūṣāyā baddhvā loṇamṛdā tataḥ /  
+tuṣakarṣāgninā bhūmau mṛdusvedaṃ tu kārayet // 16.105 //
 
-ūrdhvādhas tv andhamūṣāyāṃ śubhraṃ hemadalaṃ bhavet // (RA\_16.55)
+ahorātraṃ trirātraṃ vā citradharmā bhavanti te /  
+anenaiva prakāreṇa saptavāraṃ tu kārayet // 16.106 //
 
-bhāgaikaṃ haritālasya bhāgaikaṃ gairikasya ca / (56.1)
+antarbahiś ca baddhāste dharmaśuddhā bhavanti te // 16.107 //
 
-mākṣikakalkabhāgaikaṃ catvāro golakasya ca / (RA\_16.56.2)
+gandhakena hataṃ sūtaṃ kāṅkṣīkāsīsasaindhavam /  
+snuhyarkaṃ ṭaṅkaṇaṃ guñjā ravikṣīreṇa marditā /  
+purāṇakā bhavantyāśu dharmakāmārthamokṣadāḥ // 16.108 //
 
-andhamūṣāgataṃ dhmātaṃ hema rañjayati kṣaṇāt // (RA\_16.56.3)
+pañcabhāgaṃ tu śulvasya dvibhāgaṃ kuñjarasya ca /  
+kārayed daladharmāṃś ca lepayet pūrvayogataḥ // 16.109 //
 
-anena kramayogeṇa caturvāraṃ tu rañjayet / (RA\_16.57.1)
-
-pakvabījamidaṃ śreṣṭhaṃ bālārkasadṛśaprabham // (RA\_16.57.2)
-
-tena varṇadvayotkarṣaḥ ṣoḍaśāṃśena jāyate // (RA\_16.58)
-
-raktataile niṣiktaṃ ca lohasaṃkrāntināśanam / (RA\_16.59.1)
-
-rasakasya tu kāpālī candrārkaṃ tu śatāṃśataḥ / (59.2)
-
-andhamūṣāgataṃ dhmātaṃ śobhanaṃ hema jāyate // (RA\_16.59.3)
-
-Herstellung eines khoṭas, rañjana śuddhanāgapalaikaṃ tu karṣaikaṃ drutasūtakam / (60.1)
-
-sārayet sāraṇāyantre khoṭo bhavati sūtakaḥ // (RA\_16.60.2)
-
-khoṭasya palamekaṃ tu mākṣikasya palaṃ tathā / (RA\_16.61.1)
-
-ekīkṛtyātha saṃmardya kanakasya rasena ca / (RA\_16.61.2)
-
-pācayen mṛnmaye pātre bhavet kuṅkumasannibham // (RA\_16.61.3)
-
-pūrvakalkena saṃyuktaṃ khoṭaṃ kurvīta pūrvataḥ / (RA\_16.62.1)
-
-etat kāpālikāyogāccūrṇamamlena mardayet // (RA\_16.62.2)
-
-puṭayet pūrvayogena rañjayet pūrvayogataḥ // (RA\_16.63)
-
-yena kena rasaṃ baddhvā hemagandhaśiloragaiḥ / (64.1)
-
-krameṇa veṣṭitaṃ dhmātaṃ śatavārāṇi vedhayet // (RA\_16.64.2)
-
-ādau tu baddhasūtaṃ ca vaṅgaṃ tāraṃ manaḥśilā / (RA\_16.65.1)
-
-krameṇa veṣṭayet dhmātaṃ śatavedhī na saṃśayaḥ // (RA\_16.65.2)
-
-anena kurute tāraṃ kanakena tu kāñcanam // (RA\_16.66)
-
-sūto mṛto hanti samena vaṅgaṃ tenaiva hanyād dviguṇaṃ ca tāram / (67.1)
-
-tāraṃ catuḥṣaṣṭiraviṃ karoti hemāpi tadvat phaṇihemayogāt // (67.2)
-
-Herstellung von koṭivedhirasa (?) mṛtarasapalamekaṃ pañcanāgaṃ ca dadyāt kanakapalavimiśraṃ dhmātasūtāvaśeṣam / (68.1)
-
-punar api śatavārānevameva krameṇa bhavati ca rasarājaḥ koṭivedhī krameṇa // (68.2)
-
-mṛtasūtapalaikaṃ tu dve pale daradasya ca / (69.1)
-
-catuḥpalaṃ gandhakasya kaṅkuṣṭhasya palatrayam / (RA\_16.69.2)
-
-śilāyāḥ pañcakaṃ caiva gopittena tu mardayet // (RA\_16.69.3)
-
-palaikanāgapatrāṇi tena kalkena lepayet / (RA\_16.70.1)
-
-mārayet puṭayogena nāgo'yaṃ mriyate kṣaṇāt // (RA\_16.70.2)
-
-vaṭikāṃ kārayetpaścāt ṣaṣṭiṃ trīṇi śatāni ca / (RA\_16.71.1)
-
-ekaikāṃ vaṭikāṃ paścādgopittena tu mardayet // (RA\_16.71.2)
-
-anena kramayogeṇa śataṃ dadyāt puṭāni ca / (RA\_16.72.1)
-
-nāgo'yaṃ jāyate devi sindūrāruṇasaṃnibhaḥ // (RA\_16.72.2)
-
-śatāṃśena ca tenaiva tāre vedhaṃ pradāpayet / (RA\_16.73.1)
-
-tattāraṃ jāyate devi devābharaṇam uttamam // (RA\_16.73.2)
-
-mṛtanāgapalaikaṃ tu hemapattraṃ tu tatsamam / (RA\_16.74.1)
-
-mārayet puṭayogena mriyate hema tatkṣaṇāt // (RA\_16.74.2)
-
-tadbhasma nāgaikayutaṃ hemapattraṃ tu tatsamam / (RA\_16.75.1)
-
-mārayet puṭayogena mriyate hema tatkṣaṇāt // (RA\_16.75.2)
-
-anena kramayogeṇa trīṇi vārāṇi kārayet / (RA\_16.76.1)
-
-sahasrāṃśena tenaiva tāraṃ vedhaṃ pradāpayet // (RA\_16.76.2)
-
-sukhasādhyaprayogena tattāraṃ kanakaṃ bhavet / (RA\_16.77.1)
-
-kalkavedha kalkavedhamato vakṣye sukhasādhyaṃ sureśvari // (77.2)
-
-palāśanimbabilvākṣakārpāsakaṭutumbinī / (RA\_16.78.1)
-
-kaṅguṇīkaṭutailaṃ ca ekaikaṃ rasamārakam // (RA\_16.78.2)
-
-same hemni samaṃ sūtaṃ tāraṃ tāmramathāpi vā / (RA\_16.79.1)
-
-mahārasāṣṭamadhye tu catvāra uparasās tathā // (RA\_16.79.2)
-
-phalāmlakāñjikair madhyaniraṅgāre tu khallayet / (RA\_16.80.1)
-
-taptāyase'thavā lohamuṣṭinā mṛduvahninā // (RA\_16.80.2)
-
-prāguktavālukāyantre tailaṃ dattvā vicakṣaṇaḥ / (RA\_16.81.1)
-
-mardayet pakṣamekaṃ tu divārātramatandritaḥ // (RA\_16.81.2)
-
-tatkalkaṃ jāyate śreṣṭhaṃ dharmakāmārthamokṣadam / (RA\_16.82.1)
-
-vedhayed aṣṭalohāni devānām api durlabham // (RA\_16.82.2)
-
-nāśayet sakalān rogān palaikena na saṃśayaḥ / (RA\_16.83.1)
-
-trikaṭutriphalāyuktaṃ madhvājyena tu bhakṣayet // (RA\_16.83.2)
-
-hemnā tu baddhaṃ guñjaikaṃ tāreṇa dve sureśvari / (RA\_16.84.1)
-
-tāmreṇa guñjātritayaṃ varṣāt syād ajarāmaraḥ // (RA\_16.84.2)
-
-sevante candravadanāḥ sarvābharaṇabhūṣitāḥ / (RA\_16.85.1)
-
-triphalābījamadhvājyaṃ nasyaṃ kṛtvā niśāsu ca // (85.2)
-
-rasaṃ tu bhakṣayet prātarajīrṇaṃ naiva jāyate / (RA\_16.86.1)
-
-gandhakaṃ pānamālepaṃ kaṅkuṣṭhaṃ bhakṣayed budhaḥ // (86.2)
-
-palena bhakṣayet sūtaṃ surāsuranamaskṛtam / (87.1)
-
-taptahemanibhākāro bālārkasadṛśaprabhaḥ // (RA\_16.87.2)
-
-vedhayet sarvalohāni chede dāhe na saṃśayaḥ / (RA\_16.88.1)
-
-baddhā tu saṃkalābandhair vaṭikā khecarī bhavet // (RA\_16.88.2)
-
-mahālatāḥ kākajaṅghā ca bṛhatī śarapuṅkhājaśṛṅgike / (89.1)
-
-śivā śakralatā kanyā saptaitās tu mahālatāḥ // (RA\_16.89.2)
-
-guhyād guhyaṃ samākhyātaṃ vātārisnehasaṃyutam / (90.1)
-
-same hemni samaṃ sūtaṃ tāre tāmre 'thavā priye // (RA\_16.90.2)
-
-mahārasāṣṭamadhyaikaṃ dadyāttūparasāṃstathā / (RA\_16.91.1)
-
-mardayet khallapāṣāṇe yāvanniścetanaṃ bhavet // (RA\_16.91.2)
-
-svedayed āranālena mardayet pūrvakalkavat / (RA\_16.92.1)
-
-tac ca lohasya dehasya tattatkarmasu yojayet // (RA\_16.92.2)
-
-hemābhrakasya caikaikaṃ sūtakasya dvayaṃ tathā / (93.1)
-
-tārābhrakasya caikaikaṃ sūtakasya dvayaṃ tathā // (RA\_16.93.2)
-
-piṣṭikāṃ kārayet tena nigalena ca bandhayet / (RA\_16.94.1)
-
-puṭeṣu piṣṭikābandho golena nigalena ca // (RA\_16.94.2)
-
-punar anyaṃ pravakṣyāmi cūrṇabandhaṃ sureśvari // (95)
-
-piṣṭikāṃ ṭaṅkaṇaṃ dattvā dvipadīrasamarditam / (RA\_16.96.1)
-
-naṣṭapiṣṭaṃ ca śuṣkaṃ tat dhāmayitvā puṭe pacet // (RA\_16.96.2)
-
-veṣṭayed devadeveśi golena nigalena ca / (RA\_16.97.1)
-
-tuṣakarṣāgninā bhūmau mṛdusvedaṃ tu kārayet // (RA\_16.97.2)
-
-ahorātraṃ trirātraṃ vā cūrṇaṃ bhavati śobhanam / (RA\_16.98.1)
-
-baddhasaṃkalikābhāvāt bhaveddvedhā tu vedhakam // (RA\_16.98.2)
-
-punar anyaṃ pravakṣyāmi paṭṭabandhaṃ sudurlabham // (99)
-
-kāsīsaṃ ṭaṅkaṇaṃ kṣāraṃ saindhavaṃ gandhamabhrakam / (100.1)
-
-sūtakaṃ mātuluṅgena marditaṃ yāmamātrakam // (RA\_16.100.2)
-
-vaṅgatārābhrarasakasnukkṣīrakṛtagolakam / (RA\_16.101.1)
-
-veṣṭayed bhūrjapattreṇa vastrasūtreṇa veṣṭayet // (101.2)
-
-ūrdhvādho gomayaṃ dattvā bhūmadhye svedayet tataḥ / (102.1)
-
-mardanaṃ svedanaṃ kuryāttrivārānevameva ca // (RA\_16.102.2)
-
-lepayed deśadharmāc ca mardayed guḍakāñjikaiḥ / (RA\_16.103.1)
-
-dhattūrarasaliptāyāṃ mūṣāyāṃ saṃniveśayet // (RA\_16.103.2)
-
-baddhvā mūṣāmukhaṃ devi saṃdhilepaṃ tu kārayet / (RA\_16.104.1)
-
-loṇamadhye kṣipenmūṣāṃ bṛhanmūṣāṃ ca bāhyataḥ // (RA\_16.104.2)
-
-mukhaṃ tasyāś ca mūṣāyā baddhvā loṇamṛdā tataḥ / (RA\_16.105.1)
-
-tuṣakarṣāgninā bhūmau mṛdusvedaṃ tu kārayet // (RA\_16.105.2)
-
-ahorātraṃ trirātraṃ vā citradharmā bhavanti te / (RA\_16.106.1)
-
-anenaiva prakāreṇa saptavāraṃ tu kārayet // (RA\_16.106.2)
-
-antarbahiś ca baddhāste dharmaśuddhā bhavanti te // (RA\_16.107)
-
-gandhakena hataṃ sūtaṃ kāṅkṣīkāsīsasaindhavam / (108.1)
-
-snuhyarkaṃ ṭaṅkaṇaṃ guñjā ravikṣīreṇa marditā / (RA\_16.108.2)
-
-purāṇakā bhavantyāśu dharmakāmārthamokṣadāḥ // (RA\_16.108.3)
-
-pañcabhāgaṃ tu śulvasya dvibhāgaṃ kuñjarasya ca / (109.1)
-
-kārayed daladharmāṃś ca lepayet pūrvayogataḥ // (RA\_16.109.2)
-
-rasendro rañjati hy evaṃ kartavyaṃ sāraṇādikam / (RA\_16.110.1)
-
-tan mam ācakṣva deveśi kim anyac chrotum icchasi // (110.2)
+rasendro rañjati hy evaṃ kartavyaṃ sāraṇādikam /  
+tan mam ācakṣva deveśi kim anyac chrotum icchasi // 16.110 //
 
 ## 17
 
-śrīdevyuvāca / (1.1)
+śrīdevyuvāca /
 
-drāvaṇaṃ rañjanaṃ caiva pāradasya śrutaṃ mayā / (RA\_17.1.2)
+drāvaṇaṃ rañjanaṃ caiva pāradasya śrutaṃ mayā /  
+sāraṇaṃ krāmaṇaṃ caiva kramādākhyātumarhasi // 17.1 //
 
-sāraṇaṃ krāmaṇaṃ caiva kramādākhyātumarhasi // (RA\_17.1.3)
+śrībhairava uvāca /
 
-śrībhairava uvāca / (2.1)
+Herstellung eines vedhakas mit versch. sāraṇa-Prozeduren mūṣāṃ tu gostanīṃ kṛtvā dhattūrakusumākṛtim /  
+tadardhaṃ pūrayet tailaṃ rañjitaṃ ca rasaṃ kṣipet // 17.2 //
 
-Herstellung eines vedhakas mit versch. sāraṇa-Prozeduren mūṣāṃ tu gostanīṃ kṛtvā dhattūrakusumākṛtim / (2.2)
+tuṣakarṣāgninā bāhye mūṣāyās tu pradāpayet /  
+viṃśāṃśanāgasaṃyuktaṃ samāvartaṃ ca khoṭakam /  
+dīrghasaṃdaṃśanenaiva prakṣipet sāritaṃ bhavet // 17.3 //
 
-tadardhaṃ pūrayet tailaṃ rañjitaṃ ca rasaṃ kṣipet // (RA\_17.2.3)
+dviguṇena tato hemnā jāyate pratisāritam /  
+tatastriguṇahemnā tu jāyate cānusāritam // 17.4 //
 
-tuṣakarṣāgninā bāhye mūṣāyās tu pradāpayet / (RA\_17.3.1)
+jārayed viḍayogena prāgvaccātha punaḥ punaḥ /  
+anena vidhinā devi bhaveddvedhā tu vedhakaḥ // 17.5 //
 
-viṃśāṃśanāgasaṃyuktaṃ samāvartaṃ ca khoṭakam / (RA\_17.3.2)
+pāradakrāmaṇa bhūlatāśoṇitaśilāviṣaṭaṅkaṇapāradam /  
+tāpyaṃ strīstanyasampiṣṭaṃ krāmaṇaṃ kṣepalepayoḥ // 17.6 //
 
-dīrghasaṃdaṃśanenaiva prakṣipet sāritaṃ bhavet // (RA\_17.3.3)
+krāmaṇa indragopo viṣaṃ kāntaṃ daradaṃ rudhiraṃ tathā /  
+rasakaṃ tilatailaṃ ca krāmaṇaṃ kṣepalepayoḥ // 17.7 //
 
-dviguṇena tato hemnā jāyate pratisāritam / (RA\_17.4.1)
+krāmaṇa bhūlatā mākṣikaśilā ṭaṅkaṇaṃ rudhiraṃ viṣam /  
+kākaviṣṭhā stanakṣīraṃ mahiṣīkarṇayormalaḥ /  
+rāmaṭhaṃ ca maheśāni krāmaṇaṃ kṣepalepayoḥ // 17.8 //
 
-tatastriguṇahemnā tu jāyate cānusāritam // (RA\_17.4.2)
+krāmaṇa bhūlatā lāṅgalī śṛṅgī kākaviṣṭhā ca śailajam /  
+viṣṇukrāntā madhūcchiṣṭaṃ rudhiraṃ dvipadīrajaḥ // 17.9 //
 
-jārayed viḍayogena prāgvaccātha punaḥ punaḥ / (RA\_17.5.1)
+surasā brahmasomā ca gṛdhrakarṇī ca lakṣaṇā /  
+karṇagaṃ mahiṣasyāpi krāmaṇaṃ kṣepalepayoḥ // 17.10 //
 
-anena vidhinā devi bhaveddvedhā tu vedhakaḥ // (RA\_17.5.2)
+rasakrāmaṇa gaṇḍolaviṣabhekāsyamahiṣākṣimalaṃ tathā /  
+rudhireṇa samāyuktaṃ rasasaṃkrāmaṇaṃ param // 17.11 //
 
-pāradakrāmaṇa bhūlatāśoṇitaśilāviṣaṭaṅkaṇapāradam / (RA\_17.6.1)
+rasakrāmaṇa viṣaṃ surendragopaś ca rocanā guggulustathā /  
+strīstanyaṃ caiva tair yukto lohe tu kramate rasaḥ // 17.12 //
 
-tāpyaṃ strīstanyasampiṣṭaṃ krāmaṇaṃ kṣepalepayoḥ // (RA\_17.6.2)
+rasakrāmaṇa śrīkhaṇḍanimbaniryāsastrīstanyaviṣaṭaṅkaṇaiḥ /  
+goghṛtena samāyukto lohe tu kramate rasaḥ // 17.13 //
 
-krāmaṇa indragopo viṣaṃ kāntaṃ daradaṃ rudhiraṃ tathā / (7.1)
+rasakrāmaṇa arivargahatau vaṅganāgau dvau krāmaṇaṃ param // 17.14 //
 
-rasakaṃ tilatailaṃ ca krāmaṇaṃ kṣepalepayoḥ // (RA\_17.7.2)
+mātṛvāhaḥ kulīraś ca śaṅkhābhyantarajo malaḥ /  
+tathā kapitthaniryāso rasasaṃkrāmaṇaṃ param // 17.15 //
 
-krāmaṇa bhūlatā mākṣikaśilā ṭaṅkaṇaṃ rudhiraṃ viṣam / (8.1)
+krāmaṇaṃ rasarājasya vedhakāle pradāpayet /  
+krāmaṇaṃ yo na jānāti śramastasya nirarthakaḥ // 17.16 //
 
-kākaviṣṭhā stanakṣīraṃ mahiṣīkarṇayormalaḥ / (RA\_17.8.2)
+ataḥ paraṃ pravakṣyāmi hematāradalāni tu // 17.17 //
 
-rāmaṭhaṃ ca maheśāni krāmaṇaṃ kṣepalepayoḥ // (RA\_17.8.3)
+nāgaṃ sūtaṃ samaṃ ghṛṣṭaṃ gandhadvādaśasaṃyutam /  
+dhattūrakarase ghṛṣṭā guṭikā caṇakākṛtiḥ // 17.18 //
 
-krāmaṇa bhūlatā lāṅgalī śṛṅgī kākaviṣṭhā ca śailajam / (9.1)
+tārasya bhāgāś catvāraḥ śulvabhāgāstrayastathā /  
+samyag āvartya deveśi guṭikaikāṃ tu nikṣipet // 17.19 //
 
-viṣṇukrāntā madhūcchiṣṭaṃ rudhiraṃ dvipadīrajaḥ // (RA\_17.9.2)
+anena kramayogeṇa tāre tāmraṃ tu vāhayet /  
+yāvat tu jāyate raktaṃ tāraṃ caiva na saṃśayaḥ // 17.20 //
 
-surasā brahmasomā ca gṛdhrakarṇī ca lakṣaṇā / (RA\_17.10.1)
+asya bhāgadvayaṃ grāhyaṃ tārasya bhāgapañcakam /  
+hemabhāgaikasaṃyuktaṃ drutaṃ hemāṣṭakaṃ bhavet // 17.21 //
 
-karṇagaṃ mahiṣasyāpi krāmaṇaṃ kṣepalepayoḥ // (RA\_17.10.2)
+gandhakena hataṃ śulvaṃ daradena samanvitam /  
+ārdrakaṃ mūlakaṃ śuṇṭhī laśunaṃ hiṅgu mākṣikam // 17.22 //
 
-rasakrāmaṇa gaṇḍolaviṣabhekāsyamahiṣākṣimalaṃ tathā / (11.1)
+mardayen mātuluṅgena nāgapattrāṇi lepayet /  
+puṭena mriyate nāgaḥ sindūrāruṇasaṃnibhaḥ // 17.23 //
 
-rudhireṇa samāyuktaṃ rasasaṃkrāmaṇaṃ param // (RA\_17.11.2)
+tat tāre triguṇe vyūḍhaṃ nirbījaṃ kanakaṃ bhavet // 17.24 //
 
-rasakrāmaṇa viṣaṃ surendragopaś ca rocanā guggulustathā / (12.1)
+silver:: rañjana:: black gandhapāṣāṇadaradatīkṣṇakharparasūtakaiḥ /  
+bhāgavṛddhaiḥ samadhvājyaiḥ pañcamāṃśena lepayet // 17.25 //
 
-strīstanyaṃ caiva tair yukto lohe tu kramate rasaḥ // (12.2)
+puṭanāc chuṣkapuṭanāt dvidhā tārasya kṛṣṇatā // 17.26 //
 
-rasakrāmaṇa śrīkhaṇḍanimbaniryāsastrīstanyaviṣaṭaṅkaṇaiḥ / (13.1)
+pītagandhakapālāśaniryāsena pralepitam /  
+puṭatrayapradānena rajataṃ kāñcanaṃ bhavet // 17.27 //
 
-goghṛtena samāyukto lohe tu kramate rasaḥ // (RA\_17.13.2)
+silver:: rañjana:: removing whiteness pītakṛṣṇāruṇagaṇaṃ yathālābhaṃ sucūrṇitam /  
+gosarpirbhāvitaṃ tāre vāpena śvetanāśanam // 17.28 //
 
-rasakrāmaṇa arivargahatau vaṅganāgau dvau krāmaṇaṃ param // (14)
+raktapītāsitagaṇaṃ chāgakṣīreṇa bhūyasā /  
+saptāhaṃ sthāpayet tāre niṣekād raktivardhanam // 17.29 //
 
-mātṛvāhaḥ kulīraś ca śaṅkhābhyantarajo malaḥ / (RA\_17.15.1)
+yadā vāpaniṣekābhyāṃ mārjāranayanaprabham /  
+tattāraṃ dalasamproktaṃ melanaṃ paramaṃ matam // 17.30 //
 
-tathā kapitthaniryāso rasasaṃkrāmaṇaṃ param // (RA\_17.15.2)
+śulvasya kāṃsyakṛṣṇaṃ tu rasakena tu rañjayet /  
+dvau bhāgau tasya śulvasya tārasyaikaṃ ca melayet // 17.31 //
 
-krāmaṇaṃ rasarājasya vedhakāle pradāpayet / (16.1)
+tadā tasya rasendrasya melanaṃ paramaṃ matam /  
+vedhayet śuddhasūtena śatāṃśena sureśvari // 17.32 //
 
-krāmaṇaṃ yo na jānāti śramastasya nirarthakaḥ // (RA\_17.16.2)
+hemamākṣikalavaṇaṃ peṣayen madhusarpiṣā /  
+kuṅkumābhaṃ bhavedyāvat tena nāgapuṭe pacet // 17.33 //
 
-ataḥ paraṃ pravakṣyāmi hematāradalāni tu // (17)
+samaṃ śulvaṃ tato deyaṃ tacchulvaṃ tārapattrake /  
+trivāraṃ śodhayed dattvā śuddhaṃ hemadalaṃ bhavet // 17.34 //
 
-nāgaṃ sūtaṃ samaṃ ghṛṣṭaṃ gandhadvādaśasaṃyutam / (18.1)
+vaṅgaṃ nāgaṃ tathā tīkṣṇaṃ śulvaṃ tāraṃ ca pañcakam /  
+trivāraṃ śodhayed dattvā śuddhaṃ hemadalaṃ bhavet // 17.35 //
 
-dhattūrakarase ghṛṣṭā guṭikā caṇakākṛtiḥ // (RA\_17.18.2)
+tālakaṃ gandhapāṣāṇaṃ mākṣikaṃ kharparaṃ viṣam /  
+mātuluṅgayutaṃ liptvā vaṅgalohaṃ puṭe pacet // 17.36 //
 
-tārasya bhāgāś catvāraḥ śulvabhāgāstrayastathā / (RA\_17.19.1)
+daradaṃ gandhapāṣāṇaṃ mākṣikaṃ saindhavaṃ viṣam /  
+mātuluṅgayutaṃ liptvā tīkṣṇalohaṃ puṭe pacet // 17.37 //
 
-samyag āvartya deveśi guṭikaikāṃ tu nikṣipet // (RA\_17.19.2)
+kunaṭī gandhapāṣāṇaṃ mākṣikaṃ saindhavaṃ viṣam /  
+mātuluṅgayutaṃ liptvā nāgalohaṃ puṭe pacet // 17.38 //
 
-anena kramayogeṇa tāre tāmraṃ tu vāhayet / (RA\_17.20.1)
+sarvaṃ hemadale vāhyaṃ hema baddhena vedhayet // 17.39 //
 
-yāvat tu jāyate raktaṃ tāraṃ caiva na saṃśayaḥ // (RA\_17.20.2)
+tulyāṃśau hemakariṇau tīkṣṇaṃ dviguṇam eva ca /  
+vyūḍhaṃ raktagaṇaiḥ siktaṃ tattāraṃ kanakaṃ bhavet // 17.40 //
 
-asya bhāgadvayaṃ grāhyaṃ tārasya bhāgapañcakam / (21.1)
+śulvaṃ tāpyahataṃ kṛtvā varanāgaṃ tu rañjayet /  
+taṃ nāgaṃ vāhayet tāre yāvad dhemadalaṃ bhavet // 17.41 //
 
-hemabhāgaikasaṃyuktaṃ drutaṃ hemāṣṭakaṃ bhavet // (RA\_17.21.2)
+viṣaṃ sūtasamaṃ gandhaṃ triguṇāñjanasaṃyutam /  
+amlena tridinaṃ piṣṭvā tārārkau melayet samau // 17.42 //
 
-gandhakena hataṃ śulvaṃ daradena samanvitam / (22.1)
+pakvaṃ pañcamṛdā caiva puṭettārāvaśeṣitam /  
+evaṃ vāratrayeṇaiva rañjayet tāram uttamam // 17.43 //
 
-ārdrakaṃ mūlakaṃ śuṇṭhī laśunaṃ hiṅgu mākṣikam // (RA\_17.22.2)
+bhujaṃgasya ca śulvasya pṛthagaṃśacatuṣṭayam /  
+pṛthagdvādaśatailasya rītikātārayor dvayoḥ // 17.44 //
 
-mardayen mātuluṅgena nāgapattrāṇi lepayet / (RA\_17.23.1)
+kanakasya tu bhāgaikaṃ hematārāvaśeṣitam /  
+mārjārākṣiprabhaṃ devi varaṃ hemadalaṃ bhavet // 17.45 //
 
-puṭena mriyate nāgaḥ sindūrāruṇasaṃnibhaḥ // (RA\_17.23.2)
+tārāṣṭakaṃ tāmracatuṣkabhāgaṃ nāgadvayaṃ kāñcanamekabhāgam /  
+sarvaṃ tato raktagaṇena siktaṃ tārāvaśeṣaṃ kanakaṃ karoti // 17.46 //
 
-tat tāre triguṇe vyūḍhaṃ nirbījaṃ kanakaṃ bhavet // (RA\_17.24)
+rājāvartaṃ caturthaṃ ca daradaṃ ca pravālakam /  
+hemamākṣikasaṃyuktaṃ samabhāgāni kārayet // 17.47 //
 
-silver:: rañjana:: black gandhapāṣāṇadaradatīkṣṇakharparasūtakaiḥ / (25.1)
+rasakasya trayo bhāgā meṣīkṣīreṇa mardayet /  
+vaṭikāṃ kārayet paścāt chāyāyāṃ śoṣayet tataḥ // 17.48 //
 
-bhāgavṛddhaiḥ samadhvājyaiḥ pañcamāṃśena lepayet // (25.2)
+pañcadrāvakasaṃyuktāṃ śilāpaṭṭena peṣayet /  
+anena siddhakalkena tārāriṣṭaṃ tu yojayet // 17.49 //
 
-puṭanāc chuṣkapuṭanāt dvidhā tārasya kṛṣṇatā // (RA\_17.26)
+prathame samakalkena dvitīye tu tadardhakam /  
+tṛtīye pādabhāgena tārāriṣṭaṃ tu jāyate // 17.50 //
 
-pītagandhakapālāśaniryāsena pralepitam / (27.1)
+pattre dāhe kaṣe chede hema taccākṣayaṃ bhavet // 17.51 //
 
-puṭatrayapradānena rajataṃ kāñcanaṃ bhavet // (RA\_17.27.2)
+gold:: rañjana:: black; extraction from silver sūtakaṃ daradaṃ tāpyaṃ gandhakaṃ kunaṭī tathā /  
+gṛhītvā kramavṛddhyā tu śulvapattrāṇi lepayet // 17.52 //
 
-silver:: rañjana:: removing whiteness pītakṛṣṇāruṇagaṇaṃ yathālābhaṃ sucūrṇitam / (28.1)
+cāṅgerīsvarase piṣṭvā dāpayet puṭapañcakam /  
+taccūrṇaṃ vāhayet tāre hemākṛṣṭiriyaṃ bhavet // 17.53 //
 
-gosarpirbhāvitaṃ tāre vāpena śvetanāśanam // (RA\_17.28.2)
+kanake yojayed devi kṛṣṇavarṇaṃ bhavet tataḥ // 17.54 //
 
-raktapītāsitagaṇaṃ chāgakṣīreṇa bhūyasā / (29.1)
+gomūtreṇa niśāṃ piṣṭvā śulvamāvartya secayet /  
+śatadhā śodhanenaiva bhavet kāñcanatārakam // 17.55 //
 
-saptāhaṃ sthāpayet tāre niṣekād raktivardhanam // (RA\_17.29.2)
+atha kāṃsyoddhṛtaṃ tāmramāroṭamathavā priye /  
+ṣaḍguṇena tu nāgena śodhayitvā tato budhaḥ // 17.56 //
 
-yadā vāpaniṣekābhyāṃ mārjāranayanaprabham / (RA\_17.30.1)
+śatārdhaṃ sindhuvārasya rasamadhye tu ḍhālayet /  
+kuṣmāṇḍasya rase paścāt saptavāraṃ tu dāpayet // 17.57 //
 
-tattāraṃ dalasamproktaṃ melanaṃ paramaṃ matam // (RA\_17.30.2)
+tathā takre niśāyukte taptataptaṃ ca dāpayet /  
+śukatuṇḍakiṃśukābhaṃ chede raktaṃ mṛduṃ tathā // 17.58 //
 
-śulvasya kāṃsyakṛṣṇaṃ tu rasakena tu rañjayet / (31.1)
+tāpyena vāpyaṃ kṛtsnaṃ tat śulvaṃ kālikayā gatam // 17.59 //
 
-dvau bhāgau tasya śulvasya tārasyaikaṃ ca melayet // (31.2)
+daradaṃ kiṃśukarasaṃ raktacitrakameva ca /  
+haridre dve varārohe chāgamūtreṇa peṣayet // 17.60 //
 
-tadā tasya rasendrasya melanaṃ paramaṃ matam / (RA\_17.32.1)
+dadyānniṣecanaṃ śulve saptavāraṃ na saṃśayaḥ /  
+śulvaṃ sindūravarṇaṃ ca varaṃ hemadalaṃ bhavet // 17.61 //
 
-vedhayet śuddhasūtena śatāṃśena sureśvari // (RA\_17.32.2)
+dviguṇau tīkṣṇabhujagau ghoṣakṛṣṇaṃ tu vāhayet /  
+athavā yantrakārasya caikadvitripalakramāt // 17.62 //
 
-hemamākṣikalavaṇaṃ peṣayen madhusarpiṣā / (33.1)
+tripañcakaṃ ca nāgasya śulvasya ca palaṃ tathā /  
+dhmātaṃ yadavaśiṣṭaṃ tat tapanīyanibhaṃ bhavet // 17.63 //
 
-kuṅkumābhaṃ bhavedyāvat tena nāgapuṭe pacet // (RA\_17.33.2)
+lāṅgalī citrakaṃ śigrur nirguṇḍī karavīrakam /  
+snuhyarkakṣīraciñcāmlavajrakandasamanvitām /  
+mahiṣīkṣīrasaṃyuktāṃ surāṃ devi prakalpayet // 17.64 //
 
-samaṃ śulvaṃ tato deyaṃ tacchulvaṃ tārapattrake / (RA\_17.34.1)
+snuhyarkakṣīralavaṇaiḥ śulvapattrāṇi lepayet /  
+surāyāṃ prathamoktāyāṃ dinamekaṃ tu pācayet // 17.65 //
 
-trivāraṃ śodhayed dattvā śuddhaṃ hemadalaṃ bhavet // (34.2)
+prāgvalliptāgnivarṇāni surāyāṃ secayen muhuḥ /  
+āvartitāni bahudhā kuryāt kuṇḍavarāṭakaiḥ // 17.66 //
 
-vaṅgaṃ nāgaṃ tathā tīkṣṇaṃ śulvaṃ tāraṃ ca pañcakam / (35.1)
+sarjikāsindhudattaiś ca vapet karmasu yojayet // 17.67 //
 
-trivāraṃ śodhayed dattvā śuddhaṃ hemadalaṃ bhavet // (35.2)
+rasakasya palaikaṃ tu hemamākṣikasaṃyutam /  
+saindhavasya palārdhaṃ tu mātuluṅgāmlasaṃyutam // 17.68 //
 
-tālakaṃ gandhapāṣāṇaṃ mākṣikaṃ kharparaṃ viṣam / (36.1)
+pācanaṃ kārayet paścāt ghrātaṃ kuṅkumasaṃnibham /  
+indragopasamaṃ kalkaṃ puṭayogena jārayet // 17.69 //
 
-mātuluṅgayutaṃ liptvā vaṅgalohaṃ puṭe pacet // (RA\_17.36.2)
+tat kalkaṃ madhusaṃyuktaṃ śarkarāṭaṅkaṇānvitam /  
+ekīkṛtyātha saṃmardya gavyakṣīreṇa pācayet // 17.70 //
 
-daradaṃ gandhapāṣāṇaṃ mākṣikaṃ saindhavaṃ viṣam / (37.1)
+prāg eva śodhitaṃ śulvaṃ rasakalkena rañjayet /  
+rañjayet trīṇi vārāṇi jāyate hema śobhanam // 17.71 //
 
-mātuluṅgayutaṃ liptvā tīkṣṇalohaṃ puṭe pacet // (RA\_17.37.2)
+bhāvayen munipuṣpāṇi karavīraṃ manaḥśilām /  
+tatpūrvaṃ rañjitaṃ śulvaṃ śilayā ca tathā yutam /  
+andhamūṣāgataṃ dhmātaṃ jāyate hema śobhanam // 17.72 //
 
-kunaṭī gandhapāṣāṇaṃ mākṣikaṃ saindhavaṃ viṣam / (38.1)
+tenaiva rasakalkena tārapiṣṭiṃ tu kārayet /  
+secayet kaṅguṇītailaṃ taddivyaṃ kanakaṃ bhavet // 17.73 //
 
-mātuluṅgayutaṃ liptvā nāgalohaṃ puṭe pacet // (RA\_17.38.2)
+arjunī lāṅgalī padmacāriṇī śakravāruṇī /  
+suvarṇā cauṣadhībhiś ca gairikeṇa tu pārvati /  
+viliptaṃ śulvapattraṃ tu niṣiktaṃ kanakaṃ bhavet // 17.74 //
 
-sarvaṃ hemadale vāhyaṃ hema baddhena vedhayet // (39)
+mayūragrīvatutthaṃ ca kuṅkumaṃ rasakaṃ tathā /  
+bālavatsapurīṣaṃ ca viṣaṃ hālāhalaṃ tathā /  
+raktacitrakacūrṇaṃ ca samabhāgāni kārayet // 17.75 //
 
-tulyāṃśau hemakariṇau tīkṣṇaṃ dviguṇam eva ca / (40.1)
+mardayen madhyamāmlena chāyāśuṣkaṃ ca kārayet /  
+madhunā saha saṃyojya nāgapattrāṇi lepayet // 17.76 //
 
-vyūḍhaṃ raktagaṇaiḥ siktaṃ tattāraṃ kanakaṃ bhavet // (40.2)
+mūkamūṣāgataṃ dhmātaṃ nāgaṃ rañjayati kṣaṇāt // 17.77 //
 
-śulvaṃ tāpyahataṃ kṛtvā varanāgaṃ tu rañjayet / (41.1)
+śākapattrarasenaiva saptavāraṃ niṣecayet /  
+aṣṭāviṃśatikṛtvā vā taile bhūnāgasambhave /  
+tan nāgaṃ jāyate divyaṃ devābharaṇabhūṣaṇam // 17.78 //
 
-taṃ nāgaṃ vāhayet tāre yāvad dhemadalaṃ bhavet // (RA\_17.41.2)
+athavā bhūlatācūrṇaṃ nāgacūrṇaṃ samāṃśakam /  
+andhamūṣāgataṃ dhmātaṃ taile taptaṃ niṣecayet // 17.79 //
 
-viṣaṃ sūtasamaṃ gandhaṃ triguṇāñjanasaṃyutam / (42.1)
+evaṃ kṛte saptavāraṃ bhavet ṣoḍaśavarṇakam // 17.80 //
 
-amlena tridinaṃ piṣṭvā tārārkau melayet samau // (RA\_17.42.2)
+bālavatsapurīṣaṃ ca lākṣāgairikacandanam /  
+haṃsapādākhyadaradaṃ bilvamajjā guḍastathā // 17.81 //
 
-pakvaṃ pañcamṛdā caiva puṭettārāvaśeṣitam / (RA\_17.43.1)
+rājāvartaṃ ca kaṅkuṣṭhaṃ śākapallavavāriṇā /  
+bhujaṃgaṃ kanakaṃ kuryāc chatavāraṃ niṣecanāt // 17.82 //
 
-evaṃ vāratrayeṇaiva rañjayet tāram uttamam // (RA\_17.43.2)
+mañjiṣṭhā rajanīdvaṃdvaṃ kāṅkṣī kanakamākṣikam /  
+kausumbhaṃ viṣasindhūtthaṃ daradaṃ raktacandanam // 17.83 //
 
-bhujaṃgasya ca śulvasya pṛthagaṃśacatuṣṭayam / (44.1)
+śākapallavapālāśakusumaiḥ saha saṃyutam /  
+secanāc chatavāreṇa nāgaṃ rañjayati priye // 17.84 //
 
-pṛthagdvādaśatailasya rītikātārayor dvayoḥ // (RA\_17.44.2)
+kaṅkuṣṭhaṃ gandhapāṣāṇaṃ rajanīdvitayaṃ tathā /  
+bhāvayet saptavārāṃś ca cāmīkararasena tu // 17.85 //
 
-kanakasya tu bhāgaikaṃ hematārāvaśeṣitam / (RA\_17.45.1)
+niṣiktaṃ śiṃśapātaile saptadhā prativāpitam /  
+nāgaṃ rañjati ca kṣipraṃ rañjitaṃ cākṣayaṃ bhavet // 17.86 //
 
-mārjārākṣiprabhaṃ devi varaṃ hemadalaṃ bhavet // (RA\_17.45.2)
+vidrumaṃ daradaṃ tīkṣṇam anena prativāpitam /  
+mañjiṣṭhākiṃśukarase śāke caiva niṣecayet // 17.87 //
 
-tārāṣṭakaṃ tāmracatuṣkabhāgaṃ nāgadvayaṃ kāñcanamekabhāgam / (46.1)
+prativāpaniṣiktaś ca krameṇānena rañjitaḥ /  
+bhujago hematāṃ yāti nātra kāryā vicāraṇā // 17.88 //
 
-sarvaṃ tato raktagaṇena siktaṃ tārāvaśeṣaṃ kanakaṃ karoti // (46.2)
+tāradala uktaṃ hemadalaṃ devi varaṃ tāradalaṃ śṛṇu // 17.89 //
 
-rājāvartaṃ caturthaṃ ca daradaṃ ca pravālakam / (47.1)
+śvetābhraṃ kāñjike svinnaṃ trivāraṃ puṭitaṃ tataḥ /  
+svalpaṭaṅkaṇavaṅgaṃ ca śuddhaśulve tu vāpayet // 17.90 //
 
-hemamākṣikasaṃyuktaṃ samabhāgāni kārayet // (RA\_17.47.2)
+pañcamāṃśena miśraṃ tat tāraṃ tālaṃ ca vedhayet /  
+tattālaṃ melayet tāre drutaṃ siktena vedhayet // 17.91 //
 
-rasakasya trayo bhāgā meṣīkṣīreṇa mardayet / (RA\_17.48.1)
+rasasaindhavamekaikaṃ tilasarjīdvayaṃ dvayam /  
+ṭaṅkaikaṃ kanakarase mardayed divasatrayam // 17.92 //
 
-vaṭikāṃ kārayet paścāt chāyāyāṃ śoṣayet tataḥ // (RA\_17.48.2)
+tena liptaṃ tāmrapattraṃ dhamedāvartitaṃ punaḥ /  
+iṅgudaṃ satālamūlaṃ dadhyamlena tu peṣayet // 17.93 //
 
-pañcadrāvakasaṃyuktāṃ śilāpaṭṭena peṣayet / (RA\_17.49.1)
+tanmadhye ḍhālayecchulvaṃ saptavāraṃ dalaṃ bhavet /  
+tṛtīyāṃśena bījasya melayet parameśvari // 17.94 //
 
-anena siddhakalkena tārāriṣṭaṃ tu yojayet // (RA\_17.49.2)
+lāṅgalī citrako dantī hayaghnottaravāruṇī /  
+godhāvatī vajravallī śvetārkaḥ śakravāruṇī // 17.95 //
 
-prathame samakalkena dvitīye tu tadardhakam / (RA\_17.50.1)
+viṣṇukrāntāśvagandhā ca śigruḥ pañcāṅgulī tathā /  
+punarnavā apāmārga iṅgudī cakramardakaḥ // 17.96 //
 
-tṛtīye pādabhāgena tārāriṣṭaṃ tu jāyate // (RA\_17.50.2)
+guḍūcī caiva hiṃsrā ca ekadvitricaturthakaḥ /  
+mahiṣīkṣīrasaṃdhānāt saptāhādupari priye /  
+niṣeke kriyamāṇe tu jāyate śulvaśodhanam // 17.97 //
 
-pattre dāhe kaṣe chede hema taccākṣayaṃ bhavet // (RA\_17.51)
+tālaṣoḍaśabhāgena śulvapattrāṇi lepayet /  
+sthāpayitvāndhamūṣāyāṃ tridhā cāvartayet punaḥ // 17.98 //
 
-gold:: rañjana:: black; extraction from silver sūtakaṃ daradaṃ tāpyaṃ gandhakaṃ kunaṭī tathā / (52.1)
+śuklavargastridhā kṣāraṃ śaṅkhasaindhavasarjikāḥ /  
+dantāḥ kapardāḥ kambuś ca śuktayaḥ śulvavāpanāḥ // 17.99 //
 
-gṛhītvā kramavṛddhyā tu śulvapattrāṇi lepayet // (RA\_17.52.2)
+pādam etat surāsekair jāyate nakhapāṇḍuram // 17.100 //
 
-cāṅgerīsvarase piṣṭvā dāpayet puṭapañcakam / (RA\_17.53.1)
+trayo'yaskāntabhāgāḥ syur āratāradvayaṃ tathā /  
+vaṅgasya daśa bhāgāḥ syustāravedhena vedhayet // 17.101 //
 
-taccūrṇaṃ vāhayet tāre hemākṛṣṭiriyaṃ bhavet // (RA\_17.53.2)
+ārasya dviguṇaṃ tāraṃ tārāt kāntaṃ caturguṇam /  
+kāntādaṣṭaguṇaṃ vaṅgaṃ tāravedhena vedhayet // 17.102 //
 
-kanake yojayed devi kṛṣṇavarṇaṃ bhavet tataḥ // (RA\_17.54)
+tālaṃ sūtaṃ samaṃ kṛtvā vajrīkṣīreṇa marditam /  
+puṭaṃ dattvā tu yantreṇa sattvaṃ patati śobhanam // 17.103 //
 
-gomūtreṇa niśāṃ piṣṭvā śulvamāvartya secayet / (55.1)
+vaṅgamāvartya deveśi vajrīkṣīreṇa peṣayet /  
+ekaviṃśativārāṇi vaṅgaśodhanam uttamam // 17.104 //
 
-śatadhā śodhanenaiva bhavet kāñcanatārakam // (RA\_17.55.2)
+tadvaṅgaṃ jārayet sūtaṃ samaṃ vā dviguṇādikam // 17.105 //
 
-atha kāṃsyoddhṛtaṃ tāmramāroṭamathavā priye / (56.1)
+bhallātarājikātailaśaṅkhacūrṇaviḍena ca /  
+nāgavaṅgau bhavet tena samaṃ vaṅgena sāraṇāt // 17.106 //
 
-ṣaḍguṇena tu nāgena śodhayitvā tato budhaḥ // (RA\_17.56.2)
+kṣārodakaniṣekāc ca tadvad bījamanekadhā /  
+tamupāyaṃ pravakṣyāmi mārdavaṃ yena jāyate // 17.107 //
 
-śatārdhaṃ sindhuvārasya rasamadhye tu ḍhālayet / (RA\_17.57.1)
+mṛdūkaraṇa (gen.) ghṛtaṃ dadhi payaḥ kṣaudraṃ bilvajambīrakadravaiḥ /  
+guḍastilasamāyukto niṣekāt mṛdukārakaḥ // 17.108 //
 
-kuṣmāṇḍasya rase paścāt saptavāraṃ tu dāpayet // (RA\_17.57.2)
+gajadantā hayanakhā meṣaśṛṅgaṃ ca sairibham /  
+kambuniryāsasaṃyuktaṃ saptavāraṃ niṣecayet // 17.109 //
 
-tathā takre niśāyukte taptataptaṃ ca dāpayet / (RA\_17.58.1)
+sahasradhā visphuṭitaṃ dalaṃ bhajati mārdavam // 17.110 //
 
-śukatuṇḍakiṃśukābhaṃ chede raktaṃ mṛduṃ tathā // (RA\_17.58.2)
+jyotiṣmatīkusumbhānāṃ taile kārañjake'pi vā /  
+niṣekaḥ śasyate'tyarthaṃ kanakasya vicakṣaṇaiḥ // 17.111 //
 
-tāpyena vāpyaṃ kṛtsnaṃ tat śulvaṃ kālikayā gatam // (RA\_17.59)
+āvartyamānaṃ tāre ca yadi tannaiva nirmalam /  
+kācaṭaṅkaṇavāpena kṣipraṃ nirmalatāṃ vrajet // 17.112 //
 
-daradaṃ kiṃśukarasaṃ raktacitrakameva ca / (60.1)
+candrārka:: mṛdūkaraṇa madhukamadhumeṣājyasaurāṣṭrīguḍasaindhavaiḥ /  
+śuktikambusurāvāpaṃ candrārkaṃ mṛdu jāyate // 17.113 //
 
-haridre dve varārohe chāgamūtreṇa peṣayet // (RA\_17.60.2)
+madhutailaghṛtaiś caiva vatsamūtre niṣecanāt /  
+jāyate kharasattvānāṃ dalānām api mārdavam // 17.114 //
 
-dadyānniṣecanaṃ śulve saptavāraṃ na saṃśayaḥ / (RA\_17.61.1)
+ciñcārasena sāmudraiḥ kṣīre cārkasya vahninā /  
+viśuddhaṃ jāyate tāraṃ śaṅkhakundendusaṃnibham // 17.115 //
 
-śulvaṃ sindūravarṇaṃ ca varaṃ hemadalaṃ bhavet // (RA\_17.61.2)
+yadi tannirmalaṃ naiva tadā tadvat punaḥ pacet /  
+vidhireṣa samākhyātastārakarmaṇi pūjitaḥ // 17.116 //
 
-dviguṇau tīkṣṇabhujagau ghoṣakṛṣṇaṃ tu vāhayet / (62.1)
+gold:: rañjana:: red kaṅguṇītailamañjiṣṭhāharidrādvayakuṅkumam /  
+niṣekāt kurute hema bālārkasadṛśaprabham // 17.117 //
 
-athavā yantrakārasya caikadvitripalakramāt // (RA\_17.62.2)
+śulvārdhaṃ gandhakaṃ dattvā tadardhaṃ mṛtasūtakam /  
+cāṅgerīsvarasenaiva mardayed vāsaratrayam // 17.118 //
 
-tripañcakaṃ ca nāgasya śulvasya ca palaṃ tathā / (RA\_17.63.1)
+plutaṃ citrarasenaiva lepayed dhema pāṇḍuram /  
+paktvā pañcamṛdā devi hemotkarṣaṇam uttamam // 17.119 //
 
-dhmātaṃ yadavaśiṣṭaṃ tat tapanīyanibhaṃ bhavet // (RA\_17.63.2)
+gold:: vedha:: pāṇḍura => divya (improvement of colour) hema śulvaṃ tathā tīkṣṇaṃ samabhāgāni kārayet /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 17.120 //
 
-lāṅgalī citrakaṃ śigrur nirguṇḍī karavīrakam / (64.1)
+khoṭasya bhāgamekaṃ tu rasahemasamanvitam /  
+pācayed anujāmlena yāvat kuṅkumasaṃnibham // 17.121 //
 
-snuhyarkakṣīraciñcāmlavajrakandasamanvitām / (RA\_17.64.2)
+śatāṃśena tu tenaiva vedhayed dhema pāṇḍuram /  
+jāyate kanakaṃ divyaṃ dvivarṇotkarṣaṇaṃ bhavet // 17.122 //
 
-mahiṣīkṣīrasaṃyuktāṃ surāṃ devi prakalpayet // (RA\_17.64.3)
+yāvac chuddhaṃ bhavet tāvatpuṭellavaṇabhasmanā /  
+raktataile niṣektavyaṃ jāyate hema śobhanam // 17.123 //
 
-snuhyarkakṣīralavaṇaiḥ śulvapattrāṇi lepayet / (RA\_17.65.1)
+marditaṃ kaṭutailena svarṇagairikagandhakam /  
+athavā mātuluṅgāmle rājāvartakamākṣikam // 17.124 //
 
-surāyāṃ prathamoktāyāṃ dinamekaṃ tu pācayet // (RA\_17.65.2)
+athavā viṭkapotasya rājāvartakasaindhavam /  
+puṭanāc chvetakanakaṃ kurute kuṅkumaprabham // 17.125 //
 
-prāgvalliptāgnivarṇāni surāyāṃ secayen muhuḥ / (RA\_17.66.1)
+rājāvartasya cūrṇaṃ tu śirīṣakusumadravaiḥ /  
+bhāvitaṃ bahuśaḥ kṣiptamaśītyaṃśena varṇadaḥ // 17.126 //
 
-āvartitāni bahudhā kuryāt kuṇḍavarāṭakaiḥ // (RA\_17.66.2)
+śataśaḥ kaṅguṇītaile tāmraṃ hemnā samaṃ drutam /  
+mākṣikena kṛtāvāpaṃ śatāṃśena tu varṇakṛt // 17.127 //
 
-sarjikāsindhudattaiś ca vapet karmasu yojayet // (RA\_17.67)
+kārpāsabījadaradatutthasaindhavagairikaiḥ /  
+pattrālaktakamañjiṣṭhāraktacandanavidrumaiḥ // 17.128 //
 
-rasakasya palaikaṃ tu hemamākṣikasaṃyutam / (68.1)
+guḍabhallātakasnehavatsaviṣṭheṣṭakāyutaiḥ /  
+āvāpājjāyate śvetaṃ kanakaṃ ravisaṃnibham // 17.129 //
 
-saindhavasya palārdhaṃ tu mātuluṅgāmlasaṃyutam // (RA\_17.68.2)
+varṇapuṭa (?) raktāṣṭakaṃ trayo bhāgāḥ trayo bhāgāḥ samudrajam /  
+sitārkapattratoyena puṭo varṇaprado bhavet // 17.130 //
 
-pācanaṃ kārayet paścāt ghrātaṃ kuṅkumasaṃnibham / (RA\_17.69.1)
+raktapītau samau kṛtvā tābhyāṃ tulyaṃ ca mākṣikam /  
+karañjatailenāloḍya mūkamūṣāgataṃ dhamet // 17.131 //
 
-indragopasamaṃ kalkaṃ puṭayogena jārayet // (RA\_17.69.2)
+sakṛt pītadaśāṃśena daśa pītaśatena ca /  
+śataṃ pītasahasreṇa koṭimardhena vidhyati // 17.132 //
 
-tat kalkaṃ madhusaṃyuktaṃ śarkarāṭaṅkaṇānvitam / (RA\_17.70.1)
+śataśaḥ kiṃśukarase bhāvitaṃ lavaṇaṃ punaḥ /  
+saṭaṅkaṇapuṭenaiva varṇotkarṣapradaṃ bhavet // 17.133 //
 
-ekīkṛtyātha saṃmardya gavyakṣīreṇa pācayet // (RA\_17.70.2)
+lohacūrṇaṃ trayo bhāgā gairikaṃ dviguṇaṃ tathā /  
+madhukakumudāmbhobhiḥ mūtreṇāpi niṣecayet // 17.134 //
 
-prāg eva śodhitaṃ śulvaṃ rasakalkena rañjayet / (RA\_17.71.1)
+peṣayet kodraveṇaiva goṣṭhamadhye tu nikṣipet /  
+aśītyaṃśena tad idaṃ vāpād varṇapradaṃ bhavet // 17.135 //
 
-rañjayet trīṇi vārāṇi jāyate hema śobhanam // (RA\_17.71.2)
+śulvātiriktaṃ kanakaṃ puṭayed andhamūṣayā /  
+sāmudradhātutoyena niṣekaḥ śasyate tadā // 17.136 //
 
-bhāvayen munipuṣpāṇi karavīraṃ manaḥśilām / (72.1)
+sāmudragairikāliptaṃ drāvitaṃ mṛdutāṃ vrajet /  
+gośakṛdbhasmaliptaṃ tat samabhāgaṃ pralepayet // 17.137 //
 
-tatpūrvaṃ rañjitaṃ śulvaṃ śilayā ca tathā yutam / (RA\_17.72.2)
+śulvātiriktaṃ kanakaṃ puṭaṃ nirmalatāṃ vrajet // 17.138 //
 
-andhamūṣāgataṃ dhmātaṃ jāyate hema śobhanam // (RA\_17.72.3)
+nāgāsthibhasmakalkena mūṣāṃ liptvā vicakṣaṇaḥ /  
+nikṣiped andhamūṣāyāṃ nityaṃ hemadalaṃ bhavet // 17.139 //
 
-tenaiva rasakalkena tārapiṣṭiṃ tu kārayet / (73.1)
+tatas tan mṛdubhir ghoṭaiḥ samprasārya vicakṣaṇaḥ /  
+taptataptaṃ niṣektavyaṃ yāvat tan mṛdutāṃ vrajet // 17.140 //
 
-secayet kaṅguṇītailaṃ taddivyaṃ kanakaṃ bhavet // (RA\_17.73.2)
+sāmudradhātukalkena lepayitvā vicakṣaṇaḥ /  
+kṛtvā palāśapatre tu taddahenmṛduvahninā // 17.141 //
 
-arjunī lāṅgalī padmacāriṇī śakravāruṇī / (74.1)
+tāvat pacet paced dhīmān yāvannirmalatāṃ vrajet /  
+tatas tacchītale kṛtvā toye nirvāpayet tataḥ // 17.142 //
 
-suvarṇā cauṣadhībhiś ca gairikeṇa tu pārvati / (RA\_17.74.2)
+tāvad eva vidhiḥ kāryo yāvad varṇaḥ samāgataḥ // 17.143 //
 
-viliptaṃ śulvapattraṃ tu niṣiktaṃ kanakaṃ bhavet // (74.3)
+tatastattāpayed bhūyo gośakṛccūrṇasaṃyutam /  
+taptaṃ tapanatastatra lavaṇe prakṣiped budhaḥ // 17.144 //
 
-mayūragrīvatutthaṃ ca kuṅkumaṃ rasakaṃ tathā / (75.1)
+prakṛṣṭaṃ tu tato hema pacellavaṇagairikaiḥ /  
+karṣakeṇa tu saṃśodhya bhūyo bhūyo vicakṣaṇaḥ // 17.145 //
 
-bālavatsapurīṣaṃ ca viṣaṃ hālāhalaṃ tathā / (RA\_17.75.2)
+lepayet puṭayeccaiva varṇasaṃjananāya ca /  
+tārāriṣṭaṃ tu deveśi raktatailena pācayet // 17.146 //
 
-raktacitrakacūrṇaṃ ca samabhāgāni kārayet // (RA\_17.75.3)
+niṣecayec ca śataśo dalaṃ rajyati rakṣitam // 17.147 //
 
-mardayen madhyamāmlena chāyāśuṣkaṃ ca kārayet / (RA\_17.76.1)
+rasoparasavargaṃ tu nirvahennāgavaṅgayoḥ /  
+nāgavaṅgau punaḥ śulve śulvaṃ tāre tu nirvahet // 17.148 //
 
-madhunā saha saṃyojya nāgapattrāṇi lepayet // (RA\_17.76.2)
+tāraṃ niṣiktaṃ deveśi raktataile punaḥ punaḥ /  
+jāyate hema kalyāṇaṃ sarvadoṣavivarjitam // 17.149 //
 
-mūkamūṣāgataṃ dhmātaṃ nāgaṃ rañjayati kṣaṇāt // (RA\_17.77)
+hemārdhena samāyuktaṃ rasocchiṣṭaṃ praśasyate /  
+jāyate kanakaṃ divyaṃ mātṛkāsamam uttamam // 17.150 //
 
-śākapattrarasenaiva saptavāraṃ niṣecayet / (78.1)
+vaṅgābhraṃ sitatāpyaṃ vā śailaṃ vā vāpayet site /  
+taddhi tāre daśāṃśena varṇotkarṣapradaṃ bhavet // 17.151 //
 
-aṣṭāviṃśatikṛtvā vā taile bhūnāgasambhave / (RA\_17.78.2)
+śatāṃśavidhi aṣṭānavatiraṃśās tu tārāriṣṭasya pārvati // 17.152 //
 
-tan nāgaṃ jāyate divyaṃ devābharaṇabhūṣaṇam // (RA\_17.78.3)
+ekaiko rasahemāṃśaḥ śatavedha iti smṛtaḥ /  
+anena kramayogeṇa sahasrāṃśena vedhakaḥ // 17.153 //
 
-athavā bhūlatācūrṇaṃ nāgacūrṇaṃ samāṃśakam / (79.1)
+mūṣāṃ tu gostanīṃ kṛtvā dalapūrṇāṃ tathā dṛḍhām /  
+dhameddalaṃ nirmalaṃ tat dhṛtamunmīlitaṃ yadā // 17.154 //
 
-andhamūṣāgataṃ dhmātaṃ taile taptaṃ niṣecayet // (RA\_17.79.2)
+krāmaṇena samāyuktaṃ rasaṃ dattvā tu vedhayet /  
+dalapatraṃ rasāliptaṃ tāmrapātrāntare sthitam // 17.155 //
 
-evaṃ kṛte saptavāraṃ bhavet ṣoḍaśavarṇakam // (RA\_17.80)
+upariṣṭānmṛdā liptaṃ dattvā mṛdvagnimeva ca /  
+bījasaṃyuktamāvartya sthāpayen matimān sadā // 17.156 //
 
-bālavatsapurīṣaṃ ca lākṣāgairikacandanam / (81.1)
+ṭaṅkaṇaṃ tilacūrṇaṃ ca śītale tu nivāpayet /  
+rasasiddhaṃ tu kanakaṃ pakṣaikaṃ sthāpayed bhuvi /  
+uddhṛtya punarudghāṭya vikreyaṃ tat sureśvari // 17.157 //
 
-haṃsapādākhyadaradaṃ bilvamajjā guḍastathā // (RA\_17.81.2)
+punar anyaṃ pravakṣyāmi rasavedho yathā bhavet // 17.158 //
 
-rājāvartaṃ ca kaṅkuṣṭhaṃ śākapallavavāriṇā / (RA\_17.82.1)
+lead => gold, vedha with mercury tilasarṣapacūrṇasya dve pale ca pradāpayet /  
+dve pale ca haridrāyā ekatraiva tu mardayet // 17.159 //
 
-bhujaṃgaṃ kanakaṃ kuryāc chatavāraṃ niṣecanāt // (RA\_17.82.2)
+mardayen mṛnmaye pātre palapañcakapannagam /  
+vāpayet siddhasūtena śalākāṃ caiva cālayet // 17.160 //
 
-mañjiṣṭhā rajanīdvaṃdvaṃ kāṅkṣī kanakamākṣikam / (83.1)
+punaś ca vāpayet tāvat yāvat kaṭhinatāṃ vrajet /  
+tannāgaṃ jāyate divyaṃ jāmbūnadasamaprabham // 17.161 //
 
-kausumbhaṃ viṣasindhūtthaṃ daradaṃ raktacandanam // (83.2)
+udghāṭaṃ kathayiṣyāmi rasaviddhaṃ ca pannagam // 17.162 //
 
-śākapallavapālāśakusumaiḥ saha saṃyutam / (RA\_17.84.1)
+ghoṣākṛṣṭaṃ tu yat śulvaṃ ṣoḍaśāṃśena yojayet /  
+ekīkṛtya samāvartya chāgamūtre niṣecayet /  
+sarvadoṣavinirmuktaṃ jāyate hema śobhanam // 17.163 //
 
-secanāc chatavāreṇa nāgaṃ rañjayati priye // (RA\_17.84.2)
+lohavedha iti khyāto vistaraṇe sureśvari // 17.164 //
 
-kaṅkuṣṭhaṃ gandhapāṣāṇaṃ rajanīdvitayaṃ tathā / (85.1)
+yathā lohe tathā dehe kartavyaḥ sūtakaḥ sadā /  
+samānaṃ kurute devi praviśandehalohayoḥ // 17.165 //
 
-bhāvayet saptavārāṃś ca cāmīkararasena tu // (RA\_17.85.2)
-
-niṣiktaṃ śiṃśapātaile saptadhā prativāpitam / (RA\_17.86.1)
-
-nāgaṃ rañjati ca kṣipraṃ rañjitaṃ cākṣayaṃ bhavet // (86.2)
-
-vidrumaṃ daradaṃ tīkṣṇam anena prativāpitam / (87.1)
-
-mañjiṣṭhākiṃśukarase śāke caiva niṣecayet // (RA\_17.87.2)
-
-prativāpaniṣiktaś ca krameṇānena rañjitaḥ / (RA\_17.88.1)
-
-bhujago hematāṃ yāti nātra kāryā vicāraṇā // (RA\_17.88.2)
-
-tāradala uktaṃ hemadalaṃ devi varaṃ tāradalaṃ śṛṇu // (RA\_17.89)
-
-śvetābhraṃ kāñjike svinnaṃ trivāraṃ puṭitaṃ tataḥ / (90.1)
-
-svalpaṭaṅkaṇavaṅgaṃ ca śuddhaśulve tu vāpayet // (RA\_17.90.2)
-
-pañcamāṃśena miśraṃ tat tāraṃ tālaṃ ca vedhayet / (RA\_17.91.1)
-
-tattālaṃ melayet tāre drutaṃ siktena vedhayet // (RA\_17.91.2)
-
-rasasaindhavamekaikaṃ tilasarjīdvayaṃ dvayam / (RA\_17.92.1)
-
-ṭaṅkaikaṃ kanakarase mardayed divasatrayam // (RA\_17.92.2)
-
-tena liptaṃ tāmrapattraṃ dhamedāvartitaṃ punaḥ / (RA\_17.93.1)
-
-iṅgudaṃ satālamūlaṃ dadhyamlena tu peṣayet // (RA\_17.93.2)
-
-tanmadhye ḍhālayecchulvaṃ saptavāraṃ dalaṃ bhavet / (94.1)
-
-tṛtīyāṃśena bījasya melayet parameśvari // (RA\_17.94.2)
-
-lāṅgalī citrako dantī hayaghnottaravāruṇī / (95.1)
-
-godhāvatī vajravallī śvetārkaḥ śakravāruṇī // (RA\_17.95.2)
-
-viṣṇukrāntāśvagandhā ca śigruḥ pañcāṅgulī tathā / (RA\_17.96.1)
-
-punarnavā apāmārga iṅgudī cakramardakaḥ // (RA\_17.96.2)
-
-guḍūcī caiva hiṃsrā ca ekadvitricaturthakaḥ / (RA\_17.97.1)
-
-mahiṣīkṣīrasaṃdhānāt saptāhādupari priye / (RA\_17.97.2)
-
-niṣeke kriyamāṇe tu jāyate śulvaśodhanam // (RA\_17.97.3)
-
-tālaṣoḍaśabhāgena śulvapattrāṇi lepayet / (98.1)
-
-sthāpayitvāndhamūṣāyāṃ tridhā cāvartayet punaḥ // (RA\_17.98.2)
-
-śuklavargastridhā kṣāraṃ śaṅkhasaindhavasarjikāḥ / (RA\_17.99.1)
-
-dantāḥ kapardāḥ kambuś ca śuktayaḥ śulvavāpanāḥ // (RA\_17.99.2)
-
-pādam etat surāsekair jāyate nakhapāṇḍuram // (RA\_17.100)
-
-trayo'yaskāntabhāgāḥ syur āratāradvayaṃ tathā / (101.1)
-
-vaṅgasya daśa bhāgāḥ syustāravedhena vedhayet // (RA\_17.101.2)
-
-ārasya dviguṇaṃ tāraṃ tārāt kāntaṃ caturguṇam / (102.1)
-
-kāntādaṣṭaguṇaṃ vaṅgaṃ tāravedhena vedhayet // (RA\_17.102.2)
-
-tālaṃ sūtaṃ samaṃ kṛtvā vajrīkṣīreṇa marditam / (103.1)
-
-puṭaṃ dattvā tu yantreṇa sattvaṃ patati śobhanam // (103.2)
-
-vaṅgamāvartya deveśi vajrīkṣīreṇa peṣayet / (104.1)
-
-ekaviṃśativārāṇi vaṅgaśodhanam uttamam // (RA\_17.104.2)
-
-tadvaṅgaṃ jārayet sūtaṃ samaṃ vā dviguṇādikam // (105)
-
-bhallātarājikātailaśaṅkhacūrṇaviḍena ca / (106.1)
-
-nāgavaṅgau bhavet tena samaṃ vaṅgena sāraṇāt // (RA\_17.106.2)
-
-kṣārodakaniṣekāc ca tadvad bījamanekadhā / (RA\_17.107.1)
-
-tamupāyaṃ pravakṣyāmi mārdavaṃ yena jāyate // (RA\_17.107.2)
-
-mṛdūkaraṇa (gen.) ghṛtaṃ dadhi payaḥ kṣaudraṃ bilvajambīrakadravaiḥ / (108.1)
-
-guḍastilasamāyukto niṣekāt mṛdukārakaḥ // (RA\_17.108.2)
-
-gajadantā hayanakhā meṣaśṛṅgaṃ ca sairibham / (109.1)
-
-kambuniryāsasaṃyuktaṃ saptavāraṃ niṣecayet // (RA\_17.109.2)
-
-sahasradhā visphuṭitaṃ dalaṃ bhajati mārdavam // (RA\_17.110)
-
-jyotiṣmatīkusumbhānāṃ taile kārañjake'pi vā / (111.1)
-
-niṣekaḥ śasyate'tyarthaṃ kanakasya vicakṣaṇaiḥ // (111.2)
-
-āvartyamānaṃ tāre ca yadi tannaiva nirmalam / (112.1)
-
-kācaṭaṅkaṇavāpena kṣipraṃ nirmalatāṃ vrajet // (RA\_17.112.2)
-
-candrārka:: mṛdūkaraṇa madhukamadhumeṣājyasaurāṣṭrīguḍasaindhavaiḥ / (113.1)
-
-śuktikambusurāvāpaṃ candrārkaṃ mṛdu jāyate // (RA\_17.113.2)
-
-madhutailaghṛtaiś caiva vatsamūtre niṣecanāt / (114.1)
-
-jāyate kharasattvānāṃ dalānām api mārdavam // (RA\_17.114.2)
-
-ciñcārasena sāmudraiḥ kṣīre cārkasya vahninā / (115.1)
-
-viśuddhaṃ jāyate tāraṃ śaṅkhakundendusaṃnibham // (115.2)
-
-yadi tannirmalaṃ naiva tadā tadvat punaḥ pacet / (RA\_17.116.1)
-
-vidhireṣa samākhyātastārakarmaṇi pūjitaḥ // (RA\_17.116.2)
-
-gold:: rañjana:: red kaṅguṇītailamañjiṣṭhāharidrādvayakuṅkumam / (117.1)
-
-niṣekāt kurute hema bālārkasadṛśaprabham // (RA\_17.117.2)
-
-śulvārdhaṃ gandhakaṃ dattvā tadardhaṃ mṛtasūtakam / (118.1)
-
-cāṅgerīsvarasenaiva mardayed vāsaratrayam // (RA\_17.118.2)
-
-plutaṃ citrarasenaiva lepayed dhema pāṇḍuram / (RA\_17.119.1)
-
-paktvā pañcamṛdā devi hemotkarṣaṇam uttamam // (RA\_17.119.2)
-
-gold:: vedha:: pāṇḍura =&gt; divya (improvement of colour) hema śulvaṃ tathā tīkṣṇaṃ samabhāgāni kārayet / (120.1)
-
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (120.2)
-
-khoṭasya bhāgamekaṃ tu rasahemasamanvitam / (RA\_17.121.1)
-
-pācayed anujāmlena yāvat kuṅkumasaṃnibham // (RA\_17.121.2)
-
-śatāṃśena tu tenaiva vedhayed dhema pāṇḍuram / (RA\_17.122.1)
-
-jāyate kanakaṃ divyaṃ dvivarṇotkarṣaṇaṃ bhavet // (122.2)
-
-yāvac chuddhaṃ bhavet tāvatpuṭellavaṇabhasmanā / (RA\_17.123.1)
-
-raktataile niṣektavyaṃ jāyate hema śobhanam // (RA\_17.123.2)
-
-marditaṃ kaṭutailena svarṇagairikagandhakam / (124.1)
-
-athavā mātuluṅgāmle rājāvartakamākṣikam // (RA\_17.124.2)
-
-athavā viṭkapotasya rājāvartakasaindhavam / (RA\_17.125.1)
-
-puṭanāc chvetakanakaṃ kurute kuṅkumaprabham // (RA\_17.125.2)
-
-rājāvartasya cūrṇaṃ tu śirīṣakusumadravaiḥ / (126.1)
-
-bhāvitaṃ bahuśaḥ kṣiptamaśītyaṃśena varṇadaḥ // (RA\_17.126.2)
-
-śataśaḥ kaṅguṇītaile tāmraṃ hemnā samaṃ drutam / (127.1)
-
-mākṣikena kṛtāvāpaṃ śatāṃśena tu varṇakṛt // (RA\_17.127.2)
-
-kārpāsabījadaradatutthasaindhavagairikaiḥ / (128.1)
-
-pattrālaktakamañjiṣṭhāraktacandanavidrumaiḥ // (RA\_17.128.2)
-
-guḍabhallātakasnehavatsaviṣṭheṣṭakāyutaiḥ / (RA\_17.129.1)
-
-āvāpājjāyate śvetaṃ kanakaṃ ravisaṃnibham // (RA\_17.129.2)
-
-varṇapuṭa (?) raktāṣṭakaṃ trayo bhāgāḥ trayo bhāgāḥ samudrajam / (130.1)
-
-sitārkapattratoyena puṭo varṇaprado bhavet // (RA\_17.130.2)
-
-raktapītau samau kṛtvā tābhyāṃ tulyaṃ ca mākṣikam / (131.1)
-
-karañjatailenāloḍya mūkamūṣāgataṃ dhamet // (RA\_17.131.2)
-
-sakṛt pītadaśāṃśena daśa pītaśatena ca / (RA\_17.132.1)
-
-śataṃ pītasahasreṇa koṭimardhena vidhyati // (RA\_17.132.2)
-
-śataśaḥ kiṃśukarase bhāvitaṃ lavaṇaṃ punaḥ / (133.1)
-
-saṭaṅkaṇapuṭenaiva varṇotkarṣapradaṃ bhavet // (RA\_17.133.2)
-
-lohacūrṇaṃ trayo bhāgā gairikaṃ dviguṇaṃ tathā / (134.1)
-
-madhukakumudāmbhobhiḥ mūtreṇāpi niṣecayet // (RA\_17.134.2)
-
-peṣayet kodraveṇaiva goṣṭhamadhye tu nikṣipet / (RA\_17.135.1)
-
-aśītyaṃśena tad idaṃ vāpād varṇapradaṃ bhavet // (RA\_17.135.2)
-
-śulvātiriktaṃ kanakaṃ puṭayed andhamūṣayā / (136.1)
-
-sāmudradhātutoyena niṣekaḥ śasyate tadā // (RA\_17.136.2)
-
-sāmudragairikāliptaṃ drāvitaṃ mṛdutāṃ vrajet / (RA\_17.137.1)
-
-gośakṛdbhasmaliptaṃ tat samabhāgaṃ pralepayet // (RA\_17.137.2)
-
-śulvātiriktaṃ kanakaṃ puṭaṃ nirmalatāṃ vrajet // (RA\_17.138)
-
-nāgāsthibhasmakalkena mūṣāṃ liptvā vicakṣaṇaḥ / (139.1)
-
-nikṣiped andhamūṣāyāṃ nityaṃ hemadalaṃ bhavet // (RA\_17.139.2)
-
-tatas tan mṛdubhir ghoṭaiḥ samprasārya vicakṣaṇaḥ / (140.1)
-
-taptataptaṃ niṣektavyaṃ yāvat tan mṛdutāṃ vrajet // (140.2)
-
-sāmudradhātukalkena lepayitvā vicakṣaṇaḥ / (141.1)
-
-kṛtvā palāśapatre tu taddahenmṛduvahninā // (RA\_17.141.2)
-
-tāvat pacet paced dhīmān yāvannirmalatāṃ vrajet / (142.1)
-
-tatas tacchītale kṛtvā toye nirvāpayet tataḥ // (RA\_17.142.2)
-
-tāvad eva vidhiḥ kāryo yāvad varṇaḥ samāgataḥ // (RA\_17.143)
-
-tatastattāpayed bhūyo gośakṛccūrṇasaṃyutam / (144.1)
-
-taptaṃ tapanatastatra lavaṇe prakṣiped budhaḥ // (RA\_17.144.2)
-
-prakṛṣṭaṃ tu tato hema pacellavaṇagairikaiḥ / (RA\_17.145.1)
-
-karṣakeṇa tu saṃśodhya bhūyo bhūyo vicakṣaṇaḥ // (RA\_17.145.2)
-
-lepayet puṭayeccaiva varṇasaṃjananāya ca / (RA\_17.146.1)
-
-tārāriṣṭaṃ tu deveśi raktatailena pācayet // (146.2)
-
-niṣecayec ca śataśo dalaṃ rajyati rakṣitam // (RA\_17.147)
-
-rasoparasavargaṃ tu nirvahennāgavaṅgayoḥ / (148.1)
-
-nāgavaṅgau punaḥ śulve śulvaṃ tāre tu nirvahet // (148.2)
-
-tāraṃ niṣiktaṃ deveśi raktataile punaḥ punaḥ / (RA\_17.149.1)
-
-jāyate hema kalyāṇaṃ sarvadoṣavivarjitam // (RA\_17.149.2)
-
-hemārdhena samāyuktaṃ rasocchiṣṭaṃ praśasyate / (150.1)
-
-jāyate kanakaṃ divyaṃ mātṛkāsamam uttamam // (RA\_17.150.2)
-
-vaṅgābhraṃ sitatāpyaṃ vā śailaṃ vā vāpayet site / (151.1)
-
-taddhi tāre daśāṃśena varṇotkarṣapradaṃ bhavet // (151.2)
-
-śatāṃśavidhi aṣṭānavatiraṃśās tu tārāriṣṭasya pārvati // (152)
-
-ekaiko rasahemāṃśaḥ śatavedha iti smṛtaḥ / (RA\_17.153.1)
-
-anena kramayogeṇa sahasrāṃśena vedhakaḥ // (RA\_17.153.2)
-
-mūṣāṃ tu gostanīṃ kṛtvā dalapūrṇāṃ tathā dṛḍhām / (154.1)
-
-dhameddalaṃ nirmalaṃ tat dhṛtamunmīlitaṃ yadā // (RA\_17.154.2)
-
-krāmaṇena samāyuktaṃ rasaṃ dattvā tu vedhayet / (RA\_17.155.1)
-
-dalapatraṃ rasāliptaṃ tāmrapātrāntare sthitam // (RA\_17.155.2)
-
-upariṣṭānmṛdā liptaṃ dattvā mṛdvagnimeva ca / (RA\_17.156.1)
-
-bījasaṃyuktamāvartya sthāpayen matimān sadā // (RA\_17.156.2)
-
-ṭaṅkaṇaṃ tilacūrṇaṃ ca śītale tu nivāpayet / (RA\_17.157.1)
-
-rasasiddhaṃ tu kanakaṃ pakṣaikaṃ sthāpayed bhuvi / (157.2)
-
-uddhṛtya punarudghāṭya vikreyaṃ tat sureśvari // (RA\_17.157.3)
-
-punar anyaṃ pravakṣyāmi rasavedho yathā bhavet // (RA\_17.158)
-
-lead =&gt; gold, vedha with mercury tilasarṣapacūrṇasya dve pale ca pradāpayet / (159.1)
-
-dve pale ca haridrāyā ekatraiva tu mardayet // (RA\_17.159.2)
-
-mardayen mṛnmaye pātre palapañcakapannagam / (RA\_17.160.1)
-
-vāpayet siddhasūtena śalākāṃ caiva cālayet // (RA\_17.160.2)
-
-punaś ca vāpayet tāvat yāvat kaṭhinatāṃ vrajet / (RA\_17.161.1)
-
-tannāgaṃ jāyate divyaṃ jāmbūnadasamaprabham // (RA\_17.161.2)
-
-udghāṭaṃ kathayiṣyāmi rasaviddhaṃ ca pannagam // (RA\_17.162)
-
-ghoṣākṛṣṭaṃ tu yat śulvaṃ ṣoḍaśāṃśena yojayet / (163.1)
-
-ekīkṛtya samāvartya chāgamūtre niṣecayet / (RA\_17.163.2)
-
-sarvadoṣavinirmuktaṃ jāyate hema śobhanam // (RA\_17.163.3)
-
-lohavedha iti khyāto vistaraṇe sureśvari // (RA\_17.164)
-
-yathā lohe tathā dehe kartavyaḥ sūtakaḥ sadā / (RA\_17.165.1)
-
-samānaṃ kurute devi praviśandehalohayoḥ // (RA\_17.165.2)
-
-pūrvaṃ lohe parīkṣeta tato dehe prayojayet / (RA\_17.166.1)
-
-tan mam ācakṣva deveśi kim anyac chrotum icchasi // (RA\_17.166.2)
+pūrvaṃ lohe parīkṣeta tato dehe prayojayet /  
+tan mam ācakṣva deveśi kim anyac chrotum icchasi // 17.166 //
 
 ## 18
 
-śrīdevyuvāca / (1.1)
+śrīdevyuvāca /
 
-lohavedhās tvayā deva yad artham upavarṇitāḥ / (RA\_18.1.2)
+lohavedhās tvayā deva yad artham upavarṇitāḥ /  
+taṃ dehavedham ācakṣva yena syāt khecarī gatiḥ // 18.1 //
 
-taṃ dehavedham ācakṣva yena syāt khecarī gatiḥ // (RA\_18.1.3)
+śrībhairava uvāca /
 
-śrībhairava uvāca / (2.1)
+prathamaṃ śodhayed dehaṃ paścāt kalkaṃ samācaret /  
+anyathā na bhavet siddhiḥ rase caiva rasāyane // 18.2 //
 
-prathamaṃ śodhayed dehaṃ paścāt kalkaṃ samācaret / (RA\_18.2.2)
+prātaḥ prātaḥ pibed ādau tridinaṃ ghṛtasaindhavam /  
+ketakyāḥ stanajaṃ kvāthaṃ tadanu tridinaṃ pibet // 18.3 //
 
-anyathā na bhavet siddhiḥ rase caiva rasāyane // (RA\_18.2.3)
+vidhinā svedanaṃ kṛtvā sayavakṣāraśarkaram /  
+tryahaṃ pibedvarākvāthaṃ sadevāsuravandite // 18.4 //
 
-prātaḥ prātaḥ pibed ādau tridinaṃ ghṛtasaindhavam / (3.1)
+kvāthaṃ kaṭukarohiṇyāḥ samyak jāte virecane /  
+tridinaṃ yāvakānnaṃ ca bhuñjīta ghṛtasaṃyutam // 18.5 //
 
-ketakyāḥ stanajaṃ kvāthaṃ tadanu tridinaṃ pibet // (RA\_18.3.2)
+palāśabījajantughnaguṇamodakabhakṣaṇāt /  
+kīṭasya pātanaṃ kuryādatha kākeṣṭavāriṇā // 18.6 //
 
-vidhinā svedanaṃ kṛtvā sayavakṣāraśarkaram / (RA\_18.4.1)
+vacāmaricasindhūttharajanīkaṇanāgarāt /  
+dhātrīguḍaviḍaṅgāc ca parāgaṃ divasatrayam // 18.7 //
 
-tryahaṃ pibedvarākvāthaṃ sadevāsuravandite // (RA\_18.4.2)
+evaṃ saṃśodhya śālyannaṃ kṣīramudgāmbuyāvakaiḥ /  
+tato jātabalo bhūtvā caredrāsāyanaṃ vidhim // 18.8 //
 
-kvāthaṃ kaṭukarohiṇyāḥ samyak jāte virecane / (RA\_18.5.1)
+dhātrīrasaghṛtakṣaudraiḥ kṣīraiḥ suratarūdbhavaiḥ /  
+tailaṃ nirmathya deveśi dvicatuḥṣaṭpalānvitam // 18.9 //
 
-tridinaṃ yāvakānnaṃ ca bhuñjīta ghṛtasaṃyutam // (RA\_18.5.2)
+laghumadhyottamair mānaiḥ trimāsaṃ pratyahaṃ pibet /  
+āroṭaṃ bhakṣayet paścāt jīrṇaṃ ca tadanantaram // 18.10 //
 
-palāśabījajantughnaguṇamodakabhakṣaṇāt / (RA\_18.6.1)
+kṣetrīkṛtya tato dehaṃ tato bhakṣyaṃ tu vardhayet // 18.11 //
 
-kīṭasya pātanaṃ kuryādatha kākeṣṭavāriṇā // (RA\_18.6.2)
+śodhitaṃ vyomatāpyābhyāṃ pātitaṃ tadanantaram /  
+taṇḍulīyakabhṛṅgāhvapeṣitaṃ vāpitaṃ rasam /  
+āroṭamiti seveta prathamaṃ dehasiddhaye // 18.12 //
 
-vacāmaricasindhūttharajanīkaṇanāgarāt / (RA\_18.7.1)
+rasāyana (cont.) athavā bhasmatāṃ prāptaṃ ṣaḍvāraṃ kalkayogataḥ /  
+yāvat saṃvatsaraṃ pūrṇaṃ tāvadāroṭakaṃ bhajet // 18.13 //
 
-dhātrīguḍaviḍaṅgāc ca parāgaṃ divasatrayam // (RA\_18.7.2)
+śilājatukṣaudraviḍaṅgasarpirlohābhayāpāradatāpyabhakṣam /  
+āpūryate durbaladehadhātūn tripañcarātreṇa yathā śaśāṅkaḥ // 18.14 //
 
-evaṃ saṃśodhya śālyannaṃ kṣīramudgāmbuyāvakaiḥ / (RA\_18.8.1)
+bakakanyārasakṣaudradviniśātriphalāguḍaiḥ /  
+kalkīkṛtaṃ rasaṃ vyomakāntamadhvājyasaṃyutam /  
+bhuktvā gacched amaratāṃ kṣetrīkaraṇam uttamam // 18.15 //
 
-tato jātabalo bhūtvā caredrāsāyanaṃ vidhim // (RA\_18.8.2)
+cūrṇamabhrakasattvasya kāntalohasya vā tataḥ /  
+tīkṣṇasya vā mahādevi triphalākvāthabhāvitam // 18.16 //
 
-dhātrīrasaghṛtakṣaudraiḥ kṣīraiḥ suratarūdbhavaiḥ / (RA\_18.9.1)
+yāvad añjanasaṃkāśaṃ vastrachannaṃ viśodhya tat /  
+bhṛṅgāmalakasāreṇa haridrāyā rasena ca // 18.17 //
 
-tailaṃ nirmathya deveśi dvicatuḥṣaṭpalānvitam // (RA\_18.9.2)
+puṭitaṃ rasasaṃyuktaṃ madhughṛtasamanvitam /  
+lohasampuṭamadhyasthaṃ māsaṃ dhānye pratiṣṭhitam // 18.18 //
 
-laghumadhyottamair mānaiḥ trimāsaṃ pratyahaṃ pibet / (10.1)
+ghṛtena madhunā lihyāt kṣetrīkaraṇam uttamam /  
+evaṃ varṣaprayogeṇa sahasrāyur bhavennaraḥ // 18.19 //
 
-āroṭaṃ bhakṣayet paścāt jīrṇaṃ ca tadanantaram // (RA\_18.10.2)
+rasasiddheḥ purā hema guñjāmātraṃ dine dine /  
+bhakṣayed dehasiddhyarthaṃ rasasiddhiḥ prajāyate // 18.20 //
 
-kṣetrīkṛtya tato dehaṃ tato bhakṣyaṃ tu vardhayet // (RA\_18.11)
+kāntābhrasattvaṃ sarasamīṣatkanakajāritam /  
+lihyād ādau samadhvājyaṃ kṣetrīkaraṇam uttamam // 18.21 //
 
-śodhitaṃ vyomatāpyābhyāṃ pātitaṃ tadanantaram / (12.1)
+varṣaṃ varṣārdham athavā pūrvamevaṃ tu bhakṣayet // 18.22 //
 
-taṇḍulīyakabhṛṅgāhvapeṣitaṃ vāpitaṃ rasam / (RA\_18.12.2)
+vajrajīrṇo raso devi hyuttamaḥ parikīrtitaḥ /  
+madhyamo hemajīrṇas tu tārajīrṇo'dhamaḥ priye // 18.23 //
 
-āroṭamiti seveta prathamaṃ dehasiddhaye // (RA\_18.12.3)
+hemajīrṇe bhasmasūte rudratvaṃ bhakṣite vrajet /  
+viṣṇutvaṃ tārajīrṇe tu brahmatvaṃ bhāskareṇa tu // 18.24 //
 
-rasāyana (cont.) athavā bhasmatāṃ prāptaṃ ṣaḍvāraṃ kalkayogataḥ / (13.1)
+tīkṣṇajīrṇe dhanādhyakṣaḥ sūryatvaṃ capalālaye tu /  
+vājare tu śaśāṅkatvam analatvaṃ tu rohaṇe /  
+sāmānyena tu tīkṣṇena śakratvaṃ prāpnuyānnaraḥ // 18.25 //
 
-yāvat saṃvatsaraṃ pūrṇaṃ tāvadāroṭakaṃ bhajet // (RA\_18.13.2)
+evaṃ yo lohajīrṇaṃ tu bhakṣayed bhasmasūtakam /  
+jalena jalarūpaḥ syāt sthalena sthalatāṃ vrajet // 18.26 //
 
-śilājatukṣaudraviḍaṅgasarpirlohābhayāpāradatāpyabhakṣam / (14.1)
+tejo'dhike tathā tejaḥ vāyorapyadhiko balī /  
+hartā kartā svayaṃ sākṣāt śāpānugrahakārakaḥ // 18.27 //
 
-āpūryate durbaladehadhātūn tripañcarātreṇa yathā śaśāṅkaḥ // (14.2)
+yatra mūtrapurīṣaṃ tu sādhakas tu parityajet /  
+pāṣāṇo mṛnmayaṃ tatra spaṣṭaṃ bhavati kāñcanam // 18.28 //
 
-bakakanyārasakṣaudradviniśātriphalāguḍaiḥ / (RA\_18.15.1)
+prasvedastasya gātrasya lohānyaṣṭau ca vedhayet /  
+tat sarvaṃ kanakaṃ nityaṃ bhakṣite dvādaśe pale /  
+rudratulyo mahādevi ajarāmarakāriṇi // 18.29 //
 
-kalkīkṛtaṃ rasaṃ vyomakāntamadhvājyasaṃyutam / (RA\_18.15.2)
+bhasmasūtaṃ tathā tāraṃ bhakṣayet ṣoḍaśaṃ palam /  
+athavā tārajīrṇaṃ tu bhakṣayed bhasmasūtakam /  
+śulvaṃ ca vaṅgaghoṣaṃ ca tatsvedāt tāratāṃ vrajet // 18.30 //
 
-bhuktvā gacched amaratāṃ kṣetrīkaraṇam uttamam // (RA\_18.15.3)
+athavā tīkṣṇajīrṇaṃ tu bhakṣayed bhasmasūtakam /  
+mūtreṇa tasya spṛṣṭaṃ tu vaṅgaṃ vrajati tāratām // 18.31 //
 
-cūrṇamabhrakasattvasya kāntalohasya vā tataḥ / (RA\_18.16.1)
+ekaikena niṣekeṇa stambhanaṃ nāgavaṅgayoḥ // 18.32 //
 
-tīkṣṇasya vā mahādevi triphalākvāthabhāvitam // (RA\_18.16.2)
+guñjāmātraṃ rasaṃ devi hemajīrṇaṃ tu bhakṣayet /  
+dviguñjāṃ tārajīrṇasya ravijīrṇasya tattrayam // 18.33 //
 
-yāvad añjanasaṃkāśaṃ vastrachannaṃ viśodhya tat / (RA\_18.17.1)
+tīkṣṇābhrakāntamāṣaikaṃ guñjaikā drāvikā bhavet /  
+vajravaikrāntajīrṇaṃ tu bhakṣayet sarpiṣānvitam // 18.34 //
 
-bhṛṅgāmalakasāreṇa haridrāyā rasena ca // (RA\_18.17.2)
+nāgaṃ vaṅgaṃ rasaṃ bhasma viṣopaviṣasaṃyutam /  
+mātrāyuktaṃ tataś caiva bhakṣayec ca rasāyane // 18.35 //
 
-puṭitaṃ rasasaṃyuktaṃ madhughṛtasamanvitam / (RA\_18.18.1)
+hema tāraṃ tathā kāntaṃ jāyate'gnisahaṃ kramāt /  
+baddhaś ca rasarājo'yaṃ dehasiddhiṃ pradāpayet // 18.36 //
 
-lohasampuṭamadhyasthaṃ māsaṃ dhānye pratiṣṭhitam // (18.2)
+vajrāyaskāntamākṣīkavaikrāntābhrakakāñcanaiḥ /  
+etair jīrṇair yathālābhaṃ rasaḥ śasto rasāyane // 18.37 //
 
-ghṛtena madhunā lihyāt kṣetrīkaraṇam uttamam / (RA\_18.19.1)
+ṣaḍevoparasāṃś caiva bhakṣaṇārthaṃ ca vāhayet /  
+bhakṣaṇāttīkṣṇajīrṇasya palamekaṃ tu bhakṣayet // 18.38 //
 
-evaṃ varṣaprayogeṇa sahasrāyur bhavennaraḥ // (RA\_18.19.2)
+ā daśavarṣasahasrāṇi vajrakāyaḥ sa jīvati // 18.39 //
 
-rasasiddheḥ purā hema guñjāmātraṃ dine dine / (RA\_18.20.1)
+evaṃ ca dvādaśapalaṃ tīkṣṇajīrṇaṃ tu bhakṣayet /  
+evaṃ jīvenmahākalpaṃ pralayānte śivaṃ vrajet // 18.40 //
 
-bhakṣayed dehasiddhyarthaṃ rasasiddhiḥ prajāyate // (20.2)
+bhasmanaḥ śulvajīrṇasya palaike lakṣamāyuṣaḥ /  
+dvipale koṭirāyuṣyaṃ tripale brahmaṇāyuṣam // 18.41 //
 
-kāntābhrasattvaṃ sarasamīṣatkanakajāritam / (RA\_18.21.1)
+catuḥpale vaiṣṇavāyuḥ rudrāyuḥ pañcame pale /  
+ṣaṣṭhe pale ca samprāpte mahākalpaṃ sa jīvati // 18.42 //
 
-lihyād ādau samadhvājyaṃ kṣetrīkaraṇam uttamam // (RA\_18.21.2)
+bhasmano hemajīrṇasya palena brāhmamāyuṣam /  
+dvipale vaiṣṇavāyuṣyaṃ rudrāyustripalena tu /  
+catuḥpalena deveśi śivatvaṃ prāpnuyānnaraḥ // 18.43 //
 
-varṣaṃ varṣārdham athavā pūrvamevaṃ tu bhakṣayet // (RA\_18.22)
+hemajīrṇe bhasmasūte tripale bhakṣite kramāt /  
+aṣṭāśīti sahasrāṇi yoginyo baladarpitāḥ /  
+tasya tiṣṭhanti kiṃkaryaḥ kāmarūpī bhavennaraḥ // 18.44 //
 
-vajrajīrṇo raso devi hyuttamaḥ parikīrtitaḥ / (RA\_18.23.1)
+yadyadbhāvayate rūpaṃ tattadrūpadharo bhavet /  
+mitaiḥ palaikādaśabhiḥ hemabhasmāni bhakṣayet // 18.45 //
 
-madhyamo hemajīrṇas tu tārajīrṇo'dhamaḥ priye // (RA\_18.23.2)
+guñjaikāmātraṃ deveśi jñātvā cāgnibalaṃ nijam /  
+ghṛtena madhunāc chādya tāmbūlaṃ kāminīrbhajet // 18.46 //
 
-hemajīrṇe bhasmasūte rudratvaṃ bhakṣite vrajet / (RA\_18.24.1)
+eko hi doṣaḥ sūkṣmo'yaṃ bhakṣite bhasmasūtake /  
+trisaptāhaṃ varārohe kāmāndho jāyate naraḥ // 18.47 //
 
-viṣṇutvaṃ tārajīrṇe tu brahmatvaṃ bhāskareṇa tu // (RA\_18.24.2)
+kāminīnāṃ sahasraṃ tu kṣobhayed divasāntare /  
+nārīsaṅgād varārohe dehe krāmyati sūtakaḥ // 18.48 //
 
-tīkṣṇajīrṇe dhanādhyakṣaḥ sūryatvaṃ capalālaye tu / (25.1)
+nārīsaṅge varārohe ajīrṇaṃ tasya jāyate // 18.49 //
 
-vājare tu śaśāṅkatvam analatvaṃ tu rohaṇe / (RA\_18.25.2)
+maithunāccalite śukre trisaptāhāvadhi kramāt /  
+jāyate prāṇasandehas tasmāttanmaithunaṃ tyajet // 18.50 //
 
-sāmānyena tu tīkṣṇena śakratvaṃ prāpnuyānnaraḥ // (RA\_18.25.3)
+yuvatyā jalpanaṃ kāryaṃ yuvatyā cāṅgamardanam /  
+yasyāḥ sparśanamātreṇa rasaḥ krāmyati vigrahe // 18.51 //
 
-evaṃ yo lohajīrṇaṃ tu bhakṣayed bhasmasūtakam / (RA\_18.26.1)
+yathā kāmo'pyudayati sustrīrūpanirīkṣaṇāt /  
+tathā krāmyati deveśi sūtako'sau tataḥ kramāt // 18.52 //
 
-jalena jalarūpaḥ syāt sthalena sthalatāṃ vrajet // (RA\_18.26.2)
+aśvatthapatrasadṛśo bhago yasyāḥ samaḥ śubhaḥ /  
+tādṛśyāḥ surataṃ devi bhājanaṃ tu rasāyane // 18.53 //
 
-tejo'dhike tathā tejaḥ vāyorapyadhiko balī / (RA\_18.27.1)
+nirmāṃsaś caiva dīrghaś ca bhagaḥ śuṣkaśirāstathā /  
+sadā dāridryakartāraṃ varjayet taṃ rasāyane // 18.54 //
 
-hartā kartā svayaṃ sākṣāt śāpānugrahakārakaḥ // (RA\_18.27.2)
+arghyeṇa tarpayen nityaṃ matsyamāṃsaṃ nivedayet /  
+yogīndrān yoginīrmantraiḥ pūjayitvā kṣamāpayet /  
+kakārāṣṭakavargaṃ tu kaṭvamlalavaṇaṃ tyajet // 18.55 //
 
-yatra mūtrapurīṣaṃ tu sādhakas tu parityajet / (RA\_18.28.1)
+abhrajīrṇapalaikena vyādhibhirnābhibhūyate /  
+dvitīye śukravṛddhiḥ syāt tṛtīye balavān bhavet // 18.56 //
 
-pāṣāṇo mṛnmayaṃ tatra spaṣṭaṃ bhavati kāñcanam // (RA\_18.28.2)
+caturthe palitaṃ hanti valīṃ jayati pañcame /  
+ṣaṣṭhe śrutidharo vāgmī saptame netrarogajit // 18.57 //
 
-prasvedastasya gātrasya lohānyaṣṭau ca vedhayet / (RA\_18.29.1)
+aṣṭame tārkṣyadṛṣṭiḥ syāt brahmāyur brahmavikramaḥ /  
+navapalopayogena suramelāpako bhavet // 18.58 //
 
-tat sarvaṃ kanakaṃ nityaṃ bhakṣite dvādaśe pale / (RA\_18.29.2)
+daśapalaprayogeṇa dvitīyaḥ śaṅkaro bhavet // 18.59 //
 
-rudratulyo mahādevi ajarāmarakāriṇi // (RA\_18.29.3)
+rasavīryasya rakṣārthaṃ baliṃ dadyāddine dine /  
+japenmṛtyuñjayaṃ mantraṃ rasasiddhiḥ prajāyate // 18.60 //
 
-bhasmasūtaṃ tathā tāraṃ bhakṣayet ṣoḍaśaṃ palam / (RA\_18.30.1)
+same tu vimale jīrṇe yo rasaṃ bhakṣayen naraḥ /  
+daśavarṣasahasrāṇi sa jīvetparameśvari // 18.61 //
 
-athavā tārajīrṇaṃ tu bhakṣayed bhasmasūtakam / (RA\_18.30.2)
+dviguṇe vimale jīrṇe daśalakṣaṃ sa jīvati /  
+triguṇe vimale jīrṇe daśakoṭiṃ ca jīvati // 18.62 //
 
-śulvaṃ ca vaṅgaghoṣaṃ ca tatsvedāt tāratāṃ vrajet // (30.3)
+jīrṇe caturguṇe devi rasaḥ khecaratāṃ nayet /  
+tataḥ pañcaguṇe jīrṇe sparśavedhī mahārasaḥ // 18.63 //
 
-athavā tīkṣṇajīrṇaṃ tu bhakṣayed bhasmasūtakam / (RA\_18.31.1)
+yādṛśaṃ vimale jīrṇe tādṛśaṃ hemamākṣike /  
+tat phalaṃ labhate devi tasya vīrye sa jīvati // 18.64 //
 
-mūtreṇa tasya spṛṣṭaṃ tu vaṅgaṃ vrajati tāratām // (RA\_18.31.2)
+punar anyaṃ pravakṣyāmi vajrabhasmarasāyanam // 18.65 //
 
-ekaikena niṣekeṇa stambhanaṃ nāgavaṅgayoḥ // (RA\_18.32)
+prathamaṃ jārayet sūte gandhakaṃ suravandite /  
+dāpayet triguṇaṃ tīkṣṇaṃ samaṃ hema ca sūtake // 18.66 //
 
-guñjāmātraṃ rasaṃ devi hemajīrṇaṃ tu bhakṣayet / (RA\_18.33.1)
+tenaiva hemajīrṇena vajraratnaṃ tu lepayet /  
+bālavatsapurīṣeṇa tadvajraṃ veṣṭayet tataḥ // 18.67 //
 
-dviguñjāṃ tārajīrṇasya ravijīrṇasya tattrayam // (RA\_18.33.2)
+baddhvā poṭalikāṃ tena puṭapākaṃ tu dāpayet /  
+tatkṣaṇājjāyate bhasma śaṅkhakundendusannibham // 18.68 //
 
-tīkṣṇābhrakāntamāṣaikaṃ guñjaikā drāvikā bhavet / (RA\_18.34.1)
+tad vajrabhasma subhage kārayet piṣṭikāsamam /  
+tat sūtagolakarajo gatadehaṃ vimardayet // 18.69 //
 
-vajravaikrāntajīrṇaṃ tu bhakṣayet sarpiṣānvitam // (RA\_18.34.2)
+punas tad golakarajo bālavatsapurīṣakaiḥ /  
+mūṣālepaṃ tu tenaiva ardhārdhena tu kārayet // 18.70 //
 
-nāgaṃ vaṅgaṃ rasaṃ bhasma viṣopaviṣasaṃyutam / (RA\_18.35.1)
+taddhamedandhamūṣāyāṃ mūrchitaṃ vajrajāritam /  
+phūtkārāṇāṃ sahasreṇa bhasma tajjāyate kṣaṇāt // 18.71 //
 
-mātrāyuktaṃ tataś caiva bhakṣayec ca rasāyane // (RA\_18.35.2)
+ardhārdhaṃ prāpyate bhasma gokṣīrasadṛśaṃ priye // 18.72 //
 
-hema tāraṃ tathā kāntaṃ jāyate'gnisahaṃ kramāt / (RA\_18.36.1)
+snehe dhṛtaṃ ca yat kalkaṃ kaṅguṇītailasaṃyutam /  
+trisaptāhādvarārohe kāyaśuddhis tu jāyate // 18.73 //
 
-baddhaś ca rasarājo'yaṃ dehasiddhiṃ pradāpayet // (RA\_18.36.2)
+tilamātraṃ vajrabhasma hemabhasma ca tatsamam /  
+dhameddhattūrasaṃliptaṃ valīpalitanāśanam // 18.74 //
 
-vajrāyaskāntamākṣīkavaikrāntābhrakakāñcanaiḥ / (RA\_18.37.1)
+śuddhahema palānyaṣṭau mṛtasūtasamāyutam /  
+mardayen madhyamāmlena golako bhavati kṣaṇāt // 18.75 //
 
-etair jīrṇair yathālābhaṃ rasaḥ śasto rasāyane // (RA\_18.37.2)
+ardhaṃ ca prāpyate bhasma gokṣīrasadṛśaṃ priye // 18.76 //
 
-ṣaḍevoparasāṃś caiva bhakṣaṇārthaṃ ca vāhayet / (RA\_18.38.1)
+mṛtavajrasya bhāgaikaṃ golabhāgacatuṣṭayam /  
+mardayet taptakhallena bhasmībhavati sūtakaḥ // 18.77 //
 
-bhakṣaṇāttīkṣṇajīrṇasya palamekaṃ tu bhakṣayet // (RA\_18.38.2)
+mārayed bhūdhare yantre saptasaṅkalikākramāt /  
+tadbhasma tu punaḥ paścāt madhyamāmlena mardayet // 18.78 //
 
-ā daśavarṣasahasrāṇi vajrakāyaḥ sa jīvati // (RA\_18.39)
+puṭaṃ dadyāt prayatnena ṣaṣṭyadhikaśatatrayam /  
+tadbhasma jāyate devi sindūrāruṇasannibham // 18.79 //
 
-evaṃ ca dvādaśapalaṃ tīkṣṇajīrṇaṃ tu bhakṣayet / (RA\_18.40.1)
+tadbhasma palamātraṃ tu lihyānmadhvājyasaṃyutam /  
+lihyād evaṃ saptavāraṃ kṣīrāhāro jitendriyaḥ // 18.80 //
 
-evaṃ jīvenmahākalpaṃ pralayānte śivaṃ vrajet // (RA\_18.40.2)
+dvitīye saptame caiva bhakṣayec ca paladvayam /  
+anayā kramavṛddhyā tu bhakṣayet saptasaptakam // 18.81 //
 
-bhasmanaḥ śulvajīrṇasya palaike lakṣamāyuṣaḥ / (RA\_18.41.1)
+tadvṛddhyā jāyate siddho divyatejā bhavennaraḥ /  
+rudrāyuṣaṃ bhavet tasya khecaratvaṃ na saṃśayaḥ // 18.82 //
 
-dvipale koṭirāyuṣyaṃ tripale brahmaṇāyuṣam // (RA\_18.41.2)
+tasya mūtrapurīṣābhyāṃ lohānyaṣṭau ca kāñcanam // 18.83 //
 
-catuḥpale vaiṣṇavāyuḥ rudrāyuḥ pañcame pale / (RA\_18.42.1)
+tadbhasmapalamekaṃ tu krāmaṇena samanvitam /  
+dravyāddvādaśasāhasrapalamāne bhujaṅgame /  
+jāyate kanakaṃ divyaṃ devābharaṇabhūṣaṇam // 18.84 //
 
-ṣaṣṭhe pale ca samprāpte mahākalpaṃ sa jīvati // (RA\_18.42.2)
+kāntacūrṇapalānyaṣṭau palānyaṣṭau rasasya ca /  
+ekīkṛtyātha saṃmardya bījapūrāmlamarditam /  
+mardayet taptakhallena golako bhavati kṣaṇāt // 18.85 //
 
-bhasmano hemajīrṇasya palena brāhmamāyuṣam / (RA\_18.43.1)
+mṛtavajrasya bhāgaikaṃ golabhāgacatuṣṭayam /  
+ekīkṛtyātha saṃmardya bhasmībhavati sūtakaḥ // 18.86 //
 
-dvipale vaiṣṇavāyuṣyaṃ rudrāyustripalena tu / (RA\_18.43.2)
+mārayed bhūdhare yantre saptasaṅkalikākramāt /  
+tadbhasmabhāgam ekaṃ tu bhāgaikaṃ gandhakasya ca /  
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 18.87 //
 
-catuḥpalena deveśi śivatvaṃ prāpnuyānnaraḥ // (RA\_18.43.3)
+dvātriṃśanmṛtakhoṭasya śuddhahemnaś ca viṃśatiḥ /  
+tāraṃ tāmraṃ vyomasattvaṃ kāntasattvaṃ caturthakam /  
+ekaikaṃ dvādaśāṃśāḥ syuḥ sarvamekatra kārayet // 18.88 //
 
-hemajīrṇe bhasmasūte tripale bhakṣite kramāt / (RA\_18.44.1)
+andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt /  
+dvātriṃśanmilataḥ khoṭān sūkṣmacūrṇaṃ tu kārayet // 18.89 //
 
-aṣṭāśīti sahasrāṇi yoginyo baladarpitāḥ / (RA\_18.44.2)
+tat khoṭasūkṣmacūrṇaṃ tu āroṭarasasaṃyutam /  
+mardayen madhyamāmlena golako bhavati kṣaṇāt // 18.90 //
 
-tasya tiṣṭhanti kiṃkaryaḥ kāmarūpī bhavennaraḥ // (RA\_18.44.3)
+golakasya pale dve ca mṛtakāntasya tatsamam /  
+ekīkṛtyātha saṃmardya meghanādarasena ca /  
+munipuṣparasenaiva dinamekaṃ ca mardayet // 18.91 //
 
-yadyadbhāvayate rūpaṃ tattadrūpadharo bhavet / (RA\_18.45.1)
+guṭikāḥ kārayed devi ṣaṣṭyadhikaśatatrayam // 18.92 //
 
-mitaiḥ palaikādaśabhiḥ hemabhasmāni bhakṣayet // (RA\_18.45.2)
+tatraikāṃ guṭikāṃ sarpistriphalāmadhusaṃyutām /  
+bhakṣayed varṣamekaṃ tu brahmāyurjāyate naraḥ // 18.93 //
 
-guñjaikāmātraṃ deveśi jñātvā cāgnibalaṃ nijam / (RA\_18.46.1)
+sarvāstā bhakṣayet paścāt rudrāyuḥ sa bhavennaraḥ // 18.94 //
 
-ghṛtena madhunāc chādya tāmbūlaṃ kāminīrbhajet // (RA\_18.46.2)
+athaikā dhāritā vaktre guṭikāmarasundari /  
+haṭhādrogāṇi kṛtsnāni palitāni ca nāśayet // 18.95 //
 
-eko hi doṣaḥ sūkṣmo'yaṃ bhakṣite bhasmasūtake / (RA\_18.47.1)
+upacāraṃ pravakṣyāmi vajrasattvarasāyane // 18.96 //
 
-trisaptāhaṃ varārohe kāmāndho jāyate naraḥ // (RA\_18.47.2)
+vajrabaddhas tu yo devi raso'yaṃ vajratāṃ nayet /  
+tena baddhās tu ye dehāste dehā vajrarūpiṇaḥ // 18.97 //
 
-kāminīnāṃ sahasraṃ tu kṣobhayed divasāntare / (RA\_18.48.1)
+tilamātraṃ rasaṃ devi brahmāyur daśa jīvati /  
+yavamātraṃ rasaṃ devi viṣṇukoṭiṃ sa jīvati // 18.98 //
 
-nārīsaṅgād varārohe dehe krāmyati sūtakaḥ // (RA\_18.48.2)
+guñjāmātraṃ tu deveśi mahākalpāyuṣo bhavet /  
+māṣamātraṃ varārohe mama tulyaguṇo bhavet // 18.99 //
 
-nārīsaṅge varārohe ajīrṇaṃ tasya jāyate // (RA\_18.49)
+mantrahīnena subhage na sa gamyo bhaviṣyati /  
+na siddhisādhanaṃ tasya janmakoṭiśatairapi // 18.100 //
 
-maithunāccalite śukre trisaptāhāvadhi kramāt / (RA\_18.50.1)
+mūḍhacitto bhramaty eṣa kulaśāsanavarjitaḥ // 18.101 //
 
-jāyate prāṇasandehas tasmāttanmaithunaṃ tyajet // (RA\_18.50.2)
+tasya vighnasahasrāṇi kurvate devadānavāḥ /  
+devyaścākāśagāminyo bhūcaryaś ca sureśvari // 18.102 //
 
-yuvatyā jalpanaṃ kāryaṃ yuvatyā cāṅgamardanam / (RA\_18.51.1)
+svapne taṃ bhajayitvā tu retorakte haranti tāḥ /  
+tenaiva retomārgeṇa harante bhakṣitaṃ rasam // 18.103 //
 
-yasyāḥ sparśanamātreṇa rasaḥ krāmyati vigrahe // (RA\_18.51.2)
+bhāskarādyā grahā devi garjanti nijarūpataḥ /  
+kṣatriyasya tu rūpeṇa devā vai garjayanti ca // 18.104 //
 
-yathā kāmo'pyudayati sustrīrūpanirīkṣaṇāt / (RA\_18.52.1)
+piśācā vaiśyarūpeṇa śūdrarūpeṇa rākṣasāḥ /  
+anye mānuṣarūpeṇa bhajante svapanāntare // 18.105 //
 
-tathā krāmyati deveśi sūtako'sau tataḥ kramāt // (RA\_18.52.2)
+asthimāṃsāni khādanti svapneṣu surasundari /  
+svapnānte prāpyate bhrāntiḥ prāyaḥ paśyati mānavaḥ /  
+vajrabhasma haranty eva svapnānte kṣobhayanti ca // 18.106 //
 
-aśvatthapatrasadṛśo bhago yasyāḥ samaḥ śubhaḥ / (RA\_18.53.1)
+bhakṣite hemavimale palāyante diśo daśa /  
+bhūtapretapiśācāś ca śākinyo guhyakādayaḥ // 18.107 //
 
-tādṛśyāḥ surataṃ devi bhājanaṃ tu rasāyane // (RA\_18.53.2)
+vajrāṇāṃ māraṇe ye tu lohānāṃ vā rasasya tu /  
+varjanīyāḥ prayatnena prayuktāṃs tān śṛṇu priye // 18.108 //
 
-nirmāṃsaś caiva dīrghaś ca bhagaḥ śuṣkaśirāstathā / (54.1)
+teṣāṃ yuktiprakārās tu prayuktā yuktidāyakaiḥ /  
+evaṃ vadanti bhūtādyā bhīṣayanti sma taṃ naram // 18.109 //
 
-sadā dāridryakartāraṃ varjayet taṃ rasāyane // (RA\_18.54.2)
+rañjako rāgakārī syāt krāmaṇaḥ krāmaṇe hitaḥ /  
+bandhakā dṛḍhakārāś ca tathā puṣṭikarāḥ smṛtāḥ // 18.110 //
 
-arghyeṇa tarpayen nityaṃ matsyamāṃsaṃ nivedayet / (RA\_18.55.1)
+śukraśoṇitaviṇmūtre vividhena tu bhakṣayet /  
+kuṣṭhavyādhikaraṃ tac ca nāgavaṅgakalaṅkitam // 18.111 //
 
-yogīndrān yoginīrmantraiḥ pūjayitvā kṣamāpayet / (RA\_18.55.2)
+triphalājātikaṅkolaṃ karpūrarasamiśritam /  
+khadiraṃ samatoyena marditaṃ bhakṣayed rasam // 18.112 //
 
-kakārāṣṭakavargaṃ tu kaṭvamlalavaṇaṃ tyajet // (RA\_18.55.3)
+payasā kaṭukaṃ ghṛṣṭvā pathyaṃ krāmaṇam uttamam /  
+stanyena hemaghṛṣṭena na khādyo'yaṃ sureśvari // 18.113 //
 
-abhrajīrṇapalaikena vyādhibhirnābhibhūyate / (RA\_18.56.1)
+alambuṣāyaskāntasya tālakasya ca bhakṣaṇāt /  
+dehe krāmati sūtendro nātra kāryā vicāraṇā // 18.114 //
 
-dvitīye śukravṛddhiḥ syāt tṛtīye balavān bhavet // (RA\_18.56.2)
+avaśyaṃ kramate sūtaḥ strīyoge krāmaṇaṃ param /  
+brahmacaryeṇa vā yogī sadā seveta sūtakam // 18.115 //
 
-caturthe palitaṃ hanti valīṃ jayati pañcame / (RA\_18.57.1)
+samādhiḥ kāraṇaṃ tac ca krāmaṇaṃ paramaṃ matam // 18.116 //
 
-ṣaṣṭhe śrutidharo vāgmī saptame netrarogajit // (RA\_18.57.2)
+prabhāte bhakṣayet sūtaṃ pathyaṃ yāmadvayādhike /  
+no laṅghayet triyāmaṃ tu madhyāhne na tu bhojayet // 18.117 //
 
-aṣṭame tārkṣyadṛṣṭiḥ syāt brahmāyur brahmavikramaḥ / (58.1)
+atipānaṃ cātyaśanam atinidrātijāgaram /  
+strīṇām atiprasaṅgaṃ cātyadhvānaṃ ca vivarjayet // 18.118 //
 
-navapalopayogena suramelāpako bhavet // (RA\_18.58.2)
+atikopaṃ cātiharṣamatilaulyam atispṛhām /  
+śuṣkavādaṃ jalakrīḍām aticintāṃ ca varjayet // 18.119 //
 
-daśapalaprayogeṇa dvitīyaḥ śaṅkaro bhavet // (RA\_18.59)
+kakārāṣṭaka kūṣmāṇḍaṃ karkaṭīṃ caiva kāliṅgaṃ kāravellakam /  
+kusumbhakaṃ ca karkoṭaṃ kadalīṃ kākamācikām /  
+kakārāṣṭakametaddhi varjayed rasabhakṣakaḥ // 18.120 //
 
-rasavīryasya rakṣārthaṃ baliṃ dadyāddine dine / (RA\_18.60.1)
+pātakaṃ ca na kartavyaṃ paśusaṅgaṃ vivarjayet /  
+liṅgacchāyāṃ na laṅgheta nārīchāyāṃ tathaiva ca // 18.121 //
 
-japenmṛtyuñjayaṃ mantraṃ rasasiddhiḥ prajāyate // (RA\_18.60.2)
+catuḥpathe na gantavyaṃ viṇmūtraṃ na ca laṅghayet /  
+surāṇāṃ nindanaṃ devi strīṇāṃ nindāṃ ca varjayet // 18.122 //
 
-same tu vimale jīrṇe yo rasaṃ bhakṣayen naraḥ / (RA\_18.61.1)
+satyaṃ ca vacanaṃ brūyādapriyaṃ na vadedvacaḥ // 18.123 //
 
-daśavarṣasahasrāṇi sa jīvetparameśvari // (RA\_18.61.2)
+kulattham atasītailaṃ tilān māṣān masūrakān /  
+kapotakaṃ kāñjikānnaṃ takrabhaktaṃ ca varjayet // 18.124 //
 
-dviguṇe vimale jīrṇe daśalakṣaṃ sa jīvati / (RA\_18.62.1)
+kaṭvamlatīkṣṇalavaṇaṃ picchilaṃ pittalaṃ ca yat /  
+tilatailaṃ dadhi kṣīraṃ drākṣākolaparūṣakam // 18.125 //
 
-triguṇe vimale jīrṇe daśakoṭiṃ ca jīvati // (RA\_18.62.2)
+badaraṃ cirabilvaṃ ca sahakāraṃ suvarcalam /  
+nāraṅgaṃ kāñcanāraṃ ca śobhāñjanam api tyajet // 18.126 //
 
-jīrṇe caturguṇe devi rasaḥ khecaratāṃ nayet / (RA\_18.63.1)
+kṣudhārto naiva tiṣṭheta ajīrṇaṃ naiva kārayet /  
+na vādajalpanaṃ kuryāt divāsvāpaṃ na kārayet // 18.127 //
 
-tataḥ pañcaguṇe jīrṇe sparśavedhī mahārasaḥ // (RA\_18.63.2)
+naivedyaṃ naiva bhuñjīta karpūraṃ varjayet sadā /  
+kuṅkumālepanaṃ varjyaṃ varjayen naṭanaṃ kṣitau // 18.128 //
 
-yādṛśaṃ vimale jīrṇe tādṛśaṃ hemamākṣike / (RA\_18.64.1)
+nāgniṃ spṛśet tu pādena na gā vā brāhmaṇānna ca /  
+na hanyāt kumārīṃ ca vātulānapi varjayet // 18.129 //
 
-tat phalaṃ labhate devi tasya vīrye sa jīvati // (RA\_18.64.2)
+divārātraṃ japenmantraṃ snātavyaṃ ca dine dine // 18.130 //
 
-punar anyaṃ pravakṣyāmi vajrabhasmarasāyanam // (RA\_18.65)
+hitaṃ ca mudgā dugdhānnaṃ śālyannaṃ ca samāhitam /  
+śākaṃ paunarnavaṃ devi meghanādaṃ ca vāstukam /  
+saindhavaṃ nāgaraṃ mustāṃ padmamūlāni bhakṣayet // 18.131 //
 
-prathamaṃ jārayet sūte gandhakaṃ suravandite / (RA\_18.66.1)
+udbhinnacūcukā śyāmā surūpā subhagā śubhā /  
+divyatejaḥsamāyuktā kāmaśaktivivardhitā /  
+saṃnidhāne ca kartavyā vṛddhaiś ca parirakṣitā // 18.132 //
 
-dāpayet triguṇaṃ tīkṣṇaṃ samaṃ hema ca sūtake // (RA\_18.66.2)
+kṛṣṇāgaurātivṛddhāṅgīṃ kuśīlāṃ na bhajet kvacit // 18.133 //
 
-tenaiva hemajīrṇena vajraratnaṃ tu lepayet / (RA\_18.67.1)
+tilakaṃ kuṅkumaṃ gandhaṃ kastūryā ca manoharam /  
+surabhīṇi ca puṣpāṇi sukhaśayyeṣṭabhojanam // 18.134 //
 
-bālavatsapurīṣeṇa tadvajraṃ veṣṭayet tataḥ // (RA\_18.67.2)
+sukhavāsitvamevoktaṃ krāmaṇaṃ sūtakasya tu /  
+ātmajñānakathāṃ pūjāṃ śivasya tu viśeṣataḥ // 18.135 //
 
-baddhvā poṭalikāṃ tena puṭapākaṃ tu dāpayet / (RA\_18.68.1)
+etāṃs tu samayān bhadre na laṅghedrasabhakṣaṇe /  
+laṅghanādvividhaṃ lakṣyaṃ lakṣaṇaṃ tasya kathyate // 18.136 //
 
-tatkṣaṇājjāyate bhasma śaṅkhakundendusannibham // (RA\_18.68.2)
+rasarāje tvajīrṇe tu pratyayo'yaṃ bhavet priye /  
+mūrcchā śoko bhramaḥ kampaḥ chardirmoho jvarastathā // 18.137 //
 
-tad vajrabhasma subhage kārayet piṣṭikāsamam / (RA\_18.69.1)
+hikkāvepathuśūlāni nidrālasyamarocakam /  
+liṅgastambho hyatīsāraḥ kāsaśvāsavijṛmbhikāḥ // 18.138 //
 
-tat sūtagolakarajo gatadehaṃ vimardayet // (RA\_18.69.2)
+karṇāsyacakṣuḥkukṣau ca vṛṣaṇodaramūrdhani /  
+meḍhre dāho'gnimāndyaṃ ca jātaḥ sarvāṅgasaṃśayaḥ // 18.139 //
 
-punas tad golakarajo bālavatsapurīṣakaiḥ / (RA\_18.70.1)
+anyāṃś caiva mahāvyādhīn rasājīrṇe tu lakṣayet // 18.140 //
 
-mūṣālepaṃ tu tenaiva ardhārdhena tu kārayet // (RA\_18.70.2)
+kāñjikaṃ sarjikākṣāraṃ kāravallīrasaplutam /  
+gomūtrasaindhavayutaṃ tasya saṃkrāmaṇaṃ pibet // 18.141 //
 
-taddhamedandhamūṣāyāṃ mūrchitaṃ vajrajāritam / (RA\_18.71.1)
+mokṣakasya rasaṃ devi rājakoṣātakīrasam /  
+sindhukaṃ kṛṣṇagomūtraṃ kāravallīrasaplutam /  
+sauvarcalasamopetaṃ rasājīrṇe pibennaraḥ // 18.142 //
 
-phūtkārāṇāṃ sahasreṇa bhasma tajjāyate kṣaṇāt // (RA\_18.71.2)
+rasājīrṇe na jīvet tu mriyate nātra saṃśayaḥ /  
+rasāyane sujīrṇe tu tena sarvaṃ vidhīyate // 18.143 //
 
-ardhārdhaṃ prāpyate bhasma gokṣīrasadṛśaṃ priye // (RA\_18.72)
+yadā suptastadaṅgaṃ ca strī stanenaiva gharṣayet /  
+vāmena mardayed evaṃ sūtaḥ krāmati nirvyathaḥ // 18.144 //
 
-snehe dhṛtaṃ ca yat kalkaṃ kaṅguṇītailasaṃyutam / (RA\_18.73.1)
+nivāte nirjane sthāne bhūgṛhe nirupadrave /  
+śītātapavinirmuktaḥ pathyāśī laghubhojakaḥ /  
+yathoktadivasaiḥ siddhiṃ prāpnuyānnātra saṃśayaḥ // 18.145 //
 
-trisaptāhādvarārohe kāyaśuddhis tu jāyate // (RA\_18.73.2)
+sarvāhāreṇa divasairdviguṇaiḥ siddhimāpnuyāt /  
+sevanāc chītavātābhyāṃ triguṇairdivasaiḥ kramāt /  
+atimārgasya dharmaiś ca divasais tu caturguṇaiḥ // 18.146 //
 
-tilamātraṃ vajrabhasma hemabhasma ca tatsamam / (RA\_18.74.1)
+tatra vedhaṃ pravakṣyāmi dehasiddhikapūrvakam /  
+tava snehena deveśi proktameva rasāyanam // 18.147 //
 
-dhameddhattūrasaṃliptaṃ valīpalitanāśanam // (RA\_18.74.2)
+tvagvedhaḥ prathamaṃ devi māṃsavedho dvitīyakaḥ /  
+tṛtīyo raktavedhas tu caturthaścāsthivedhakaḥ // 18.148 //
 
-śuddhahema palānyaṣṭau mṛtasūtasamāyutam / (RA\_18.75.1)
+pañcamo majjavedhaḥ syāt nāḍīvedhas tu ṣaṣṭhakaḥ /  
+saptamo dhātuvedhaś ca aṣṭamaḥ kavacasya tu // 18.149 //
 
-mardayen madhyamāmlena golako bhavati kṣaṇāt // (RA\_18.75.2)
+tvacā vedhena deveśi pannagaḥ kuṭilo bhavet /  
+māṃsavedhena subhage kuṭilaḥ kāñcanaṃ bhavet // 18.150 //
 
-ardhaṃ ca prāpyate bhasma gokṣīrasadṛśaṃ priye // (RA\_18.76)
+asthivedhena deveśi tīkṣṇaṃ kanakatāṃ vrajet /  
+majjavedho varārohe lohānyaṣṭau ca vedhayet // 18.151 //
 
-mṛtavajrasya bhāgaikaṃ golabhāgacatuṣṭayam / (RA\_18.77.1)
+kavacasya tu vedhena mṛnmaye kāñcanaṃ bhavet /  
+vedhe tu hemavimale majjño hema prajāyate // 18.152 //
 
-mardayet taptakhallena bhasmībhavati sūtakaḥ // (RA\_18.77.2)
+tāre māṃsaṃ sureśāni jīrṇasūtaś ca vedhayet /  
+alake vimale tāpye tīkṣṇe tāre ca bhāskare // 18.153 //
 
-mārayed bhūdhare yantre saptasaṅkalikākramāt / (RA\_18.78.1)
+krāmaṇe tu bhavet takraṃ śarkarā mākṣikaṃ tathā /  
+kapilākṛṣṇagotakraṃ tat tu devi rasāyane // 18.154 //
 
-tadbhasma tu punaḥ paścāt madhyamāmlena mardayet // (78.2)
+sāttvikaṃ gavyatakraṃ tu rājasaṃ sārasodbhavam /  
+tāmasaṃ māhiṣaṃ takraṃ deyaṃ naiva rasāyane // 18.155 //
 
-puṭaṃ dadyāt prayatnena ṣaṣṭyadhikaśatatrayam / (RA\_18.79.1)
+ārdrakasya raso devi tathā pūgaphalāni ca /  
+mardanaṃ navanītena rasasya krāmaṇaṃ param // 18.156 //
 
-tadbhasma jāyate devi sindūrāruṇasannibham // (RA\_18.79.2)
+adhamaṃ śākamūlotthaṃ madhyamaṃ phalamūlajam /  
+uttamaṃ devadeveśi rasakaṃ tu rasāyane // 18.157 //
 
-tadbhasma palamātraṃ tu lihyānmadhvājyasaṃyutam / (RA\_18.80.1)
+tīkṣṇavedhena nīlābhaḥ tāmreṇāruṇasaṃprabhaḥ /  
+rajatenendusaṃkāśo hemnā kāñcanasannibhaḥ // 18.158 //
 
-lihyād evaṃ saptavāraṃ kṣīrāhāro jitendriyaḥ // (RA\_18.80.2)
+dhūmāvalokī vaktrastho māsāt khecaratāṃ nayet /  
+sparśavedhī tu vaktrastho dvimāsāt siddhidāyakaḥ // 18.159 //
 
-dvitīye saptame caiva bhakṣayec ca paladvayam / (RA\_18.81.1)
+śatakoṭistribhirmāsaiḥ caturbhirdaśakoṭikaḥ /  
+pañcabhiḥ pañcakoṭiś ca ṣaḍbhiḥ syāt koṭivedhakaḥ // 18.160 //
 
-anayā kramavṛddhyā tu bhakṣayet saptasaptakam // (RA\_18.81.2)
+evaṃ krameṇa kurute śarīramajarāmaram /  
+aṇimādiguṇaiśvaryam ājñāsiddhiḥ prajāyate // 18.161 //
 
-tadvṛddhyā jāyate siddho divyatejā bhavennaraḥ / (RA\_18.82.1)
+saptabhirlakṣavedhī syādaṣṭābhiścāyutaṃ punaḥ /  
+sahasraṃ navabhir māsair daśamāsaiḥ śataṃ punaḥ // 18.162 //
 
-rudrāyuṣaṃ bhavet tasya khecaratvaṃ na saṃśayaḥ // (RA\_18.82.2)
+tasya mūtrapurīṣais tu śleṣmaṇāṅgamalaistathā /  
+lepāddhematvamāyānti pāṣāṇādīni bhūtale // 18.163 //
 
-tasya mūtrapurīṣābhyāṃ lohānyaṣṭau ca kāñcanam // (RA\_18.83)
+catuḥṣaṣṭyaṃśato vedho māsaikāddaśavedhakaḥ /  
+dvātriṃśāṃśakavedhī tu varṣāddehaṃ tu vedhayet // 18.164 //
 
-tadbhasmapalamekaṃ tu krāmaṇena samanvitam / (RA\_18.84.1)
+kuñcitāgrās tu yatkeśā yā śyāmā padmalocanā /  
+vistīrṇaṃ jaghanaṃ yasyāḥ saṃkīrṇaṃ hṛdayaṃ bhavet // 18.165 //
 
-dravyāddvādaśasāhasrapalamāne bhujaṅgame / (RA\_18.84.2)
+kṛṣṇapakṣe bhavedyasyā yuvatyāḥ puṣpadarśanam /  
+kāminī sā samākhyātā uttamā ca rasāyane // 18.166 //
 
-jāyate kanakaṃ divyaṃ devābharaṇabhūṣaṇam // (RA\_18.84.3)
+āliṅgane sparśane ca maithunālāpayorapi /  
+sarvarogavinirmukto valīpalitavarjitaḥ // 18.167 //
 
-kāntacūrṇapalānyaṣṭau palānyaṣṭau rasasya ca / (RA\_18.85.1)
+nāsau chidyeta śastraiś ca pāvakena na dahyate /  
+vāyuvego mahātejāḥ kāmadeva ivāparaḥ // 18.168 //
 
-ekīkṛtyātha saṃmardya bījapūrāmlamarditam / (RA\_18.85.2)
+icchayā jāyate dṛśyo hyadṛśyaś caiva jāyate /  
+tasya saṃsparśamātreṇa sarvalohāni kāñcanam // 18.169 //
 
-mardayet taptakhallena golako bhavati kṣaṇāt // (RA\_18.85.3)
+tasminnekārṇave ghore naṣṭasthāvarajaṅgame /  
+devā yatra vilīyante siddhastatraiva līyate // 18.170 //
 
-mṛtavajrasya bhāgaikaṃ golabhāgacatuṣṭayam / (RA\_18.86.1)
+idaṃ rahasyaṃ paramaṃ mayā proktaṃ sureśvari // 18.171 //
 
-ekīkṛtyātha saṃmardya bhasmībhavati sūtakaḥ // (RA\_18.86.2)
+sādhusajjanasārajñā rasajīrṇakriyāparāḥ /  
+rasavādīti samproktā itare dveṣavādinaḥ // 18.172 //
 
-mārayed bhūdhare yantre saptasaṅkalikākramāt / (RA\_18.87.1)
+punar anyāṃ pravakṣyāmi guṭikāṃ rasadurlabhām // 18.173 //
 
-tadbhasmabhāgam ekaṃ tu bhāgaikaṃ gandhakasya ca / (RA\_18.87.2)
+vaṅgasīsakaśulvābhrahematārasamanvitaḥ /  
+vajrāyasādibhiryuktaḥ kriyate vādikaiḥ rasaḥ // 18.174 //
 
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // (RA\_18.87.3)
+sarvāṃstānekataḥ kṛtvā mūṣāmadhye sthitān dhamet /  
+guṭikā jāyate divyā nāmnā vajrāṅgasundarī // 18.175 //
 
-dvātriṃśanmṛtakhoṭasya śuddhahemnaś ca viṃśatiḥ / (RA\_18.88.1)
+mukhasthā siddhidā proktā jarāmṛtyuvināśinī // 18.176 //
 
-tāraṃ tāmraṃ vyomasattvaṃ kāntasattvaṃ caturthakam / (88.2)
+saṅgrāme vijayī vīro vajradeho mahābalaḥ /  
+sarvalokapriyo nityaṃ nārīṇāṃ subhagastathā // 18.177 //
 
-ekaikaṃ dvādaśāṃśāḥ syuḥ sarvamekatra kārayet // (RA\_18.88.3)
+vajravyomajasattvakaṃ sakanakaṃ candraṃ raviṃ kāntakaṃ nāgaṃ vaṅgam athāyasaṃ dṛḍhataraṃ sūtaṃ kṛtaṃ tatsamam /  
+vaktrasthaṃ rasagolakaṃ ratikaraṃ sarvārthadaṃ tāpahaṃ varṣaikena nihanti doṣanicayaṃ kalpāyuṣo jāyate // 18.178 //
 
-andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt / (RA\_18.89.1)
+pūrvasiddharase devi pādāṃśaṃ hema yojayet /  
+mṛtavajrapalāṃśena vyomasattvaṃ prayojayet // 18.179 //
 
-dvātriṃśanmilataḥ khoṭān sūkṣmacūrṇaṃ tu kārayet // (89.2)
+kṣīrakañcukitoyena suradālīrasena ca /  
+vidhinā mardayitvā tu naṣṭapiṣṭaṃ tu kārayet // 18.180 //
 
-tat khoṭasūkṣmacūrṇaṃ tu āroṭarasasaṃyutam / (RA\_18.90.1)
+kāntacūrṇatruṭiṃ dattvā mūkamūṣāgataṃ dhamet /  
+guṭikā jāyate divyā vaktrasthā sarvasiddhidā // 18.181 //
 
-mardayen madhyamāmlena golako bhavati kṣaṇāt // (RA\_18.90.2)
+subhagaṃ mākṣikaṃ caiva vajramabhrakameva ca /  
+hema śulvaṃ tathā tāraṃ samabhāgāni kārayet /  
+vajrabaddhā tu guṭikā vaktrasthā sarvasiddhidā // 18.182 //
 
-golakasya pale dve ca mṛtakāntasya tatsamam / (RA\_18.91.1)
+bhrāmakaṃ mākṣikaṃ caiva lohatrayasamanvitam /  
+śaktibījasamāyuktaṃ bījatrayasamanvitam // 18.183 //
 
-ekīkṛtyātha saṃmardya meghanādarasena ca / (RA\_18.91.2)
+tridaṇḍīmarditaṃ sūtamekīkṛtya ca golakam /  
+andhamūṣāgataṃ dhmātaṃ samāvartaṃ tu kārayet // 18.184 //
 
-munipuṣparasenaiva dinamekaṃ ca mardayet // (RA\_18.91.3)
+pūjāṃ kṛtvā kṣipedvaktre ṣaṇmāsāt sa bhavet priye /  
+abhayaḥ sarvaśatrūṇāṃ vajrakāyo mahābalaḥ // 18.185 //
 
-guṭikāḥ kārayed devi ṣaṣṭyadhikaśatatrayam // (RA\_18.92)
+nandikeśakumārādyā bhakṣyamāṇaṃ haranti ye /  
+naṣṭachāyā na dṛśyante haste dadati bhasma ca // 18.186 //
 
-tatraikāṃ guṭikāṃ sarpistriphalāmadhusaṃyutām / (RA\_18.93.1)
+hriyamāṇaṃ rasaṃ tais tu mūḍhabuddhirna paśyati /  
+kathayetsarvajantūnāṃ na me siddhī rasāyane // 18.187 //
 
-bhakṣayed varṣamekaṃ tu brahmāyurjāyate naraḥ // (RA\_18.93.2)
+manasā rasasiddhis tu tathā kleśo mayā kṛtaḥ /  
+mayā kṛtā dravyahānir durdhiyā mūḍhacetasā // 18.188 //
 
-sarvāstā bhakṣayet paścāt rudrāyuḥ sa bhavennaraḥ // (RA\_18.94)
+īdṛśaṃ naiva jānāti vidhihīnaṃ mayā kṛtam /  
+pāpiṣṭho dūṣayecchāstram ātmakarma na vidanti // 18.189 //
 
-athaikā dhāritā vaktre guṭikāmarasundari / (RA\_18.95.1)
+vidhihīno raso devi naiva sidhyet kadācana /  
+śāstrahīnasya deveśi naiva siddhir varānane // 18.190 //
 
-haṭhādrogāṇi kṛtsnāni palitāni ca nāśayet // (RA\_18.95.2)
+aśubhaiḥ karmabhiḥ sarvaiḥ sampradāyo na sidhyati /  
+na sidhyedrasaśāstre tu na sidhyet tādṛśo guruḥ // 18.191 //
 
-upacāraṃ pravakṣyāmi vajrasattvarasāyane // (RA\_18.96)
+na prāpet tādṛśīmājñāṃ naiva jñānaṃ ca tādṛśam /  
+na prāpet tādṛśīṃ nārīm ekacittāṃ varānane // 18.192 //
 
-vajrabaddhas tu yo devi raso'yaṃ vajratāṃ nayet / (RA\_18.97.1)
+na prāped rasavantaṃ ca tāṃ ca devīṃ rasāṅkuśīm /  
+yasya tuṣṭaḥ śivaḥ sākṣāt tasya siddhī rasāyane // 18.193 //
 
-tena baddhās tu ye dehāste dehā vajrarūpiṇaḥ // (RA\_18.97.2)
+punar anyat pravakṣyāmi golabandhanam uttamam /  
+yena bhakṣitamātreṇa jāyate hyajarāmaraḥ // 18.194 //
 
-tilamātraṃ rasaṃ devi brahmāyur daśa jīvati / (RA\_18.98.1)
+gandhābhrakāntasahitaṃ bhānukharparakāñcanam /  
+samaṃ tīkṣṇaṃ rasendrasya baddhaṃ kṛtvā tu golakam // 18.195 //
 
-yavamātraṃ rasaṃ devi viṣṇukoṭiṃ sa jīvati // (RA\_18.98.2)
+rasendraṃ pañcapalikaṃ samabhāgena melayet /  
+saptajambīratoyena mardayed golakasya ca // 18.196 //
 
-guñjāmātraṃ tu deveśi mahākalpāyuṣo bhavet / (RA\_18.99.1)
+chāyāviśuṣkaṃ golaṃ tu śaśibhāvaṃ karoti tat /  
+etat sarvaṃ vimardyaṃ tu sūtakaṃ golakasya ca // 18.197 //
 
-māṣamātraṃ varārohe mama tulyaguṇo bhavet // (RA\_18.99.2)
+tat karīṣāgninā bhūmau mṛdusvedaṃ tu kārayet /  
+vaktre sthitamidaṃ golaṃ cāmaratāpradāyakam // 18.198 //
 
-mantrahīnena subhage na sa gamyo bhaviṣyati / (RA\_18.100.1)
+sūtagolakajātasya phalaṃ vaktuṃ na śakyate /  
+rasāyane varṇakaro rasasiddhipradāyakaḥ // 18.199 //
 
-na siddhisādhanaṃ tasya janmakoṭiśatairapi // (RA\_18.100.2)
+sugandhalepatāmbūlakastūrīkuṅkumāguru /  
+śrīkhaṇḍaṃ mṛganābhiś ca kaṅkolaṃ jātikāphalam /  
+anyāni ca sugandhīni snāne pāne pradāpayet // 18.200 //
 
-mūḍhacitto bhramaty eṣa kulaśāsanavarjitaḥ // (RA\_18.101)
+kuñcitāgrās tu yat keśā yā śyāmā padmalocanā /  
+vistīrṇaṃ jaghanaṃ yasyāḥ saṃkīrṇaṃ hṛdayaṃ bhavet // 18.201 //
 
-tasya vighnasahasrāṇi kurvate devadānavāḥ / (RA\_18.102.1)
+kṛṣṇapakṣe bhavedyasyā yuvatyāḥ puṣpadarśanam /  
+kāminī sā samākhyātā uttamā ca rasāyane // 18.202 //
 
-devyaścākāśagāminyo bhūcaryaś ca sureśvari // (RA\_18.102.2)
+āliṅgane sparśane ca maithunālāpayorapi /  
+sarvarogavinirmukto valīpalitavarjitaḥ // 18.203 //
 
-svapne taṃ bhajayitvā tu retorakte haranti tāḥ / (RA\_18.103.1)
+śatarogaṃ vinaśyeta mukhamadhye dhṛteṣu ca /  
+yavatulyapramāṇeṣu jīved varṣaśatatrayam // 18.204 //
 
-tenaiva retomārgeṇa harante bhakṣitaṃ rasam // (RA\_18.103.2)
+atha ṣoḍaśavarṣāṇi ṣoḍaśāni sureśvari /  
+dhṛtāni mukhamadhye tu teṣu vakṣyāmi ye guṇāḥ // 18.205 //
 
-bhāskarādyā grahā devi garjanti nijarūpataḥ / (RA\_18.104.1)
+nāsau chidyeta śastraiś ca pāvakena na dahyate /  
+vāyuvego mahātejāḥ kāmadeva ivāparaḥ // 18.206 //
 
-kṣatriyasya tu rūpeṇa devā vai garjayanti ca // (RA\_18.104.2)
+icchayā jāyate dṛśyo hyadṛśyaś caiva jāyate /  
+tasya saṃsparśamātreṇa sarvalohāni kāñcanam // 18.207 //
 
-piśācā vaiśyarūpeṇa śūdrarūpeṇa rākṣasāḥ / (RA\_18.105.1)
+punar anyaṃ pravakṣyāmi vajrabandhaṃ surārcite // 18.208 //
 
-anye mānuṣarūpeṇa bhajante svapanāntare // (RA\_18.105.2)
+hīnāṅgo'bhyadhikāṅgaś ca savyādhiḥ kubja ānataḥ /  
+natāṅghriḥ pāṇiniḥsūto jarayā stobhitendriyaḥ // 18.209 //
 
-asthimāṃsāni khādanti svapneṣu surasundari / (RA\_18.106.1)
+jaḍagadgadamūko'pi gatihīnastathaiva ca /  
+śaṅkhatvacavinirmukto jīvitair eva tiṣṭhati // 18.210 //
 
-svapnānte prāpyate bhrāntiḥ prāyaḥ paśyati mānavaḥ / (106.2)
+baddhasyāsya prabhāvena samāvarto yadā bhavet /  
+koṭivedhi rasaṃ grāhyaṃ piṇḍaṣaṭkena saṃyutam // 18.211 //
 
-vajrabhasma haranty eva svapnānte kṣobhayanti ca // (106.3)
+ekaikasya tu madhyasthāṃ guṭikāṃ kārayed budhaḥ // 18.212 //
 
-bhakṣite hemavimale palāyante diśo daśa / (RA\_18.107.1)
+guṭikāḥ pañcasaṃkhyātāḥ ṣaṣṭhī caiva tu pañcamī /  
+ṣaṭsaṃguṇitapiṇḍaṃ syāt tāmrapātraṃ suśobhanam /  
+ūrdhvaṃ puruṣamātraṃ tu puruṣārdhaṃ ca maṇḍalam /  
+caturmukhakṛtaṃ kāṣṭhaṃ tasyopari nivedayet // 18.213 //
 
-bhūtapretapiśācāś ca śākinyo guhyakādayaḥ // (RA\_18.107.2)
+saghṛtaṃ ca mahātailaṃ samabhāgena lepayet /  
+pūjayitvā kaṭāhaṃ tu dikpālāṃś caiva pūjayet // 18.214 //
 
-vajrāṇāṃ māraṇe ye tu lohānāṃ vā rasasya tu / (RA\_18.108.1)
+kumārīṃ pūjayet paścād dadyāddikṣu baliṃ tathā /  
+dhamanaṃ tatra kurvīta caturdikṣu śanaiḥ śanaiḥ // 18.215 //
 
-varjanīyāḥ prayatnena prayuktāṃs tān śṛṇu priye // (108.2)
+sutaptaṃ ca vidhātavyaṃ nirdhūmaṃ ca yadā bhavet /  
+tadā natvā guruṃ devaṃ candrārkādigrahānapi /  
+nakṣatrāṇi ca sampūjya ātmānaṃ tatra nikṣipet // 18.216 //
 
-teṣāṃ yuktiprakārās tu prayuktā yuktidāyakaiḥ / (RA\_18.109.1)
+pṛthivyāpastathā tejo vāyurākāśameva ca /  
+sudurlabhaṃ vijānīyāt siddhirūpaṃ niyojayet // 18.217 //
 
-evaṃ vadanti bhūtādyā bhīṣayanti sma taṃ naram // (109.2)
+kalalaṃ ca bhavet sarvaṃ puraś cāpo vinikṣipet /  
+raktavarṇaṃ vijānīyāttejastejasi yojayet // 18.218 //
 
-rañjako rāgakārī syāt krāmaṇaḥ krāmaṇe hitaḥ / (RA\_18.110.1)
+māṃsapiṇḍaṃ bhavet tatra vāyuṃ tatraiva nikṣipet /  
+kāntavarṇaṃ tadā kāryaṃ nikṣipet khaṃ kapālake // 18.219 //
 
-bandhakā dṛḍhakārāś ca tathā puṣṭikarāḥ smṛtāḥ // (110.2)
+dhamantaṃ hemasaṃkāśaṃ kṣāratvaṃ taṃ tu pādayet // 18.220 //
 
-śukraśoṇitaviṇmūtre vividhena tu bhakṣayet / (RA\_18.111.1)
+kṛtvā tatra mahārāvaṃ huṅkāraṃ surapūjitam /  
+uttiṣṭhati na sandehaḥ puṣṭāṅgo bhāskaro yathā /  
+divyatejā mahākāyo divyadṛṣṭir mahābalaḥ // 18.221 //
 
-kuṣṭhavyādhikaraṃ tac ca nāgavaṅgakalaṅkitam // (RA\_18.111.2)
+śatayojanavistīrṇaghaṇṭārāvaṃ supūjitam /  
+dīptahemamayaṃ divyaṃ ratnamāṇikyaśobhitam // 18.222 //
 
-triphalājātikaṅkolaṃ karpūrarasamiśritam / (RA\_18.112.1)
+puṣpamālāpatākāḍhyaṃ kiṅkiṇījālamaṇḍitam /  
+vimānottamamārūḍhaṃ śaṅkhakāhalaniḥsvanaiḥ // 18.223 //
 
-khadiraṃ samatoyena marditaṃ bhakṣayed rasam // (RA\_18.112.2)
+apsarogītavāditrairnṛtyair api manoharaiḥ /  
+divyābharaṇasampūrṇā divyamālyopaśobhitā // 18.224 //
 
-payasā kaṭukaṃ ghṛṣṭvā pathyaṃ krāmaṇam uttamam / (113.1)
+apāṅgarāgasampannā surūpā madavihvalā /  
+āgacchati na sandeho devakanyoditaṃ prati // 18.225 //
 
-stanyena hemaghṛṣṭena na khādyo'yaṃ sureśvari // (RA\_18.113.2)
+gṛhītvā sādhakendraṃ ca siddhaloke vaset tataḥ // 18.226 //
 
-alambuṣāyaskāntasya tālakasya ca bhakṣaṇāt / (RA\_18.114.1)
+divyāni snānapānāni divyāny ābharaṇāni saḥ /  
+ramate śatasāhasraṃ siddhakanyāḥ smarāturāḥ // 18.227 //
 
-dehe krāmati sūtendro nātra kāryā vicāraṇā // (RA\_18.114.2)
+tasminnekārṇave ghore naṣṭasthāvarajaṅgame /  
+devā yatra vilīyante siddhastatraiva līyate // 18.228 //
 
-avaśyaṃ kramate sūtaḥ strīyoge krāmaṇaṃ param / (RA\_18.115.1)
+bhūtakālāntako nāma caṇḍo'yam upavarṇitaḥ // 18.229 //
 
-brahmacaryeṇa vā yogī sadā seveta sūtakam // (RA\_18.115.2)
-
-samādhiḥ kāraṇaṃ tac ca krāmaṇaṃ paramaṃ matam // (RA\_18.116)
-
-prabhāte bhakṣayet sūtaṃ pathyaṃ yāmadvayādhike / (117.1)
-
-no laṅghayet triyāmaṃ tu madhyāhne na tu bhojayet // (117.2)
-
-atipānaṃ cātyaśanam atinidrātijāgaram / (RA\_18.118.1)
-
-strīṇām atiprasaṅgaṃ cātyadhvānaṃ ca vivarjayet // (118.2)
-
-atikopaṃ cātiharṣamatilaulyam atispṛhām / (RA\_18.119.1)
-
-śuṣkavādaṃ jalakrīḍām aticintāṃ ca varjayet // (RA\_18.119.2)
-
-kakārāṣṭaka kūṣmāṇḍaṃ karkaṭīṃ caiva kāliṅgaṃ kāravellakam / (120.1)
-
-kusumbhakaṃ ca karkoṭaṃ kadalīṃ kākamācikām / (RA\_18.120.2)
-
-kakārāṣṭakametaddhi varjayed rasabhakṣakaḥ // (RA\_18.120.3)
-
-pātakaṃ ca na kartavyaṃ paśusaṅgaṃ vivarjayet / (RA\_18.121.1)
-
-liṅgacchāyāṃ na laṅgheta nārīchāyāṃ tathaiva ca // (121.2)
-
-catuḥpathe na gantavyaṃ viṇmūtraṃ na ca laṅghayet / (122.1)
-
-surāṇāṃ nindanaṃ devi strīṇāṃ nindāṃ ca varjayet // (122.2)
-
-satyaṃ ca vacanaṃ brūyādapriyaṃ na vadedvacaḥ // (RA\_18.123)
-
-kulattham atasītailaṃ tilān māṣān masūrakān / (RA\_18.124.1)
-
-kapotakaṃ kāñjikānnaṃ takrabhaktaṃ ca varjayet // (124.2)
-
-kaṭvamlatīkṣṇalavaṇaṃ picchilaṃ pittalaṃ ca yat / (125.1)
-
-tilatailaṃ dadhi kṣīraṃ drākṣākolaparūṣakam // (RA\_18.125.2)
-
-badaraṃ cirabilvaṃ ca sahakāraṃ suvarcalam / (RA\_18.126.1)
-
-nāraṅgaṃ kāñcanāraṃ ca śobhāñjanam api tyajet // (RA\_18.126.2)
-
-kṣudhārto naiva tiṣṭheta ajīrṇaṃ naiva kārayet / (RA\_18.127.1)
-
-na vādajalpanaṃ kuryāt divāsvāpaṃ na kārayet // (RA\_18.127.2)
-
-naivedyaṃ naiva bhuñjīta karpūraṃ varjayet sadā / (128.1)
-
-kuṅkumālepanaṃ varjyaṃ varjayen naṭanaṃ kṣitau // (128.2)
-
-nāgniṃ spṛśet tu pādena na gā vā brāhmaṇānna ca / (129.1)
-
-na hanyāt kumārīṃ ca vātulānapi varjayet // (RA\_18.129.2)
-
-divārātraṃ japenmantraṃ snātavyaṃ ca dine dine // (RA\_18.130)
-
-hitaṃ ca mudgā dugdhānnaṃ śālyannaṃ ca samāhitam / (131.1)
-
-śākaṃ paunarnavaṃ devi meghanādaṃ ca vāstukam / (RA\_18.131.2)
-
-saindhavaṃ nāgaraṃ mustāṃ padmamūlāni bhakṣayet // (131.3)
-
-udbhinnacūcukā śyāmā surūpā subhagā śubhā / (RA\_18.132.1)
-
-divyatejaḥsamāyuktā kāmaśaktivivardhitā / (RA\_18.132.2)
-
-saṃnidhāne ca kartavyā vṛddhaiś ca parirakṣitā // (132.3)
-
-kṛṣṇāgaurātivṛddhāṅgīṃ kuśīlāṃ na bhajet kvacit // (RA\_18.133)
-
-tilakaṃ kuṅkumaṃ gandhaṃ kastūryā ca manoharam / (RA\_18.134.1)
-
-surabhīṇi ca puṣpāṇi sukhaśayyeṣṭabhojanam // (RA\_18.134.2)
-
-sukhavāsitvamevoktaṃ krāmaṇaṃ sūtakasya tu / (RA\_18.135.1)
-
-ātmajñānakathāṃ pūjāṃ śivasya tu viśeṣataḥ // (RA\_18.135.2)
-
-etāṃs tu samayān bhadre na laṅghedrasabhakṣaṇe / (RA\_18.136.1)
-
-laṅghanādvividhaṃ lakṣyaṃ lakṣaṇaṃ tasya kathyate // (136.2)
-
-rasarāje tvajīrṇe tu pratyayo'yaṃ bhavet priye / (RA\_18.137.1)
-
-mūrcchā śoko bhramaḥ kampaḥ chardirmoho jvarastathā // (137.2)
-
-hikkāvepathuśūlāni nidrālasyamarocakam / (RA\_18.138.1)
-
-liṅgastambho hyatīsāraḥ kāsaśvāsavijṛmbhikāḥ // (RA\_18.138.2)
-
-karṇāsyacakṣuḥkukṣau ca vṛṣaṇodaramūrdhani / (RA\_18.139.1)
-
-meḍhre dāho'gnimāndyaṃ ca jātaḥ sarvāṅgasaṃśayaḥ // (139.2)
-
-anyāṃś caiva mahāvyādhīn rasājīrṇe tu lakṣayet // (RA\_18.140)
-
-kāñjikaṃ sarjikākṣāraṃ kāravallīrasaplutam / (RA\_18.141.1)
-
-gomūtrasaindhavayutaṃ tasya saṃkrāmaṇaṃ pibet // (RA\_18.141.2)
-
-mokṣakasya rasaṃ devi rājakoṣātakīrasam / (RA\_18.142.1)
-
-sindhukaṃ kṛṣṇagomūtraṃ kāravallīrasaplutam / (RA\_18.142.2)
-
-sauvarcalasamopetaṃ rasājīrṇe pibennaraḥ // (RA\_18.142.3)
-
-rasājīrṇe na jīvet tu mriyate nātra saṃśayaḥ / (RA\_18.143.1)
-
-rasāyane sujīrṇe tu tena sarvaṃ vidhīyate // (RA\_18.143.2)
-
-yadā suptastadaṅgaṃ ca strī stanenaiva gharṣayet / (144.1)
-
-vāmena mardayed evaṃ sūtaḥ krāmati nirvyathaḥ // (RA\_18.144.2)
-
-nivāte nirjane sthāne bhūgṛhe nirupadrave / (RA\_18.145.1)
-
-śītātapavinirmuktaḥ pathyāśī laghubhojakaḥ / (RA\_18.145.2)
-
-yathoktadivasaiḥ siddhiṃ prāpnuyānnātra saṃśayaḥ // (145.3)
-
-sarvāhāreṇa divasairdviguṇaiḥ siddhimāpnuyāt / (RA\_18.146.1)
-
-sevanāc chītavātābhyāṃ triguṇairdivasaiḥ kramāt / (146.2)
-
-atimārgasya dharmaiś ca divasais tu caturguṇaiḥ // (146.3)
-
-tatra vedhaṃ pravakṣyāmi dehasiddhikapūrvakam / (RA\_18.147.1)
-
-tava snehena deveśi proktameva rasāyanam // (RA\_18.147.2)
-
-tvagvedhaḥ prathamaṃ devi māṃsavedho dvitīyakaḥ / (148.1)
-
-tṛtīyo raktavedhas tu caturthaścāsthivedhakaḥ // (RA\_18.148.2)
-
-pañcamo majjavedhaḥ syāt nāḍīvedhas tu ṣaṣṭhakaḥ / (149.1)
-
-saptamo dhātuvedhaś ca aṣṭamaḥ kavacasya tu // (RA\_18.149.2)
-
-tvacā vedhena deveśi pannagaḥ kuṭilo bhavet / (RA\_18.150.1)
-
-māṃsavedhena subhage kuṭilaḥ kāñcanaṃ bhavet // (RA\_18.150.2)
-
-asthivedhena deveśi tīkṣṇaṃ kanakatāṃ vrajet / (RA\_18.151.1)
-
-majjavedho varārohe lohānyaṣṭau ca vedhayet // (RA\_18.151.2)
-
-kavacasya tu vedhena mṛnmaye kāñcanaṃ bhavet / (RA\_18.152.1)
-
-vedhe tu hemavimale majjño hema prajāyate // (RA\_18.152.2)
-
-tāre māṃsaṃ sureśāni jīrṇasūtaś ca vedhayet / (RA\_18.153.1)
-
-alake vimale tāpye tīkṣṇe tāre ca bhāskare // (RA\_18.153.2)
-
-krāmaṇe tu bhavet takraṃ śarkarā mākṣikaṃ tathā / (154.1)
-
-kapilākṛṣṇagotakraṃ tat tu devi rasāyane // (RA\_18.154.2)
-
-sāttvikaṃ gavyatakraṃ tu rājasaṃ sārasodbhavam / (RA\_18.155.1)
-
-tāmasaṃ māhiṣaṃ takraṃ deyaṃ naiva rasāyane // (RA\_18.155.2)
-
-ārdrakasya raso devi tathā pūgaphalāni ca / (RA\_18.156.1)
-
-mardanaṃ navanītena rasasya krāmaṇaṃ param // (RA\_18.156.2)
-
-adhamaṃ śākamūlotthaṃ madhyamaṃ phalamūlajam / (RA\_18.157.1)
-
-uttamaṃ devadeveśi rasakaṃ tu rasāyane // (RA\_18.157.2)
-
-tīkṣṇavedhena nīlābhaḥ tāmreṇāruṇasaṃprabhaḥ / (RA\_18.158.1)
-
-rajatenendusaṃkāśo hemnā kāñcanasannibhaḥ // (RA\_18.158.2)
-
-dhūmāvalokī vaktrastho māsāt khecaratāṃ nayet / (RA\_18.159.1)
-
-sparśavedhī tu vaktrastho dvimāsāt siddhidāyakaḥ // (159.2)
-
-śatakoṭistribhirmāsaiḥ caturbhirdaśakoṭikaḥ / (RA\_18.160.1)
-
-pañcabhiḥ pañcakoṭiś ca ṣaḍbhiḥ syāt koṭivedhakaḥ // (160.2)
-
-evaṃ krameṇa kurute śarīramajarāmaram / (RA\_18.161.1)
-
-aṇimādiguṇaiśvaryam ājñāsiddhiḥ prajāyate // (RA\_18.161.2)
-
-saptabhirlakṣavedhī syādaṣṭābhiścāyutaṃ punaḥ / (RA\_18.162.1)
-
-sahasraṃ navabhir māsair daśamāsaiḥ śataṃ punaḥ // (162.2)
-
-tasya mūtrapurīṣais tu śleṣmaṇāṅgamalaistathā / (RA\_18.163.1)
-
-lepāddhematvamāyānti pāṣāṇādīni bhūtale // (RA\_18.163.2)
-
-catuḥṣaṣṭyaṃśato vedho māsaikāddaśavedhakaḥ / (RA\_18.164.1)
-
-dvātriṃśāṃśakavedhī tu varṣāddehaṃ tu vedhayet // (164.2)
-
-kuñcitāgrās tu yatkeśā yā śyāmā padmalocanā / (RA\_18.165.1)
-
-vistīrṇaṃ jaghanaṃ yasyāḥ saṃkīrṇaṃ hṛdayaṃ bhavet // (165.2)
-
-kṛṣṇapakṣe bhavedyasyā yuvatyāḥ puṣpadarśanam / (RA\_18.166.1)
-
-kāminī sā samākhyātā uttamā ca rasāyane // (RA\_18.166.2)
-
-āliṅgane sparśane ca maithunālāpayorapi / (RA\_18.167.1)
-
-sarvarogavinirmukto valīpalitavarjitaḥ // (RA\_18.167.2)
-
-nāsau chidyeta śastraiś ca pāvakena na dahyate / (RA\_18.168.1)
-
-vāyuvego mahātejāḥ kāmadeva ivāparaḥ // (RA\_18.168.2)
-
-icchayā jāyate dṛśyo hyadṛśyaś caiva jāyate / (RA\_18.169.1)
-
-tasya saṃsparśamātreṇa sarvalohāni kāñcanam // (RA\_18.169.2)
-
-tasminnekārṇave ghore naṣṭasthāvarajaṅgame / (RA\_18.170.1)
-
-devā yatra vilīyante siddhastatraiva līyate // (RA\_18.170.2)
-
-idaṃ rahasyaṃ paramaṃ mayā proktaṃ sureśvari // (RA\_18.171)
-
-sādhusajjanasārajñā rasajīrṇakriyāparāḥ / (RA\_18.172.1)
-
-rasavādīti samproktā itare dveṣavādinaḥ // (RA\_18.172.2)
-
-punar anyāṃ pravakṣyāmi guṭikāṃ rasadurlabhām // (RA\_18.173)
-
-vaṅgasīsakaśulvābhrahematārasamanvitaḥ / (RA\_18.174.1)
-
-vajrāyasādibhiryuktaḥ kriyate vādikaiḥ rasaḥ // (RA\_18.174.2)
-
-sarvāṃstānekataḥ kṛtvā mūṣāmadhye sthitān dhamet / (175.1)
-
-guṭikā jāyate divyā nāmnā vajrāṅgasundarī // (RA\_18.175.2)
-
-mukhasthā siddhidā proktā jarāmṛtyuvināśinī // (RA\_18.176)
-
-saṅgrāme vijayī vīro vajradeho mahābalaḥ / (RA\_18.177.1)
-
-sarvalokapriyo nityaṃ nārīṇāṃ subhagastathā // (RA\_18.177.2)
-
-vajravyomajasattvakaṃ sakanakaṃ candraṃ raviṃ kāntakaṃ nāgaṃ vaṅgam athāyasaṃ dṛḍhataraṃ sūtaṃ kṛtaṃ tatsamam / (178.1)
-
-vaktrasthaṃ rasagolakaṃ ratikaraṃ sarvārthadaṃ tāpahaṃ varṣaikena nihanti doṣanicayaṃ kalpāyuṣo jāyate // (178.2)
-
-pūrvasiddharase devi pādāṃśaṃ hema yojayet / (RA\_18.179.1)
-
-mṛtavajrapalāṃśena vyomasattvaṃ prayojayet // (RA\_18.179.2)
-
-kṣīrakañcukitoyena suradālīrasena ca / (RA\_18.180.1)
-
-vidhinā mardayitvā tu naṣṭapiṣṭaṃ tu kārayet // (RA\_18.180.2)
-
-kāntacūrṇatruṭiṃ dattvā mūkamūṣāgataṃ dhamet / (RA\_18.181.1)
-
-guṭikā jāyate divyā vaktrasthā sarvasiddhidā // (RA\_18.181.2)
-
-subhagaṃ mākṣikaṃ caiva vajramabhrakameva ca / (RA\_18.182.1)
-
-hema śulvaṃ tathā tāraṃ samabhāgāni kārayet / (RA\_18.182.2)
-
-vajrabaddhā tu guṭikā vaktrasthā sarvasiddhidā // (182.3)
-
-bhrāmakaṃ mākṣikaṃ caiva lohatrayasamanvitam / (RA\_18.183.1)
-
-śaktibījasamāyuktaṃ bījatrayasamanvitam // (RA\_18.183.2)
-
-tridaṇḍīmarditaṃ sūtamekīkṛtya ca golakam / (RA\_18.184.1)
-
-andhamūṣāgataṃ dhmātaṃ samāvartaṃ tu kārayet // (RA\_18.184.2)
-
-pūjāṃ kṛtvā kṣipedvaktre ṣaṇmāsāt sa bhavet priye / (185.1)
-
-abhayaḥ sarvaśatrūṇāṃ vajrakāyo mahābalaḥ // (RA\_18.185.2)
-
-nandikeśakumārādyā bhakṣyamāṇaṃ haranti ye / (RA\_18.186.1)
-
-naṣṭachāyā na dṛśyante haste dadati bhasma ca // (RA\_18.186.2)
-
-hriyamāṇaṃ rasaṃ tais tu mūḍhabuddhirna paśyati / (187.1)
-
-kathayetsarvajantūnāṃ na me siddhī rasāyane // (RA\_18.187.2)
-
-manasā rasasiddhis tu tathā kleśo mayā kṛtaḥ / (RA\_18.188.1)
-
-mayā kṛtā dravyahānir durdhiyā mūḍhacetasā // (RA\_18.188.2)
-
-īdṛśaṃ naiva jānāti vidhihīnaṃ mayā kṛtam / (RA\_18.189.1)
-
-pāpiṣṭho dūṣayecchāstram ātmakarma na vidanti // (RA\_18.189.2)
-
-vidhihīno raso devi naiva sidhyet kadācana / (RA\_18.190.1)
-
-śāstrahīnasya deveśi naiva siddhir varānane // (RA\_18.190.2)
-
-aśubhaiḥ karmabhiḥ sarvaiḥ sampradāyo na sidhyati / (191.1)
-
-na sidhyedrasaśāstre tu na sidhyet tādṛśo guruḥ // (191.2)
-
-na prāpet tādṛśīmājñāṃ naiva jñānaṃ ca tādṛśam / (RA\_18.192.1)
-
-na prāpet tādṛśīṃ nārīm ekacittāṃ varānane // (RA\_18.192.2)
-
-na prāped rasavantaṃ ca tāṃ ca devīṃ rasāṅkuśīm / (193.1)
-
-yasya tuṣṭaḥ śivaḥ sākṣāt tasya siddhī rasāyane // (193.2)
-
-punar anyat pravakṣyāmi golabandhanam uttamam / (194.1)
-
-yena bhakṣitamātreṇa jāyate hyajarāmaraḥ // (RA\_18.194.2)
-
-gandhābhrakāntasahitaṃ bhānukharparakāñcanam / (RA\_18.195.1)
-
-samaṃ tīkṣṇaṃ rasendrasya baddhaṃ kṛtvā tu golakam // (195.2)
-
-rasendraṃ pañcapalikaṃ samabhāgena melayet / (RA\_18.196.1)
-
-saptajambīratoyena mardayed golakasya ca // (RA\_18.196.2)
-
-chāyāviśuṣkaṃ golaṃ tu śaśibhāvaṃ karoti tat / (RA\_18.197.1)
-
-etat sarvaṃ vimardyaṃ tu sūtakaṃ golakasya ca // (RA\_18.197.2)
-
-tat karīṣāgninā bhūmau mṛdusvedaṃ tu kārayet / (RA\_18.198.1)
-
-vaktre sthitamidaṃ golaṃ cāmaratāpradāyakam // (RA\_18.198.2)
-
-sūtagolakajātasya phalaṃ vaktuṃ na śakyate / (RA\_18.199.1)
-
-rasāyane varṇakaro rasasiddhipradāyakaḥ // (RA\_18.199.2)
-
-sugandhalepatāmbūlakastūrīkuṅkumāguru / (RA\_18.200.1)
-
-śrīkhaṇḍaṃ mṛganābhiś ca kaṅkolaṃ jātikāphalam / (RA\_18.200.2)
-
-anyāni ca sugandhīni snāne pāne pradāpayet // (RA\_18.200.3)
-
-kuñcitāgrās tu yat keśā yā śyāmā padmalocanā / (RA\_18.201.1)
-
-vistīrṇaṃ jaghanaṃ yasyāḥ saṃkīrṇaṃ hṛdayaṃ bhavet // (201.2)
-
-kṛṣṇapakṣe bhavedyasyā yuvatyāḥ puṣpadarśanam / (RA\_18.202.1)
-
-kāminī sā samākhyātā uttamā ca rasāyane // (RA\_18.202.2)
-
-āliṅgane sparśane ca maithunālāpayorapi / (RA\_18.203.1)
-
-sarvarogavinirmukto valīpalitavarjitaḥ // (RA\_18.203.2)
-
-śatarogaṃ vinaśyeta mukhamadhye dhṛteṣu ca / (RA\_18.204.1)
-
-yavatulyapramāṇeṣu jīved varṣaśatatrayam // (RA\_18.204.2)
-
-atha ṣoḍaśavarṣāṇi ṣoḍaśāni sureśvari / (RA\_18.205.1)
-
-dhṛtāni mukhamadhye tu teṣu vakṣyāmi ye guṇāḥ // (RA\_18.205.2)
-
-nāsau chidyeta śastraiś ca pāvakena na dahyate / (RA\_18.206.1)
-
-vāyuvego mahātejāḥ kāmadeva ivāparaḥ // (RA\_18.206.2)
-
-icchayā jāyate dṛśyo hyadṛśyaś caiva jāyate / (RA\_18.207.1)
-
-tasya saṃsparśamātreṇa sarvalohāni kāñcanam // (RA\_18.207.2)
-
-punar anyaṃ pravakṣyāmi vajrabandhaṃ surārcite // (RA\_18.208)
-
-hīnāṅgo'bhyadhikāṅgaś ca savyādhiḥ kubja ānataḥ / (209.1)
-
-natāṅghriḥ pāṇiniḥsūto jarayā stobhitendriyaḥ // (RA\_18.209.2)
-
-jaḍagadgadamūko'pi gatihīnastathaiva ca / (RA\_18.210.1)
-
-śaṅkhatvacavinirmukto jīvitair eva tiṣṭhati // (RA\_18.210.2)
-
-baddhasyāsya prabhāvena samāvarto yadā bhavet / (RA\_18.211.1)
-
-koṭivedhi rasaṃ grāhyaṃ piṇḍaṣaṭkena saṃyutam // (RA\_18.211.2)
-
-ekaikasya tu madhyasthāṃ guṭikāṃ kārayed budhaḥ // (RA\_18.212)
-
-guṭikāḥ pañcasaṃkhyātāḥ ṣaṣṭhī caiva tu pañcamī / (213.1)
-
-ṣaṭsaṃguṇitapiṇḍaṃ syāt tāmrapātraṃ suśobhanam / (RA\_18.213.2)
-
-ūrdhvaṃ puruṣamātraṃ tu puruṣārdhaṃ ca maṇḍalam / (213.3)
-
-caturmukhakṛtaṃ kāṣṭhaṃ tasyopari nivedayet // (RA\_18.213.4)
-
-saghṛtaṃ ca mahātailaṃ samabhāgena lepayet / (RA\_18.214.1)
-
-pūjayitvā kaṭāhaṃ tu dikpālāṃś caiva pūjayet // (RA\_18.214.2)
-
-kumārīṃ pūjayet paścād dadyāddikṣu baliṃ tathā / (RA\_18.215.1)
-
-dhamanaṃ tatra kurvīta caturdikṣu śanaiḥ śanaiḥ // (215.2)
-
-sutaptaṃ ca vidhātavyaṃ nirdhūmaṃ ca yadā bhavet / (216.1)
-
-tadā natvā guruṃ devaṃ candrārkādigrahānapi / (RA\_18.216.2)
-
-nakṣatrāṇi ca sampūjya ātmānaṃ tatra nikṣipet // (RA\_18.216.3)
-
-pṛthivyāpastathā tejo vāyurākāśameva ca / (RA\_18.217.1)
-
-sudurlabhaṃ vijānīyāt siddhirūpaṃ niyojayet // (RA\_18.217.2)
-
-kalalaṃ ca bhavet sarvaṃ puraś cāpo vinikṣipet / (RA\_18.218.1)
-
-raktavarṇaṃ vijānīyāttejastejasi yojayet // (RA\_18.218.2)
-
-māṃsapiṇḍaṃ bhavet tatra vāyuṃ tatraiva nikṣipet / (219.1)
-
-kāntavarṇaṃ tadā kāryaṃ nikṣipet khaṃ kapālake // (219.2)
-
-dhamantaṃ hemasaṃkāśaṃ kṣāratvaṃ taṃ tu pādayet // (RA\_18.220)
-
-kṛtvā tatra mahārāvaṃ huṅkāraṃ surapūjitam / (RA\_18.221.1)
-
-uttiṣṭhati na sandehaḥ puṣṭāṅgo bhāskaro yathā / (RA\_18.221.2)
-
-divyatejā mahākāyo divyadṛṣṭir mahābalaḥ // (RA\_18.221.3)
-
-śatayojanavistīrṇaghaṇṭārāvaṃ supūjitam / (RA\_18.222.1)
-
-dīptahemamayaṃ divyaṃ ratnamāṇikyaśobhitam // (RA\_18.222.2)
-
-puṣpamālāpatākāḍhyaṃ kiṅkiṇījālamaṇḍitam / (RA\_18.223)
-
-vimānottamamārūḍhaṃ śaṅkhakāhalaniḥsvanaiḥ // (RA\_18.223.1)
-
-apsarogītavāditrairnṛtyair api manoharaiḥ / (RA\_18.224.1)
-
-divyābharaṇasampūrṇā divyamālyopaśobhitā // (RA\_18.224.2)
-
-apāṅgarāgasampannā surūpā madavihvalā / (RA\_18.225.1)
-
-āgacchati na sandeho devakanyoditaṃ prati // (RA\_18.225.2)
-
-gṛhītvā sādhakendraṃ ca siddhaloke vaset tataḥ // (RA\_18.226)
-
-divyāni snānapānāni divyāny ābharaṇāni saḥ / (RA\_18.227.1)
-
-ramate śatasāhasraṃ siddhakanyāḥ smarāturāḥ // (RA\_18.227.2)
-
-tasminnekārṇave ghore naṣṭasthāvarajaṅgame / (RA\_18.228.1)
-
-devā yatra vilīyante siddhastatraiva līyate // (RA\_18.228.2)
-
-bhūtakālāntako nāma caṇḍo'yam upavarṇitaḥ // (RA\_18.229)
-
-tattvato'yaṃ mahādevi yadā kartuṃ na śakyate / (RA\_18.230.1)
-
-anenaiva śarīreṇa tadā siddhir bhaviṣyati // (RA\_18.230.2)
+tattvato'yaṃ mahādevi yadā kartuṃ na śakyate /  
+anenaiva śarīreṇa tadā siddhir bhaviṣyati // 18.230 //
