@@ -22,7 +22,7 @@ copyright: Copyright 2016-2018 SARIT
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
-changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
+changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept. Errors of encoding in the source (described in the README) are mended. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
 ---
 
 # Avayavinirākaraṇa
@@ -38,7 +38,7 @@ prīṇantyeva viceṣṭitāni[^2] hi śiśoḥ prāyaḥ pitṝṇāṃ mana�
 
 yo viruddhadharmādhyāsavān nāsāvekaḥ | yathā ghaṭādirarthaḥ | viruddhadharmādhyāsavāṃśca sthūlo nīlādirartha iti vyāpakaviruddhopalabdhiḥ | iha[^3] dṛśyamānaḥ sthūlo nīlādirartho dharmī | sa cānubhavāvasito'sati bādhake pratyakṣasiddho hetorāśrayāsiddhiṃ nihanti |
 
-nanu bhavadbhirasannevāvayavī pratijnm̐āyate, sa kathaṃ pratyakṣasiddhaḥ ? nāvayavinamiha dharmiṇaṃ pratipannāḥ smaḥ, kiṃ tu pratibhāsamānaṃ sthūlanīlādikamartham | na tarhi viruddhadharmasaṃsargādavayavina ekatvaṃ pratiṣiddhaṃ[^4] syāt |
+nanu bhavadbhirasannevāvayavī pratijñāyate, sa kathaṃ pratyakṣasiddhaḥ ? nāvayavinamiha dharmiṇaṃ pratipannāḥ smaḥ, kiṃ tu pratibhāsamānaṃ sthūlanīlādikamartham | na tarhi viruddhadharmasaṃsargādavayavina ekatvaṃ pratiṣiddhaṃ[^4] syāt |
 
 yadyevaṃ kastarhi bhavato'vayavī ? eko'nekāvayavasamaveto'rtha iti cet ? sa kiṃ pratibhāsamānāt sthūlanīlāderanyo'nanyo vā ? na tāvadanyaḥ, dṛśyatvenābhyupagamāt | na ca pratibhāsamānasthūlanīlārthavyatirekeṇāparaḥ pratibhāti | ananyaścet ? tasyaikatvapratikṣepe kathamapratiṣiddhamekatvamavayavinaḥ ?
 
@@ -46,11 +46,11 @@ nanu ca pratibhāsamānaścedartho nāvayavirūpo dharmī, kiṃ tarhi rūpamasy
 
 syānmatam, niravayavāḥ paramāṇavaḥ kathaṃ pratyakṣe sthūlenākāreṇāvabhāseran, sthūlasūkṣmayorvirodhāditi ? tadapi na yuktam, paramāṇava eva hi pararūpadeśaparihāreṇotpannāḥ parasparasahitā avabhāsamānā deśavitānavanto bhāsante | vitatadeśatvaṃ ca sthūlatvam |
 
-yat tūktam, sthūlasūkṣmayorvirodha iti, tat kiṃ pararūpadeśaparihāravatī niravayavānāmutpattiḥ, parasparasahitānāmekavijnm̐ānāvabhāsitvaṃ [^6]vāviruddhamiti vaktumadhyavasitam |
+yat tūktam, sthūlasūkṣmayorvirodha iti, tat kiṃ pararūpadeśaparihāravatī niravayavānāmutpattiḥ, parasparasahitānāmekavijñānāvabhāsitvaṃ [^6]vāviruddhamiti vaktumadhyavasitam |
 
-idaṃ cedaviruddham[^7], sthūlākāraḥ kiṃ viruddhaḥ ? ataeva niravayaveṣu bahuṣvekasmin vijnm̐āne pratibhāsamāneṣu bhavan pratibhāsakālabhāvī pratibhāsadharmaḥ sthūlākāro na tu vāstavaḥ, pratyekamabhāvāt | pratibhāsāt prāg urdhvaṃ vā na tarhi sthūla iti cet--na, tadāpi pratibhāsayogyatāsaṃbhavāt | yadaiva hi saṃcitā bhaveyuḥ, tadaiva pratibhāsayogyāḥ paramāṇavaḥ | yadā ca pratibhāsayogyāstadā sthūlāḥ |
+idaṃ cedaviruddham[^7], sthūlākāraḥ kiṃ viruddhaḥ ? ataeva niravayaveṣu bahuṣvekasmin vijñāne pratibhāsamāneṣu bhavan pratibhāsakālabhāvī pratibhāsadharmaḥ sthūlākāro na tu vāstavaḥ, pratyekamabhāvāt | pratibhāsāt prāg urdhvaṃ vā na tarhi sthūla iti cet--na, tadāpi pratibhāsayogyatāsaṃbhavāt | yadaiva hi saṃcitā bhaveyuḥ, tadaiva pratibhāsayogyāḥ paramāṇavaḥ | yadā ca pratibhāsayogyāstadā sthūlāḥ |
 
-yastvāha niravayaveṣu bahuṣu pratibhāsamāneṣvavaśyamantareṇāpi pratibhāsitavyam | antarānavabhāse parasparaviviktā eva nāvabhāsitāḥ syuḥ | viviktānavabhāse cāṇumātrakaṃ piṇḍo bhavet | na cāntaramavabhāsamānamutpaśyāmaḥ | tadayaṃ nirantara eka eva sthūlo na[^8] niravayavānekātmako bhavitumarhati, api tvekaḥ sthūlātmaka eveti | so'pyevaṃ vācyaḥ | kiṃ vijātīyaparamāṇvantaramantaram, āhosvit śūnyākāśayogaḥ ? tatra śūnyākāśayogastāvadavastutayā nendriyapratyakṣagocaraḥ, arthasāmarthyabhāvini tatrārthasyaiva pratibhāsopapatteḥ | vijātīyaṃ tvindriyāntaragrāhyaṃ kathamindriyāntarajnm̐āne avabhāseta, aviṣayatvāt ? tatra kenāntareṇāvabhāsitavyamiti na vidmaḥ |
+yastvāha niravayaveṣu bahuṣu pratibhāsamāneṣvavaśyamantareṇāpi pratibhāsitavyam | antarānavabhāse parasparaviviktā eva nāvabhāsitāḥ syuḥ | viviktānavabhāse cāṇumātrakaṃ piṇḍo bhavet | na cāntaramavabhāsamānamutpaśyāmaḥ | tadayaṃ nirantara eka eva sthūlo na[^8] niravayavānekātmako bhavitumarhati, api tvekaḥ sthūlātmaka eveti | so'pyevaṃ vācyaḥ | kiṃ vijātīyaparamāṇvantaramantaram, āhosvit śūnyākāśayogaḥ ? tatra śūnyākāśayogastāvadavastutayā nendriyapratyakṣagocaraḥ, arthasāmarthyabhāvini tatrārthasyaiva pratibhāsopapatteḥ | vijātīyaṃ tvindriyāntaragrāhyaṃ kathamindriyāntarajñāne avabhāseta, aviṣayatvāt ? tatra kenāntareṇāvabhāsitavyamiti na vidmaḥ |
 
 yat punarucyate, antarālānavabhāse viviktā nāvabhāseranniti, tatrāpi kimeṣāmantaraṃ vivekaḥ pararūpaśūnyatā veti cintyam | nirūpayantastu pararūpaśūnyatāmeva vivekaṃ vastūnāṃ paśyāmaḥ | pararūpaśūnyāśceme bhāsamānāḥ kathaṃ viviktā nāvabhāseranniti ?
 
@@ -100,7 +100,7 @@ astu tarhi sthūlo'vayava eva pratyakṣaḥ | [^18]evamāvaraṇakāle ivānāv
 
 idamapi na samyak | abhimukhāvasthitasya hi parvatāderarvācīnāvayavadarśane na tathā sthūlapratipattiḥ, yathā arvākparamadhyavartināṃ darśane | tato na yāvat niravaśeṣāvayavadarśanam, tāvat kathaṃ sthūlatamārthapratipattiḥ syāt ? na cāvayavā arvākparamadhyavartino yugapad dṛśyante | tat kathamavayavī sthūlo dṛśyeta ?
 
-krameṇa diśāmavayavānāṃ pratyakṣīkaraṇe pratyakṣaḥ sthūlo'vayavīti cet ? anyadā tu kaḥ pratyakṣa iti vimṛṣyam | avayava iti cet ? avayavā [^19] api paramadhyavartino na yugapad dṛśyanta iti kathaṃ so'pi pratyakṣaḥ syāt ? tadevaṃ nāvayavī nāvayavāḥ pratyakṣā iti na kinm̐cid dṛśyeteti | tat siddhamāvṛtānāvṛtarūpaḥ sthūlo'rtha iti |
+krameṇa diśāmavayavānāṃ pratyakṣīkaraṇe pratyakṣaḥ sthūlo'vayavīti cet ? anyadā tu kaḥ pratyakṣa iti vimṛṣyam | avayava iti cet ? avayavā [^19] api paramadhyavartino na yugapad dṛśyanta iti kathaṃ so'pi pratyakṣaḥ syāt ? tadevaṃ nāvayavī nāvayavāḥ pratyakṣā iti na kiñcid dṛśyeteti | tat siddhamāvṛtānāvṛtarūpaḥ sthūlo'rtha iti |
 
 tathā rāgārāgābhyāṃ virodhaḥ saṃbhāvanīyaḥ | tathā hyekasmin [^20]rakte sthūlo'rtho raktārakte rūpe yugapat pratipadyamāno viruddharūpadvayayogamātmanaḥ prakāśayati | nanu avayava eva rakto'vayavī tvaraktaikarūpa eveti | yadyevaṃ rakte'vayave'raktarūpo'vayavī dṛśyeta | na caivam | atha vā rāgadravyasaṃyogo hi raktatvam | avayavasya ca rāgadravyeṇa saṃyoge'vayavino'pi tena bhāvyam, avaśyaṃ hi kāraṇasaṃyoginā kāryamapi saṃyujyata iti samayāt |
 
@@ -128,7 +128,7 @@ etena tannirastaṃ yadāha kaścit--yathaiko bhāvastadataddeśaṃ janayanna v
 
 na caikakāryanirvartanaśaktiḥ kāryāntaraśaktyabhāvāvyabhicāriṇī | anupalambho hi vastuno vastvantarābhāvāvyabhicāraṃ sādhayati | ekakāryanirvartanaśaktimati ca rūpe gṛhyamāṇe kāryāntaranirvarttanaśaktirapi paricchidyata iti kathaṃ tadabhāvaḥ ? ekadeśasaṃbaddhaṃ tu rūpaṃ deśāntarasaṃsargirūpaparihāreṇopalabhyamānaṃ [^27]tadabhāvāvyabhicāri tena viruddham | yathātyantasadṛśorvastunoryugapad upalabhyamānayoḥ satyapi [^28]cākārabhede dūrādanupalakṣyamāṇabhedayordeśabhedamātranimittakaṃ pratyakṣāvasitaṃ[^29] virodhamāśritya bhedo'vasthāpyate |
 
-yastvāha--yathaikaṃ cakṣurvijnm̐ānaṃ bhinneṣu cakṣurādiṣu vartate tadadhīnotpādatayā, tathānyo'pi [^30]bhinnadeśanivṛttirna bhetsyata iti, so'pi deśabhedanimitte virodhe avasthāpyamāne vastunaḥ kāraṇabhedanimittaṃ virodhamāsanm̐jayan na naipuṇyamātmano nivedayati | na hi vijnm̐ānasya deśo'sti kaścit, amūrtatvāt |
+yastvāha--yathaikaṃ cakṣurvijñānaṃ bhinneṣu cakṣurādiṣu vartate tadadhīnotpādatayā, tathānyo'pi [^30]bhinnadeśanivṛttirna bhetsyata iti, so'pi deśabhedanimitte virodhe avasthāpyamāne vastunaḥ kāraṇabhedanimittaṃ virodhamāsañjayan na naipuṇyamātmano nivedayati | na hi vijñānasya deśo'sti kaścit, amūrtatvāt |
 
 syādetat | yathā deśabhedanimitto virodhaḥ, tathā kāraṇabhedanimitto'pi syāt | ko hi vastuto viśeṣaḥ kāraṇabhedād deśabhedasyeti ?
 

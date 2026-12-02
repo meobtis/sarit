@@ -9,7 +9,7 @@ script: iast
 author: Caraka; Agniveśa
 source_edition: 'Yādavaśarman Trivikramātmaja Ācārya (ed.). Carakasaṃhitā, śrīcakrapāṇidattaviracitayā āyurvedadīpikāvyākhyayā saṃvalitā = The Charakasaṃhitā of Agniveśa revised by Charaka and Dṛiḍhabala With the Āyurveda-dīpikā Commentary of Chakrapāṇidatta. Puṇyapattane: Śa. He. Gurjara at the Āyurvidyā Mudraṇālaya, 1981'
 contributors:
-- 'Creation of machine-readable version.: Tsutomu Yamashita'
+- 'Creation of machine-readable version: Tsutomu Yamashita, Yasutaka Muroya, Yukio Yamanaka, Madhu K. P.'
 - 'TEI encoding: Dominik Wujastyk'
 copyright: Copyright 2014-2018 SARIT
 licence: CC BY-SA 3.0
@@ -9887,7 +9887,7 @@ kintu paribarho varṇavarjaṃ syāt/
 
 putravarṇānurūpastu yathāśīreva tayoḥ paribarho'anyaḥ kāryaḥ syāt//
 
-śūdrā tu namaskārameva kuryāt [^139](devāgnidvijagurutapasvisiddhebhyaḥ) // 4.8.13 //
+śūdrā tu namaskārameva kuryāt [^139]\(devāgnidvijagurutapasvisiddhebhyaḥ) // 4.8.13 //
 
 yā yā ca yathāvidhaṃ putramāśāsīta tasyāstasyāstāṃ tāṃ putrāśiṣamanuniśamya tāṃstāñjanapadānmanasā'anuparikrāmayet/ // 4.8.14 //
 

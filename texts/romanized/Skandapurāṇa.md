@@ -12,7 +12,7 @@ transliteration:
   from: Devanagari
   to: IAST
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
-source_edition: 'Adriaensen, R., H.T. Bakker and H. Isaacson (ed.). The Skandapurāṇa. Vol. I. Adhyāyas 1-25. Critically Edited with Prolegomena and English Synopsis. Groningen: Egbert Forsten, 1998'
+source_edition: 'Adriaensen, R., H.T. Bakker and H. Isaacson (ed.). The Skandapurāṇa. Vol. I. Adhyāyas 1-25. Critically Edited with Prolegomena and English Synopsis. Groningen: Egbert Forsten, 1998 | Bakker, Hans T., and Harunaga Isaacson (ed.). The Skandapurāṇa. Vol. IIA. Adhyāyas 26-31.14. The Vārāṇasī Cycle. Critical Edition with an Introduction, English Synopsis & Philological and Historical Commentary. Groningen: Egbert Forsten, 2005 | Bakker, Hans T., Peter C. Bisschop and Yuko Yokochi (ed.). The Skandapurāṇa. Vol. IIB. Adhyāyas 31-52. The Vāhana and Naraka Cycles. Critical Edition with an Introduction & Annotated English Synopsis. Leiden/Boston: Brill, 2014 | Yokochi, Yuko (ed.). The Skandapurāṇa. Vol.III. Adhyāyas 34.1-61, 53-69. The Vindhyavāsinī Cycle. Critical Edition with an Introduction & Annotated English Synopsis. Leiden/Groningen: Brill & Egbert Forsten, 2013'
 contributors:
 - 'Conversion from the original TeX-files: Peter Pasedach'
 funder: NWO

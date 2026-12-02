@@ -7,9 +7,9 @@ sarit_id: yogapradipa
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/yogapradipa.xml
 script: iast
 author: Anonymous
-source_edition: India MS Chinmaya International Foundation (CIF) EAP729/1/2/660 Yogapradīpa 23 tiff images representing 23 folios Harilalya Digital copy at the British Library
+source_edition: 'India, MS Chinmaya International Foundation (CIF), EAP729/1/2/660, Yogapradīpa. 23 tiff images representing 23 folios. Owner: Harilalya. Digital copy at the British Library (http://eap.bl.uk/database/overview_item.a4d?catId=31624;r=29815)'
 contributors:
-- 'Creation of machine-readable version.: Jason Birch'
+- 'Creation of machine-readable version: Jason Birch'
 copyright: Copyright 2017-2018 Jason Birch and SARIT
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/

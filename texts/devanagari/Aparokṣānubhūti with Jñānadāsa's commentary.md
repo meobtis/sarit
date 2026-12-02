@@ -7,7 +7,7 @@ sarit_id: jnanadasa-aparoksanubhava-tika
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/jnanadasa-aparoksanubhava-tika.xml
 script: deva
 author: Jñānadāsa
-source_edition: 'Jñānadāsa. Aparokṣānubhava: Aparokṣānubhūtī Nāgarika Bhāṣāṭīkā Sahita. 2nd ed. Lakhanaū: Navalakiśora; 1895. doi: https://doi.org/10.11588/diglit.31594.Sanskrit with Braj translation.'
+source_edition: 'Jñānadāsa. Aparokṣānubhava: Aparokṣānubhūtī Nāgarika Bhāṣāṭīkā Sahita. 2nd ed. Lakhanaū: Navalakiśora; 1895. doi: https://doi.org/10.11588/diglit.31594. Sanskrit with Braj translation.'
 contributors:
 - 'The text were scanned and OCRed at Heidelberg University with the software SanskritOCR Version 1.0.1.0 [+S] by: Fachinformationsdienst Asien at Heidelberg University'
 - 'Rough corrections of the OCRed texts by: Fachinformationsdienst Asien at Heidelberg University'

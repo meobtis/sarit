@@ -9,7 +9,7 @@ script: iast
 author: Bhojarāja
 source_edition: The material was typed by Suryamsu Ray personally from traditional old manuscript belonging to his family guru.
 contributors:
-- 'Creation of machine-readable version.: Suryansu Ray'
+- 'Creation of machine-readable version: Suryansu Ray'
 copyright: Copyright Suryansu Ray 2012
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/

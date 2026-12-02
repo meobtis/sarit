@@ -6,10 +6,10 @@ language: sa
 sarit_id: tarkarahasya
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/tarkarahasya.xml
 script: iast
-source_edition: 'Hideomi Yaita (ed.). Three Sanskrit Texts from the Buddhis Pramāṇa-Tradition. The Hetuvidyā Section in the Yogācārabhūmi, the Darmottaraṭippanaka, and the Tarkarahasya. Narita: Naritasan Shinshoji, 2005'
+source_edition: 'Hideomi Yaita (ed.). Three Sanskrit Texts from the Buddhis Pramāṇa-Tradition. The Hetuvidyā Section in the Yogācārabhūmi, the Darmottaraṭippanaka, and the Tarkarahasya. Narita: Naritasan Shinshoji, 2005. pp. 261-407'
 contributors:
 - 'data entry by: Aurorachana, Auroville'
-- 'prepared for SARIT by: Liudmila Olalde'
+- 'prepared for SARIT by: Liudmila Olalde, Jinkyoung Choi'
 funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology" (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017'
 copyright: Copyright 2016-2018 SARIT
 licence: CC BY-SA 4.0
@@ -131,7 +131,7 @@ tarkarahasye vimṛśati saṃśayaśaraṇāni śāstravacanāni[^15]|
 
 arthānarthaprāptiparityāgayor avaśyaṃ pramāṇapūrvakatvāt tadaviduṣāṃ tadvyutpā[^17]danārtham idam āra[^18]bhyate.[^19]
 
-…*yā vipratipattayaḥ saṅkhyālakṣaṇagocaraphala*[^20]viṣayās tatpratiṣedhena pramāṇaṃ pratipādyate.
+…*(yā vipratipattayaḥ saṅkhyālakṣaṇagocaraphala*)[^20]viṣayās tatpratiṣedhena pramāṇaṃ pratipādyate.
 
 pramāṇam avisaṃvādi jñānam arthakriyāsthitiḥ|[^21]
 
@@ -175,12 +175,12 @@ tadaivāsyāpi rūpatvād[^81] uttarasya kathaṃ na sā||
 svataḥ sarvapramāṇānāṃ prāmāṇyam iti gṛhyatām|  
 na hi svato ' satī śaktiḥ kartum anyena pāryate||
 
-[^83] catvāro hi pakṣāḥ: 1 kadācit prāmāṇyam aprāmāṇyaṃ ca svataḥ. 2 kiṃ vā svato 'prāmāṇyaṃ parataḥ[^84] prāmāṇyam. 3 athavā dvayam[^85] api parataḥ. 4 kiṃ vā svataḥ prāmāṇyam aprāmāṇyaṃ parataḥ.[^86][^87] tatra: 1 parasparaviruddhadvayaprasaṅgān nādyaḥ[^88]. 2 anupalambhena prāmāṇyapratiṣedhasya sambhāvyatvān na dvitīyaḥ. 3 ato[^89] 'nupalambhena yady apy aprāmāṇyaṃ tathāpi prāmāṇyam api saṃvādaguṇavijñānād yadi parataḥ,[^90] tadā
+[^83] catvāro hi pakṣāḥ: (1) kadācit prāmāṇyam aprāmāṇyaṃ ca svataḥ. (2) kiṃ vā svato 'prāmāṇyaṃ parataḥ[^84] prāmāṇyam. (3) athavā dvayam[^85] api parataḥ. (4) kiṃ vā svataḥ prāmāṇyam aprāmāṇyaṃ parataḥ.[^86][^87] tatra: (1) parasparaviruddhadvayaprasaṅgān nādyaḥ[^88]. (2) anupalambhena prāmāṇyapratiṣedhasya sambhāvyatvān na dvitīyaḥ. (3) ato[^89] 'nupalambhena yady apy aprāmāṇyaṃ tathāpi prāmāṇyam api saṃvādaguṇavijñānād yadi parataḥ,[^90] tadā
 
 saṃvādaguṇavijñāne kena vābhyadhike[^91] mate|  
 sāpekṣatve[^92] pramāṇatvaṃ na vyavasthāpyate[^93] kvacit||
 
-iti nyāyān na tṛtīyaḥ. 4
+iti nyāyān na tṛtīyaḥ. (4)
 
 tasmāt svataḥpramāṇatvam utsargena vyavasthitaṃ[^94]|  
 bādhakāraṇaduṣṭatvajñānābhyāṃ[^95] tad apodyate[^96]||
@@ -193,7 +193,7 @@ saṃvādenāpi[^98] saṃvādaḥ punar mṛgyas tathaiva hi|[^99]
 
 ity anavasthā pratyākhyātā.
 
-nanu saṃvādo nāmottarārthajñānajñeyarūpaḥ[^100] sa kiṃ 1sajātīyo[^101] 2vijātīyo vā. 1yady ādyas tadā vedajñānaṃ vedajñānāntarasaṃvādāt pramāṇaṃ syāt. 2atha dvitīyas tad api
+nanu saṃvādo nāmottarārthajñānajñeyarūpaḥ[^100] sa kiṃ (1)sajātīyo[^101] (2)vijātīyo vā. (1)yady ādyas tadā vedajñānaṃ vedajñānāntarasaṃvādāt pramāṇaṃ syāt. (2)atha dvitīyas tad api
 
 śabdadhīś cāpramāṇaṃ syād itarābhir asaṅgateḥ|[^102]
 
@@ -242,7 +242,7 @@ aprāmāṇyaṃ tridhā bhinnaṃ mithyātvājñāna[^132]saṃśayaiḥ|
 
 na tāvad vede saṃśayalakṣaṇam aprāmāṇyam[^133] iti parāhatam.
 
-nanu yad uktaṃ cārvākādibhiḥ. pramāṇena tāvad arthaḥ sidhyati, pramāṇaṃ punaḥ kena siddham. 1na svasaṃvedanena, tasya jñānasvarūpamātrasya sākṣātkṛtāv adhikārāt. 2nāpy anena pramāṇena, saṃvādaguṇavijñānādinānavasthāprasaṅgāt. 3nāpy apramāṇena, prameyasyāpy apramāṇataḥ siddhiprasaṅgāt. kiṃ pramāṇavyutpattyā. 4nāpi vyavahāreṇa, tasyāpi pramāṇetaratvena prastutadoṣānatipātāt.
+nanu yad uktaṃ cārvākādibhiḥ. pramāṇena tāvad arthaḥ sidhyati, pramāṇaṃ punaḥ kena siddham. (1)na svasaṃvedanena, tasya jñānasvarūpamātrasya sākṣātkṛtāv adhikārāt. (2)nāpy anena pramāṇena, saṃvādaguṇavijñānādinānavasthāprasaṅgāt. (3)nāpy apramāṇena, prameyasyāpy apramāṇataḥ siddhiprasaṅgāt. kiṃ pramāṇavyutpattyā. (4)nāpi vyavahāreṇa, tasyāpi pramāṇetaratvena prastutadoṣānatipātāt.
 
 kiṃ ca tajjñānam[^134] ātmaguṇo vā tatpariṇāmo vā svatantraṃ[^135] vā sākāraṃ nirākāram ekam anekaṃ vā, sarvatra ca vādināṃ vivādasambhavāt tato na[^136] tattvaniṣṭhā. tasmāt tattvopaplave[^137] svārambho na dambhād aparo vidhir iti.
 
@@ -321,7 +321,7 @@ tasmān na pratyakṣavyāpāroparodhī[^219] saṃśayaḥ.[^220]
 
 kathaṃ na tadvyāpāroparodhī[^221], yāvatā śakyaprāpaṇaviṣayopadarśanaṃ pramāṇavyāpāraḥ.[^222] śakyaprāpaṇaś[^223] ca viṣayaḥ sa eva yo niyatah. na ca niyamo nāma saṃśayasya viṣayaḥ. saṃśayo hi calane dvayoḥ, na ca calayann eva niyamayati. kiṃ vā saṃśayaḥ pratibhāsamānārthāvasāya ity asya prayāsasya phalam.
 
-satyam. trayo hi yogā vikalpānāṃ sambhāvyante[^224], samuccayo vikalpo virodhaś ceti. 1tatraikatra yugapadabhisambadhyamānasyāniyatasyānekasya svarūpeṇa bhedāvadhāraṇaṃ samuccayaḥ, yathā nīlaṃ ca tad utpalaṃ ceti. 2anekatrāniyataikasamudāyibhedāvadhāraṇaṃ vikalpaḥ, yathā tapo vā jātir vā śrutaṃ[^225] veti brāhmaṇaśabdavācyam.[^226] 3bādhyabādhakabhāvo virodhaḥ, yathā sarpo rajjur iti. 1tatrāyaṃ saṃśayo na samuccayasparśī, samuccaye hy ayam arthaḥ syāt, pratibhāsamāno 'rthaḥ satyaś cāsatyaś ceti. 2na vā virodhena pravṛttaḥ. na khalu satyatvam apodyāsatyatvaṃ[^227] vidhatte. 3pāriśeṣyāt punar vikalpapakṣam āśrayeta sthāṇur vā puruṣo vetyādivat.
+satyam. trayo hi yogā vikalpānāṃ sambhāvyante[^224], samuccayo vikalpo virodhaś ceti. (1)tatraikatra yugapadabhisambadhyamānasyāniyatasyānekasya svarūpeṇa bhedāvadhāraṇaṃ samuccayaḥ, yathā nīlaṃ ca tad utpalaṃ ceti. (2)anekatrāniyataikasamudāyibhedāvadhāraṇaṃ vikalpaḥ, yathā tapo vā jātir vā śrutaṃ[^225] veti brāhmaṇaśabdavācyam.[^226] (3)bādhyabādhakabhāvo virodhaḥ, yathā sarpo rajjur iti. (1)tatrāyaṃ saṃśayo na samuccayasparśī, samuccaye hy ayam arthaḥ syāt, pratibhāsamāno 'rthaḥ satyaś cāsatyaś ceti. (2)na vā virodhena pravṛttaḥ. na khalu satyatvam apodyāsatyatvaṃ[^227] vidhatte. (3)pāriśeṣyāt punar vikalpapakṣam āśrayeta sthāṇur vā puruṣo vetyādivat.
 
 tathā ca pravartamānaḥ saṃśayaḥ paryāyeṇa niyatam artham avasyati na śakyaprāpaṇam evāvasyati[^228]. tasmān na pramāṇavyāpāroparodhī. jānāti ca loko yathā ayaṃ pratibhāsamāno 'rthaḥ kadācit satya eva kadācid asatya eveti.
 
@@ -1289,35 +1289,35 @@ adṛg virodhidṛg[^1097] vairikāryadṛg vairivyāptadṛk||
 
 tatra:
 
-1 svabhāvānupalabdhiḥ, yathā nātra dhūma upalabdhilakṣaṇaprāptānupalabdheh.[^1098]
+(1) svabhāvānupalabdhiḥ, yathā nātra dhūma upalabdhilakṣaṇaprāptānupalabdheh.[^1098]
 
-2 kāraṇānupalabdhiḥ, yathā nātra dhūmo vahnyabhāvāt.[^1099]
+(2) kāraṇānupalabdhiḥ, yathā nātra dhūmo vahnyabhāvāt.[^1099]
 
-3 vyāpakānupalabdhiḥ, yathā nātra śiṃśapā vṛkṣābhāvāt.[^1100]
+(3) vyāpakānupalabdhiḥ, yathā nātra śiṃśapā vṛkṣābhāvāt.[^1100]
 
-4 kāryānupalabdhiḥ, yathā nehāpratibaddhasāmarthyāni dhūmakāraṇāni santi dhūmābhāvāt[^1101].[^1102]
+(4) kāryānupalabdhiḥ, yathā nehāpratibaddhasāmarthyāni dhūmakāraṇāni santi dhūmābhāvāt[^1101].[^1102]
 
-5 svabhāvaviruddhopalabdhiḥ[^1103], yathā nātra śītasparśo vahneḥ.
+(5) svabhāvaviruddhopalabdhiḥ[^1103], yathā nātra śītasparśo vahneḥ.
 
-6 kāraṇaviruddhopalabdhiḥ, yathā nāsya romaharṣādiviśeṣāḥ santi sannihitadahanaviśeṣatvāt.[^1104]
+(6) kāraṇaviruddhopalabdhiḥ, yathā nāsya romaharṣādiviśeṣāḥ santi sannihitadahanaviśeṣatvāt.[^1104]
 
-7 vyāpakaviruddhopalabdhiḥ, yathā nātra tuṣārasparśo vahneḥ.[^1105]
+(7) vyāpakaviruddhopalabdhiḥ, yathā nātra tuṣārasparśo vahneḥ.[^1105]
 
-8 kāryaviruddhopalabdhiḥ, yathā nehāpratibaddhasāmarthyāni śītakāraṇāni santi vahneḥ.[^1106]
+(8) kāryaviruddhopalabdhiḥ, yathā nehāpratibaddhasāmarthyāni śītakāraṇāni santi vahneḥ.[^1106]
 
-9 svabhāvaviruddhakāryopalabdhiḥ[^1107], yathā nātra śītasparśo dhūmāt.
+(9) svabhāvaviruddhakāryopalabdhiḥ[^1107], yathā nātra śītasparśo dhūmāt.
 
-10 kāraṇaviruddhakāryopalabdhiḥ, yathā na romaharṣādiviśeṣayuktapuruṣavān ayaṃ pradeśo dhūmāt.[^1108] 11 vyāpakaviruddhakāryopalabdhiḥ, yathā nātra tuṣārasparśo dhūmāt.
+(10) kāraṇaviruddhakāryopalabdhiḥ, yathā na romaharṣādiviśeṣayuktapuruṣavān ayaṃ pradeśo dhūmāt.[^1108] (11) vyāpakaviruddhakāryopalabdhiḥ, yathā nātra tuṣārasparśo dhūmāt.
 
-12 kāryaviruddhakāryopalabdhiḥ, yathā nehāpratibaddhasāmarthyāni śītakāraṇāni[^1109] santi dhūmāt.
+(12) kāryaviruddhakāryopalabdhiḥ, yathā nehāpratibaddhasāmarthyāni śītakāraṇāni[^1109] santi dhūmāt.
 
-13 svabhāvaviruddhavyāptopalabdhiḥ, yathā na dhruvabhāvi bhūtasyāpi bhāvasya vināśo[^1110] hetvantarāpekṣaṇāt.[^1111]
+(13) svabhāvaviruddhavyāptopalabdhiḥ, yathā na dhruvabhāvi bhūtasyāpi bhāvasya vināśo[^1110] hetvantarāpekṣaṇāt.[^1111]
 
-14 kāraṇaviruddhavyāptopalabdhiḥ, yathā nātra dhūmas tuṣārasparśāt.
+(14) kāraṇaviruddhavyāptopalabdhiḥ, yathā nātra dhūmas tuṣārasparśāt.
 
-15 vyāpakaviruddhavyāptopalabdhiḥ, yathā nāyaṃ nityaḥ kadācit kāryakāritvāt. nityaṃ hi niratiśayatvena vyāptam, tadviruddhaṃ sātiśayatvam, tena vyāptaṃ kādācitkakāryakāritvam.
+(15) vyāpakaviruddhavyāptopalabdhiḥ, yathā nāyaṃ nityaḥ kadācit kāryakāritvāt. nityaṃ hi niratiśayatvena vyāptam, tadviruddhaṃ sātiśayatvam, tena vyāptaṃ kādācitkakāryakāritvam.
 
-16 kāryaviruddhavyāptopalabdhiḥ, yathā nehāpratibaddhasāmarthyāni[^1112] vahnikāraṇāni santi tuṣārasparśāt.[^1113] tad evam eṣā svabhāvānupalabdhiḥ prayogabhedād vyāsataḥ ṣoḍaśaprakārā. kāryakāraṇavyāpyavyāpakabhāvasiddhiḥ khalu dṛśyatām antareṇa na sambhavati. tato viruddhopalabdhyā[^1114] kāraṇādyanupalabdhyā ca yeṣāṃ pratiṣedha uktas teṣāṃ dṛśyānām eva smṛtānāṃ pratiṣedhasiddhiḥ. sarvavitpretyabhāvādayas tu na pūrvaṃ na tadānīṃ vā dṛśyāḥ, tato na niṣeddhavyāḥ.
+(16) kāryaviruddhavyāptopalabdhiḥ, yathā nehāpratibaddhasāmarthyāni[^1112] vahnikāraṇāni santi tuṣārasparśāt.[^1113] tad evam eṣā svabhāvānupalabdhiḥ prayogabhedād vyāsataḥ ṣoḍaśaprakārā. kāryakāraṇavyāpyavyāpakabhāvasiddhiḥ khalu dṛśyatām antareṇa na sambhavati. tato viruddhopalabdhyā[^1114] kāraṇādyanupalabdhyā ca yeṣāṃ pratiṣedha uktas teṣāṃ dṛśyānām eva smṛtānāṃ pratiṣedhasiddhiḥ. sarvavitpretyabhāvādayas tu na pūrvaṃ na tadānīṃ vā dṛśyāḥ, tato na niṣeddhavyāḥ.
 
 bhāṣyaṃ punaḥ:
 
@@ -1625,27 +1625,27 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^8]: No bibliographic details provided in Yaita 2005.
 [^9]: Sh: oṃ namo buddhāya|
 [^10]: avadātadhiḥ paraparāmarśācalasyāśaniḥ: A provisional reading. Ms| Sh: avadātadhīḥ paraparāmarśācalasyāśaniḥ|. The exact meaning is unclear.
-[^11]: Ms1b1 ends with -gāsaṇī?, because the right part of this folio is in defect. Sh: -grāmaṇīḥ.
+[^11]: Ms1b1 ends with -gāsaṇī(?), because the right part of this folio is in defect. Sh: -grāmaṇīḥ.
 [^12]: Ms1b2 begins with rmmatā. Sh: dharmatā|.
-[^13]: Ms: tanudhiyāṃ raṃtyai or raṃtye?; Sh: tanudhiyo ratyai.
+[^13]: Ms: tanudhiyāṃ raṃtyai (or raṃtye?); Sh: tanudhiyo ratyai.
 [^14]: ⟨Verse meter: ⟩Śārdūlavikrīḍita.
 [^15]: śāstravān: A provisional reading. Ms1b2 ends with śāstravacana. Sh: śāstravacanāni|.
 [^16]: ⟨Verse meter: ⟩Āryā.
 [^17]: Sh: ca vyutpā°.
-[^18]: Ms: idam āra. bhyate is missing, because the right part of Ms1b is in defect. Cf. PVin I 30,14: 'di brtsam mo.
+[^18]: Ms: idam āra. (bhyate is missing, because the right part of Ms1b is in defect.) Cf. PVin I 30,14: 'di brtsam mo.
 [^19]: Source: PVin I 30, 12-14: phan pa daṅ mi phan pa thob pa daṅ spoṅ ba ni ṅes par yaṅ dag pa'i śes pa sṅon du 'gro ba can yin pas na de mi mkhas pa rnams la bstan pa'i don du 'di brtsam mo. Cf. PVSVT 5,27: …yad uktaṃ hitāhitaprāptiparihārayor niyamena samyagjñānapūrvakatvād ityādi tad bādhyeta. Cf. TSop 275,6-7: hitāhitaprāptiparihārahetur niyamena pramāṇam iti saṃkṣepatas tad vyutpādyate. Cf. BAT 74,12-13.
 [^20]: The words in parentheses are missing in Ms. Cf. NBT 34,7-35,1: vyutpādyata iti vipratipattinirākaraṇena pratipādhyata iti. caturvidhā cātra vipratipattiḥ saṃkhyālakṣaṇagocaraphalaviṣayā. Ms: tattatpratiṣedhena for tatpratiṣedhena.
-[^21]: Source: PV II 1ab. Ms1b4 ends with -sthiti. some akṣaras following ḥ are missing.
+[^21]: Source: PV II 1ab. Ms(1b4) ends with -sthiti. (some akṣaras following ḥ are missing.)
 [^22]: Missing part of Ms is supplemented by Sh: yat punar visaṃvādi.
 [^23]: Ms| Sh: kartṛtvaṃ for kartṛ.
 [^24]: sādhakatama. Cf. PV III 311; PVin I 82,2-5; AA I-4-42.
-[^25]: tat…te. Sh: tat sādhakatamam ity u-cyate. However, cya is not definitively read on Ms.
+[^25]: tat…te. Sh: tat [sādhakatamam ity u-]cyate. However, cya is not definitively read on Ms.
 [^26]: Cf. TR 2\*,7 below: saṃjñāprāyatvena kṛtāṃ.
 [^27]: Sh: kuto.
-[^28]: Sh: -niyamā-. The subsequent missing part is supplemented by Sh: prāpaṇaśaktikatvaṃ, natvarthaprāpaṇameva| tasya.
-[^29]: …tathaiva tad vyutpādyatām. Ms: a hole for several akṣaras. Sh: tarhyavyāpṛtām? sic.
+[^28]: Sh: -niyamā-. The subsequent missing part is supplemented by Sh: [prāpaṇaśaktikatvaṃ, natvarthaprāpaṇameva| tasya].
+[^29]: …tathaiva tad vyutpādyatām. Ms: a hole for several akṣaras. Sh: tarhyavyāpṛtām(?) (sic.)
 [^30]: Sh: paryeṣaṇāmātraṃ ca.
-[^31]: Cf. TR 43\*,7-8 below. pratītiḥ prāptyaṅgapravṛttiviṣayopadarśanāparokṣatākhyā.
+[^31]: Cf. TR 43\*,7-8 below. (pratītiḥ prāptyaṅgapravṛttiviṣayopadarśanāparokṣatākhyā.)
 [^32]: Source: PV II 1b2c1.
 [^33]: tasyāḥ. Ms: tasyā.
 [^34]: Source: PVBh 4,3-4: arthasya dāhapākādeḥ kriyā niṣpattis tasyāḥ sthitir avicalanam.
@@ -1655,82 +1655,82 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^38]: mate. Ms: -matena.
 [^39]: tatrāpi pradarśi°. Ms: illegible. Sh: tatra rūpāpradarśi°.
 [^40]: -prāpako. Ms| Sh: -prāpake.
-[^41]: Cf. NBT 17,2: loke ca pūrvam upadarśitam arthaṃ prāpayan saṃvādaka ucyate; PVin Ta 5\*,3f.; PPar II 5\*,3f.
+[^41]: Cf. NBT 17,2: loke ca pūrvam upadarśitam arthaṃ prāpayan saṃvādaka ucyate; PVin T(a) 5\*,3f.; PPar II 5\*,3f.
 [^42]: Sh: kṛtam|. Cf. TR 1\*,18 above.
-[^43]: Cf. PPar II 4\*,13-15: mi slu ba'i rnam graṅs yin pa'i phyir tshad ma'i sgra ñid kyis rab tu bstan pa thob par byed pa'i don thob bo : Krasser I p.29.
+[^43]: Cf. PPar II 4\*,13-15: mi slu ba'i rnam graṅs yin pa'i phyir tshad ma'i sgra ñid kyis rab tu bstan pa thob par byed pa'i don thob bo (: Krasser I p.29).
 [^44]: Ms: tathāpy.
 [^45]: Sh: laukikārthatvam.
 [^46]: Cf. PVBh 30,22: tatra pāramārthikapramāṇalakṣaṇam etat pūrvaṃ tu sāṃvyavahārikasya.
 [^47]: Ms| Sh: vānveṣyate.
-[^48]: Source: HB 3\*,1-2 arthakriyārthī…anveṣate. Parallel: PVSV 110,3-4: sarva evāgamam anāgamaṃ vā pravṛttikāmo 'nveṣate prekṣāpūrvakārī na vyasanena.
+[^48]: Source: HB 3\*,1-2 (arthakriyārthī…anveṣate). Parallel: PVSV 110,3-4: sarva evāgamam anāgamaṃ vā pravṛttikāmo 'nveṣate prekṣāpūrvakārī na vyasanena.
 [^49]: Sh: paroktā.
 [^50]: Cf. PV III 311-312.
 [^51]: vakṣyamāṇa-. va is missing in Sh.
-[^52]: Cf. NB I s. 20 arthasārūpyam asya pramāṇam; PV III 301-309.
-[^53]: -utpāditaṃ tac ca vyavahartṛ-: A provisional reading. Ms: -utpāditasvamca?vyāravyavahartṛ- Sh: -utpādita-svavyā-pāra-vyavahartṛ-sic.
+[^52]: Cf. NB I s. 20 (arthasārūpyam asya pramāṇam); PV III 301-309.
+[^53]: -utpāditaṃ tac ca vyavahartṛ-: A provisional reading. Ms: -utpāditasva(mca?)vyāravyavahartṛ- Sh: -utpādita-svavyā-(pā)ra-vyavahartṛ-(sic.)
 [^54]: Sh: svavṛtteḥ.
 [^55]: Sh: svāpter.
 [^56]: Sh: upadarśaka.
 [^57]: Cf. NBT 17,3: pradarśite cārthe pravartakatvam eva prāpakatvam, nānyat.
 [^58]: artham…arthadeśam. Sh: anumānam arthayad vā'ndho na puruṣam anudeśam.
-[^59]: Source: PPar II 5\*,9-10: kye don gyi yul du skyes bu skyel ba'am, skyes bu'i yul du don 'gugs pa thob par byed pa'i tshad ma yin nam. Source: PVinTa 9\*,9-11: thob par byed pa'i śes pas don gyi yul du skyes bu gtoṅ bar byed pa'am, skyes bu'i yul du don 'gugs pa ni ma yin te. Cf. NBT 18,2: na hi puruṣaṃ haṭhāt pravartayituṃ śaknoti vijñānam. Cf. TBh 1,15-16: na hi jñānena puruṣo gale pādukānyāyena balād arthe pravartayitavyaḥ. Cf. TSP 946,16f.: Krasser I p.31
-[^60]: pravṛtti-…prāpayati. Sh: pravṛtti viṣayam artham upadiśat prāpayati.
+[^59]: Source: PPar II 5\*,9-10: kye don gyi yul du skyes bu skyel ba'am, skyes bu'i yul du don 'gugs pa thob par byed pa'i tshad ma yin nam. Source: PVinT(a) 9\*,9-11: thob par byed pa'i śes pas don gyi yul du skyes bu gtoṅ bar byed pa'am, skyes bu'i yul du don 'gugs pa ni ma yin te. Cf. NBT 18,2: na hi puruṣaṃ haṭhāt pravartayituṃ śaknoti vijñānam. Cf. TBh 1,15-16: na hi jñānena puruṣo gale pādukānyāyena balād arthe pravartayitavyaḥ. Cf. TSP 946,16f.(: Krasser I p.31)
+[^60]: pravṛtti-…prāpayati. Sh: pravṛtti (viṣayam artham upadiśat) prāpayati.
 [^61]: Sh: ekam eveyaṃ.
 [^62]: pradarśayat. Ms| Sh: pradarśayet.
 [^63]: upadarśayad. Ms| Sh: upadarśayed.
 [^64]: Sh: anyatraiva.
 [^65]: Cf. PPar II 6\*,16-17: rab tu ston par byed pa'i thabs kyis rab tu 'jig par byed pa yin gyi, gźan gyis ni ma yin.
 [^66]: Cf. PPar II 7\*,7-13; Krasser II p.39-40.
-[^67]: Ms: evāccaḥ ?; Sh: evāhuḥ.
-[^68]: Ms: varṇyamānam ?; Sh: badhyamānam.
+[^67]: Ms: evāccaḥ (?); Sh: evāhuḥ.
+[^68]: Ms: varṇyamānam (?); Sh: badhyamānam.
 [^69]: Sh: caritārthaś cā°.
-[^70]: pādā-. Ms: pādā ?; Sh: -mātrā-.
+[^70]: pādā-. Ms: pādā (?); Sh: -mātrā-.
 [^71]: Ms: prāpaṇayogyam; Sh: prāpaṇā'yogyam.
 [^72]: Cf. TSop 275,23-24: yad abhimatārthakriyāsamarthārthaprāpaṇayogyam apūrvaviṣayaṃ jñānaṃ tat pramāṇam.
 [^73]: Sh: pramāṇyam.
-[^74]: Ms: upāpātuñ ?; Sh: upādātuś.
+[^74]: Ms: upāpātuñ (?); Sh: upādātuś.
 [^75]: Cf. NBT 76,3-4: arthyata ity arthaḥ, heya upādeyaś ca. heyo hi hātum iṣyate, upādeyaś copādātum.
-[^76]: Ms: atha?- for artha-.
+[^76]: Ms: atha(?)- for artha-.
 [^77]: Sh: pramāṇayogyaṃ.
 [^78]: Source: PVin I 40,8; Source: NB I s. 5.
 [^79]: Sh: saṃpuṣṭaṃ yogyaṃ.
-[^80]: Ms: pūṣasya?.
-[^81]: Ms: tadaivāsyāpi rūpatvād ?. Sh: tathaiva pratirūpatvād.
-[^82]: Source: PVBh 4,13v.4: uttarārthakriyābhāvāt pūrvasya yadi mānatā| tadaivārthakriyābhāvād uttarasya kathaṃ na sā||
-[^83]: Source: ŚV codanāsūtra v.47 b2: gamyatām; d2:śakyate. Parallel: TS 2811ab+2812cd; Parallel: TSP 986, 10-11: svataḥ sarvopalabdhīnāṃ prāmāṇyam iti gṛhyatām| na hi svataḥ sato śaktiḥ hantum anyena pāryate||.
+[^80]: Ms: pūṣasya(?).
+[^81]: Ms: tadaivāsyāpi rūpatvād (?). Sh: tathaiva pratirūpatvād.
+[^82]: Source: PVBh 4,13(v.4): uttarārthakriyābhāvāt pūrvasya yadi mānatā| tadaivārthakriyābhāvād uttarasya kathaṃ na sā||
+[^83]: Source: ŚV codanāsūtra v.47 (b2: gamyatām; d2:śakyate). Parallel: TS 2811ab+2812cd; Parallel: TSP 986, 10-11: svataḥ sarvopalabdhīnāṃ prāmāṇyam iti gṛhyatām| na hi svataḥ sato śaktiḥ hantum anyena pāryate||.
 [^84]: Ms: svato 'prāmāṇya parataḥ.
 [^85]: dvayam. Sh: iyam.
-[^86]: Ms| Sh: kiṃ vā svataḥ Ms: svata prāmāṇyam aprāmāṇyaṃ tathāpi prāmāṇyaṃMs prāmāṇya parataḥ.
+[^86]: Ms| Sh: kiṃ vā svataḥ (Ms: svata) prāmāṇyam aprāmāṇyaṃ tathāpi prāmāṇyaṃ(Ms prāmāṇya) parataḥ.
 [^87]: Parallel: TSP 903,9: …svataḥ prāmāṇyam aprāmāṇyaṃ tu parata iti. = TR 4\*,20 below: svataḥ prāmāṇyam aprāmāṇyam anyata iti nyāyyam.
 [^88]: Ms: -prasaṅgānādyaḥ.
 [^89]: ato. Sh: svato.
 [^90]: Sh: -vijñānā'rthā'di parataḥ.
 [^91]: Parallel: TS 2860ab. Sh: nā'bhyadhike.
-[^92]: Parallel: TS 2815ab a: sāpekṣaṃ hi.
-[^93]: Ms: vyavasthāsyate?.
+[^92]: Parallel: TS 2815ab (a: sāpekṣaṃ hi).
+[^93]: Ms: vyavasthāsyate(?).
 [^94]: Sh: pramāṇatvaprasaṅgena vyavasthitam.
-[^95]: TS 2861: -tvajñānā°; Ms: -tvaṃ jñānā°; Sh: -tvam| jñānā°.
+[^95]: TS (2861): -tvajñānā°; Ms: -tvaṃ jñānā°; Sh: -tvam| jñānā°.
 [^96]: Sh: tadayogyataḥ iti.
-[^97]: Parallel: TS 2861 b: sarvatrautsargikaṃ sthitam; d: apohyate.
+[^97]: Parallel: TS 2861 (b: sarvatrautsargikaṃ sthitam; d: apohyate.)
 [^98]: saṃvādenāpi. Sh: saṃvādenaiva.
 [^99]: Parallel: TS 2853cd1. Cf. TS 2853: yathaiva prathamaṃ jñānaṃ tatsaṃvādam apekṣate| saṃvādenāpi saṃvādaḥ punar mṛgyas tathaiva hi.
 [^100]: Ms| Sh: nāmottaro 'rtha-.
 [^101]: sajātīyo. Ms: jātīyo.
-[^102]: Source: ŚV codanāsūtra 77ab: śrotradhīś cāpramāṇaṃ syād itarābhir asaṅgateḥ. Parallel: TS 2899 cd: śrautradhīś cāpramāṇaṃ syān netrādibhir asaṅgatā. Parallel: PVBh 7,10: śrotradhīś cāpramāṇaṃ syād itarānabhisaṅgateḥ.
+[^102]: Source: ŚV codanāsūtra 77ab: śrotradhīś cāpramāṇaṃ syād itarābhir asaṅgateḥ. Parallel: TS 2899 cd: śrautradhīś cāpramāṇaṃ syān netrādibhir asaṅgatā. Parallel: PVBh 7,10: śrotradhīś cāpramāṇaṃ syād itarā(na)bhisaṅgateḥ.
 [^103]: paṭajñānāt. Sh: ghaṭa-.
-[^104]: Source: PVBh 6,7= v.13cd: ghaṭajñāne paṭajñānaṃ bādhakaṃ kin na yuktimat.
+[^104]: Source: PVBh 6,7(= v.13cd): ghaṭajñāne paṭajñānaṃ bādhakaṃ kin na yuktimat.
 [^105]: Ms| Sh: -vijātīye vijñā°.
-[^106]: Source: PVBh 6,5= v.11. a: abhiprāyāvisaṃvādāt…
+[^106]: Source: PVBh 6,5(= v.11. a: abhiprāyāvisaṃvādāt…)
 [^107]: Ms: tādātma-.
 [^108]: Source: PV II 1c2d. Sh: amiprāya-.
 [^109]: Cf. PVBh 4,23: śabdaviṣayaṃ jñānaṃ śābdam. apiśabdād anyatrāpi.
-[^110]: meya. Ms: or geya?. Sh: gejñe?ya sic.; PVBh jñeya gźal bya.
-[^111]: Ms; Sh;TBh: saṃvittir TBh-T: rig pa, PVBh: saṃsiddhir PVBh-T grub pa.
+[^110]: meya. Ms: or geya(?). Sh: ge(jñe?)ya (sic.); PVBh jñeya (gźal bya).
+[^111]: Ms; Sh;TBh: saṃvittir (TBh-T: rig pa), PVBh: saṃsiddhir (PVBh-T grub pa).
 [^112]: Parallel: TBh 3,7: jñeyasvarūpasaṃvittir iṣṭā tatra kriyāsthitiḥ.
-[^113]: Source: PVBh 5,21 = v.9: jñeyasvarūpasaṃsiddher for meyasvarūpasaṃvittir.
+[^113]: Source: PVBh 5,21 (= v.9): jñeyasvarūpasaṃsiddher for meyasvarūpasaṃvittir.
 [^114]: Sh: pramāṇaṃ.
 [^115]: Cf. PV III 56ab: abhiprāyāvisaṃvādād api bhrānteḥ pramāṇatā.
-[^116]: Ms: vede sambandhavaidhūryāt sajātīyoyepina; Sh: vedasambandhavaidhuryāt sajātīyo 'nva ? ya 'pi na sic. Sh regards as a verse, but it is short of two syllables.
+[^116]: Ms: vede sambandhavaidhūryāt sajātīyoyepina; Sh: vedasambandhavaidhuryāt sajātīyo ('nva ?) ya 'pi na (sic.) Sh regards as a verse, but it is short of two syllables.
 [^117]: Ms: nārthakiyānvayi tat samartham; Sh: nārthakriyā'nvayi tat samartham.
 [^118]: Ms: arthakriyā'samarthasya.
 [^119]: Ms: °rthinā.
@@ -1739,26 +1739,26 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^122]: Sh: tadaviṣayam.
 [^123]: Sh: kramottarabhāvi.
 [^124]: niyatam. Ms| Sh: niyamam.
-[^125]: Source: PPar II 22\*,12-13: de'i phyir rnam par rtog pa la ni rjes su dpag pa tshad ma yin te : Krasser I p. 65.
-[^126]: niyata evārtho. Sh: aniyata; Ms: aniyata?.
+[^125]: Source: PPar II 22\*,12-13: de'i phyir rnam par rtog pa la ni rjes su dpag pa tshad ma yin te (: Krasser I p. 65).
+[^126]: niyata evārtho. Sh: aniyata; Ms: aniyata(?).
 [^127]: Cf. PPar II 22\*,14-15: yul ṅes pa yod pa daṅ med pa yaṅ thob par nus pa'i phyir ro.
 [^128]: Sh: virodhamāne.
 [^129]: na yaukta-. Sh omits na.
-[^130]: Ms: …bhrā?tā'gamiṣyāa?ti; Sh:…trātā gamiṣyati.
-[^131]: Parallel: TSP 103,19: prātibhaṃ tu jñānamārṣam, yathā śvo me bhrātāgamiṣyatīti. Indebted to Prof. K.Kataoka's suggestion.
+[^130]: Ms: …bhrā(?)tā'gamiṣyā(a?)ti; Sh:…trātā gamiṣyati.
+[^131]: Parallel: TSP 103,19: (prātibhaṃ tu jñānamārṣam, yathā) śvo me bhrātāgamiṣyatīti. (Indebted to Prof. K.Kataoka's suggestion.)
 [^132]: Source: ŚV codanāsūtra v.54ab. Ms: ajñāna Sh: jñāna.
-[^133]: Ms?; Sh: aprāmāṇyam.
+[^133]: Ms(?); Sh: aprāmāṇyam.
 [^134]: Sh: taj jñānam.
 [^135]: Ms: svatantra.
 [^136]: Ms: tata na, Sh: tat na.
 [^137]: Sh: °plava-.
-[^138]: Source: PV II 5b; Parallel: PVBh 29,25 =v.221b. Ms: -vivartanam. Cf. TR 7\*,16; 22\*,26-27 śāstraṃ hi mohanivartanam ārabdham.
-[^139]: Source: PVBh 29,25 = v.221cd.
-[^140]: Sh|Ms: dhāryate ?. A confusion between dha and va is sometimes found in the present Ms.
+[^138]: Source: PV II 5b; Parallel: PVBh 29,25 (=v.221b). Ms: -vivartanam. Cf. TR 7\*,16; 22\*,26-27 (śāstraṃ hi mohanivartanam ārabdham).
+[^139]: Source: PVBh 29,25 (= v.221cd).
+[^140]: Sh|Ms: dhāryate (?). A confusion between dha and va is sometimes found in the present Ms.
 [^141]: Sh: 'bhyeti.
 [^142]: vastu. Ms: vaktu; Sh. vaktuḥ.
 [^143]: Ms| Sh: arthasārtham.
-[^144]: Ms: arthatamasam?.
+[^144]: Ms: arthatamasam(?).
 [^145]: tatsādhana. Sh: tapodhana.
 [^146]: Sh: -anavarodhe.
 [^147]: 'navadhāraṇe vā. Ms: °ṇeva; Sh: °ṇena.
@@ -1768,32 +1768,32 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^151]: kevalaṃ. Sh: kevala.
 [^152]: Cf. TR 7\*,5; 22\*,26-27.
 [^153]: Sh: °dikasammataḥ.
-[^154]: Ms: vādāyāṃstāṃ?; Sh: vādāyā"sto.
+[^154]: Ms: vādāyāṃstāṃ(?); Sh: vādāyā"sto.
 [^155]: Ms: prakaṭāṃntargata-.
-[^156]: -prābhavena. Sh: -ṣvābhavenābhavaṃ. abhavaṃ or ābhavaṃ in Ms| Sh is omitted, because the meaning is unclear.
+[^156]: -prābhavena. Sh: -ṣvābhavenābhavaṃ. abhavaṃ (or ābhavaṃ) in Ms| Sh is omitted, because the meaning is unclear.
 [^157]: Sh: vā'ndhyamuddhūya.
-[^158]: punaḥ. Ms: puna ḥ is missing.
+[^158]: punaḥ. Ms: puna (ḥ is missing.)
 [^159]: Sh: -smṛtiḥ. Cf. PVin I v. 18c1: -smaraṇāt.
-[^160]: Ms: vyavahāropoyorapravartate dots indicating cancellation are found above the underlined akṣaras.
+[^160]: Ms: vyavahāropoyorapravartate (dots indicating cancellation are found above the underlined akṣaras.)
 [^161]: Cf. PVin I v.18: taddṛṣṭāv eva dṛṣṭeṣu saṃvitsāmarthyabhāvinaḥ| smaraṇād abhilāṣeṇa vyavahāraḥ pravartate.
-[^162]: Ms?| Sh: paripuṣṭaye.
+[^162]: Ms(?)| Sh: paripuṣṭaye.
 [^163]: Sh: dhārṣṭyā"dit.
 [^164]: pariśiṣṭaḥ. Sh: paviśiṣṭaḥ.
-[^165]: Ms: vyavahāropa Sh: pā. We omit pa.
-[^166]: Sh: paritotsāraṇa. Ms: pāratosaraṇa ?.
-[^167]: Parallel: J 251,11: vahner eva dhūmabhasmāṅgārapākapāradotsāraṇavīkṣaṇakṣatiprabhṛtiṣu kāryeṣu…; J 297,8: dhūmabhasmāṅgārāṅgatāpapākapāradotsāraṇavīkṣaṇakṣatiprabhṛti-. Indebted to Prof. K.Kataoka's suggestion.
+[^165]: Ms: vyavahāropa (Sh: pā). We omit pa.
+[^166]: Sh: paritotsāraṇa. Ms: pāratosaraṇa (?).
+[^167]: Parallel: J 251,11: (vahner eva dhūmabhasmāṅgāra)pākapāra[do]tsāraṇavīkṣaṇakṣatiprabhṛtiṣu kāryeṣu…; J 297,8: (dhūmabhasmāṅgārāṅgatāpa)pākapāra[do]tsāraṇavīkṣaṇakṣatiprabhṛti-. (Indebted to Prof. K.Kataoka's suggestion.)
 [^168]: Sh: -saṃskāraḥ.
 [^169]: Sh: abhimatā'bhimata-.
-[^170]: hānapānalakṣaṇaḥ. Ms: hāno-. Sh: hāno pādānalakṣaṇaḥ.
+[^170]: hānapānalakṣaṇaḥ. Ms: hāno-. Sh: hāno pā(dā)nalakṣaṇaḥ.
 [^171]: Sh: hi utpattivelāyāṃ.
 [^172]: The reading of akṣara sā is dubious.
 [^173]: Sh: vyāpāraḥ.
 [^174]: Sh: dikā is missing.
-[^175]: -svabhāvasaṃsparśī Ms: °vā°. Sh: -tvabhāvāsaṃsparśī.
+[^175]: -svabhāvasaṃsparśī (Ms: °vā°). Sh: -tvabhāvāsaṃsparśī.
 [^176]: Ms| Sh: bhrānta-.
 [^177]: Source: PV I 44.
 [^178]: Ms: nivṛtaḥ.
-[^179]: svarūpa. Ms: prayda- or praṣda-?; Sh: svapna-. The word such as sva-rūpa or svabhāva is expected from the context.
+[^179]: svarūpa. Ms: prayda- or praṣda-(?); Sh: svapna-. The word such as (sva-)rūpa or svabhāva is expected from the context.
 [^180]: Ms: adhyayaseya-.
 [^181]: Ms| Sh: grahīta.
 [^182]: Ms: adhyayaseyam.
@@ -1801,46 +1801,46 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^184]: Sh: nibaddhe.
 [^185]: Ms| Sh: vikalpatvena
 [^186]: Sh: prāyā'vadhīni.
-[^187]: Source: PVinTa 10\*,4-11: yoṅs su bcad pa'i don 'jug pa'i yul thob par byed pa ni tshad ma yin no źes smras pa na, duṅ la ser por śes pa daṅ nor bu'i 'od la nor bur śes pa daṅ śes pa'i rnam pa de lta bu gźan dag kyaṅ tshad ma ma yin par brjod pa yin no. de ṅes pas gźan ṅes so źes bya ba ni ma yin te, ha caṅ thal bar 'gyur ba'i phyir ro. yul daṅ dus daṅ rnam pa tha dad pa yaṅ gźan kho na'o.
+[^187]: Source: PVinT(a) 10\*,4-11: yoṅs su bcad pa'i don 'jug pa'i yul thob par byed pa ni tshad ma yin no źes smras pa na, duṅ la ser por śes pa daṅ nor bu'i 'od la nor bur śes pa daṅ śes pa'i rnam pa de lta bu gźan dag kyaṅ tshad ma ma yin par brjod pa yin no. de ṅes pas gźan ṅes so źes bya ba ni ma yin te, ha caṅ thal bar 'gyur ba'i phyir ro. yul daṅ dus daṅ rnam pa tha dad pa yaṅ gźan kho na'o.
 [^188]: parisamāpyate. pari is missing in Sh.
 [^189]: Source: PPar II 26\*,7-12: de yaṅ lus daṅ ṅag daṅ lhan cig pa'i blo 'jug par byed pa'i śes pa'i bya ba lta bu daṅ rtog pa'i rjes su 'gro ba can de ñid kyis ñe bar bstan pa yul daṅ dus daṅ rnam pa ṅes pa'i dṅos po thob par 'dod pa 'jug par byed pa'i śes pas brtsams pa rab tu bstan pa'i dṅos po'i mthar thug pa ni gcig yin par blta'o.
-[^190]: Source: PVinTa 11\*,11-19: don thob pa ni 'jug pa gźan las yin par smra'o. 'jug par byed pa'i śes pas ñe bar bstan pa'i don thob par 'dod pa'i bya ba daṅ lhan cig pa'i blo ni 'jug pa yin la, de ni yod dam med kyaṅ ruṅ ste ṅes par byas pa'i dṅos po de ñid la mthar thug pa'i phyir sṅon po'i śes pa ni sṅon du 'gro ba'i 'jug pa ni rnam pa gźan thob pa'i rgyu mtshan ma yin no. 'thob pa ni śes pa gźan kho na las yin te, tha na reg bya 'dzin par byed pa'o.
-[^191]: Source: PPar II 30\*,13-14: thob pa ni tha na reg bya'i śes pa las yin no. Parallel: PVinTa 11\*,17-19: 'thob pa ni śes pa gźan kho na las yin te, tha na reg bya 'dzin par byed pa'o.
-[^192]: Source: PVinTa 12\*,6-8: de ltar na yoṅs su bcad pa'i 'jug pa'i yul thob par byed pas yaṅ dag pa'i śes pa ñid du 'di gñi ga bye brag med do. Cf. TR 15\*,13 below.
+[^190]: Source: PVinT(a) 11\*,11-19: don thob pa ni 'jug pa gźan las yin par smra'o. 'jug par byed pa'i śes pas ñe bar bstan pa'i don thob par 'dod pa'i bya ba daṅ lhan cig pa'i blo ni 'jug pa yin la, de ni yod dam med kyaṅ ruṅ ste ṅes par byas pa'i dṅos po de ñid la mthar thug pa'i phyir sṅon po'i śes pa ni sṅon du 'gro ba'i 'jug pa ni rnam pa gźan thob pa'i rgyu mtshan ma yin no. 'thob pa ni śes pa gźan kho na las yin te, tha na reg bya 'dzin par byed pa'o.
+[^191]: Source: PPar II 30\*,13-14: thob pa ni tha na reg bya'i śes pa las yin no. Parallel: PVinT(a) 11\*,17-19: 'thob pa ni śes pa gźan kho na las yin te, tha na reg bya 'dzin par byed pa'o.
+[^192]: Source: PVinT(a) 12\*,6-8: de ltar na yoṅs su bcad pa'i 'jug pa'i yul thob par byed pas yaṅ dag pa'i śes pa ñid du 'di gñi ga bye brag med do. Cf. TR 15\*,13 below.
 [^193]: pravṛtti is missing in Sh. Ms| Sh: tva is missing.
-[^194]: Ms: pradarśañ ca; Sh: sudarśaś ca. Cf. PVinTa 12\*,11-12: tshad ma'i bya ba ni 'jug pa'i yul ston pa tsam…
-[^195]: Source: PVinTa 12\*,15-17: 'on kyaṅ thob par nus pa ñid do. de 'aṅ thob par bya ba'i don las bdag ñid thob pa'i rgyu mtshan gyis yin pa'i phyir…
-[^196]: Source: PVinTa 13\*,3-6: nus pa ṅes pa yaṅ rjes su dpag pa daṅ don byed par snaṅ ba'i mṅon sum ni raṅ kho na las 'gyur ro. 'jug par byed pa'i mṅon sum yaṅ la la ni raṅ kho na las te. Cf. TR 17,8-10.
+[^194]: Ms: pradarśañ ca; Sh: sudarśaś ca. Cf. PVinT(a) 12\*,11-12: tshad ma'i bya ba ni 'jug pa'i yul ston pa tsam…
+[^195]: Source: PVinT(a) 12\*,15-17: 'on kyaṅ thob par nus pa ñid do. de 'aṅ thob par bya ba'i don las bdag ñid thob pa'i rgyu mtshan gyis yin pa'i phyir…
+[^196]: Source: PVinT(a) 13\*,3-6: nus pa ṅes pa yaṅ rjes su dpag pa daṅ don byed par snaṅ ba'i mṅon sum ni raṅ kho na las 'gyur ro. 'jug par byed pa'i mṅon sum yaṅ la la ni raṅ kho na las te. Cf. TR 17,8-10.
 [^197]: Sh: āśaṅkita-.
-[^198]: Source: PVinTa 13\*,11-18: gñid kyis thams cad kyaṅ phyin ci log tu mthoṅ ste, de'i phyir gaṅ źig rmi lam la sogs pas śes pa ma bslad pa daṅ yul ñe ba daṅ gsal byed mi mthun pa ma yin pas dṅos po gzuṅ ba ni de'i raṅ bźin myoṅ ba ñid kyis don bden par ṅes par 'gyur te, de lta bur gyur pa ni 'khrul pa med par lan cig ma yin par mthoṅ nas tha sñad goms pa las mtshon pa'i phyir ro.
-[^199]: Source: PVinTa 14\*,16-17: la la ni don med na mi 'byuṅ ba gźan las ṅes par byed do.
-[^200]: avinābhāvasaṃśayā-. Cf. PVinTa 14\*,17-15\*,1; 15\*,16; 16\*,2-3 med na mi 'byuṅ bar the tshom za ba.
-[^201]: Parallel: PPar II 19\*,10-11 mṅon sum la snaṅ ba'i don 'di yaṅ dag pa yin nam 'on te ma yin sñām du the tshom za'o. Krasser I p.59. Parallel: PVinTa 16\*,1-2: 'ga' źig yod par źen par byas pa'i yul can ci me 'di bden nam 'on te ma yin źes… : Steinkellner u. Krasser, p. 87, n. 61.
-[^202]: Source: PVinTa 16\*,5-8: yaṅ 'ga' źig lo ma la sogs pa daṅ ldan pa la sogs pa'i spyi śes pa la khyad par gyi yul la the tshom za ba dper na ci 'di dha ba 'am 'on te pa la śa źes bya ba lta bu…
-[^203]: Source: PVinTa 16\*,3-4: bdag ñid thams cad gźan las tshad ma yin no.
-[^204]: Ms| Sh: -grāhiṇī. : Steinkellner u. Krasser, p. 51.
+[^198]: Source: PVinT(a) 13\*,11-18: gñid kyis thams cad kyaṅ phyin ci log tu mthoṅ ste, de'i phyir gaṅ źig rmi lam la sogs pas śes pa ma bslad pa daṅ yul ñe ba daṅ gsal byed mi mthun pa ma yin pas dṅos po gzuṅ ba ni de'i raṅ bźin myoṅ ba ñid kyis don bden par ṅes par 'gyur te, de lta bur gyur pa ni 'khrul pa med par lan cig ma yin par mthoṅ nas tha sñad goms pa las mtshon pa'i phyir ro.
+[^199]: Source: PVinT(a) 14\*,16-17: la la ni don med na mi 'byuṅ ba gźan las ṅes par byed do.
+[^200]: avinābhāvasaṃśayā-. Cf. PVinT(a) 14\*,17-15\*,1; 15\*,16; 16\*,2-3 (med na mi 'byuṅ bar the tshom za ba).
+[^201]: Parallel: PPar II 19\*,10-11 mṅon sum la snaṅ ba'i don 'di yaṅ dag pa yin nam 'on te ma yin sñām du the tshom za'o. (Krasser I p.59). Parallel: PVinT(a) 16\*,1-2: 'ga' źig yod par źen par byas pa'i yul can ci me 'di bden nam 'on te ma yin źes… (: Steinkellner u. Krasser, p. 87, n. 61.)
+[^202]: Source: PVinT(a) 16\*,5-8: yaṅ 'ga' źig lo ma la sogs pa daṅ ldan pa la sogs pa'i spyi śes pa la khyad par gyi yul la the tshom za ba dper na ci 'di dha ba 'am 'on te pa la śa źes bya ba lta bu…
+[^203]: Source: PVinT(a) 16\*,3-4: bdag ñid thams cad gźan las tshad ma yin no.
+[^204]: Ms| Sh: -grāhiṇī. (: Steinkellner u. Krasser, p. 51.)
 [^205]: sāmānyena…viśeṣaniṣṭham: Source: PPar II 37\*,14-15: spyir ṅes pa ni khyad par gyi mthar thug pa yin pa'i phyir.
-[^206]: Source: PVinTa 17\*,11-14: de'i phyir spyi'i ṅo bos don bya ba byed pa gzuṅ ba nas khyad par gyi mthar thug pa ni tshad ma ñid gźan las ṅes par bya ba yin no.
-[^207]: Cf. PVinTa 16\*,15-17: ji ltar thun moṅ du gyur pa'i śiṅ ñid ni khyad par gyi bdag ñid kho nas don byed pa yin pa : Steinkellner u. Krasser, p.87, n. 62.
-[^208]: Source: PVinTa 17\*,15-17: khyad par gzuṅ ba na yaṅ so sor snaṅ ba'i stobs kyis spyi ṅes na ni de la tshad ma yin te, dper na śiṅ ñid la śiṅ śa pa 'dzin pa bźin te.
-[^209]: pravartakam. Cf. PVinTa: sgrub par byed do.
-[^210]: Source: PVinTa 17\*,18-18\*,5: skad cig ma ñid ni de ltar khyad par ma yin źiṅ, khyad par snaṅ ba las ṅes pa yaṅ ma yin te. de'i phyir de 'dra ba ni tshad ma gźan kho nas sgrub par byed do. de bźin du reg pa la sogs pa lhan cig rgyu ba tha dad pa la yaṅ blta bar bya'o.
-[^211]: Ms: nāntarīka. See also p.285.
-[^212]: Continued from p. 283. -vimarśayogāt. Missing in Ms| Sh. Cf. PVinTa; Steinkellner u. Krasser, p.53; TSP 946,18f.
-[^213]: Source: PVinTa 18\*,6-11: don byed pa'i śes pa 'ba' źig las ṅes pa ni ma yin te, 'on kyaṅ gaṅ med na mi 'byuṅ ba'i don 'ga' źig mthoṅ ba las kyaṅ yin no. rnam pa 'di lta bu'i the tshom ni thams cad kyaṅ snaṅ ba'i raṅ bźin ṅes pa'i 'og rol du yin te, de ma ṅes na yul de la 'dzin pa mi rigs pa'i phyir ro.
-[^214]: na tu. Ms| Sh: niścayasya tu. Cf. PVSV 31,21-23; PVinTa 18\*,12-14 : Steinkellner u. Krasser, p. 53; 89.
+[^206]: Source: PVinT(a) 17\*,11-14: de'i phyir spyi'i ṅo bos don bya ba byed pa gzuṅ ba nas khyad par gyi mthar thug pa ni tshad ma ñid gźan las ṅes par bya ba yin no.
+[^207]: Cf. PVinT(a) 16\*,15-17: ji ltar thun moṅ du gyur pa'i śiṅ ñid ni khyad par gyi bdag ñid kho nas don byed pa yin pa (: Steinkellner u. Krasser, p.87, n. 62.)
+[^208]: Source: PVinT(a) 17\*,15-17: khyad par gzuṅ ba na yaṅ so sor snaṅ ba'i stobs kyis spyi ṅes na ni de la tshad ma yin te, dper na śiṅ ñid la śiṅ śa pa 'dzin pa bźin te.
+[^209]: pravartakam. Cf. PVinT(a): sgrub par byed do.
+[^210]: Source: PVinT(a) 17\*,18-18\*,5: skad cig ma ñid ni de ltar khyad par ma yin źiṅ, khyad par snaṅ ba las ṅes pa yaṅ ma yin te. de'i phyir de 'dra ba ni tshad ma gźan kho nas sgrub par byed do. de bźin du reg pa la sogs pa lhan cig rgyu ba tha dad pa la yaṅ blta bar bya'o.
+[^211]: Ms: nāntarīka. (See also p.285.)
+[^212]: (Continued from p. 283.) -vimarśayogāt. Missing in Ms| Sh. Cf. PVinT(a); Steinkellner u. Krasser, p.53; TSP 946,18f.
+[^213]: Source: PVinT(a) 18\*,6-11: don byed pa'i śes pa 'ba' źig las ṅes pa ni ma yin te, 'on kyaṅ gaṅ med na mi 'byuṅ ba'i don 'ga' źig mthoṅ ba las kyaṅ yin no. rnam pa 'di lta bu'i the tshom ni thams cad kyaṅ snaṅ ba'i raṅ bźin ṅes pa'i 'og rol du yin te, de ma ṅes na yul de la 'dzin pa mi rigs pa'i phyir ro.
+[^214]: na tu. Ms| Sh: niścayasya tu. Cf. PVSV 31,21-23; PVinT(a) 18\*,12-14 (: Steinkellner u. Krasser, p. 53; 89).
 [^215]: Ms| Sh: bāhyo'rtha-.
-[^216]: na vimarśeṇa. The negative particle na is missing in Ms| Sh. Cf. PVinTa 18\*,14-17.
+[^216]: na vimarśeṇa. The negative particle na is missing in Ms| Sh. Cf. PVinT(a) 18\*,14-17.
 [^217]: saṃśayaḥ. Ms: saṃśaya.
-[^218]: Source: PVinTa 19\*,3-8: gźan las ni phyis 'byuṅ ba'i the tshom sel ba 'ba' źig tu zad do. 'di ltar śes pa phyi ma gaṅ yin pa des ni śes pa sṅa ma 'dzin pa ma yin no. rtags kyaṅ ma yin te, de skyes pa tsam gyis the tshom sel ba'i phyir daṅ khyab pa dran pa med pa'i phyir ro.
+[^218]: Source: PVinT(a) 19\*,3-8: gźan las ni phyis 'byuṅ ba'i the tshom sel ba 'ba' źig tu zad do. 'di ltar śes pa phyi ma gaṅ yin pa des ni śes pa sṅa ma 'dzin pa ma yin no. rtags kyaṅ ma yin te, de skyes pa tsam gyis the tshom sel ba'i phyir daṅ khyab pa dran pa med pa'i phyir ro.
 [^219]: Ms| Sh: …pratyakṣaṃ vyāpārodhī…Cf. Steinkellner u. Krasser, p. 93.
-[^220]: Source: PVinTa 20\*,10: the tshom ni de'i bya ba daṅ 'gal ba ma yin gyi…
+[^220]: Source: PVinT(a) 20\*,10: the tshom ni de'i bya ba daṅ 'gal ba ma yin gyi…
 [^221]: Sh: tadvyāpāro'paro vā.
-[^222]: Source: PVinTa 12\*,11-12: gaṅ gi phyir tshad ma'i bya ba ni 'jug pa'i yul ston pa tsam … Cf. TR p.9\*,31 above.
+[^222]: Source: PVinT(a) 12\*,11-12: gaṅ gi phyir tshad ma'i bya ba ni 'jug pa'i yul ston pa tsam … Cf. TR p.9\*,31 above.
 [^223]: Ms: śakyaṃ.
 [^224]: Ms: vikalpanāṃ saṃbhāvyate.
 [^225]: śubhaṃ for śrutaṃ.
-[^226]: Cf. TSP 350, 15-16: tathā brāhmaṇa ity ukte tapo vā jātir vā śrutaṃ vā, tapaś ca jātiś śrutaṃ ceti na pratipattir bhavati. Indebted to Prof. K.Kataoka's suggestion.
+[^226]: Cf. TSP 350, 15-16: tathā brāhmaṇa ity ukte tapo vā jātir vā śrutaṃ vā, tapaś ca jātiś śrutaṃ ceti na pratipattir bhavati. (Indebted to Prof. K.Kataoka's suggestion.)
 [^227]: Sh: apohyā°.
 [^228]: Ms| Sh: avasya for avasyati.
 [^229]: Ms| Sh: abhyāsārtham evaṃ.
@@ -1849,12 +1849,12 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^232]: Cf. TR p.29\*,12f. below: yad ucyate 'bhyāsāt parito nirastavibhramātaṅkam anaṅkitam āśaṅkākāluṣyeṇārthāvinābhāvitvam.
 [^233]: Sh: tadadhyāsa.
 [^234]: Sh: śabdasya lakṣaṇa-.
-[^235]: parokṣe 'rthe yad utpadyate. Missing in TSP, but see TSP-P 128b7, TSP-J 171a4, TSP-G 434,4, TSP-T D41a3: lkog tu gyur ba'i don la skye ba gaṅ yin pa, and TR.
+[^235]: parokṣe 'rthe yad utpadyate. Missing in TSP, but see TSP-P 128b7, TSP-J 171a4, TSP-G 434,4, TSP-T (D41a3: lkog tu gyur ba'i don la skye ba gaṅ yin pa), and TR.
 [^236]: Ms: -janita-.
 [^237]: Ms: bāhyajaṃ.
 [^238]: Source: TSP 530,22-531,10: tatra Śabarasvāmī śābdalakṣaṇam āha śabdajñānād asannikṛṣṭe 'rthe jñānaṃ śābdam iti. śabdasvalakṣaṇagrahaṇād uttarakālaṃ parokṣe 'rthe yad utpadyate jñānaṃ tat śabdād āgatam iti kṛtvā śābdapramāṇam.
 [^239]: Cf. TS 1488ab: śabdajñānāt parokṣārthajñānaṃ śābdaṃ pare jaguḥ.
-[^240]: Parallel: TS 1488cd: tac cākartṛkato… Parallel: R2 97,26: tac cākṛtakato vākyād anyād vā…Or yad vā ? for anyād vā.
+[^240]: Parallel: TS 1488cd: tac cākartṛkato… Parallel: R2 97,26: tac cākṛtakato vākyād anyād vā…(Or yad vā (?) for anyād vā.)
 [^241]: Parallel: TS 1489ab: idaṃ ca kila nādhyakṣaṃ…
 [^242]: Ms: nanumānañca. Sh: viśeṣataḥ for viyogataḥ.
 [^243]: Parallel: TS 1489cd: nānumānaṃ ca ghaṭate tallakṣaṇaviyogataḥ.
@@ -1862,142 +1862,142 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^245]: Ms| Sh: pāvat for yāvat.
 [^246]: Ms: tadviviṣayaṃ. Ms| Sh: na tat iti.
 [^247]: Source: ŚV śabdapariccheda v.56: dharmī dharmaviśiṣṭaś ca…etac ca sādhitam|… anumānaṃ hi…; Parallel: TS 1490;
-[^248]: Ms: cānavadhūte. Cf. Sh, TS TS-T D55a1: ṅes par ma gyur bas.
-[^249]: Source: ŚV śabdapariccheda v. 83 a: kathyate, b: sa eva naḥ. d: -tvāvadhāraṇam. Parallel: TS 1491 b: sa eva ca. d: taddharmatvāva°; TS-T de yi chos ni. Cf. TSP 531,17-18: kathaṃ taddharmatvaṃ niścīyate.
+[^248]: Ms: cānavadhūte. Cf. Sh, TS (TS-T D55a1: ṅes par ma gyur bas).
+[^249]: Source: ŚV śabdapariccheda v. 83 (a: kathyate, b: sa eva naḥ. d: -tvāvadhāraṇam). Parallel: TS 1491 (b: sa eva ca. d: taddharmatvāva°; TS-T de yi chos ni.) Cf. TSP 531,17-18: kathaṃ taddharmatvaṃ niścīyate.
 [^250]: Sh: sa cet.
 [^251]: Ms: gṛhīta; Sh: gṛhītaṃ.
 [^252]: Sh: pakṣe.
-[^253]: Source: ŚV śabdapariccheda v. 84 d: anumānitā; Parallel: TS 1492.
+[^253]: Source: ŚV śabdapariccheda v. 84 (d: anumānitā); Parallel: TS 1492.
 [^254]: Source: ŚV śabdapariccheda v. 85. Cf. NR ed. d: anvitatvaṃ. Parallel: TS 1493. Cf. TSP 531,23-24.
-[^255]: Source: ŚV śabdapariccheda v. 86 c: evaṃ. Parallel: TS 1494 b: sphuṭaṃ, c: evaṃ, d: niścitam.
-[^256]: Parallel: TS 1495ab. For tāvat, TS-T: de ltar; TSP-T: re źig. Source: ŚV śabdapariccheda v. 87ab b: 'sau tatkāle vāvagamyate.
-[^257]: Sh: tasmāc chabda + sya? *sic*. liṅgasya prameyeṇānumāgatiḥ.
+[^255]: Source: ŚV śabdapariccheda v. 86 (c: evaṃ). Parallel: TS 1494 (b: sphuṭaṃ, c: evaṃ, d: niścitam).
+[^256]: Parallel: TS 1495ab. (For tāvat, TS-T: de ltar; TSP-T: re źig). Source: ŚV śabdapariccheda v. 87ab (b: 'sau tatkāle vāvagamyate).
+[^257]: Sh: tasmāc chabda (+ sya? *sic*.) liṅgasya prameyeṇānumāgatiḥ.
 [^258]: Ms: vyatirekasyā.
-[^259]: Source: ŚV śabdapariccheda v.87cd-88 87d: sarvārtheṣu ca, 88b: cāgateḥ. Parallel: TS 1495cd-1496 b: cāgateḥ. TS-J 75b6. Cf. TSP 532,22-23: agater iti.
+[^259]: Source: ŚV śabdapariccheda v.87cd-88 (87d: sarvārtheṣu ca, 88b: cāgateḥ). Parallel: TS 1495cd-1496 (b: cāgateḥ. TS-J 75b6). Cf. TSP 532,22-23: agater iti.
 [^260]: Sh: trairūpyā'vahita-.
-[^261]: Source: ŚV śabdapariccheda v.98. b: śabde; Parallel: TS 1497.
-[^262]: Ms: akampya*or* pājñānajanmanaḥ, Sh: akasmāj jñānajanmanaḥ.
+[^261]: Source: ŚV śabdapariccheda v.98. (b: śabde); Parallel: TS 1497.
+[^262]: Ms: akampya(*or* pā)jñānajanmanaḥ, Sh: akasmāj jñānajanmanaḥ.
 [^263]: Parallel: TS 1498.
 [^264]: Ms| Sh: parokṣārtha-.
-[^265]: Source: PVinT 13a8-b1 D12b3: lkog du gyur ba la 'dra bar yoṅs su gcod pa yaṅ ñe bar 'jal ba ste.
+[^265]: Source: PVinT 13a8-b1 (D12b3): lkog du gyur ba la 'dra bar yoṅs su gcod pa yaṅ ñe bar 'jal ba ste.
 [^266]: Ms: sādṛśya hi; TS| Sh: sādṛśyasya ca; ŚV: sādṛśyasyāpi. TS-T: 'dra bar 'aṅ.
-[^267]: Source: ŚV upamānapariccheda v. 18 a: sādṛśyasyāpi. Parallel: TS 1532 a: sādṛśyasya ca, d: apabādhitum. Parallel: R2 102,16-17.
-[^268]: Source: ŚV upamānapariccheda v.37 d: tadanvitam. Parallel: TS 1534.
-[^269]: Sh: gavaye jñāta-. The avagraha is missing.
+[^267]: Source: ŚV upamānapariccheda v. 18 (a: sādṛśyasyāpi). Parallel: TS 1532 (a: sādṛśyasya ca, d: apabādhitum). Parallel: R2 102,16-17.
+[^268]: Source: ŚV upamānapariccheda v.37 (d: tadanvitam). Parallel: TS 1534.
+[^269]: Sh: gavaye jñāta-. (The avagraha is missing.)
 [^270]: Ms| Sh: viśeṣaṇa-.
 [^271]: Sh: jātiḥ.
-[^272]: Parallel: TS 1527-1529. TS 1527d -kaṇṭhakam TS-G: TS: -kaṇḍakam TS-T D56a5: mgrin pa, TS-J 77a6: -kaṃṭhakam?
+[^272]: Parallel: TS 1527-1529. TS 1527d -kaṇṭhakam (TS-G): TS: -kaṇḍakam (TS-T D56a5: mgrin pa), TS-J 77a6: -kaṃṭhakam?
 [^273]: Sh: tanna for tatra.
 [^274]: Parallel: TS 1530.
-[^275]: Parallel: TS 1531 a: sāmānyavad dhi sādṛśyaṃ.
-[^276]: Source: ŚV upamānapariccheda v.38 d: upamānapramāṇatā. Parallel: TS 1535 b: ca gavi. c: TS-T D56b2: khyad par can gźan grub pa ste ?. Parallel: R2 98,15-16 a: ca for api; d: upamānapramāṇatā.
-[^277]: Source: ŚV upamānapariccheda v.39. Parallel: TS 1536 b: api for ca. Parallel: R2 98,13-14 cd: viśiṣṭasyānyataḥ siddher anumānapramāṇatā.
+[^275]: Parallel: TS 1531 (a: sāmānyavad dhi sādṛśyaṃ).
+[^276]: Source: ŚV upamānapariccheda v.38 (d: upamānapramāṇatā). Parallel: TS 1535 (b: ca gavi. c: TS-T D56b2: khyad par can gźan grub pa ste ?). Parallel: R2 98,15-16 (a: ca for api; d: upamānapramāṇatā).
+[^277]: Source: ŚV upamānapariccheda v.39. Parallel: TS 1536 (b: api for ca). Parallel: R2 98,13-14 (cd: viśiṣṭasyānyataḥ siddher anumānapramāṇatā).
 [^278]: vijñānasyo°. Ms| Sh: vidūrasyo°. Cf. TS and TS-T D56b3: rnam śes.
-[^279]: tadā. Ms| Sh: tathā. TS TS-T D56b3: de tshe.
+[^279]: tadā. Ms| Sh: tathā. TS (TS-T D56b3: de tshe).
 [^280]: Parallel: TS 1537-1538. 1537a: TS: pratyakṣatā tasya, TS-G pratyakṣatāsiddham. TS-T and TS-J read as TS. 1538b: TS na ca tasyānumānatā.
 [^281]: Cf. ŚV upamānapariccheda 43ab: na caitasyānumānatvaṃ pakṣadharmādyasambhavāt.
 [^282]: Ms| Sh: taddharmatve na gṛhyate.
 [^283]: Source: ŚV upamānapariccheda vv.43cd-44ab. Parallel: TS 1539.
 [^284]: Sh: mānatā for liṅgatā.
 [^285]: Source: ŚV upamānapariccheda vv.44cd-45ab. Parallel: TS 1540.
-[^286]: Ms?| Sh: ajñānārtha-.
-[^287]: Parallel: TS 1541 c: gavayādarśanāt… TS-T: ba men mthoṅ ba'i sṅa rol tu.
+[^286]: Ms(?)| Sh: ajñānārtha-.
+[^287]: Parallel: TS 1541 (c: gavayādarśanāt… TS-T: ba men mthoṅ ba'i sṅa rol tu).
 [^288]: Source: NS 1,1,6.
-[^289]: Ms: illegible. Sh: prasiddhasādharmyaāt? saṃjñāsaṃjñisambandhasya sādhanam upamānam. Cf. NS 1,1,6.
+[^289]: Ms: illegible. Sh: (prasiddhasādharmya(āt?) saṃjñāsaṃjñisambandhasya sādhana)m upamānam. Cf. NS 1,1,6.
 [^290]: TSP: prasiddhaṃ sādharmyaṃ prasiddhena vā sādharmyaṃ yasya…
-[^291]: tasmād iti pañcamī. Ms: ?; Sh: tasmāditilyablopesic.
+[^291]: tasmād iti pañcamī. Ms: ?; Sh: tasmā(diti)lyablope(sic.)
 [^292]: Ms: hetukṛtya, Sh: hetuṃkṛtya.
 [^293]: Ms: sādhana-.
-[^294]: Source: TSP 551,22-25 TSP-T D50b5-6: prasiddhasādharmyāt sādhyasādhanam upamānam iti. prasiddhaṃ sādharmyam, prasiddhena vā sādharmyaṃ yasya sa prasiddhasādharmyo gavayaḥ, tasmāt tam āśritya, sādhyasya saṃjñāsaṃjñisambandhasya sādhanaṃ siddhir upamānam.
+[^294]: Source: TSP 551,22-25 (TSP-T D50b5-6): prasiddhasādharmyāt sādhyasādhanam upamānam iti. prasiddhaṃ sādharmyam, prasiddhena vā sādharmyaṃ yasya sa prasiddhasādharmyo gavayaḥ, tasmāt tam āśritya, sādhyasya saṃjñāsaṃjñisambandhasya sādhanaṃ siddhir upamānam.
 [^295]: Parallel: R2 98,20-21: sādhyasya saṃjñāsaṃjñisambandhasya sādhanaṃ siddhis tad upamānaphalam.
-[^296]: iti vṛddhasyātideśavākyasya śravaṇāt. Ms: ?; Sh: iti vṛddhasyā"deśavākyaśravaṇāt sic.
+[^296]: iti vṛddhasyātideśavākyasya śravaṇāt. Ms: ?; Sh: i(ti vṛddhasyā)"deśavākyaśravaṇāt (sic).
 [^297]: sa. Missing in Sh.
 [^298]: Ms: pūrva.
 [^299]: Ms: -pratipattita.
-[^300]: Cf. NBh 170,2-3 ad NS 1,1,6: … upalabhamāno asya gavayaśabdaḥ saṃjñā iti saṃjñāsaṃjñisambandhaṃ pratipadyate.
+[^300]: Cf. NBh 170,2-3 (ad NS 1,1,6): … upalabhamāno asya gavayaśabdaḥ saṃjñā iti saṃjñāsaṃjñisambandhaṃ pratipadyate.
 [^301]: Cf. NV 169,6: āgamāhitasaṃskārasmṛtyapekṣaṃ sārūpyajñānam upamānam.
 [^302]: Cf. NBh 169,3: samākhyāsambandhapratipattir upamānārtha ity āha; R2 98,21-22: samākhyāsambandhapratipattihetur upamānam ity arthaḥ.
 [^303]: Ms: smṛtirūpajāyate.
 [^304]: Ms: tasyā.
-[^305]: Source: TSP 551,25-552,14 TSP-T D50b6-51a1: āgamāhitasaṃskārasmṛtyapekṣāt sādharmyajñānāt samākhyāsambandhapratipattir upamānam ity ayam evārtho 'nyair anyathā nirdiṣṭaḥ. gaur iva gavaya ity atideśavākyam āgamaḥ, tenāhito yaḥ saṃskārākhyo guṇaḥ, tato yātideśavākyāt smṛtir upajāyate 'raṇye gavayadarśanāt, tām apekṣate yat sādharmyajñānaṃ tat tathoktam. samākhyā saṃjñā, śabda iti yāvat. tena sahārthasya yaḥ sambandhaḥ, tasya pratipattir upamānam.
-[^306]: Ms: -sambandhajñānam, Sh: -sambandha+yoḥ?jñānam. Cf. TS 1562.
+[^305]: Source: TSP 551,25-552,14 (TSP-T D50b6-51a1): āgamāhitasaṃskārasmṛtyapekṣāt sādharmyajñānāt samākhyāsambandhapratipattir upamānam ity ayam evārtho 'nyair anyathā nirdiṣṭaḥ. gaur iva gavaya ity atideśavākyam āgamaḥ, tenāhito yaḥ saṃskārākhyo guṇaḥ, tato yātideśavākyāt smṛtir upajāyate 'raṇye gavayadarśanāt, tām apekṣate yat sādharmyajñānaṃ tat tathoktam. samākhyā saṃjñā, śabda iti yāvat. tena sahārthasya yaḥ sambandhaḥ, tasya pratipattir upamānam.
+[^306]: Ms: -sambandhajñānam, Sh: -sambandha(+yoḥ?)jñānam. Cf. TS 1562.
 [^307]: Parallel: TS 1562. Cf. ŚV upamānapariccheda v.6.
 [^308]: Ms: dṛṣṭa. Sh: dṛṣṭo.
 [^309]: Parallel: TSP 558,8-9: dṛṣṭaḥ…ity adṛṣṭakalpanā.
 [^310]: Source: ŚBh 32,6-7: arthāpattir api dṛṣṭaḥ śruto vā 'rtho 'nyathā nopapadyata ity arthakalpanā.
-[^311]: Source: ŚV arthāpattipariccheda v.1; Parallel: TS 1586 c: …kalpayaty.
-[^312]: Ms: sūryo for sūrye.; Sh: anumitāt sūrye mānāt. sic.
-[^313]: Source: ŚV arthāpattipariccheda v.3. Parallel: TS 1587 b: -śaktitā. TSP: śaktikalpanā.
-[^314]: Parallel: TS 1588. But see TS-J 80a6, b: -sādhanā; c: gamyate.
+[^311]: Source: ŚV arthāpattipariccheda v.1; Parallel: TS 1586 (c: …kalpayaty).
+[^312]: Ms: sūryo for sūrye.; Sh: anumitā[t sūrye mānāt]. (sic.)
+[^313]: Source: ŚV arthāpattipariccheda v.3. Parallel: TS 1587 (b: -śaktitā. TSP: śaktikalpanā.)
+[^314]: Parallel: TS 1588. (But see TS-J 80a6, b: -sādhanā; c: gamyate.)
 [^315]: Parallel: TS 1589.
 [^316]: Sh: dharmā'siddhaḥ.
-[^317]: Parallel: TS 1590 d: prasajyate.
+[^317]: Parallel: TS 1590 (d: prasajyate).
 [^318]: Parallel: TS 1591; Source: ŚV arthāpattipariccheda v.51.
-[^319]: Source: ŚV arthāpattipariccheda v.56cd d: -vākyena gamyate.
-[^320]: Parallel: TS 1592 b: divāvākye ca gamyate| tshig gis…; d: -bhojane| bza' la. TS-J 80b2: yadivāvākye.
+[^319]: Source: ŚV arthāpattipariccheda v.56cd (d: -vākyena gamyate).
+[^320]: Parallel: TS 1592 (b: divāvākye ca gamyate| tshig gis…; d: -bhojane| bza' la). TS-J 80b2: yadivāvākye.
 [^321]: Ms| Sh: vāhyaṃ.
 [^322]: Source: ŚV arthāpattipariccheda v.57.
 [^323]: Parallel: TS 1593ab.
 [^324]: Ms: -vyāvṛtta-.
 [^325]: Source: ŚV arthāpattipariccheda v.58ab. Parallel: TS 1593cd.
 [^326]: Source: ŚV arthāpattipariccheda v.58cd. Parallel: TS 1594ab.
-[^327]: Source: ŚV arthāpattipariccheda v.59 a: tasya cāgamikatve 'pi. Parallel: TS 1594cd-1595ab c: tenāgāmika-. See TS-J 80b4.
-[^328]: Parallel: TS 1595cd c: uccarite; Source: ŚV arthāpattipariccheda v.60ab a: na hy.
-[^329]: Source: ŚV arthāpattipariccheda v.60cd c: na cedaṃ. Parallel: TS 1596ab. TS: dṛṣṭāntena, but read dṛṣṭaṃ tena TS-J 80b4!. Cf. TSP 560, 20-21; TS-T 58b2 …de daṅ lhan cig…ma mthoṅ….
-[^330]: Parallel: ŚV arthāpattipariccheda v.61 b: liṅgateṣyate.
-[^331]: Parallel: TS 1596cd-1597 b: liṅgateṣyate; d: -gatir.
+[^327]: Source: ŚV arthāpattipariccheda v.59 (a: tasya cāgamikatve 'pi). Parallel: TS 1594cd-1595ab (c: tenāgāmika-. See TS-J 80b4).
+[^328]: Parallel: TS 1595cd (c: uccarite); Source: ŚV arthāpattipariccheda v.60ab (a: na hy).
+[^329]: Source: ŚV arthāpattipariccheda v.60cd (c: na cedaṃ). Parallel: TS 1596ab. TS: dṛṣṭāntena, but read dṛṣṭaṃ tena (TS-J 80b4!). Cf. TSP 560, 20-21; TS-T 58b2 (…de daṅ lhan cig…ma mthoṅ…).
+[^330]: Parallel: ŚV arthāpattipariccheda v.61 (b: liṅgateṣyate).
+[^331]: Parallel: TS 1596cd-1597 (b: liṅgateṣyate; d: -gatir).
 [^332]: Parallel: TS 1598.
-[^333]: Source: ŚV arthāpattipariccheda v.6-7ab 6c: evaṃ.
-[^334]: Parallel: TS 1599-1600 1600d: -mān.
-[^335]: Source: ŚV arthāpattipariccheda v.8-9ab 8d: darśitā. Parallel: TS 1601-1602ab.
+[^333]: Source: ŚV arthāpattipariccheda v.6-7ab (6c: evaṃ).
+[^334]: Parallel: TS 1599-1600 (1600d: -mān).
+[^335]: Source: ŚV arthāpattipariccheda v.8-9ab (8d: darśitā). Parallel: TS 1601-1602ab.
 [^336]: Source: ŚV arthāpattipariccheda v.10cd-11. Parallel: TS 1602cd-1603.
 [^337]: Ms| Sh: -saṃvitti. Cf. TS, ŚV.
-[^338]: Ms| Sh: -vitter. Cf. TS|ŚV TS-T gnas pa. D58b7.
+[^338]: Ms| Sh: -vitter. Cf. TS|ŚV (TS-T gnas pa. D58b7).
 [^339]: Parallel: TS 1604-5. Ms| Sh: na for 'tra. TS-T: 'dir. Ms: vikalpyate for kalpyate. Source: ŚV arthāpattipariccheda vv. 19, 21.
 [^340]: Sh: yatra for atra.
 [^341]: Source: ŚV abhāvapariccheda v.1; Parallel: TS 1647; Parallel: R2 99,11-12.
 [^342]: Cf. TSP 573,24f.: tatra mīmāṃsakānāṃ…sarvasya ca padārthasya ca sadasadrūpena dvyātmakatvam ity abhyupagamaḥ.
 [^343]: Ms: sātmano 'pariṇāmo; Sh: sātmanaḥ pariṇāmo.
-[^344]: Source: ŚV abhāvapariccheda v.11. cd: sātmanaḥ pariṇāmo vā vijñānaṃ vākhyavastunisic. Misprint!?. Parallel: TS 1648; Parallel: R2 99,9-10. ab: Parallel: R2 105,16.
+[^344]: Source: ŚV abhāvapariccheda v.11. (cd: sātmanaḥ pariṇāmo vā vijñānaṃ vākhyavastunisic. Misprint!?). Parallel: TS 1648; Parallel: R2 99,9-10. ab: Parallel: R2 105,16.
 [^345]: Sh: bhāvāttu.
 [^346]: Ms: prāgbhāvā°.
 [^347]: Parallel: TS 1649.
-[^348]: Source: ŚV abhāvapariccheda v.2cd d: ucyate.
-[^349]: Parallel: TS 1650. But see TS-G a: kṣīraṃ; b: kalpyate.
-[^350]: Source: ŚV abhāvapariccheda v.3 b: iṣyate. Sh: daghni praghva° a misprint of dadhni pradhva°.
-[^351]: Source: TS 1651 a: °bhāvaś ca; TS-G c2d: nāstitā'syātmanā tataḥ. But see TS-J 83b2: nāsti tasyātmanā tataḥ, and tenā is written by another hand in the margin upper part.
-[^352]: Source: ŚV abhāvapariccheda v.4. Parallel: TS 1652 d: iṣyate.
-[^353]: Source: ŚV abhāvapariccheda v.7. Parallel: TS 1653 b: -śaḥ; d; vidyate. d: TS-T …yod min; TS-J 83b3: bhidyate. TSP suggests bhidyate. 576,14: prāgabhāvabhedena bhedo na syāt; TSP-T:…bye brag gis tha dad par ma gyur na. D62a5.
-[^354]: Source: ŚV abhāvapariccheda v.8. c2d: ko yo 'bhāvaḥ kāraṇāditaḥ. Parallel: TS 1654 c2d: ko yo 'bhāvaḥ kāraṇādinā; TS-J: The avagraha is missing; TS-G: sa yo bhāvaḥ kāraṇādinā.
-[^355]: Source: ŚV abhāvapariccheda v.9 d: gamyate. Parallel: TS 1655 b1: -buddhyor; b2: TS-G: yataḥ svayam.
+[^348]: Source: ŚV abhāvapariccheda v.2cd (d: ucyate).
+[^349]: Parallel: TS 1650. (But see TS-G a: kṣīraṃ; b: kalpyate.)
+[^350]: Source: ŚV abhāvapariccheda v.3 (b: iṣyate). Sh: daghni praghva° (a misprint of dadhni pradhva°.)
+[^351]: Source: TS 1651 (a: °bhāvaś ca; TS-G c2d: nāstitā'syātmanā tataḥ). But see TS-J 83b2: nāsti tasyātmanā tataḥ, and tenā is written by another hand in the margin (upper part).
+[^352]: Source: ŚV abhāvapariccheda v.4. Parallel: TS 1652 (d: iṣyate).
+[^353]: Source: ŚV abhāvapariccheda v.7. Parallel: TS 1653 (b: -śaḥ; d; vidyate). d: TS-T …yod min; TS-J 83b3: bhidyate. TSP suggests bhidyate. (576,14: prāgabhāvabhedena bhedo na syāt; TSP-T:…bye brag gis tha dad par ma gyur na. D62a5).
+[^354]: Source: ŚV abhāvapariccheda v.8. (c2d: ko yo 'bhāvaḥ kāraṇāditaḥ). Parallel: TS 1654 (c2d: ko yo 'bhāvaḥ kāraṇādinā; TS-J: The avagraha is missing; TS-G: sa yo bhāvaḥ kāraṇādinā.)
+[^355]: Source: ŚV abhāvapariccheda v.9 (d: gamyate). Parallel: TS 1655 (b1: -buddhyor; b2: TS-G: yataḥ svayam).
 [^356]: Cf. PV III 1ab1: mānaṃ dvividhaṃ viṣayadvaividhyāt.
 [^357]: Sh: pramāṇābhyāṃ.
 [^358]: Sh: -varttitam.
 [^359]: Sh: adṛṣṭaṃ kāraṇā-.
 [^360]: Source: Bṛhaṭṭīkā. See R2 113,11-12;
-[^361]: Ms: tasmāt prekṣā upekṣatāṃ lakṣaṇabhedagrahaḥ; Sh: tasmā…lakṣaṇabhedagrahaḥ sic.
-[^362]: sā varjyatām. Sh: … sic.
+[^361]: Ms: tasmāt prekṣā upekṣatāṃ lakṣaṇabhedagrahaḥ; Sh: tasmā…lakṣaṇabhedagrahaḥ (sic.)
+[^362]: sā varjyatām. Sh: … (sic.)
 [^363]: Ms: vyavahartṛṇām, Sh: vyavahartvaṇām.
 [^364]: Ms: 'pratyakṣatyaś ca.
 [^365]: After -sambandhāt Ms reads vṛddhādiṣṭena vṛddhāntareṇa, which we omit. Sh reads vṛddhāntareṇa.
-[^366]: Ms: -liṅgapra*or* gratyājya*or* tyajye, *or* hyeviṣaya; Sh: liṅgapratyakṣo viṣaye.
-[^367]: Cf. PS V 1: na pramāṇāntaraṃ śābdam anumānāt tathā hi tat…Quoted in TSP 539,22-23.
+[^366]: Ms: -liṅgapra(*or* gra)tyājya(*or* tyajye, *or* hye)viṣaya; Sh: liṅgapratyakṣo viṣaye.
+[^367]: Cf. PS V 1: na pramāṇāntaraṃ śābdam anumānāt tathā hi tat…(Quoted in TSP 539,22-23.)
 [^368]: Ms| Sh: duravadhānam.
-[^369]: Sh: śaktivādamayo…ca sic. The exact meaning is unclear at the present moment.
+[^369]: Sh: śaktivādamayo…ca (sic.) The exact meaning is unclear at the present moment.
 [^370]: Sh: -viśeṣaṇagaṇo.
-[^371]: Sh: °rīyaka. ḥ is missing.
+[^371]: Sh: °rīyaka. (ḥ is missing.)
 [^372]: Sh: bhraśyati.
 [^373]: Ms: aniyatvāṃda-.
-[^374]: Cf. PV I 211=213cd: ṣaṇḍhasya rūpavairūpye kāminyāḥ kiṃ parīkṣayā.
+[^374]: Cf. PV I 211(=213)cd: ṣaṇḍhasya rūpavairūpye kāminyāḥ kiṃ parīkṣayā.
 [^375]: Sh: pramāṇamedam.
 [^376]: Ms: vṛtyāntara.
-[^377]: Parallel: NKus 378,5-7: yo yatrāsati vṛttyantare vṛddhaiḥ prayujyate sa tasya vācako yathā gośabda eva goḥ, prayujyate cāyaṃ gosadṛśye, iti kim upamāneneti. Indebted to Prof. K.Kataoka's suggestion.
+[^377]: Parallel: NKus 378,5-7: yo yatrāsati vṛttyantare vṛddhaiḥ prayujyate sa tasya vācako yathā gośabda eva goḥ, prayujyate cāyaṃ gosadṛśye, iti kim upamāneneti. (Indebted to Prof. K.Kataoka's suggestion.)
 [^378]: Ms| Sh: -bandhanīti.
 [^379]: Sh: labdhavarṇairaiva.
 [^380]: vivakṣāyām. Ms: vivakṣāyā.
 [^381]: Sh: padadvayam.
 [^382]: Sh: vākyāntare.
-[^383]: Parallel: HBTA 264,27; Parallel: PVSVT 83,11. Indebted to Prof. K.Kataoka's suggestion.
+[^383]: Parallel: HBTA 264,27; Parallel: PVSVT 83,11. (Indebted to Prof. K.Kataoka's suggestion.)
 [^384]: bhaṇitam. Sh: galitam.
 [^385]: śeṣetu. Ms: śeṣāsu; Sh: śeṣā'pra-.
 [^386]: Ms: tadbhāvānapalabdhī.
@@ -2007,7 +2007,7 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^390]: Sh: vyāpakānupalabdho.
 [^391]: °āsiddhya°. Ms: °ā'siddhyā°; Sh: āsiddhā°.
 [^392]: sapakṣe. Ms| Sh: vastum sapakṣe.
-[^393]: Sh: carvitam. Twice
+[^393]: Sh: carvitam. (Twice)
 [^394]: Sh: svapratyakṣo arthataḥ sambandhād.
 [^395]: Sh: anyasyā"tmasvasvā'nubandhinā.
 [^396]: Sh: prasajyamāno.
@@ -2017,16 +2017,16 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^400]: Ms: -dravyāsambandhe.
 [^401]: Source: VP I 32-34. Parallel: TS 1459-61.
 [^402]: Sh: ivārthena.
-[^403]: Ms| Sh: -pramāṇeMs: nena.
+[^403]: Ms| Sh: -pramāṇe(Ms: ne)na.
 [^404]: Source: VP I 42.
-[^405]: Ms: -ātmavṛtti-, Sh: -ātmavatti-. Cf. PVin I 36,12-13: raṅ gi 'jug pa la raṅ gi tshig gis co 'dri bar byed pa yin no. The emendation is based on the underlined part.
+[^405]: Ms: -ātmavṛtti-, Sh: -ātmavatti-. Cf. PVin I 36,12-13: raṅ gi 'jug pa la raṅ gi tshig gis co 'dri bar byed pa yin no. (The emendation is based on the underlined part.)
 [^406]: sa. Sh: na.
 [^407]: Sh: nātikramati.
-[^408]: Source: PVin I 36,1-6: de śes pa'i gsal ba 'ga' źig gi 'jug pa la slu ba daṅ mi slu ba dag dmigs nas ji ltar ñe bar bstan pa la 'jug pa mi 'khrul par bya ba'i phyir mṅon sum kho na tshad ma yin gyi rjes su dpag pa ni ma yin no źes de'i mtshan ñid la khyab par smra ba na chos mthun pa mthoṅ ba las ci lta ba de ltar rab tu bsgrubs pa de ni rjes su dpag par bya ba las ma 'das so. Cf. TSP 781,4-7 PVin I p. 36, n. 1.
+[^408]: Source: PVin I 36,1-6: de śes pa'i gsal ba 'ga' źig gi 'jug pa la slu ba daṅ mi slu ba dag dmigs nas ji ltar ñe bar bstan pa la 'jug pa mi 'khrul par bya ba'i phyir mṅon sum kho na tshad ma yin gyi rjes su dpag pa ni ma yin no źes de'i mtshan ñid la khyab par smra ba na chos mthun pa mthoṅ ba las ci lta ba de ltar rab tu bsgrubs pa de ni rjes su dpag par bya ba las ma 'das so. Cf. TSP 781,4-7 (PVin I p. 36, n. 1).
 [^409]: Cf. PVin I 36,20-28; R2 97,3-4: paralokapratiṣedhe ca dṛśyānupalambho 'ṅgīkartavyaḥ.
 [^410]: Ms| Sh: -sadbhāvaprati-.
 [^411]: Source: PVin I v.2.
-[^412]: nirjñātaśakter ityādi. Source: VP I 33 TR 19\*,25f. above.
+[^412]: nirjñātaśakter ityādi. Source: VP I 33 (TR 19\*,25f. above).
 [^413]: Sh: taddhetutvaṃ.
 [^414]: Source: PVin I v.3.
 [^415]: Ms: chāttra?, Sh: cchātra.
@@ -2065,18 +2065,18 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^448]: Ms: -dṛgādistaimirādi-; Sh: -dṛgādi sauṣirādi-.
 [^449]: Source: PV III 361cd-362; Source: PVin I v.53cd-54. Cf. TR 27\*,16-17 below.
 [^450]: Ms: ivānyaiṣām.
-[^451]: Sh: -vikalpārtha"bhe- sic.
+[^451]: Sh: -vikalpārtha"bhe- (sic.)
 [^452]: Source: PV IV 232-4; Source: PVin II v. 23-25.
 [^453]: Ms: abhilāsasya; Sh: abhilāpasya.
 [^454]: Sh: svargaṃkāṅkṣa-.
-[^455]: Cf. Traikālyaparīkṣā v.4 Source: VP III-3-55: jñānaṃ praty abhilāpaṃ ca sadṛśau bālapaṇḍitau; TUS p.68,7: lokavyavahāraṃ prati sadṛśau bālapaṇḍitau.
+[^455]: Cf. Traikālyaparīkṣā v.4 (Source: VP III-3-55): jñānaṃ praty abhilāpaṃ ca sadṛśau bālapaṇḍitau; TUS p.68,7: lokavyavahāraṃ prati sadṛśau bālapaṇḍitau.
 [^456]: Sh: sākṣātkaraśaṃ.
 [^457]: śāstraṃ. Ms: śāstra.
 [^458]: Source: PV II 5b: śāstraṃ mohanivartanam. See TR 7\*,5; 7\*,16 above.
 [^459]: Sh: -parāmarśad.
 [^460]: Sh: vācyam.
 [^461]: 'bhinnāḥ. Ms: 'bhinnā.
-[^462]: -āropī The first one. Ms: -āroropī.
+[^462]: -āropī (The first one). Ms: -āroropī.
 [^463]: avidyā-. Ms| Sh: vidyā-.
 [^464]: arūpādi-. Sh: svarūpādi-. Cf. TR 24\*,17 below: dravyam arūpādirūpam.
 [^465]: Source: PV I 73.
@@ -2086,14 +2086,14 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^469]: Parallel: VR 73,25. Parallel: VR 55,16f.: dṛśyavikalpyāv…vyavahārapravṛttir. Parallel: PVSV 39,7f.: te tu…dṛśyavikalpyāv arthāv ekīkṛtya pravartante.
 [^470]: Sh: vikalpaḥ.
 [^471]: Ms: pārapāramārthikam.
-[^472]: Sh: bādhyante na *sic*. varṇṇitaḥ. Ms: ?
+[^472]: Sh: bādhyante na (*sic*.) varṇṇitaḥ. Ms: ?
 [^473]: Source: PV IV 128; Source: PVin III 28.
 [^474]: Sh: -vyavahārāj jñā-.
 [^475]: Sh: sūtrayann.
 [^476]: Ms: sāmānyanādhikaraṇyaṃ.
 [^477]: Source: PV I 131-2ab.
 [^478]: Sh: viṣayapve.
-[^479]: Ms: ekaka…?…posaṃ-; Sh: ekatopasaṃ-.
+[^479]: Ms: ekaka…(?)…posaṃ-; Sh: ekatopasaṃ-.
 [^480]: Sh: āyātmavat.
 [^481]: Ms: cādyāppoho for cādyāpoho. Sh: cādyāpoho 'nanyavyāvṛttir ekapratyevamarśa-.
 [^482]: Ms| Sh: -vikalpā-.
@@ -2102,10 +2102,10 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^485]: Source: PV II 100-101.
 [^486]: Source: VP II 155. Quoted in PSV. Cf. Hattori 1982 p.146-9.
 [^487]: Ms: cakra|citraāḍhakādayaḥ.
-[^488]: Cf. PSV Hattori 1982 p.149,3: 'khor lo = cakra; p.149,6: ri mo = citra; p.149,7f.: brgya daṅ stoṅ daṅ bre phyed daṅ bre gaṅ daṅ…
+[^488]: Cf. PSV (Hattori 1982) p.149,3: 'khor lo (= cakra); p.149,6: ri mo (= citra); p.149,7f.: brgya daṅ stoṅ daṅ bre phyed daṅ bre gaṅ daṅ…
 [^489]: ghaṭe. Ms| Sh: paṭe.
 [^490]: ghaṭaḥ. Ms| Sh: paṭaḥ.
-[^491]: Source: VS 1,1,14: kriyāvad guṇavat samavāyikāraṇam iti dravyalakṣaṇam.
+[^491]: Source: VS 1,1,14: kriyāvad guṇavat samavāyikāraṇam (iti dravyalakṣaṇam).
 [^492]: Sh: -bhūtāsvtanye.
 [^493]: Ms| Sh: -krudhaḥ.
 [^494]: evaṃ nakṣate. Ms: evannakṣamevannakṣate.
@@ -2113,7 +2113,7 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^496]: vyapadeśebhyo. Ms: vyapavyapadeśebhyo.
 [^497]: parikalpanam. Sh: kalpanam.
 [^498]: Sh: -pranyayayogena.
-[^499]: Sh: santanvanta santanvānāḥ?. sic.
+[^499]: Sh: santanvanta (santanvānāḥ?). (sic.)
 [^500]: Ms: sāmyat sarūpāḥ; Sh: sāmānyarūpāḥ.
 [^501]: Source: HB 12\*,4-7. Parallel: VR 9,17-19.
 [^502]: Ms: dṛśyadṛśyaṃ.
@@ -2122,7 +2122,7 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^505]: Source: PV I 3ab.
 [^506]: Sh: -marśamanapekṣyā-.
 [^507]: Ms: yatpratibhāñcāvidyā-; Sh: yat pratibhāsā'rthyā 'vidyā-.
-[^508]: Sh: na tu tat. Ms: tattat?.
+[^508]: Sh: na tu tat. Ms: tattat(?).
 [^509]: Sh: -viṣayo hy anubhavaḥ.
 [^510]: Cf. TR 25\*,13 below.
 [^511]: Ms: vijñātanam.
@@ -2135,8 +2135,8 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^518]: Ms| Sh: viśeṣaṇaviśeṣyaṃ.
 [^519]: Source: PV III 145-6a.
 [^520]: Ms| Sh: viśeṣaṇaviśeṣayoś.
-[^521]: Ms: śiromād?.
-[^522]: Ms: sāṃvṛtāti āyātaṃ; Sh: sāṃvṛtā 'bhivyāpātaṃ? sic.
+[^521]: Ms: śiromād(?).
+[^522]: Ms: sāṃvṛtāti āyātaṃ; Sh: sāṃvṛtā 'bhivyāpātaṃ(?) (sic.)
 [^523]: Ms| Sh: viśeṣyasyagrāhakaṃ.
 [^524]: ca. Missing in Sh.
 [^525]: Ms: -ānyatrāvadhyavasāya-.
@@ -2155,17 +2155,17 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^538]: Sh: spārśenendriyeṇa.
 [^539]: Sh: cakṣusparśa-.
 [^540]: Sh: sparśam for smārtam.
-[^541]: Source: PSV. cakṣuḥ-…utpadyate. Cf. Hattori 1968 p. 48, 6-10.
+[^541]: Source: PSV. (cakṣuḥ-…utpadyate.) Cf. Hattori 1968 p. 48, 6-10.
 [^542]: artha is missing in Ms| Sh. Cf. PSV: don.
 [^543]: Sh: °viṣayabhedena.
 [^544]: Sh: tasyānupalambhāt.
 [^545]: Ms: -bhimānaṃ eṣa; Sh: -bhimānam eṣu.
-[^546]: Source: PSV. tathā…kutārkikāṇām. Cf. Hattori 1968 p. 48, 15-28.
+[^546]: Source: PSV. (tathā…kutārkikāṇām.) Cf. Hattori 1968 p. 48, 15-28.
 [^547]: Sh: -sparśanā'nanvayo.
-[^548]: Ms: yamahāmudrākṣaṃ tam; Sh: yamahāmudrākṣita?m. sic.
-[^549]: Parallel: NBh 710,4-5 ad NS 3,1,1: yam aham adrākṣaṃ cakṣuṣā tam eva sparśenāpi spṛśāmīti. Parallel: NV 204,1 ad NS 1,1,14: yam aham adrākṣaṃ cakṣuṣā taṃ spṛśāmīti. Parallel: PVBh 298,9: yad evāham adrākṣan tad eva spṛśāmi.
+[^548]: Ms: yamahāmudrākṣaṃ tam; Sh: yamahāmudrākṣita(?)m. (sic.)
+[^549]: Parallel: NBh 710,4-5 (ad NS 3,1,1): yam aham adrākṣaṃ cakṣuṣā tam eva sparśenāpi spṛśāmīti. Parallel: NV 204,1 (ad NS 1,1,14): yam aham adrākṣaṃ cakṣuṣā taṃ spṛśāmīti. Parallel: PVBh 298,9: yad evāham adrākṣan tad eva spṛśāmi.
 [^550]: Cf. 27\*,20-21 below.
-[^551]: Parallel: TBh 66,18-19: yady evaṃ kathaṃ pratibhāsadharmaḥ sthaulyaṃ ity uktaṃ dharmottareṇa.
+[^551]: Parallel: TBh 66,18-19: (yady evaṃ kathaṃ) pratibhāsadharmaḥ sthaulyaṃ (ity uktaṃ dharmottareṇa).
 [^552]: na na. Ms: no na, Sh: yo na.
 [^553]: Cf. TBh 66,18-19 cited above.
 [^554]: Sh: sthūlamaparāmarśena.
@@ -2179,22 +2179,22 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^562]: Cf. PVinT 10b2-3: maṅ po rnams śes pa gcig la snaṅ ba na riṅ po la sogs pa'i dbyibs tshogs pa'i yul la rnam par gnas pa ni so sor snaṅ pa'i chos yin gyi dṅos po'i chos ma yin pa'i phyir dkar po ma bzuṅ na de'i chos sam gźan gyi chos kyi dbyibs ma bzuṅ bas na slu ba yin pa'i phyir ser por śes pa ni tshad ma ma yin no.
 [^563]: punar. r is missing in Ms.
 [^564]: Sh: -citter.
-[^565]: Source: Vādavidhi. Parallel: PSV Cf. Hattori 1968 p.32; 115f..
-[^566]: Source: NS 1,1,4. Parallel: PSV Cf. Hattori 1968 p.36; 121.
-[^567]: Source: VS 3,1,13. Parallel: PSV Cf. Hattori 1968 p.42; 135.
+[^565]: Source: Vādavidhi. Parallel: PSV (Cf. Hattori 1968 p.32; 115f.).
+[^566]: Source: NS 1,1,4. Parallel: PSV (Cf. Hattori 1968 p.36; 121).
+[^567]: Source: VS 3,1,13. Parallel: PSV (Cf. Hattori 1968 p.42; 135).
 [^568]: Sh: śrotraṃtvak-.
 [^569]: Ms: manusādhiṣṭhitā; Sh: arthasādhiṣṭhitā.
-[^570]: Source: ṢT. Parallel: PSV Cf. Hattori 1968 p.52; 148.
+[^570]: Source: ṢT. Parallel: PSV (Cf. Hattori 1968 p.52; 148).
 [^571]: -guṇātmādi-. Sh: -guṇādi-.
-[^572]: Source: Mīmāṃsāsūtra 1,1,4. Parallel: PSV Cf. Hattori 1968 p.63; 161.
-[^573]: Ms21b2 reads 13713 after the chapter title. But the exact meaning is unclear to the editor.
+[^572]: Source: Mīmāṃsāsūtra 1,1,4. Parallel: PSV (Cf. Hattori 1968 p.63; 161).
+[^573]: Ms(21b2) reads 13713 after the chapter title. But the exact meaning is unclear to the editor.
 [^574]: Source: NB I s.7.
 [^575]: Source: NB I s.8.
 [^576]: PVin: -ntarakṣaṇasahakāriṇe-.
-[^577]: Source: NB I s.9 TR: tan is missing. NB-T, and PVin also miss tan.. Source: PVin I 60,1-4.
+[^577]: Source: NB I s.9 (TR: tan is missing. NB-T, and PVin also miss tan.). Source: PVin I 60,1-4.
 [^578]: Ms: ya for yaj.
-[^579]: tat tu. Ms: bhāṣye; Sh: bhāvye. Corrected. PVBh reads yaj…taj gaṅ…de la ni.
-[^580]: Source: PVBh III v. 443 p.305, 4.
+[^579]: tat tu. Ms: bhāṣye; Sh: bhāvye. Corrected. PVBh reads yaj…taj (gaṅ…de la ni).
+[^580]: Source: PVBh III v. 443 (p.305, 4).
 [^581]: Ms| Sh: manasaḥ for indriyajñānasya. Corrected.
 [^582]: Source: NBT 58,1.
 [^583]: Cf.NBT 142,10-11: tasyābhyāsaḥ punaḥpunarāvartanam.
@@ -2210,17 +2210,17 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^593]: Ms| Sh: sambhavat. Cf. PVBh-T: phyis 'byuṅ ba'i.
 [^594]: Sh: tathā' 'tmanaḥ.
 [^595]: PVBh: -kṣama. PVBh-T: bde ba.
-[^596]: Sh: īkṣate; Ms: īkṣyute?. PVBh-T: mthoṅ ba.
-[^597]: tasmād. PVBh: yasmād But PVBh-T: de phyir.
+[^596]: Sh: īkṣate; Ms: īkṣyute(?). PVBh-T: mthoṅ ba.
+[^597]: tasmād. PVBh: yasmād (But PVBh-T: de phyir).
 [^598]: Sh: °tpannanīlādi prati°.
 [^599]: Ms: tasyā pitū rūpagraho; Sh: tasyā 'mitrarūpagraho.
-[^600]: Source: PVBh III vv.445-452 ad PV III 247.
+[^600]: Source: PVBh III vv.445-452 (ad PV III 247).
 [^601]: Sh: kāryāṇīndriyam.
-[^602]: Source: PV III 241 niṣpāditakriye kañcid viśeṣam asamādadhat| karmaṇy aindriyam anyad vā sādhanam itīṣyate||.
+[^602]: Source: PV III 241 (niṣpāditakriye kañcid viśeṣam asamādadhat| karmaṇy aindriyam anyad vā sādhanam itīṣyate||).
 [^603]: Source: PVin I 60,21-23: sgrub par byed pa yin no źes bya ba yaṅ sgrub par byed pa'i tshul las 'das pa yin no.
 [^604]: Source: NB I s.10.
 [^605]: Source:NBT 64,3: cittam arthamātragrāhi, caittā viśeṣāvasthāgrāhiṇaḥ sukhādayaḥ.
-[^606]: Source: PV III v.287 b: taj jñānaṃ.
+[^606]: Source: PV III v.287 (b: taj jñānaṃ).
 [^607]: °nubhavānusāriṇā. Ms| Sh: °nubhavānusāriṇāṃ.
 [^608]: vyavahriyate. Sh: vyavadriyate.
 [^609]: abhinna-. Sh: bhinna-.
@@ -2232,13 +2232,13 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^615]: Cf. TR 32\*,19-30: cakṣurādīndriyālokālambanasamanantarapratyayebhyaḥ.
 [^616]: Sh: jñāyamānam.
 [^617]: Sh: jāyanāna.
-[^618]: Sh: sṣarūpastha. sic.
+[^618]: Sh: sṣarūpastha. (sic.)
 [^619]: Source: PV III 329.
 [^620]: Ms: yā'jaḍa-; Sh: yā"jaḍa-.
 [^621]: Source: TS 1999-2000.
 [^622]: Cf. TR 41\*,27-28: svasaṃvedane svātmani kriyāvirodhaḥ.
 [^623]: Sh: tata for yat.
-[^624]: Source: PVin I 64,1-3: kha cig na re| bde ba la sogs pa rnams ni rig pa'i raṅ bźin ñid ma yin no, 'on kyaṅ don gcig la 'du ba can gyi śes pas rig par bya ba yin no.
+[^624]: Source: PVin I 64,1-3: (kha cig na re|) bde ba la sogs pa rnams ni rig pa'i raṅ bźin ñid ma yin no, 'on kyaṅ don gcig la 'du ba can gyi śes pas rig par bya ba yin no.
 [^625]: Source: PV III 250cd: ekārthāśrayiṇā vedyā vijñāneneti kecana.
 [^626]: Source:NBT 65,1: iha ca rūpādau vastuni dṛśyamāne āntaraḥ sukhādyākāras tulyakālaṃ saṃvedyate. Cf. TR 32\*,30-31: iha nīlādau dṛśyamāne samānakālam āntaraḥ sukhādir niyamenānubhūtaniścitas.
 [^627]: Sh: -vaṇyādir.
@@ -2251,8 +2251,8 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^634]: Source: PV III 256.
 [^635]: Cf. PV III 256.
 [^636]: Sh: santāna- for santata-.
-[^637]: Source: NS 1,1,16 Cf. TR 31\*,20. Sh: yugapaj jñānā°.
-[^638]: Sh: sukhādīn na gvahvīyāt sic.
+[^637]: Source: NS 1,1,16 (Cf. TR 31\*,20). Sh: yugapaj jñānā°.
+[^638]: Sh: sukhādīn na gvahvīyāt (sic.)
 [^639]: Cf. PV III 257: na caikayā dvayajñānaṃ niyamād akṣacetasaḥ| sukhādyabhāve 'py arthāc ca jātes tacchaktyasiddhitaḥ||
 [^640]: tathā sukhādir. Ms| Sh: tathādir.
 [^641]: Source: PV III 258b2c1: nīlādivat sukham| gṛhyeta kevalaṃ.
@@ -2262,17 +2262,17 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^645]: Cf. PV III 259b-d: arthenaiva sahagrahe kiṃ sāmarthyaṃ sukhādīnāṃ neṣṭā dhīr yat tadudbhavā.
 [^646]: Sh: °ādinā 'styādi-.
 [^647]: Cf. PV III 260-261ab: vinārthena sukhādīnāṃ vedane cakṣurādibhiḥ| rūpādiḥ stryādibhedo 'kṣṇā na gṛhyeta kadācana|| na hi saty antaraṅge 'rthe śakte dhīr bāhyadarśanī|
-[^648]: sadā syātām. Source: PVBh 318,15 PVBh-T D95b2: rtag tu 'gyur ro.
+[^648]: sadā syātām. Source: PVBh 318,15 (PVBh-T D95b2: rtag tu 'gyur ro).
 [^649]: Cf. PV III 262: dhiyor yugapadutpattau tattadviṣayasambhavāt| sukhaduḥkhavidau syātāṃ sakṛd arthasya sambhave||
-[^650]: Cf. PVBh 318,15-17 PVBh-T D95b2-3: na ca raṇarasāvarjitacetasaḥ svāmisammānanopakāranirdeśaparādhīnam ātmānaṃ saphalañ cikīrṣataḥ śāstrasaṃsparśaduḥkhasamvedanaṃ |…
+[^650]: Cf. PVBh 318,15-17 (PVBh-T D95b2-3): na ca raṇarasāvarjitacetasaḥ svāmisammānanopakāranirdeśaparādhīnam ātmānaṃ saphalañ cikīrṣataḥ śāstrasaṃsparśaduḥkhasamvedanaṃ (|)…
 [^651]: Sh: -nisviṃśa-.
 [^652]: Source: PV III 252.
 [^653]: Source: PV III 253.
 [^654]: Source: PV III 254.
-[^655]: Sh: ityakṣa+mupagamyatām.
+[^655]: Sh: ityakṣa(+mu)pagamyatām.
 [^656]: Sh: caivam.
 [^657]: Source: PV III 266.
-[^658]: Cf. PV III 266 = TR 32\*,25-26.
+[^658]: Cf. PV III 266 (= TR 32\*,25-26).
 [^659]: Cf. TR 30\*,28-29: cakṣurālokālambanasamanantarapratyayāj jāyamānam eva sukham aparokṣaṃ jāyate.
 [^660]: Source:NBT 65,1: iha ca rūpādau vastuni dṛśyamāne āntaraḥ sukhādyākāras tulyakālaṃ saṃvedyate. Cf. TR 31\*,11-13: iha nīlādau dṛśyamāne samānakālam āntaraḥ sukhādyākāro 'nubhūyate niścīyate.
 [^661]: Source: PV III 251; Source: PVin I v.22.
@@ -2288,11 +2288,11 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^671]: Cf. SK k.12: prītyaprītiviṣādātmakāḥ…guṇāḥ.
 [^672]: Sh: dharaṇaṃ for varaṇaṃ.
 [^673]: YD: kṛṣṇacchāyā sarvopabhogyate iti te.
-[^674]: Ms: -vyāptāṃs tān nirodhateti; YD: -vyāpakās tān nibodhata; Sh: -vyāptāstāṃ+stānnibodhata iti.
-[^675]: Source: YD p.172,9-12 ad SK k.38: ākāro gauravaṃ raukṣyaṃ varaṇaṃ sthairyam eva ca| sthitir bhedaḥ kṣamā kṛṣṇacchāyā sarvopabhogyate| ity te pārthivā dharmās tadviśiṣṭās tathāpare| jalāgnipavanākāśavyāpakās tān nibodhata||.
+[^674]: Ms: -vyāptāṃs tān nirodhateti; YD: -vyāpakās tān nibodhata; Sh: -vyāptāstāṃ(+stā)nnibodhata iti.
+[^675]: Source: YD p.172,9-12 (ad SK k.38): ākāro gauravaṃ raukṣyaṃ varaṇaṃ sthairyam eva ca| sthitir bhedaḥ kṣamā kṛṣṇacchāyā sarvopabhogyate| ity te pārthivā dharmās tadviśiṣṭās tathāpare| jalāgnipavanākāśavyāpakās tān nibodhata||.
 [^676]: Ms| Sh: kṛṣṇācchāyety, but see YD: kṛṣṇacchāyā.
 [^677]: Ms| Sh: sukhādi.
-[^678]: Source: PVin I 66,9-10: gźan dag bde ba la sogs pa ni naṅ ma yin la sems pa can yaṅ ma yin gyi… nanu nāntarāḥ sukhādayo nāpi cetanāḥ…: Stern 1991, p. 158. Cf. PV III 274a: tasmāt ta āntarā eva.
+[^678]: Source: PVin I 66,9-10: (gźan dag) bde ba la sogs pa ni naṅ ma yin la sems pa can yaṅ ma yin gyi… nanu nāntarā[ḥ] sukhādayo nāpi cetanāḥ…(: Stern 1991, p. 158.) Cf. PV III 274a: tasmāt ta āntarā eva.
 [^679]: Sh: prakriyājñānam.
 [^680]: Sh: saṃbādavedanād.
 [^681]: Sh: saṃvitti
@@ -2305,27 +2305,27 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^688]: Source: PVin I 68,13: 'di'i bdag ñid 'di 'jog par byed pa gźan yin par ni rigs pa ma yin te.
 [^689]: Source: PVin I 68,9-10: ma yin te, khyed kyi phyogs la yaṅ bde ba la sogs pa myoṅ ba ni yod pa yin no.
 [^690]: Source: PVin I 68,5-6: sim par myoṅ ba gaṅ yin pa 'di ñid kyaṅ kho bo cag gi bde ba yin pa'i phyir.
-[^691]: Ms| Sh: na sātta Sh:sā"ttasamvedanād.
+[^691]: Ms| Sh: na sātta (Sh:sā"tta)samvedanād.
 [^692]: prārthyate. Missing in Sh.
 [^693]: Sh: nīlasaṃvedanam.
 [^694]: Sh: anena na bāhyāropitatvaviśeṣa.
 [^695]: Source: PVin I 68,11-12: de la yaṅ dga' ba daṅ yoṅs su gdud par gcig tu naṅ na ñams su myoṅ ba ñid du mthoṅ ṅo.
-[^696]: bāhyakṛtatvaṃ. Sh: vākṣahya?kṛtatvaṃ sic.; Ms: vāvāhyakṛtatvaṃ.
-[^697]: sa bāhyakṛtaḥ. Ms: sarvvāhyakṛtaḥ; Sh: sa sarvākṣasa bāhyakṛtaḥsic.
+[^696]: bāhyakṛtatvaṃ. Sh: vākṣa(hya?)kṛtatvaṃ (sic.); Ms: vāvāhyakṛtatvaṃ.
+[^697]: sa bāhyakṛtaḥ. Ms: sarvvāhyakṛtaḥ; Sh: sa sarvākṣa(sa bāhya)kṛtaḥ(sic.)
 [^698]: Sh: svargādyākāraḥ.
 [^699]: Ms: antare for āntare.
 [^700]: Ms| Sh: -rāgādīnām.
-[^701]: Sh: stambhādikarūpe ṇā'nahaṅkārā-. sic.
+[^701]: Sh: stambhādikarūpe ṇā'nahaṅkārā-. (sic.)
 [^702]: Sh: sukhite na raktena dviṣṭe na.
 [^703]: Ms| Sh: duḥkhitatva- for sukhitatva-.
 [^704]: Source: PVinT P124b2-125a1: gcig tu źes bya ba 'dis ni phyi rol gyi byas pa 'gog par brjod pa'o. 'di ltar gaṅ gis phyi rol gyi raṅ bźin ñid kyis 'dzin pa'i rnam pa las rnam par chad pa'i bde ba la sogs pa la phyi rol gyis byas pa ñid du rig par 'gyur ba myoṅ bar byed pa 'dzin pa'i raṅ bźin yaṅ gźan la, bde ba la sogs pa'i rnam pa gzuṅ ba'i raṅ bźin yaṅ gźan du snaṅ ba ni med pa'i phyir ro. gaṅ gi phyir rnam pa gaṅ źig phyi rol gyi raṅ bźin gzuṅ bar bya ba ñid du snaṅ ba ma yin pa de ni phyi rol gyis byas pa ma yin te, dper na sems pa'i rnam pa bźin no. bde ba la sogs pa'i rnam pa yaṅ de bźin no. 'di ñid bstan pa'i don du naṅ du źes gsuṅs so. bde ba la sogs pa'i raṅ bźin myoṅ ba la gnas pa ni naṅ du bdag tu 'dzin pa'i gźi 'dzin pa'i rnam par mthoṅ gi phyi rol gzuṅ ba'i rnam par ni ma yin te, dri źim po daṅ rtsub mo la sogs pa ñams su myoṅ ba na phyi rol gyi dṅos po de ñid bde ba 'am sdug bsṅal ba 'am 'dod pa 'am sdaṅ bar snaṅ ba ni med kyi 'on kyaṅ, 'dod pa daṅ sdaṅ ba ni de las rnam par chad pa bdag tu 'dzin pa'i gźi naṅ gi 'dzin pa'i rnam pa'i raṅ bźin du snaṅ ba'i phyir ro. de'i phyir de ltar 'dzin pa'i raṅ bźin du gnas pa'i bde ba la sogs pa la phyi rol tu lhag par źen pa med pa'i phyir phyi rol gyi byas pa ma yin te. de'i phyir kho bo cag la bde ba la sogs pa phyi rol yin par mi 'gyur ro. de ñid kyi phyhir gźan gyi rgyud la yod pa'i bde ba la sogs pa daṅ chags pa la sogs pa la dmigs pa'i rnal 'byor pa rnams phyi rol gyi ka ba la sogs pa bźin du bdag tu 'dzin pa'i gźi ma yin pa gzuṅ ba'i rnam par bde ba 'am chags pa 'am sdaṅ bas bde ba daṅ chags pa la sogs pa rnams su thal ba med do.
 [^705]: Ms: -bhāvābhānu°.
-[^706]: Source: PVinT P121b1-2 D105a3-4: gaṅ dag gaṅ gi (D: gaṅ dag gaṅ gaṅ gi) raṅ bźin gyi khyad par mi ltos par goms pa'i khyad par yod pa daṅ med pa'i rjes su 'brel pa de dag ni naṅ ñid yin te, śes rab la sogs pa bźin no.
+[^706]: Source: PVinT P121b1-2 (D105a3-4): gaṅ dag gaṅ gi (D: gaṅ dag gaṅ gaṅ gi) raṅ bźin gyi khyad par mi ltos par goms pa'i khyad par yod pa daṅ med pa'i rjes su 'brel pa de dag ni naṅ ñid yin te, śes rab la sogs pa bźin no.
 [^707]: Sh: 'trābhiprāyo for 'trātiśayo.
-[^708]: Sh: 'vyagra…sic.
-[^709]: Source: PVinT P125a6-7 D108b5-6: dper na tshba'i rdzas gcig ñid laD las rṅa mo la sogs pa bźin no.
+[^708]: Sh: 'vyagra…(sic.)
+[^709]: Source: PVinT P125a6-7 (D108b5-6): dper na tshba'i rdzas gcig ñid la(D las) rṅa mo la sogs pa bźin no.
 [^710]: Sh: cāntaram.
-[^711]: Ms: ubhayate. ?
+[^711]: Ms: ubhayate. (?)
 [^712]: Sh: śabdā"dānupa-.
 [^713]: Sh: bhāvyamānā.
 [^714]: Sh: sā 'bhādā tayor.
@@ -2339,31 +2339,31 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^722]: Source: PV III 277ab; Source: PVin I v.25ab.
 [^723]: Sh: sādhyavikalaṃ sāmagrī-.
 [^724]: Sh: -janmajam.
-[^725]: Source: HBT 106,14 v.26cd.
+[^725]: Source: HBT 106,14 (v.26cd).
 [^726]: Ms: pānakalaḍḍukādyekamevedaṃ; Sh: pānakalaḍḍukā"tmakamekamevedaṃ.
 [^727]: Source: PV III 278; Source: PVin I v.26. Cf. TR 30\*,23-24.
 [^728]: Ms| Sh: abhinne.
 [^729]: Source: PV III 279; Source: PVin I v.27.
-[^730]: Source: PV III 365; Source: PVin I v.57 a: tatrāpy anubhavātmatvāt; de la'aṅ ñams myoṅ bdag ñid phyir.
+[^730]: Source: PV III 365; Source: PVin I v.57 (a: tatrāpy anubhavātmatvāt; de la'aṅ ñams myoṅ bdag ñid phyir.)
 [^731]: Source: NB I s. 11.
 [^732]: Sh: paryantagatvena; TR-P: paryantajatena.
-[^733]: nirvikalpakatvābhrāntatve. Cf. PVin I v.28: …gsal bar snaṅ gyur pa'i| śes gaṅ slu ba can min pa| rtog med…; ibid. p.74,1-4: …gsal bar snaṅ źiṅ rnam par rtog pa med pa phyin ci ma log pa'i yul can…; NB I s.4: tatra pratyakṣaṃ kalpanāpoḍham abhrāntam = PVin I 40,1-2.
+[^733]: nirvikalpakatvābhrāntatve. Cf. PVin I v.28: …gsal bar snaṅ gyur pa'i| śes gaṅ slu ba can min pa| rtog med…; ibid. p.74,1-4: …gsal bar snaṅ źiṅ rnam par rtog pa med pa phyin ci ma log pa'i yul can…; NB I s.4: tatra pratyakṣaṃ kalpanāpoḍham abhrāntam (= PVin I 40,1-2).
 [^734]: Cf.NBT 67,3: bhūtaḥ sadbhūto 'rthaḥ, pramāṇena dṛṣṭaś ca sadbhūtaḥ.
 [^735]: sa cārthaḥ. Missing in Sh|TR-P.
 [^736]: Sh: sābhyudaya-.
 [^737]: See TR-P. Ms| Sh: vaivadānikaḥ.
 [^738]: Sh: acchatām.
 [^739]: Source: PV II 31cd.
-[^740]: Source: PV II 30ab. kaścit = 'ga' źig for asmābhiḥ.
+[^740]: Source: PV II 30ab. (kaścit = 'ga' źig for asmābhiḥ).
 [^741]: Sh: sarvaṃ viṣayaṃ.
 [^742]: Source: PVBh II 375cd. Cf. TR 40\*,12.
 [^743]: Ms: paricchide.
 [^744]: Sh|TR-P: parikalpanād.
 [^745]: Sh: yathā vastunaḥ.
-[^746]: Ms: nikhi-. la is missing.
+[^746]: Ms: nikhi-. (la is missing.)
 [^747]: Sh: sarvaṃpado°.
 [^748]: punaḥ punaś. Sh|TR-P: punaś.
-[^749]: Source: NBT 67,5f.: bhūtasya bhāvanā punaḥ punaś cetasi viniveśanam. bhāvanāyāḥ prakarṣo bhāvyamānārthābhāsasya jñānasya sphuṭābhatvārambhaḥ. prakarṣasya paryanto yadā sphuṭābhatvam īṣad asampūrṇaṃ bhavati…tasmāt paryantād yajjātaṃ bhāvyamānasyārthasya…: TR-P p. 150.
+[^749]: Source: NBT 67,5f.: bhūtasya bhāvanā punaḥ punaś cetasi viniveśanam. bhāvanāyāḥ prakarṣo bhāvyamānārthābhāsasya jñānasya sphuṭābhatvārambhaḥ. prakarṣasya paryanto yadā sphuṭābhatvam īṣad asampūrṇaṃ bhavati…tasmāt paryantād yajjātaṃ bhāvyamānasyārthasya…(: TR-P p. 150).
 [^750]: Sh: yathā viplavam.
 [^751]: Sh: adarsanān.
 [^752]: Source: PVin I v.30.
@@ -2394,36 +2394,36 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^777]: Sh: 'vijñānasya.
 [^778]: Source: PV II 206ab1.
 [^779]: Source: PV II 206b2cd.
-[^780]: tan. PV: tu. Tib: de.
+[^780]: tan. PV: tu. (Tib: de.)
 [^781]: skhalad vyāvṛttau. Sh: svā"lambā'vṛttau.
 [^782]: Source: PV II 207.
 [^783]: Source: PV II 206ab1.
-[^784]: Source: J 358,15 : Bühnemann 1983, p. 186.
+[^784]: Source: J 358,15 (: Bühnemann 1983, p. 186).
 [^785]: Sh: tahi for tarhi.
 [^786]: Sh: ajñānasya.
 [^787]: Source: PV III 16bc.
 [^788]: Sh: janya- for janma-.
 [^789]: Ms: tadantavartinī.
-[^790]: Cf. DhPr 68,8: Pemwieser p.155: yac ca nibandhanam bhāvanāyāḥ karuṇā bodhisattvānām, tad anyeṣāṃ saṃsārodvegaḥ. The underlined part corresponds to the text of TR.
+[^790]: Cf. DhPr 68,8(: Pemwieser p.155): yac ca nibandhanam bhāvanāyāḥ karuṇā bodhisattvānām, tad anyeṣāṃ saṃsārodvegaḥ. (The underlined part corresponds to the text of TR.)
 [^791]: Sh: spaṣṭa'tattāyogyaṃ; TR-P: spaṣṭabhāvayogyaṃ; R: sphuṭībhāvayogyaḥ.
 [^792]: Ms| Sh: -ākāra-.
 [^793]: Ms| Sh: °syopāya- for °sopāya-.
-[^794]: Cf. TSP 1060,22-1061,3 : Pemwieser p.179: prayogaḥ: yā sādaranairantaryadīrghakālaviśeṣaṇā bhāvanā, sā karatalāyamānagrāhyāvabhāsamānajñānaphalā, tadyathā kāmāturasya kāminībhāvanā. yathoktaviśeṣaṇatrayayuktā ca sarvākārasarvagatanairātmyabhāvanā kāruṇikasyeti svabhāvahetuḥ. Cf. R 1,20-24 : Pemwieser p.155: yo yaḥ sādaranirantaradīrghakālābhyāsasahitacetoguṇaḥ sa sarvaḥ sphuṭībhāvayogyaḥ, yathā yuvatyākāraḥ kāminaḥ puruṣasya, yathoktābhyāsasahitacetoguṇās cāmī caturāryasatyaviṣayā ākārā iti…= TBh 61,4-7. Cf. J 323,3-5: yad yad bhāvyate tat tad bhāvanāprakarṣaparyante sphuṭābhaṃ saṃbhavati, yathā kāmukasya kāminyākāraḥ, bhāvyante ca paramapuruṣārthinā kṣaṇikatve nairātmyādayo vastudharmā iti.
+[^794]: Cf. TSP 1060,22-1061,3 (: Pemwieser p.179): prayogaḥ: yā sādaranairantaryadīrghakālaviśeṣaṇā bhāvanā, sā karatalāyamānagrāhyāvabhāsamānajñānaphalā, tadyathā kāmāturasya kāminībhāvanā. yathoktaviśeṣaṇatrayayuktā ca sarvākārasarvagatanairātmyabhāvanā kāruṇikasyeti svabhāvahetuḥ. Cf. R 1,20-24 (: Pemwieser p.155): yo yaḥ sādaranirantaradīrghakālābhyāsasahitacetoguṇaḥ sa sarvaḥ sphuṭībhāvayogyaḥ, yathā yuvatyākāraḥ kāminaḥ puruṣasya, yathoktābhyāsasahitacetoguṇās cāmī caturāryasatyaviṣayā ākārā iti…(= TBh 61,4-7.) Cf. J 323,3-5: yad yad bhāvyate tat tad bhāvanāprakarṣaparyante sphuṭābhaṃ saṃbhavati, yathā kāmukasya kāminyākāraḥ, bhāvyante ca paramapuruṣārthinā kṣaṇikatve nairātmyādayo vastudharmā iti.
 [^795]: Sh: kāpuruṣākāraḥ sarvavedī.
 [^796]: Sh|TR-P: apakarṣitaprayukta-.
 [^797]: Ms: asmābhi.
-[^798]: Source: PVBh II v.375cd : Pemwieser p. 155. Cf. TR 37\*,24.
-[^799]: Ms: cchadmaḥ?; Sh|TR-P: brūmaḥ.
+[^798]: Source: PVBh II v.375cd (: Pemwieser p. 155). Cf. TR 37\*,24.
+[^799]: Ms: cchadmaḥ(?); Sh|TR-P: brūmaḥ.
 [^800]: Sh|TR-P: paraprayuktam for paramaprabhum.
 [^801]: Sh: sarvavidam for sarvasarvavidam.
 [^802]: Sh: svalpaviditi.
-[^803]: Ms: ninīlāvādiḥ; Sh: ninaulāva"diḥ; TR-P: ninīṣ?āv?ādiḥ sic.
+[^803]: Ms: ninīlāvādiḥ; Sh: ninaulāva"diḥ; TR-P: ninīṣ(?)āv(?)ādiḥ (sic.)
 [^804]: Sh|TR-P: āgamaśeṣam.
 [^805]: PV|TR-P: abhāvān nāsty. Ms: abhāvānāsty; Sh: abhāvānābhy.
 [^806]: Source: PV II 29.
 [^807]: Sh: samādhi.
 [^808]: Source: PV III 107cd.
-[^809]: Source: PVBh II v.598ab: TR-P p.156. PVBh: adhyakṣāt.
+[^809]: Source: PVBh II v.598ab(: TR-P p.156). PVBh: adhyakṣāt.
 [^810]: Ms: pratipadyate.
 [^811]: Sh: devābhy-.
 [^812]: Ms| Sh: tādātmyakair. TR-P: tādātmakair.
@@ -2436,9 +2436,9 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^819]: avyākulaṃ. PVBh: adhyākṣaṇaṃ; PVBh-T: 'khrugs pa med pa.
 [^820]: pravedanam. Ms| Sh: nivedane; TR-P: nivedanam. Cf. PVBh-T: rtogs pa.
 [^821]: Source: PVBh III v. 551ab.
-[^822]: Between line 9 and 10, Ms30a4-6 and Sh62,18-24 insert PVBh III v. 567cd and 549 = TR 41\*,6-8.
+[^822]: Between line 9 and 10, Ms(30a4-6) and Sh(62,18-24) insert PVBh III v. 567cd and 549 (= TR 41\*,6-8).
 [^823]: Source: PVBh III v. 552.
-[^824]: Ms| Sh: anusmṛter. TR-P: anusṛter. PVBh-Trjes 'braṅs pas.
+[^824]: Ms| Sh: anusmṛter. TR-P: anusṛter. PVBh-T(rjes 'braṅs pas).
 [^825]: Source: PVBh III v. 553.
 [^826]: Sh: tat praṇetus; TR-P: tatpraṇetus.
 [^827]: Sh: tadviṣayakajñāna-.
@@ -2451,7 +2451,7 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^834]: Ms: nirvikalpatvaṃ.
 [^835]: Sh: gamakatvāgamatvābhyām.
 [^836]: Source: PSV ad I 4ab: thun moṅ ma yin pa las tha sñad byed pa yaṅ mthoṅ ste, dper na rṅa'i sgra daṅ nas kyi myu gu źes pa bźin no. Cf. Hattori 1968 p. 179; p.25f.
-[^837]: Source: PSV ad I 4ab: 'di ltar yul ni rgyud gźan gyi yid kyi rnam par śes pa daṅ thun moṅ pa yin no. Cf. Hattori 1968 p. 179; p.25f.
+[^837]: Source: PSV ad I 4ab: 'di ltar yul ni (rgyud gźan gyi) yid kyi rnam par śes pa daṅ thun moṅ pa yin no. Cf. Hattori 1968 p. 179; p.25f.
 [^838]: Ms. fols.31-32 are missing.
 [^839]: lakṣaṇam. Missing in Ms| Sh.
 [^840]: Sh: cārambhadravyam.
@@ -2461,9 +2461,9 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^844]: Source: PS I 5cd.
 [^845]: Sh: na nirdeśyatayādhinibandhanena.
 [^846]: Sh: pratyakṣatya.
-[^847]: Source: NB I s.18 tad…-phalam.
+[^847]: Source: NB I s.18 (tad…-phalam.)
 [^848]: Cf. NB I s.4: pratyakṣaṃ kalpanāpoḍham abhrāntam.
-[^849]: Source: NB I s.19 arthapratītirūpatvāt.
+[^849]: Source: NB I s.19 (arthapratītirūpatvāt).
 [^850]: Cf. TR 1\*,24-25 above: pravṛttiprāptyaṅgatayaiva.
 [^851]: Sh: -abhiprāyānubhavāś.
 [^852]: Source: NB I s.18-19.
@@ -2474,7 +2474,7 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^857]: Ms| Sh: tasya.
 [^858]: Sh: sā for yā.
 [^859]: Source: PV III 301.
-[^860]: sādhanaṃ. PVin: pramāṇaṃ Tib: tshad ma; PV: sādhanaṃ Tib: sgrub byed.
+[^860]: sādhanaṃ. PVin: pramāṇaṃ (Tib: tshad ma); PV: sādhanaṃ (Tib: sgrub byed).
 [^861]: Source: PV III 305ab|306ab; Source: PVin I v.34.
 [^862]: Source: NB I s.20-21: arthasārūpyam asya…
 [^863]: Ms: arthapratītisiddhir; Sh: arthapratautiḥ|siddhir.
@@ -2484,7 +2484,7 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^867]: 'dhyavasyati. Ms: 'dhyavasati.
 [^868]: Source: PV III 444.
 [^869]: Sh|PVBh: uttarottaraṃ.
-[^870]: Parallel: PVBh 344,20-21: kecid āhur ālocanājñānaṃ…pūrvapūrvaṃ pramāṇam uttarottaraṃ phalam iti kramaḥ. Cf. ŚV pratyakṣasūtra v.112: asti hy ālocanājñānaṃ prathamaṃ nirvikalpakam; v.120: tataḥ paraṃ punar vastu dharmair jātyādibhir yayā. Cf. TR 44\*,25-26 below: bhaṭṭādidarśane vastumātragrāhakam ālocanājñānaṃ jātyādiviśiṣṭavastugrāhi ca.
+[^870]: Parallel: PVBh 344,20-21: (kecid āhur) ālocanājñānaṃ…pūrvapūrvaṃ pramāṇam uttarottaraṃ phalam (iti kramaḥ). Cf. ŚV pratyakṣasūtra v.112: asti hy ālocanājñānaṃ prathamaṃ nirvikalpakam; v.120: tataḥ paraṃ punar vastu dharmair jātyādibhir yayā. Cf. TR 44\*,25-26 below: bhaṭṭādidarśane vastumātragrāhakam ālocanājñānaṃ jātyādiviśiṣṭavastugrāhi ca.
 [^871]: Source: ŚV pratyakṣasūtra v.60ab.
 [^872]: Source: ŚV pratyakṣasūtra v.60cd: manaso vendriyair yoga ātmanā sarva eva vā.
 [^873]: Cf. TR 44\*,14-17 above.
@@ -2492,7 +2492,7 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^875]: Source: PV III 314cd: …na ca syāt…
 [^876]: jñā is missing in Sh.
 [^877]: antyabhedakaṃ. Sh: anyabhedakaṃ.
-[^878]: Source: PV III 311cd a: antyaṃ.
+[^878]: Source: PV III 311cd (a: antyaṃ).
 [^879]: Cf. AA 1,4,42: sādhakatamaṃ karaṇam.
 [^880]: Sh: cānyabhedakaṃ.
 [^881]: Sh: samastam.
@@ -2517,19 +2517,19 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^900]: Sh: savyapāra-.
 [^901]: Source: PS I 8cd. Parallel: PVBh 349,5.
 [^902]: Sh: tad eva sagrāhakā-.
-[^903]: Ms36a1 reads grantha 40 after the chapter title. The exact meaning is unclear to the editor.
+[^903]: Ms(36a1) reads grantha 40 after the chapter title. The exact meaning is unclear to the editor.
 [^904]: Source: NB II ss.1-2.
 [^905]: Sh: jñānasyābhidhāna-.
 [^906]: na svaparapratipattinibandhane. Ms| Sh: svaparapratipattinibandhanena.
 [^907]: Source: PVin II 1\*,1-4: rjes dpag rnam gñis te, raṅ gi don daṅ gźan gyi don no. śes pa daṅ brjod pa'i raṅ bźin yin pa'i phyir gźan daṅ gźan ma yin pa'i rtogs pa'i rgyu ma yin no.
-[^908]: Sh: vaktumr ? arthakramam sic.
+[^908]: Sh: vaktum(r ?) arthakramam (sic.)
 [^909]: Cf. PVin II 1\*,17: de ltar bden mod kyi 'on kyaṅ…
 [^910]: -vastu pratipadyamānā api. Source: PVin II 1\*,18-19: dṅos po ji lta ba bźin rtogs kyaṅ. Sh: liṅgavastuprati-.
-[^911]: Ms: pratijñādyāvavayavavādinas; Sh: pratijñā"dyadhi? ca paravādinaḥ sic.
+[^911]: Ms: pratijñādyāvavayavavādinas; Sh: pratijñā"dyadhi(?) ca paravādinaḥ (sic.)
 [^912]: Source: NB II s.3. tad anumānam in the end of this sūtra is missing in TR.
-[^913]: Source: NB II s.5. liṅgasya NB is missing in TR.
+[^913]: Source: NB II s.5. liṅgasya (NB) is missing in TR.
 [^914]: Source: NB II s.6; Source: PVin II 5\*,2-4.
-[^915]: Sh: °vyavacchedaviśeṣaṇāt. Cf. PVSV 2,8-9; PVin II 5\*,8-9 :…na ayogavyavacchedena viśeṣaṇāt.
+[^915]: Sh: °vyavacchedaviśeṣaṇāt. Cf. PVSV 2,8-9; PVin II 5\*,8-9 (:…na ayogavyavacchedena viśeṣaṇāt).
 [^916]: Ms| Sh: sāmānyaḥ.
 [^917]: A verse of the Cārvāka. Parallel: TR 52\*,25-26; 53\*,5.
 [^918]: Ms| Sh: viśiṣṭa-.
@@ -2537,41 +2537,41 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^920]: Ms: vyatirekacaḥ; Sh: vyatirekataḥ.
 [^921]: Ms| Sh: -viśeṣābhyām.
 [^922]: Source: PV IV 190-2; Source: PVin II vv.10-12.
-[^923]: Cf. PVV 428,10-12 ad PV IV 193: nanu yathā pārtha eva dhanurdhara iti viśeṣaṇasya sannidhānāt nipātasya viśeṣyāntaravyavacchedaḥ, tathā viśeṣaṇasannidhānād avadhāraṇasya caitro dhanurdhara eveti guṇāntaravyavacchedaḥ syāt.
-[^924]: Source: PVBh 588,9-12 ad PV IV 192: aprayoge niyamaviśeṣāvadhāraṇaṃ prakaraṇavivakṣāviśeṣādibhyaḥ. nanu yathā pārtha eva dhanurdhara iti viśeṣyasannidhānenā'vadhāraṇāt viśeṣyāntaraṃ vyavacchinatti, tathā viśeṣaṇasannidhāne viśeṣaṇāntaram iti prāptam.
-[^925]: Source: PV IV 193; Source: PVin II v.13. PV|PVin tatrāpy der yaṅ for sarvatra.
+[^923]: Cf. PVV 428,10-12 (ad PV IV 193): nanu yathā pārtha eva dhanurdhara iti viśeṣaṇasya sannidhānāt nipātasya viśeṣyāntaravyavacchedaḥ, tathā viśeṣaṇasannidhānād avadhāraṇasya caitro dhanurdhara eveti guṇāntaravyavacchedaḥ syāt.
+[^924]: Source: PVBh 588,9-12 (ad PV IV 192): aprayoge niyamaviśeṣāvadhāraṇaṃ prakaraṇavivakṣāviśeṣādibhyaḥ. nanu yathā pārtha eva dhanurdhara iti viśeṣyasannidhāne(nā)'vadhāraṇāt viśeṣyāntaraṃ vyavacchinatti, tathā viśeṣaṇasannidhāne viśeṣaṇāntaram iti prāptam.
+[^925]: Source: PV IV 193; Source: PVin II v.13. PV|PVin tatrāpy (der yaṅ) for sarvatra.
 [^926]: 'dhanurdharatvam. The avagraha is missing in Sh.
 [^927]: Sh: pārtho.
 [^928]: Sh: vādheyaḥ.
 [^929]: Ms| Sh: rāmādiḥ kodaṇḍa-.
 [^930]: Sh: kaccit.
-[^931]: Source: PVBh 588,22-24 ad PV IV 193: tathā yogavyavacchede 'pi yadi prakriyate kim anyo 'py asya guṇaḥ saṃvidyate| tadā sakalaguṇavyavaccheda evāvyabhicārivarjyam| caitro dhanurdhara eva na paṇḍitādiḥ| pārthavicāre 'pi yadi kim anyo 'pi…
-[^932]: Sh: marva- sic. for sarva-.
-[^933]: Parallel: PVSVT 10,13-14 bc: putrabrāhmaṇatānumā|sarvalokaprasiddhā na.
+[^931]: Source: PVBh 588,22-24 (ad PV IV 193): tathā yogavyavacchede 'pi yadi prakriyate kim anyo 'py asya guṇaḥ saṃvidyate| tadā sakalaguṇavyavaccheda evāvyabhicārivarjyam| caitro dhanurdhara eva na paṇḍitādiḥ| pārthavicāre 'pi yadi kim anyo 'pi…
+[^932]: Sh: marva- (sic.) for sarva-.
+[^933]: Parallel: PVSVT 10,13-14 (bc: putrabrāhmaṇatānumā|sarvalokaprasiddhā na).
 [^934]: Sh: -ballyāḥ.
 [^935]: ayam. Missing in Sh.
 [^936]: Sh: -kālā'pratītiḥ.
 [^937]: Sh: -vṛddhayor anumāne.
 [^938]: Sh: ballī.
 [^939]: Sh: dhvani viśeṣaḥ.
-[^940]: Sh: tathā—bhūta- sic.
+[^940]: Sh: tathā—bhūta- (sic.)
 [^941]: Ms| Sh: sā anya-.
 [^942]: Sh: -dharmā for -dharmo.
-[^943]: A provisional reading. Ms: bhūtalasyamadhyāvasthagrāhyākāra- The dot above the akṣara sya might indicate the cancellation.; Sh: bhūtalasya madhya'vastha-.
+[^943]: A provisional reading. Ms: bhūtalasyamadhyāvasthagrāhyākāra- (The dot above the akṣara sya might indicate the cancellation.); Sh: bhūtalasya madhya'vastha-.
 [^944]: Parallel: PVSVT 10,9-10.
 [^945]: Source: PV I 6; Source: PVin II v.34
 [^946]: Ms: upariṣṭāddeśaviśiṣṭavṛṣṭipūrvakatvam. The underlined words are missing in Sh.
 [^947]: Sh: pakṣadharmatve.
-[^948]: Source: PVSVT 10,15-16 a: kleśena….
+[^948]: Source: PVSVT 10,15-16 (a: kleśena…).
 [^949]: Sh: phalitatvāt.
 [^950]: Sh|PVSVT: yathā lokaprasiddhaṃ.
-[^951]: Parallel: PVSVT 10,17-18 c: lakṣyasya lakṣaṇam evaṃ syāt..
+[^951]: Parallel: PVSVT 10,17-18 (c: lakṣyasya lakṣaṇam evaṃ [syāt].).
 [^952]: Ms: pratyāsattivipradhīkarṣā-; Sh: pratyāsattidhīviprakarṣā-.
 [^953]: Cf. NB II ss.5-6.
-[^954]: Sh: eve+tya?bhyupetaṃ. sic.
+[^954]: Sh: eve[+tya?]bhyupetaṃ. (sic.)
 [^955]: Source: NB II s.5.
 [^956]: Ms: sāmāno.
-[^957]: Source: NB II s.7. Parallel: Nyāyapraveśa Tachikawa 1971, pp.140-7.
+[^957]: Source: NB II s.7. Parallel: Nyāyapraveśa (Tachikawa 1971), pp.140-7.
 [^958]: Source: PVin II 6\*,13-14. Cf. Stern 1991 p.161-162.
 [^959]: Ms| Sh: °nugamā.
 [^960]: Ms: sādhyabhāve.
@@ -2588,33 +2588,33 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^971]: Ms: parokṣortha-, Sh: parokṣo 'rtha-. Cf.NBT 92,2-3: tasmāt parokṣārthanāntarīyakatayā niścayanam eva liṅgasya parokṣārthapratipādanavyāpāraḥ.
 [^972]: Source: PS II 6ab.
 [^973]: Sh: svato for ato.
-[^974]: Source: PV I 31; Source: PVin II v.63=62.
-[^975]: Cf. NBT 91,12f.; 111,1-2; VN 1,10 trividham eva hi liṅgam apratyakṣasya siddher aṅgam; VNV 6,3-5.
+[^974]: Source: PV I 31; Source: PVin II v.63(=62).
+[^975]: Cf. NBT 91,12f.; 111,1-2; VN 1,10 (trividham eva hi liṅgam apratyakṣasya siddher aṅgam); VNV 6,3-5.
 [^976]: Source: PVin II 7\*,7-12: rjes su 'gro ba daṅ ldog pa dag las khyab pa ṅes pa daṅ ldan pa'i tshul cig sbyar bas kyaṅ don gyis go bas gñis pa rtogs par byed pa yin no źes sbyor ba bstan pa'i don du yin pa'i phyir na skyon med do. de'i phyir gcig kyaṅ sbyor bar 'gyur ba yin no. Cf. NBT 95,3-96,3; HB 7\*,10-11.
 [^977]: ca is missing in Sh.
 [^978]: Source:NBT 95,3: nanu ca sapakṣa eva sattvam ity ukte vipakse 'sattvam eveti gamyata eva | tat kimartham…
-[^979]: Cf. NB II s.5: trairūpyaṃ punar liṅgasyānumeye sattvam eva sapakṣa eva sattvam asapakṣe cāsattvam eva niścitam Cf. TR 47\*,10-11.
+[^979]: Cf. NB II s.5: trairūpyaṃ punar liṅgasyānumeye sattvam eva sapakṣa eva sattvam asapakṣe cāsattvam eva niścitam (Cf. TR 47\*,10-11).
 [^980]: Sh: janya-.
 [^981]: Source: PS II 5cd.
 [^982]: Ms| Sh: -sāmānyenātulye eva.
 [^983]: Cf. NB II s.7 = TR 50\*,10-11 above.
-[^984]: Cf. PSV Vasudhararakṣita's version Kitagawa 1965 455a17-456a1: de daṅ mthun pa kho na la yod ces ṅes par gzuṅ ba'i phyir ro; PSV Kanakavarman's version Kitagawa 1965 455b15-16: de daṅ mtshuṅs pa kho na la yod pa źes ṅes par gzuṅ ba'i phyir yin …
-[^985]: siddhe saty ārambho niyamāya. Parallel: Kātantraparibhāṣāsūtra No.62, etc. Indebted to Prof. Sh. Katsura's suggestion. Cf. Abhyankar 1967, p.77; 65; 71; 81; 106; 108.
+[^984]: Cf. PSV Vasudhararakṣita's version (Kitagawa 1965) 455a17-456a1: de daṅ mthun pa kho na la yod ces ṅes par gzuṅ ba'i phyir ro; PSV Kanakavarman's version (Kitagawa 1965) 455b15-16: de daṅ mtshuṅs pa kho na la yod pa źes ṅes par gzuṅ ba'i phyir yin …
+[^985]: siddhe saty ārambho niyamāya. Parallel: Kātantraparibhāṣāsūtra No.62, etc. (Indebted to Prof. Sh. Katsura's suggestion.) Cf. Abhyankar 1967, p.77; 65; 71; 81; 106; 108.
 [^986]: asaty evetyādigrantha. See TR 51\*,23 below.
 [^987]: Source: PS II 5cd.
-[^988]: Source: PSV ad II 5cd Vasudhararakṣita's version Kitagawa 1965 456a1-2: med pa ñid la med pa ñid yin gyi gźan la yaṅ ma yin la 'gal ba la yaṅ ma yin no; PSV Kanakavarman's version Kitagawa 1965 455b18-456b1. Cf. PVin II 6\*,24f.
+[^988]: Source: PSV (ad II 5cd) Vasudhararakṣita's version (Kitagawa 1965) 456a1-2: med pa ñid la med pa ñid yin gyi gźan la yaṅ ma yin la 'gal ba la yaṅ ma yin no; PSV Kanakavarman's version (Kitagawa 1965) 455b18-456b1. Cf. PVin II 6\*,24f.
 [^989]: Ms: tadanyatadviruddhas…
 [^990]: Source: NB II s.9: tato 'nyas tadviruddhas tadabhāvaś ceti.
 [^991]: anumeyaviparīte. Missing in Ms| Sh. Cf. PBh p.201,20f.: anumeyaviparīte ca sarvasmin…; PBh p.237,17f.: tadviparīte ca sarvasminn asad eva.
-[^992]: Ms: °ātantulye. twice
+[^992]: Ms: °ātantulye. (twice)
 [^993]: Ms: samarthasamāsasapakṣe; Sh: samarthasamāsapakṣe.
 [^994]: Sh: -vāci nañ śabda-.
 [^995]: Sh: anubhavat for anṛtavad.
-[^996]: Ms: tantulyate*bhe*?yāyaḥ san; Sh: tattulya upāyaḥ san. Cf. TR 51\*,24 above: tattulyatvena yaḥ san na bhavati so 'san…
-[^997]: Source: MBh 6,26. Indebted to Prof. K. Kataoka's suggestion. Parallel: Kātantraparibhāṣāsūtra No.67, etc. Cf. Abhyankar 1967 p.66; 71; 77; 378.
+[^996]: Ms: tantulyate(*bhe?*)yāyaḥ san; Sh: tattulya upāyaḥ san. Cf. TR 51\*,24 above: tattulyatvena yaḥ san na bhavati so 'san…
+[^997]: Source: MBh 6,26. (Indebted to Prof. K. Kataoka's suggestion.) Parallel: Kātantraparibhāṣāsūtra No.67, etc. Cf. Abhyankar 1967 p.66; 71; 77; 378.
 [^998]: Source: PVin II 8\*,1-2: …med pa ni gźi la sogs par mi 'thad pa'i phyir ro źe na.
 [^999]: Sh: -śakyabhāvā-
-[^1000]: vastu is missing in Ms| Sh. Sh: arthā?atadrūpaparāvṛttamātraprasādhanāt| sic.
+[^1000]: vastu is missing in Ms| Sh. Sh: (arthā?)atadrūpaparāvṛttamātraprasādhanāt| (sic.)
 [^1001]: Sh: liṅgabhedā-.
 [^1002]: Source: PVin II v.8.
 [^1003]: dāhapākādi. Cf. PVinT 212a6: bsreg pa la sogs pa.
@@ -2623,9 +2623,9 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1006]: Cf. PVin II 4\*,24: khyad par gźan 'dzin pas dben pas na.
 [^1007]: Ms. fol.40 is missing
 [^1008]: Ms: The 40th leaf is missing.
-[^1009]: Sh: vi?parītādiśaṅkā na kāryā| sic.
+[^1009]: Sh: (vi?)parītādiśaṅkā na kāryā| (sic.)
 [^1010]: Parallel: TR 47\*,15; 53\*,5.
-[^1011]: Source: PVBh IV v.103 p.500,1.
+[^1011]: Source: PVBh IV v.103 (p.500,1).
 [^1012]: Ms: ayogyavyavacchedena.
 [^1013]: Source: PVBh 500,2-3: kevalenāpy anvayadarśane tadviśiṣṭatvasiddhiḥ, sādṛśyenaikatvasya vivakṣitatvāt tad eveti.
 [^1014]: Ms: sāmānyaviśeṣībhavati.
@@ -2644,11 +2644,11 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1027]: Sh: niyatam.
 [^1028]: Ms: ghaṭavavyapi.
 [^1029]: Sh: -samañjasajātīyatvāt.
-[^1030]: Ms: tadariktena; Sh: tadatiriktena? sic.
+[^1030]: Ms: tadariktena; Sh: tada(ti)riktena? (sic.)
 [^1031]: Sh: artheṣū° for anyeṣū°.
 [^1032]: Source: NB II ss.13-14.
 [^1033]: Source: NB II s.18.
-[^1034]: Source: NB II s.19 …gamayet. Ms| Sh: pratyartho for saty artho.
+[^1034]: Source: NB II s.19 (…gamayet). Ms| Sh: pratyartho for saty artho.
 [^1035]: Source: NB II ss.21-22.
 [^1036]: Source: NB II s.23a+20b. Sh: tadvyavahāra- for tadavyabhicāra-.
 [^1037]: Sh: -hetu for -hetū.
@@ -2657,7 +2657,7 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1040]: Cf. DhPr 110,20-22: anena pratibandhaśabdena pratibaddhatvam āyattatvam ucyate … yaḥ svarūpeṇa kvacid āyattas tasya svabhāvas tatra pratibaddha āyatta ity arthābhedena pratibaddhasvabhāvatvam ity artha iti… Cf. PVSVT 18,14-15: …yac ca tadāyattatāṃ gṛhṇāti tad evānvayavyatirekātmikāyā vyāpter grāhakam. sādhyāyattatāyā eva vyāptirūpatvāt.
 [^1041]: Sh: kārye tvakāraṇena.
 [^1042]: Source: NB II s.22: vastutas tādātmyāt tadutpatteś ca.
-[^1043]: Source: PVSV 2,12-13 vyāptir for svabhāvapratibaddhatvam.
+[^1043]: Source: PVSV 2,12-13 (vyāptir for svabhāvapratibaddhatvam).
 [^1044]: Ms| Sh: evaṃlakṣaṇā.
 [^1045]: Sh: -vaśyaṃbhāvatvāt.
 [^1046]: Sh: sato for yato.
@@ -2672,11 +2672,11 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1055]: Sh: rasaneva.
 [^1056]: Ms| Sh: nayo for raso.
 [^1057]: ādhāraṇataḥ. Or ādhāraṇataḥ, ādhārataḥ, ādhāraṇāt, ādhāraṇād ataḥ? Ms| Sh: ādhāraṇātaḥ.
-[^1058]: rādhyati. Sh: bādhate. Ms: rādhāt? Or rādhyat?.
+[^1058]: rādhyati. Sh: bādhate. Ms: rādhāt? (Or rādhyat?).
 [^1059]: Parallel: PVBh 604,32: …iti kāryatvena kāraṇaṃ na ca gamakaḥ…
 [^1060]: PVBh: kurvatāṃ.
-[^1061]: Source: PVBh 605,3 v.488.
-[^1062]: Source: PVBh 605,4 v.489.
+[^1061]: Source: PVBh 605,3 (v.488).
+[^1062]: Source: PVBh 605,4 (v.489).
 [^1063]: Source: PVBh 605,5.
 [^1064]: Source: PVBh 69,14.
 [^1065]: Source: PVBh 69,22.
@@ -2684,10 +2684,10 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1067]: Ms| Sh: so instead of svo.
 [^1068]: Source: PV IV 202bc; Source: PVin III v.37bc.
 [^1069]: Source: PVBh 604,13: yasya ya ātmā sa gamakas tasya.
-[^1070]: Source: PVBh 605,7 v.490. Cf. PVBh p.605, footnote 2.
+[^1070]: Source: PVBh 605,7 (v.490). Cf. PVBh p.605, footnote 2.
 [^1071]: Ms: avibhāgavatayā.
-[^1072]: Source: PVBh 605,8-9 v.491.
-[^1073]: Sh: -tadu+tpattī. sic.
+[^1072]: Source: PVBh 605,8-9 (v.491).
+[^1073]: Sh: -tadu(+tpa)ttī. (sic.)
 [^1074]: Source: NB II s.24.
 [^1075]: Sh: anantatvādinā.
 [^1076]: Sh: antarbhāvitvāt.
@@ -2699,18 +2699,18 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1082]: 'sambhavāt. The *avagraha* is missing in Sh and Ms.
 [^1083]: Ms| Sh: jananayogyatā.
 [^1084]: Ms: yasmin for yan.
-[^1085]: Parallel: J 187,10-11.: yasmin vedyamāne yad avaśyaṃ vedyata eva, tasyābhinnendriyagrāhyasyānyasya vānindriyagrāhyasya vā buddhir anupalabdhiḥ. Indebted to Dr. B. Kellner's suggestion.
+[^1085]: Parallel: J 187,10-11.: yasmin vedyamāne yad avaśyaṃ vedyata eva, tasyābhinnendriyagrāhyasyānyasya vānindriyagrāhyasya vā buddhir anupalabdhiḥ. (Indebted to Dr. B. Kellner's suggestion.)
 [^1086]: anindriyagrāhyaṃ is missing in Ms. See J quoted above.
 [^1087]: Sh: °ndhakārasya.
 [^1088]: Sh: dhāma for rāma.
 [^1089]: Source:NBT 117,4: sati vastuni tasyā adṛśyānupalabdheḥ sambhavād ity… Cf. ibid. 117,14.
 [^1090]: Source: NB II s.25.
 [^1091]: pratiṣedhyasya. Sh: pratiṣedhasya.
-[^1092]: Sh: adṛṣṭa- for abhraṣṭa- twice.
+[^1092]: Sh: adṛṣṭa- for abhraṣṭa- (twice).
 [^1093]: Ms| Sh: …cānyopalabdhilakṣaṇā pratyakṣanivṛttisvabhāvānupalabdhiṣaṇā pratyakṣanivṛttisvabhāvānupalabdhir abhāvavyavahāre hetuḥ.
 [^1094]: Sh|Ms: °āsiddha-.
 [^1095]: Source: PVSV 4,24-5,1: dṛṣṭāntāsiddhicodanāpi prativyūḍhā. Source: PVin II 11\*,31-12\*,1: dpe ma grub pa rgol ba yaṅ bsal ba yin te.
-[^1096]: Source: PVSV 4,23-24: yathā gaur ayaṃ sāsnādisamudāyātmakatvāt; Source: PVin II 11\*,29-30: dper na 'di ni ba laṅ yin te, lkog śal la sogs pa 'dus pa'i bdag ñid yin pa'i phyir.
+[^1096]: Source: PVSV 4,23-24: (yathā) gaur ayaṃ sāsnādisamudāyātmakatvāt; Source: PVin II 11\*,29-30: dper na 'di ni ba laṅ yin te, lkog śal la sogs pa 'dus pa'i bdag ñid yin pa'i phyir.
 [^1097]: Ms| Sh: vairikāryādṛg.
 [^1098]: Source: NB II s.31.
 [^1099]: Source: NB II s.39.
@@ -2741,29 +2741,29 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1124]: nāma padārtho. Missing in PVBh.
 [^1125]: PVBh: virodhiliṅgāntaram.
 [^1126]: tasmād anupa°. Sh: tasyā'nupa°.
-[^1127]: Source: PVBh 231,15-23 ad PV III 87-88: abhāvena hi śītasya vahneḥ prāg upalabdhibhāk| sambandhas tena tatsiddhyā tadabhāvaḥ prasidhyati|| sa cābhāvo 'nupalabdhir eva. tenānupalabdhir evānumānasiddhā sādhayaty abhāvavyavahāram. yathā pratyakṣasiddhā yato vakṣyati: tasmād anupalambho 'yaṃ svayaṃ pratyakṣato gataḥ| iti. atrāpy anumānato gata ity avagantavyam. yadā tu romaharṣābhāvaḥ sādhyate tadāgninā śītānupalabdhiḥ, tayā kāraṇānupalabdhyā romaharṣābhāvaḥ. tatrāgnirūpeṇa sparśasyoṣṇātmana ekasāmagryadhīnatayānumānam, sa ca śītābhāvasvabhāvaḥ, tasyānumānenopalabdhir eva śītānupalabdhiḥ, tena. kāryahetukāraṇānupalabdhyor ekatra pravṛttatvān na virodhi liṅgāntaram. tasmād anupalabdhir evānumānasiddhā, abhāvaṃ gamayati. tenānumitānumānam etat.
-[^1128]: anupalabdhiḥ. Sh: anupalabdhatā; Ms: anupalabhā.
+[^1127]: Source: PVBh 231,15-23 (ad PV III 87-88): abhāvena hi śītasya vahneḥ prāg upalabdhibhāk| sambandhas tena tatsiddhyā tadabhāvaḥ prasidhyati|| sa cābhāvo 'nupalabdhir eva. tenānupalabdhir evānumānasiddhā sādhayaty abhāvavyavahāram. yathā pratyakṣasiddhā yato vakṣyati: tasmād anupalambho 'yaṃ svayaṃ pratyakṣato gataḥ| iti. atrāpy anumānato gata ity avagantavyam. yadā tu romaharṣābhāvaḥ sādhyate tadāgninā śītānupalabdhiḥ, tayā kāraṇānupalabdhyā romaharṣābhāvaḥ. tatrāgnirūpeṇa sparśasyoṣṇātmana ekasāmagryadhīnatayānumānam, sa ca śītābhāvasvabhāvaḥ, tasyānumānenopalabdhir eva śītānupalabdhiḥ, tena. kāryahetukāraṇānupalabdhyor ekatra pravṛttatvān na virodhi liṅgāntaram. tasmād anupalabdhir evānumānasiddhā, abhāvaṃ gamayati. tenānumitānumānam etat.
+[^1128]: anupalabdhiḥ. Sh: anupala(bdha)tā; Ms: anupalabhā.
 [^1129]: svasyāparasyāparā. Sh|Ms: svabhāvasyāparā. See J quoted just above.
 [^1130]: pratiṣedhyasya. Missing in Sh.
 [^1131]: Source: J 188,12-14: …anupalabdhiḥ svasyāparasyāparā, kāraṇavyāpakayoḥ svabhāvānupalabdhir eva, aparasya kāryasya vyāpyasya vāparā kāraṇānupalabdhir vyāpakānupalabdhiś cocyate…
 [^1132]: Ms| Sh: sadbhāvoktyā'parasya.
-[^1133]: Sh: siddhakenāsahasdhānād. sic.
+[^1133]: Sh: siddhakenāsahasdhānād. (sic.)
 [^1134]: Source: PV III 87-88.
 [^1135]: Sh: pratiyedha 'pi.
-[^1136]: Sh: -lakṣaṇayā"ptam. sic.
+[^1136]: Sh: -lakṣaṇayā"ptam. (sic.)
 [^1137]: Ms| Sh: sidhyati for niṣidhyate.
 [^1138]: kṣaṇikatvaṃ nīle. Ms| Sh: kṣaṇikatvanīle.
 [^1139]: Sh: vastusaṅkara.
 [^1140]: Source: ŚV abhāvapariccheda v.2ab: vastvasaṅkarasiddhiś ca tatprāmāṇyasamāśritā. Parallel: HBT 194,1; 195,8. Parallel: PVSVT 31,18: vastvasaṅkarasiddhiś cābhāvapramāṇāśritā.
 [^1141]: HB: pravṛttaṃ.
 [^1142]: Ms| Sh: ekapramāṇaṃ vyā°. See HB.
-[^1143]: Source: HB 26\*,23-27\*,1 HB S.80,29-82,1: de lta bas na tshad ma'i byed pa ni 'ga' źig la tshad ma 'jug pa de ni yoṅs su gcod ciṅ de las gźan pa ni rnam par gcod la rnam pa gsum pa gźan ni na med par sgrub par byed pa źes bya ba 'di yin no.
+[^1143]: Source: HB 26\*,23-27\*,1 (HB S.80,29-82,1: de lta bas na tshad ma'i byed pa ni 'ga' źig la tshad ma 'jug pa de ni yoṅs su gcod ciṅ de las gźan pa ni rnam par gcod la rnam pa gsum pa gźan ni na med par sgrub par byed pa źes bya ba 'di yin no.)
 [^1144]: Cf. NB III s.72: dvividho hi padārthānāṃ virodhaḥ.
 [^1145]: avikalakāraṇasya…virodhagatiḥ. Source: NB III s.73. Parallel: PVSV 5,13-14: aparyantakāraṇasya bhavato 'nyabhāve 'bhāvād virodhagatiḥ.
 [^1146]: Sh: kadācitka-.
-[^1147]: Source: PV IV 279; Source: PVin III v.52. PV d: sāpekṣadhruvabhāvavat PVin: ltos bcas daṅ ni ṅes dṅos bźin. But a manuscript of PV reads kādācitkonapekṣaṇāt sic. Cf. PV p.202, footnote.
+[^1147]: Source: PV IV 279; Source: PVin III v.52. PV d: sāpekṣadhruvabhāvavat (PVin: ltos bcas daṅ ni ṅes dṅos bźin). But a manuscript of PV reads kādācitkonapekṣaṇāt (sic.) Cf. PV p.202, footnote.
 [^1148]: Ms| Sh: anavasthitipratyuktam.
-[^1149]: Parallel: PVSVT 101,15-18; Parallel: HBT 155,24-27: …ataś cānagnito mād*sic*. yathā…
+[^1149]: Parallel: PVSVT 101,15-18; Parallel: HBT 155,24-27: …ataś cānagnito mād(*sic*.) yathā…
 [^1150]: Parallel: VNV 16, 24-25: ataś cānagnito dhūmo yadi dhūmasya sambhavaḥ|…
 [^1151]: Sh: yatastriṣvapi.
 [^1152]: Sh: hy anīndhanādi-.
@@ -2777,7 +2777,7 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1160]: Ms: nairātma-.
 [^1161]: TS|ŚV|R: tu for ca.
 [^1162]: TS: matto 'nyasyāpi; ŚV|R: matto 'nyasyātha.
-[^1163]: Sh: tad vināśāt phalaṃ na syānyasānyā? 'pi vā bhavet|| sic.
+[^1163]: Sh: tad vināśāt phalaṃ na syānyasānyā(?) 'pi vā bhavet|| (sic.)
 [^1164]: Source: ŚV ātmavāda v.32. Parallel: TS 480; Parallel: R 120,27-28.
 [^1165]: Source: ŚV ātmavāda v.33ab: iti naiva pravṛttiḥ syān na ca vedapramāṇatā.
 [^1166]: Ms| Sh: sthitaḥ.
@@ -2790,7 +2790,7 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1173]: Cf. TS492ab: ko vā vyavasthitaḥ kartā sandhatte kramavadgatim.
 [^1174]: Parallel: TS 492cd: asya dṛṣṭāv idaṃ dṛṣṭaṃ nāsyādṛṣṭau tu lakṣyate.
 [^1175]: Sh: deśādike.
-[^1176]: TS 494d: vidvi?bhede tv anibandhanam.
+[^1176]: TS 494d: vi(dvi?)bhede tv anibandhanam.
 [^1177]: Parallel: TS 494.
 [^1178]: Parallel: TSP 213,11: dvibhede tu dvayor jñātṛjñeyayor bhedaḥ.
 [^1179]: atrocyate. Cf. TS 509ab: atrocyate dvitīye hi…
@@ -2801,21 +2801,21 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1184]: Ms| Sh: niyata- for niyataṃ.
 [^1185]: Ms| Sh: bhāva- for bhāvaḥ.
 [^1186]: Sh: niyamo.
-[^1187]: Source: PV I 36=38; Source: PVin II v.60 =59.
-[^1188]: Source: PV I 37=39; Source: PVin II v.61 =60.
+[^1187]: Source: PV I 36(=38); Source: PVin II v.60 (=59).
+[^1188]: Source: PV I 37(=39); Source: PVin II v.61 (=60).
 [^1189]: Sh: kādācitke tvasambhavaḥ.
-[^1190]: Source: PV I 35=37; Source: PVin II v.59 =58.
-[^1191]: It is difficult to read the line as it would make sence at present. Sh omits asti ca and reads kaṇṭhakvaṇāmbu?kāmbuprakṣaraṇavikārā"divāritvaṃ sic.
-[^1192]: agnisvabhāvaḥ. Source: PV I 36=38a.
+[^1190]: Source: PV I 35(=37); Source: PVin II v.59 (=58).
+[^1191]: It is difficult to read the line as it would make sence at present. Sh omits asti ca and reads kaṇṭhakvaṇāmbu(?)kāmbuprakṣaraṇavikārā"divāritvaṃ (sic.)
+[^1192]: agnisvabhāvaḥ. Source: PV I 36(=38)a.
 [^1193]: Sh: ity etat kāryaviśleṣasyānvayo naiva vastutaḥ.
 [^1194]: Source: PV III 161-163ab.
 [^1195]: Ms: pratyabhicedapramāṇam; Sh: pratyeti bhedapramāṇam.
-[^1196]: undokas? Ms: undokas. Sh: uṭṭokadurvveka?s. sic.
+[^1196]: undokas? Ms: undokas. Sh: uṭṭoka(durvveka?)s. (sic.)
 [^1197]: Sh: arthaparāmarśam upadadhāti.
 [^1198]: Sh: mahitatvānyadvyāsajjyādivicāram.
 [^1199]: Ms: satvamasamatvaṃ.
-[^1200]: Source: PV I 35=37ab; Source: PVin II v.59=58ab. Cf. TR 63\*,28 above.
-[^1201]: Source: PVBh p.133,20 II v.729.
+[^1200]: Source: PV I 35(=37)ab; Source: PVin II v.59(=58)ab. Cf. TR 63\*,28 above.
+[^1201]: Source: PVBh p.133,20 (II v.729).
 [^1202]: Sh: evaṃ for ekaṃ.
 [^1203]: bhinno 'tha. Ms| Sh: na bhinno. PV Tib b: tha dad gśer ñid ji ltar yin.
 [^1204]: Sh: abhinne hy ucyate.
@@ -2824,44 +2824,44 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1207]: puṣpe bhede. Sh: svasyaiva bhede; Stern 1991: puṣpasyaiva bhede. PVin II 37\*,9: me tog tha dad pa.
 [^1208]: Ms| Sh: vanyetarayor. Cf. Stern 1991 p.163.
 [^1209]: Sh: svabhāve for prabhāve. PVin II 37\*,14: nus pa.
-[^1210]: Source: PVin II 37\*,5-16 : Stern 1991 p.163: rnam pa tha dad pa 'ba' źig ni de daṅ de ma yin pa'i rgyu mtshan yaṅ ma yin no. 'on kyaṅ raṅ bźin gźan yaṅ yin te, bcos ma daṅ bcos ma ma yin pa'i nor bu daṅ mu tig daṅ byi ru la sogs pa bźin no. kha cig tu ni me tog tha dad pa ste, sṅon po daṅ cig śos kyi me tog can gyi śur pa ka bźin no. kha cig tu ni 'bras bu ste, 'bras bu med pa daṅ cig śos kyi kar go ta bźin no. kha cig tu ni ro las te, nags daṅ cig śos kyi rgyal mo ga gon bźin no. kha cig tu ni nus pa ste, reg pa daṅ myaṅs pas 'khru ba'i a ru ra bźin no. de'i phyir śin tu rnam par phye ba'i 'bras bu ni rgyu la 'khrul ba med do.
+[^1210]: Source: PVin II 37\*,5-16 (: Stern 1991 p.163): rnam pa tha dad pa 'ba' źig ni de daṅ de ma yin pa'i rgyu mtshan yaṅ ma yin no. 'on kyaṅ raṅ bźin gźan yaṅ yin te, bcos ma daṅ bcos ma ma yin pa'i nor bu daṅ mu tig daṅ byi ru la sogs pa bźin no. kha cig tu ni me tog tha dad pa ste, sṅon po daṅ cig śos kyi me tog can gyi śur pa ka bźin no. kha cig tu ni 'bras bu ste, 'bras bu med pa daṅ cig śos kyi kar go ta bźin no. kha cig tu ni ro las te, nags daṅ cig śos kyi rgyal mo ga gon bźin no. kha cig tu ni nus pa ste, reg pa daṅ myaṅs pas 'khru ba'i a ru ra bźin no. de'i phyir śin tu rnam par phye ba'i 'bras bu ni rgyu la 'khrul ba med do.
 [^1211]: Ms| Sh: taddhetor. Sh: bhinnā 'rthasambhavaḥ.
-[^1212]: Source: PV I 38=40; Source: PVin II v.62=61.
-[^1213]: Sh: na dṛvṛ?ṣṭer api tu yogyatāyāḥ. sic.
+[^1212]: Source: PV I 38(=40); Source: PVin II v.62(=61).
+[^1213]: Sh: na dṛ(vṛ?)ṣṭer api tu yogyatāyāḥ. (sic.)
 [^1214]: Sh: svabhāvo 'rthavarṇitaḥ.
 [^1215]: Source: PV I 7; Source: PVin III v.64.
-[^1216]: Source: PV I 8 d: pratibandhasya sambhavāt.
+[^1216]: Source: PV I 8 (d: pratibandhasya sambhavāt).
 [^1217]: Ms: sa kāryotpādo yogyatākhyaḥ; Sh: sa kāryotpādo yogyatāyāḥ.
 [^1218]: Sh: bhāratasyānubandhino for tāratamyānubandhino.
 [^1219]: tāratamyam atrāntare. Sh: tāvat| tasya matāntare.
 [^1220]: Sh: hetṛnā tu samagreṇa.
-[^1221]: Source: PV I 11=13.
-[^1222]: Source: PVSV 8,19-20: yathā dehendriyabuddhibhyo rāgādyanumānam| ātmātmīyābhiniveśapūrvakā hi rāgādayo… Cf. Iwata 1989 p.14f. PVin III
-[^1223]: Source: PVSV 8,21-23. Cf. Iwata 1989 p.14f. PVin III
+[^1221]: Source: PV I 11(=13).
+[^1222]: Source: PVSV 8,19-20: yathā dehendriyabuddhibhyo rāgādyanumānam| ātmātmīyābhiniveśapūrvakā hi rāgādayo… Cf. Iwata 1989 p.14f. (PVin III)
+[^1223]: Source: PVSV 8,21-23. Cf. Iwata 1989 p.14f. (PVin III)
 [^1224]: Ms: vyatirekapradarśyate.
 [^1225]: tad is missing in Ms.
-[^1226]: Source: PV I 14=16; Source: PVin II v.67=66.
-[^1227]: Source: PVSV 10,5-6: nāntarīyakam…'darśane 'pi. anumāpayati for anumāpayet.
+[^1226]: Source: PV I 14(=16); Source: PVin II v.67(=66).
+[^1227]: Source: PVSV 10,5-6: nāntarīyakam…'darśane 'pi. (anumāpayati for anumāpayet.)
 [^1228]: Ms| Sh: vipakṣe dṛṣṭimātreṇa.
-[^1229]: Source: PV I 12=14.
+[^1229]: Source: PV I 12(=14).
 [^1230]: Cf. PVSV 9,3-4: …vaktukāmatāsāmānyahetutvat.
 [^1231]: kadācid rāgasya is missing in Sh.
 [^1232]: Cf. PVSVT 51,23: oṣṭhayoś calanaṃ spando…
 [^1233]: Source: PVSV 10,15-16: na hi bahulaṃ pakvadarśane 'pi sthālyantargamanamātreṇa pākaḥ sidhyati.
-[^1234]: Source: PV I 13=15.
+[^1234]: Source: PV I 13(=15).
 [^1235]: Sh: tathā arthaviśeṣaṃ…
-[^1236]: sūcayatīti. Ms: sūcayatī; Sh: sūcayartoto? sic.
-[^1237]: Sh: munitvānāvabhāsinam arthaṃ sūcayartoto? buddhirūpavāgviji?jñāsyo. sic.
+[^1236]: sūcayatīti. Ms: sūcayatī; Sh: sūcayarto(to?) (sic.)
+[^1237]: Sh: munitvānāvabhāsinam arthaṃ sūcayarto(to?) buddhirūpavāgvi(ji?)jñāsyo. (sic.)
 [^1238]: PVSV: pratipattir for pratītir.
-[^1239]: Source: PVSV 113,25-114,2: arthaviśeṣa-…-siddheḥ pratipattir for pratītir.
+[^1239]: Source: PVSV 113,25-114,2: arthaviśeṣa-…-siddheḥ (pratipattir for pratītir).
 [^1240]: Ms| Sh: saṅketaḥ.
 [^1241]: Sh: janakasyeva prayoga-.
-[^1242]: Source: PVSV 71,2-4: sarva eva… vyavasthāpyante Cf. Iwata 1993 S.181f. PVin III
+[^1242]: Source: PVSV 71,2-4: sarva eva… vyavasthāpyante Cf. Iwata 1993 S.181f. (PVin III)
 [^1243]: vyañgya is missing in Sh.
 [^1244]: Cf. PVSV 24,16-17: pratijñārthaikadeśo hetuḥ syāt.
 [^1245]: Sh: pratijñārthaikadeśena parihāryā upohavādena.
-[^1246]: Sh: -buddhir aho! pramāṇād anubhūyate sic.
-[^1247]: Sh: -kṣaśra?yā'viruddhaṃ tatsambaddhamṛ. sic.
+[^1246]: Sh: -buddhir aho! pramāṇād anubhūyate (sic.)
+[^1247]: Sh: -kṣa(śra?)yā'viruddhaṃ tatsambaddhamṛ. (sic.)
 [^1248]: Ms. fol s.53-57 are missing.
 [^1249]: Sh: tat for sat.
 [^1250]: Ms| Sh: prayatnāntarīyakatvena.
@@ -2874,10 +2874,10 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1257]: Ms: pāratantrya hi.
 [^1258]: Source: SP v.1.
 [^1259]: Sh: sāṃvṛtaṃ.
-[^1260]: Ms: rūpaśleṣyo?.
+[^1260]: Ms: rūpaśleṣyo(?).
 [^1261]: Source: SP v.2.
 [^1262]: Sh: artha for atha.
-[^1263]: Ms: stu|starhi?; Sh: staḥ tarhi.
+[^1263]: Ms: stu|starhi(?); Sh: staḥ tarhi.
 [^1264]: saṃśleṣāyāstāṃ. ṃ is missing in Ms| Sh.
 [^1265]: Sh: 'vāstavaḥ.
 [^1266]: saṃś. Ms: saś; Sh: yaś.
@@ -2885,11 +2885,11 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1268]: The last leaf with numbering in Ms ends here. However, there are two unnumbered leaves, which are indirectly continued from above. They are named X and Y in the present work. Cf. 1.3.5.2 above.
 [^1269]: Source: SP v.3.
 [^1270]: The folio Ya begins.
-[^1271]: Cf. SPTP23b3;D19a2: lug 'thab pa gñis.
+[^1271]: Cf. SPT(P23b3;D19a2): lug 'thab pa gñis.
 [^1272]: Sh: tatsaṃyogaś.
 [^1273]: Source: SPV 278,2-7: 'di lta ste 'ga' źig gi las kyis skyes pa daṅ gñis ka'i las kyis skyes pa ni sbyor bar 'dod do. sogs pa smos pas ni sbyor ba yaṅ sbyor ba can du 'gyur bar bsdus te. 'di ltar de ni sbyor ba las skyes par yaṅ 'dod do. sbyor ba skyed pa'i phyir sbyor ba can ma yin gyi, 'o na ci źe na, 'jog par byed do źe na yaṅ de mi ruṅ ste. gnas par byed pa 'aṅ rab tu brjod.
 [^1274]: Sh: 'bhinnābhinna-.
-[^1275]: VR: ñca ye yogyam ayogyaś cāpi jāyate sic.
+[^1275]: VR: ñca ye yogyam ayogyaś cāpi jāyate (sic.)
 [^1276]: VR: tadvikalpa-.
 [^1277]: Sh: vibhāgayogyagatibhiḥ; VR:vibhāgayogajātibhiḥ.
 [^1278]: VR: satyepi for satsv api.
@@ -2919,8 +2919,8 @@ tad evaṃ bāhye 'rthe svasaṃvedanena pratyakṣeṇa buddhyanubhave yathāsv
 [^1302]: Sh: sthiraiksva-.
 [^1303]: Source: SPV 279,18: brtan pa gcig pu'i ṅo bo ni sbyor ba la sogs pa'i 'brel pa ma yin pas …
 [^1304]: Ms: apekṣādisaṃyogaḥ; Sh: apekṣādisaṃyoga-.
-[^1305]: Ms: adhakṛtya The vowel sign i is unclear.
-[^1306]: Ms: bhāvābhāva nayatāv?.
+[^1305]: Ms: adhakṛtya (The vowel sign i is unclear).
+[^1306]: Ms: bhāvābhāva nayatāv(?).
 [^1307]: Sh: tatra for tan na.
 [^1308]: Source: PV III 475cd-476abc.
 [^1309]: sambandhasya. Source: PV III 476c1.

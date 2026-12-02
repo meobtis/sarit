@@ -13,7 +13,7 @@ transliteration:
   to: IAST
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 author: Bhoja
-source_edition: 'पण्डितकेदारनाथशर्मणा and वासुदेवशर्मणा (ed.). सरस्वतीकण्ठाभरणम्. मुम्बय्याम्: पाण्डुरङ्ग जावजी, ख्रिस्ताब्दाः १९३४ (काव्यमाला ९४)'
+source_edition: 'paṇḍitakedāranāthaśarmaṇā and vāsudevaśarmaṇā (ed.). sarasvatīkaṇṭhābharaṇam. mumbayyām: pāṇḍuraṅga jāvajī, khristābdāḥ 1934 (kāvyamālā 94)'
 contributors:
 - 'prepared for SARIT by: Andrew Ollett'
 - 'data entry by: SWIFT Information Technologies, Mumbai'
@@ -1809,7 +1809,7 @@ pituḥ padaṃ madhyamamutpatantī kāñcīguṇasthānamaninditayāḥ || 132 
 
 atrātmanā padaṃ śabdaguṇamiti pituḥ padaṃ madhyamamiti cākāśaviṣayā kāñcīguṇasthānaṃ nitambaviṣayamiti sarvaprasiddherjhaṭityeva pratītiṃ karotīti kliṣṭasyāsya guṇatvam ||
 
-arthapratītikṛditi | ihāpi tadeva dūṣaṇatābījaṃ jhaṭiti pratītijanane sati samādhīyate | samādhānopāyaśca padāntarasaṃnidhānamatiprasiddhiḥ prakaraṇaṃ vā | tathā hi—prakṛtodāhaṟaṇe uttarārdhe harirityabhidhānādātmanaḥ padamiti hareḥ padamiti saṃpannam, asya ca sāmānyaśabdatvādākāśaviṣayā pratītiryadyapi jhaṭiti notpattumarhati, tathāpi śabdaguṇamiti viśeṣaṇena padārthāntarādyavacchidya vivakṣitābhimukhī pratītirupajanyate | pituḥ padamiti | yadyapi padamiti sāmānyaṃ tathāpyākāśasyaiva madhyamacaraṇavinyāsasthānatvena prasiddherna tathocitapratītivyavadhānam | kāñcīguṇasthānamiti | caraṇādārabhya varṇanākrame nitamba eva kāñcīniveśanasyocitatvānna pratītivyavadhānam | tadidamudāharaṇatrayaprayojanamudāharaṇāderaneko'tra vākyārtho gaveṣaṇīyaḥ |
+arthapratītikṛditi | ihāpi tadeva dūṣaṇatābījaṃ jhaṭiti pratītijanane sati samādhīyate | samādhānopāyaśca padāntarasaṃnidhānamatiprasiddhiḥ prakaraṇaṃ vā | tathā hi—prakṛtodāharaṇe uttarārdhe harirityabhidhānādātmanaḥ padamiti hareḥ padamiti saṃpannam, asya ca sāmānyaśabdatvādākāśaviṣayā pratītiryadyapi jhaṭiti notpattumarhati, tathāpi śabdaguṇamiti viśeṣaṇena padārthāntarādyavacchidya vivakṣitābhimukhī pratītirupajanyate | pituḥ padamiti | yadyapi padamiti sāmānyaṃ tathāpyākāśasyaiva madhyamacaraṇavinyāsasthānatvena prasiddherna tathocitapratītivyavadhānam | kāñcīguṇasthānamiti | caraṇādārabhya varṇanākrame nitamba eva kāñcīniveśanasyocitatvānna pratītivyavadhānam | tadidamudāharaṇatrayaprayojanamudāharaṇāderaneko'tra vākyārtho gaveṣaṇīyaḥ |
 
 kathaṃ tarhi sarvaprasiddheriti bravīti | itthaṃ śabdaguṇaśabdasya bahuvrīhitvādavaśyaṃ viśeṣaparyavasānāya prasiddhiranusaraṇīyā | avaśyaṃ na varṇanakrame'pi kāñcīguṇasthānamaninditāyā ityatra kāñcīguṇasthānaśabdasya nitambaviśeṣaparyavasānārthaṃ kavīnāmaucityaprasiddhiraṅgīkartavyeti | nanu cātmanaḥ padaṃ śabdaguṇatvamityatra prasādaḥ kasmānna bhavati | evamāha na bhavatīti | udāharaṇasyādūṣaṇatvātsāmānyaśabdasya viśeṣaparyavasānam, anyacca samabhivyāhṛtapadārthasaṃsargarūpe vākyārthe svacchasalila ivābhimataviśeṣapratibimbanamityupādhidvayasya saṃkarācca ||
 
@@ -4532,7 +4532,7 @@ avyapeto yathā—
 ‘ghanaṃ vidāryārjunabāṇapūgaṃ ghanaṃ vidāryārjunabāṇapūgam |  
 sasāra bāṇo'yugalocanasya sasārabāṇo'yugalocanasya || 147 ||’
 
-vidārī kandabhedaḥ, arjunaḥ kakubhaḥ, bāṇo gulmaviśeṣaḥ, pūgo guvākaḥ | vṛkṣadvandvatvātpākṣika ekavadbhāvaḥ | arjunaḥ pārthastasya bāṇapūgaṃ śaṟasamūhastaṃ vidārya bhittvā | ayugalocanastrinetraḥ kirātasvarūpadharastasya sasāra gataḥ sārabāṇa utkṛṣṭaśabdastena sahito'yugadvitīyaḥ, alocanasya durjñānasya ||
+vidārī kandabhedaḥ, arjunaḥ kakubhaḥ, bāṇo gulmaviśeṣaḥ, pūgo guvākaḥ | vṛkṣadvandvatvātpākṣika ekavadbhāvaḥ | arjunaḥ pārthastasya bāṇapūgaṃ śarasamūhastaṃ vidārya bhittvā | ayugalocanastrinetraḥ kirātasvarūpadharastasya sasāra gataḥ sārabāṇa utkṛṣṭaśabdastena sahito'yugadvitīyaḥ, alocanasya durjñānasya ||
 
 vyapetāvyapeto yathā—
 
@@ -5858,7 +5858,7 @@ atra—
 ‘karṇikāyāṃ nyasedekaṃ dve dve dikṣu vidikṣu ca |  
 praveśanirgamau dikṣu kuryādaṣṭadalāmbuje || 285 ||
 
-yā śritetyādikamudāharaṇaṃ prāgeva (pa0 1 ślo0 170) vyākhyātam | ataḥ paraṃ hāriharivyākhyā | sāpyatraiva likhyate | tadyathā—yā devī pavitratvenāśritā anīcayā tuṅgyā budhdyā māyāyāmasyāvidyāvistārasyāyāsaṃ glāniṃ vicchedaṃ yācanīyā prārthanīyā yato yātanaṃ narakānubhavanīyaṃ duḥkhaṃ chinatti śriyāpi stuteti || asya nyāsamāha—karṇikāyāmiti | ādyo yāvarṇaḥ karṇikāyāṃ śriteti pāveti krameṇa dvikaṃ dvikamaṣṭapatreṣu | yāśritā śriyetyādau digdaleṣu praveśanirgamau ||
+yā śritetyādikamudāharaṇaṃ prāgeva (pa° 1 ślo° 170) vyākhyātam | ataḥ paraṃ hāriharivyākhyā | sāpyatraiva likhyate | tadyathā—yā devī pavitratvenāśritā anīcayā tuṅgyā budhdyā māyāyāmasyāvidyāvistārasyāyāsaṃ glāniṃ vicchedaṃ yācanīyā prārthanīyā yato yātanaṃ narakānubhavanīyaṃ duḥkhaṃ chinatti śriyāpi stuteti || asya nyāsamāha—karṇikāyāmiti | ādyo yāvarṇaḥ karṇikāyāṃ śriteti pāveti krameṇa dvikaṃ dvikamaṣṭapatreṣu | yāśritā śriyetyādau digdaleṣu praveśanirgamau ||
 
 dvitīyamaṣṭadalaṃ yathā—
 
@@ -11386,9 +11386,7 @@ viśvaṃ sakṣyati vakṣyati kṣitimapāmīśiṣyate'śiṣyate[^225] nāga
 
 atrānayoktibhaṅgyā brahmādyastamaye'pyanastamitasya bhagavato maheśvarasya prabhāvo varṇyate, tatra ca ‘yadīyāṃ lipiṃ kvāpi kvāpi gaṇmāḥ paṭhanti padaśo nātiprasiddhākṣarām’ ityanenaiva vākye'sminnākāṅkṣotthāpyate | sā ca ‘viśvaṃ srakṣyati’ ityasminnīdṛśī—brahmāṇāṃ[^226] caturyugasahasrānte dinamekamiti mānenaiṣa varṣaśatajīvī viśvaṃ srakṣyati brahmeti jñāpyate, kapālaṃ cāsya bhagavato bhūṣaṇaṃ bhaviṣyati[^227] | ‘vakṣyati kṣitim’ ityasminnīdṛśī—brahmāṇāmayaṃ[^228] (?) varṣaśatenaikaṃ dinamiti mānenaiṣa puruṣāyuṣajīvī kṣitiṃ vakṣyati viṣṇuriti jñāpyate, kapālaṃ cāsya bhagavato bhūṣā bhaviṣyatīti | evam ‘apāmīśiṣyate—’ ityādiṣu varuṇakāmayamendraviṣayatvena yojanīyam | seyamanekaprakāreṇa brahmādīnāṃ sākṣādanabhidhānena sākāṅkṣoktibhaṅgi ||
 
-śāntyā ityādi | jagatāṃ patyurharasya kapāladāma lalāṭamālā vo yuṣmākaṃ śāntyai śamāyāstu | pañcavakratayā kapālānāṃ mālā | yadīyāṃ lipiṃ yatsaṃbandhinīmakṣarālīṃ gaṇā nandyādayaḥ kvāpi padaśaḥ padakrameṇa paṭhanti vācayanti | kīdṛśīm | nātiprasiddhavarṇām | ata eva kvācitkaḥ pāṭhaḥ | pāṭhaviṣayamāha—ayaṃ śivo viśvaṃ jagat srakṣyati nirmāsyati | kṣitiṃ bhūmiṃ kkṣyati dhārayiṣyati | apāmīśiṣyate jaleṣvaiśvaryaṃ lapsyate | nāgaiḥ sarpairaśiṣyate bhokṣyate | ayaṃ rāgiṣu viṣayāsakteṣu raṃsyate krīḍiṣyati | jagadayamatsyasi bhakṣiṣyati | dyāṃ svargaṃ nirvekṣyatyupabhokṣyati | iti | srakṣyatīti ‘sṛja visarge’ lṛṭū | ‘sṛjidṛśorjhalyamakiti’ 6|1|
-
-58’ ityam | vakṣyatīti ‘vaha prāpaṇe’ lṛṭ | ‘ṣaḍhoḥ kaḥ si 8|2|41’ iti katvam | īśiṣyata iti ‘īśa aiśvarye’ lṛṭ | aśiṣyata iti ‘aśa bhojane’ lṛṭi karmaṇi | raṃsyata iti ‘ramu krīḍāyām’ lṛṭ | atsyatīti ‘ada bhakṣaṇe’ lṛṭ | nirvekṣyatīti nipūrvāt viśerlṛṭ | astasamaye vināśe | brahmaṇā karaṇenedṛśī ākāṅkṣa | caturṇāṃ yugānāmekasahasreṇa brahmaṇa ekaṃ dinam | anenaiva krameṇāhorātrādikam | īdṛśyākāṅkṣā | śatasaṃkhyabrahmāpavargāntaramekaṃ dinaṃ vaiṣṇavam | anenaiva krameṇāhorātrādikam | puruṣāyuṣeti acaturādau nipātitam | apāmīśiṣyata iti varuṇādayo jñeyāḥ | atra brahmādīnāṃ sākṣādabhidhānābhāvāt sākāṅkṣatā ||
+śāntyā ityādi | jagatāṃ patyurharasya kapāladāma lalāṭamālā vo yuṣmākaṃ śāntyai śamāyāstu | pañcavakratayā kapālānāṃ mālā | yadīyāṃ lipiṃ yatsaṃbandhinīmakṣarālīṃ gaṇā nandyādayaḥ kvāpi padaśaḥ padakrameṇa paṭhanti vācayanti | kīdṛśīm | nātiprasiddhavarṇām | ata eva kvācitkaḥ pāṭhaḥ | pāṭhaviṣayamāha—ayaṃ śivo viśvaṃ jagat srakṣyati nirmāsyati | kṣitiṃ bhūmiṃ kkṣyati dhārayiṣyati | apāmīśiṣyate jaleṣvaiśvaryaṃ lapsyate | nāgaiḥ sarpairaśiṣyate bhokṣyate | ayaṃ rāgiṣu viṣayāsakteṣu raṃsyate krīḍiṣyati | jagadayamatsyasi bhakṣiṣyati | dyāṃ svargaṃ nirvekṣyatyupabhokṣyati | iti | srakṣyatīti ‘sṛja visarge’ lṛṭū | ‘sṛjidṛśorjhalyamakiti’ 6|1| 58’ ityam | vakṣyatīti ‘vaha prāpaṇe’ lṛṭ | ‘ṣaḍhoḥ kaḥ si 8|2|41’ iti katvam | īśiṣyata iti ‘īśa aiśvarye’ lṛṭ | aśiṣyata iti ‘aśa bhojane’ lṛṭi karmaṇi | raṃsyata iti ‘ramu krīḍāyām’ lṛṭ | atsyatīti ‘ada bhakṣaṇe’ lṛṭ | nirvekṣyatīti nipūrvāt viśerlṛṭ | astasamaye vināśe | brahmaṇā karaṇenedṛśī ākāṅkṣa | caturṇāṃ yugānāmekasahasreṇa brahmaṇa ekaṃ dinam | anenaiva krameṇāhorātrādikam | īdṛśyākāṅkṣā | śatasaṃkhyabrahmāpavargāntaramekaṃ dinaṃ vaiṣṇavam | anenaiva krameṇāhorātrādikam | puruṣāyuṣeti acaturādau nipātitam | apāmīśiṣyata iti varuṇādayo jñeyāḥ | atra brahmādīnāṃ sākṣādabhidhānābhāvāt sākāṅkṣatā ||
 
 avasaro nirākāṅkṣo yathā—
 

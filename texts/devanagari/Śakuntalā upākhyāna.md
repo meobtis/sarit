@@ -7,7 +7,7 @@ sarit_id: nivajakavi-sakuntala-upakhyana
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/nivajakavi-sakuntala-upakhyana.xml
 script: deva
 author: Nivāja Kavi
-source_edition: 'Nivāja Kavi, Śakuntalā upākhyāna. 1st ed.. Lakhanaū: Navalakiśora, 1895. doi: http://digi.ub.uni-heidelberg.de/diglit/nivajakavi1895.'
+source_edition: 'Nivāja Kavi, Śakuntalā upākhyāna. 1st ed. Lakhanaū: Navalakiśora, 1895. doi: http://digi.ub.uni-heidelberg.de/diglit/nivajakavi1895.'
 contributors:
 - 'The text were scanned and OCRed at Heidelberg University with the software SanskritOCR Version 1.0.1.0 [+S] by: Fachinformationsdienst Asien at Heidelberg University'
 - 'Rough corrections of the OCRed texts by: Fachinformationsdienst Asien at Heidelberg University'

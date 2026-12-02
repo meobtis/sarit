@@ -3,7 +3,8 @@
 Only characters of the Devanāgarī block are transliterated, so Markdown syntax, Latin text (such as
 German or English notes), editorial marks and numbers outside Devanāgarī are left as they are.
 The dandas ``।`` and ``॥`` are written ``|`` and ``||``, the convention of GRETIL and DSBC; Aksharamukha
-would render them as ``.`` and ``..``.
+would render them as ``.`` and ``..``. Errors of typing that would spoil the transliteration are mended here
+only; the Devanāgarī files keep the source's spelling.
 """
 
 from __future__ import annotations
@@ -33,12 +34,23 @@ def tool_version() -> str:
     return f"Aksharamukha {metadata.version('aksharamukha')}"
 
 
+# The abbreviation sign is often typed as the Devanāgarī digit zero: "प्र० वा०". A zero beside a letter, and not
+# part of a number, is that sign.
+LETTERS = "\u0900-\u0963\u0971-\u097F"
+ZERO_SIGN = re.compile(rf"(?<=[{LETTERS}])०(?![०-९])|(?<![०-९])०(?=[{LETTERS}])")
+# A virāma typed next to a vowel sign ("ु्", "्ु") is an error of the source: Aksharamukha would write "_" or "ŭ".
+STRAY_VIRAMA = re.compile("(?<=[\u093E-\u094C\u0962\u0963])\u094D+|\u094D+(?=[\u093E-\u094C\u0962\u0963])")
+# Rows of a Markdown table, where the bar separates cells.
+TABLE_ROW = re.compile(r"(?m)^(?:> |- |  )*\|.*\|[ \t]*$")
+
 # The nukta is a typing artefact in Sanskrit texts: "गौड़" is gauḍa, "गाढ़" gāḍha, "स्फ़ुट" sphuṭa (Aksharamukha would
 # read the last as "sfuṭa"). The precomposed letters U+0958 to U+095F are replaced by their base letter, and any
 # remaining nukta (U+093C) is removed.
 NUKTA = {
     "\u0958": "\u0915", "\u0959": "\u0916", "\u095A": "\u0917", "\u095B": "\u091C",
     "\u095C": "\u0921", "\u095D": "\u0922", "\u095E": "\u092B", "\u095F": "\u092F",
+    # NFC composes these three letters with the nukta.
+    "\u0929": "\u0928", "\u0931": "\u0930", "\u0934": "\u0933",
 }
 NUKTA_RE = re.compile("[" + "".join(NUKTA) + "\u093C]")
 
@@ -47,8 +59,12 @@ def devanagari_to_iast(text: str) -> str:
     """Transliterate the Devanāgarī in ``text`` to IAST, leaving everything else unchanged."""
     # Dandas as in GRETIL and DSBC (Aksharamukha writes "." and ".."), and the abbreviation sign ॰ as the
     # degree sign that SARIT's own Latin-script texts use ("naimitta°").
+    # In a table the bars of the dandas are escaped, so that they do not divide a cell.
+    text = TABLE_ROW.sub(lambda m: m.group(0).replace("।", "\\|").replace("॥", "\\|\\|"), text)
     text = text.replace("।", "|").replace("॥", "||").replace("॰", "°")
+    text = ZERO_SIGN.sub("°", text)
     text = NUKTA_RE.sub(lambda m: NUKTA.get(m.group(0), ""), text)
+    text = STRAY_VIRAMA.sub("", text)
     found = list(RUN.finditer(text))
     runs: List[str] = [m.group(0) for m in found]
     # A vowel sign or virāma that markup separates from its consonant ("क⟨ा⟩") is transliterated with a
@@ -71,7 +87,8 @@ def devanagari_to_iast(text: str) -> str:
             if BETWEEN.fullmatch(between):
                 out[i - 1] = out[i - 1][:-1]
     it = iter(out)
-    return RUN.sub(lambda _m: next(it), text)
+    # Aksharamukha writes ळ as "l̤" (IAST writes ḷ) and puts a zero-width space after some accents.
+    return RUN.sub(lambda _m: next(it).replace("l\u0324", "\u1E37").replace("\u200b", ""), text)
 
 
 def capitalise(text: str) -> str:

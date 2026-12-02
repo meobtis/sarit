@@ -7,7 +7,7 @@ XML to Markdown, with an IAST version of every Sanskrit text in Devanāgarī. Th
 
 This repository is **complete**: it has every text in SARIT, not only the Buddhist ones. Each text says whether it is
 Buddhist in its front matter (`buddhist: true` or `false`), so that a website or a tool can choose what to show.
-MEOBTIS lists only the 24 Buddhist texts. See [texts/CATALOG.md](texts/CATALOG.md) for the full list. The texts are
+Of the 24 Buddhist texts, MEOBTIS lists 23: it leaves out the SARIT *Buddhacarita* (see below). See [texts/CATALOG.md](texts/CATALOG.md) for the full list. The texts are
 converted from SARIT-corpus commit [`1eac9ee0b0`](https://github.com/sarit/SARIT-corpus/tree/1eac9ee0b055c8d11147edac4a75c76008ccc363).
 
 | Category | Buddhist | Texts | Examples |
@@ -57,6 +57,7 @@ texts/
 ├── devanagari/         texts in Devanāgarī (41)
 └── romanized/          texts in IAST: 42 as edited, and 31 transliterated from the Devanāgarī texts
 data/manifest.json      the texts converted: SARIT file, title, category, buddhist, language
+data/word-boundaries.json  places where a break typed without spaces stands between two words
 src/sarit/              the converter (Python, run with uv); readable.py holds the layout rules shared with
                         the other MEOBTIS source repositories
 ```
@@ -87,7 +88,7 @@ with the same file name (31 in all). They are **machine transliterations** of th
 file says so in its front matter:
 
 ```yaml
-sarit_id: jitari-jatinirakrti-iast        # the Devanāgarī text's id, with -iast
+sarit_id: tarkabhasa-iast                  # the Devanāgarī text's id, with -iast
 script: iast
 transliterated_from: texts/devanagari/Tarkabhāṣā.md
 transliteration:
@@ -96,13 +97,18 @@ transliteration:
   to: IAST
 ```
 
-Only Devanāgarī characters are transliterated. Markdown, editorial marks, Latin digits and Latin text (for example the
+Only Devanāgarī characters are transliterated (and `author` and `source_edition` in the front matter). Markdown, editorial marks, Latin digits and Latin text (for example the
 German or English notes) are unchanged, and the structure of the file stays the same, line for line (a number that would
 open a Markdown list once in Latin digits is escaped). A vowel sign that an editorial mark separates from its consonant is
-written as the vowel (`क⟨ा⟩` is *k⟨ā⟩*). Three conventions:
-the dandas `।` and `॥` are written `|` and `||` (as in GRETIL and DSBC; Aksharamukha's own output would be `.` and `..`); the
-abbreviation sign `॰` is written `°` (as in SARIT's own IAST texts); and a nukta is dropped, because in Sanskrit texts it is a
-typing artefact (`गौड़` is *gauḍa*, `गाढ़` *gāḍha*).
+written as the vowel (`क⟨ा⟩` is *k⟨ā⟩*). The conventions:
+
+- the dandas `।` and `॥` are written `|` and `||` (as in GRETIL and DSBC; Aksharamukha's own output would be `.` and `..`),
+  and `\|` inside a table;
+- the abbreviation sign is written `°` (as in SARIT's own IAST texts), whether the source types `॰` or the digit zero
+  beside a letter (`प्र०`);
+- `ळ` is written *ḷ*;
+- typing errors of the source are mended in the IAST only: a nukta is dropped (`गौड़` is *gauḍa*, `गाढ़` *gāḍha*), and so is a
+  virāma typed next to a vowel sign.
 
 **Not transliterated:** the 10 Devanāgarī texts that are not in Sanskrit, because a mechanical IAST would misrepresent
 them: *Jīvanacaritra*, *Śrīśivavivāhakavitāvalī*, *Rāmāśvamedha bhāṣā*, *Aparokṣānubhūti with Jñānadāsa's commentary*, *Rāmāyaṇasaṭīka*, *Bhāratībhūṣaṇa*, *Rāgabinoda*, *Śakuntalā upākhyāna*, *Pīyūṣalaharī*, *Bandīmocana*. They are in Braj or Awadhi (`language: braj` or `avadhi`).
@@ -121,7 +127,7 @@ The files are written to be read as they stand, in the same way in every MEOBTIS
   between stanzas.
 - Section and verse numbers are kept. Line numbers, printed page numbers and manuscript folio numbers are left out;
   cite from the printed edition or the source.
-- Words divided at a line end are joined.
+- Words divided at a line or page end are joined.
 - Ordinary Markdown: signs in the text that Markdown would read as markup are escaped with a backslash.
 
 ## Conversion
@@ -136,28 +142,45 @@ the catalogue (see Usage below for fetching the corpus). Specific to SARIT:
 - **Verses** (`lg`, `l`) keep their lines; a caesura is a space. Verses that the TEI marks only as paragraphs or line breaks
   are set as verse when their syllables scan (`src/sarit/meter.py`); a paragraph that merely ends in a verse number, as
   commentary does, stays prose.
-- **Base-text quotations** (`quote`), such as the root verses of a commentary, are blockquotes (`>`).
+- **Quotations**: base-text quotations (`quote type="base-text"`) that stand as paragraphs or verses, such as the root
+  verses and sūtras of a commentary, are blockquotes (`>`), and so are unclassified quotations in prose. In the
+  Mahābhārata the commentary printed at the foot of the page is a blockquote too.
+- **Brackets** that SARIT encodes as markup (`rend="brackets"`, `"parentheses"`, `"squarebrackets"`, `k1`, `k2`, margin
+  text of the *Pramāṇavārttikasvavṛttiṭīkā*) are written back. References to other works that the text's header says were
+  printed in brackets are put in round brackets, whichever kind the print used. The *Jñānaśrīmitranibandhāvali* header
+  describes `k2` (square) but not `k1`, which is written as a round bracket.
 - **Speeches** in plays (`sp`) have the speaker in bold and stage directions in italics.
 - **Footnotes** (`[^1]`) hold notes, the readings and notes of the critical apparatus (the lemma stays in the text), and
   alternative spellings: when the editor corrected a reading (`choice`, `subst`), the corrected one is shown and the other is
   a footnote starting `sic:`, `orig.:`, `abbr.:` or `del.:`. References printed as superscripts are footnotes too. A note
-  inside a note is given in parentheses. An apparatus printed apart from the text stays where it is, one entry per paragraph.
+  inside a note is given in parentheses. An apparatus printed apart from the text stays where it is, one entry per paragraph,
+  with the words of the text it refers to as its lemma and the witnesses' printed sigla where the header gives them.
+  Where a passage of the *Suśrutasaṃhitā* has as many footnote marks (†) as footnotes, each footnote stands at its mark;
+  other marks are kept, because SARIT gives no note for them.
 - **Editorial marks**: text supplied by the editor is in ⟨angle brackets⟩ and text the editor considers surplus is in
   {braces}. `[…]` marks a gap.
 - **Numbers**: where SARIT's reference code (`Ca.1.1.3ab`, `CMP02.080/`, `[YS 1.2]`, a sūtra label) is the only carrier of a
   verse or section number, the number is written once at the end of the verse or section, in the text's own danda
   (`// 1.1.3 //`); a verse spread over two numbers gets a range (`|| 7.7–8 ||`). Where the number is already printed there,
   the code is dropped. A second numbering is kept after it (`[M 61]` in the Manusmṛti for Medhātithi's verse, `(5-3-2)` in the
-  Siddhāntakaumudī for the Aṣṭādhyāyī sūtra). The rules for each text are in `PROFILES` in `src/sarit/converter.py`.
+  Siddhāntakaumudī for the Aṣṭādhyāyī sūtra; also `[M n]` for a verse of the Manusmṛti found only in Medhātithi's
+  recension). The rules for each text are in `PROFILES` in `src/sarit/converter.py`.
 - **Left out**: page and folio breaks, folio marks printed in the text, margin notes giving the pages of an edition or
   translation, electronic line labels, and the code that opens a variant note.
 - **Divided words** are joined where the TEI says so (`break="no"`, `type="hyphen"`, or a manuscript line mark typed
   without spaces, in the texts listed in `INSIDE_WORD_MARKS`). A hyphen at a line end is removed unless the text writes that
   compound with a hyphen. Any other line break is a space, unless the second part cannot begin a word (a vowel sign; in
-  Devanāgarī also *-ti*, *-tyādi* and the like). Many manuscript line marks in the *Vādanyāyaṭīkā* have spaces round them
-  although they fall inside words, and most of those words stay divided.
+  Devanāgarī also *-ti*, *-tyādi* and the like). A page break typed without spaces mostly falls inside a word and is
+  joined; it is a space where the spelling shows two words (an independent vowel or, mostly, a visarga before it) and at
+  the places listed in `data/word-boundaries.json`, which also lists such places for manuscript line marks. The list was
+  made by reading the candidates; add to it when another turns up. Many manuscript line marks in the *Vādanyāyaṭīkā* have
+  spaces round them although they fall inside words, and most of those words stay divided.
 - **Headings** follow the `div`/`head` structure. Tables and lists stay tables and lists.
-- Very long paragraphs are broken after a sentence.
+- Very long paragraphs are broken after a sentence (in the *Kādambarī* and *Nalacampū*, also after a full stop).
+- **Errors of encoding** that are mended, and noted in the file's `changes`: ञ typed as `न्ँ` before a vowel
+  (*Sāmānyadūṣaṇa*, *Avayavinirākaraṇa*), stray backslash codes in a few e-texts, and mistyped Mahābhārata reference
+  codes. Invisible direction and zero-width characters are removed (the joiners are kept), and the two private-use
+  characters of the *Siddhāntakaumudī* are written as ᳵ and ᳶ.
 - Whether a text is `deva` or `iast` is decided from its characters, not from its `xml:lang`: some Devanāgarī texts in
   SARIT carry no language tag.
 
@@ -173,10 +196,14 @@ or later.
 uv sync
 uv run sarit sync       # clone or update SARIT-corpus into data/raw/ (git-ignored)
 uv run sarit convert    # convert all texts in data/manifest.json to texts/, then write the IAST versions
+uv run sarit convert --only <id>   # convert one text
 uv run sarit transliterate   # only (re)write the IAST versions of the Devanāgarī texts
 uv run sarit info
 ```
 
-`uv run sarit sync --ref <commit>` converts a particular version of the corpus. When SARIT adds a text, add its SARIT file name
-to `data/manifest.json` with a title, a category, `buddhist` and `language`, and run `sarit convert`. The two files in
+To convert a particular version of the corpus, run `uv run sarit sync --ref <commit, tag or branch>` and then
+`uv run sarit convert`. `uv run sarit convert --only <id>` converts one text, its IAST version and the catalogue. The texts are
+written only if the whole run succeeds. When SARIT adds a text, add its SARIT file name to `data/manifest.json` with a title,
+a category, `buddhist` and `language`, and run `sarit convert`. Two optional manifest fields correct what is read from a
+header: `author` (`""` for none) and `all_volumes: true` (every bibliography entry is a volume of the source edition). The two files in
 SARIT-corpus that are not texts (`00-sarit-tei-header-template.xml` and the aggregator `saritcorpus.xml`) are not converted.

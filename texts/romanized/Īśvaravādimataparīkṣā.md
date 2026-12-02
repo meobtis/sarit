@@ -73,10 +73,10 @@ atha viśiṣṭam[^57] eva kāryaṃ[^58] vahnināntarīyakam iti ⟨na⟩ tadv
 viśiṣṭam eva tarhi kārya⟨ṃ⟩ puruṣanāntarīyakam iti na tadvijātīyasya puruṣavyāptatvāvasāya iti na pratyakṣabādhābādhayor upakṣepaḥ[^60] sādhīyān | asmadādyasāmarthyam[^61] atattvam | yadi bhaved darśanādarśanābhyāṃ vyāptiḥ[^62] {|} sādhyasādhanayor apratibandhavatāṃ[^63] tadā na kāryamātrasya puruṣapūrvakatayā vyāptir upavarṇayitu⟨ṃ⟩ yuktā | puruṣavyāpārādarśane 'pi tṛṇādīnām udayamānānām[^64] upalambhāt | atha pratibandhanibandhanā[^65] tadāpi na kāryamātrasya puruṣapūrvakatayā vyāptir upavarṇayituṃ yuktā | tasyaiva pratibandhasiddher asiddher ity alaṃ bahubhāṣitayā | tasmād avasthitam etat | akartṛkam idam ||[^66]
 
 [^1]: Unter dem Titel *Anekāntavādanirāsa* hat IYENGAR a.a.O., 81-85 einen Text Jitāris ediert, der im Kolophon als *Digambaramataparīkṣā* bezeichnet wird. Er beginnt: idānīm ārhatamataṃ vicāryate; - ihāmī digambarāḥ dravyaparyāyarūpeṇa utpattisthitipralayātmakaṃ bhāvagrāmaṃ varṇayanti |... Im vorliegenden Konvolut findet sich nun ein Text, der eine ganz ähnliche Struktur hat, dessen Titel uns aber nicht erhalten ist. Er umfaßt die Folios IIB|9; IIA|9; IIB|6; IIA|6; IIB|11; IIA|11; IIB|10; IIA|10; IIB|12; IIA|12; (Schluß fehlt). Entsprechend der *Digambaramataparīkṣā* wird hier *Īśvaravādimataparīkṣā* als tentativer Titel vorgeschlagen. Bühnemann 1982, p. 19.
-[^2]: tanvādi° ? MS
+[^2]: tanvādi° (?) MS
 [^3]: °tunvādi° MS
 [^4]: °vya° MS
-[^5]: tanvādi° ? MS
+[^5]: tanvādi° (?) MS
 [^6]: °mataḥ | kartṛiranu° MS
 [^7]: °yatuṃ | yatraṃ MS
 [^8]: tṛnā° MS

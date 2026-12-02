@@ -9,8 +9,8 @@ script: iast
 author: Vṛddhavāgbhaṭa
 source_edition: 'Anaṃta Dāmodara Āṭhavale (ed.). Śrīmad Vṛddhavāgbhaṭaviracitaḥ Aṣṭāṅgasaṅgrahaḥ Induvyākhyāsahitaḥ. Puṇyapattane: Śa. He. Gurjara at the Āyurvidyā Mudraṇālaya, 1980'
 contributors:
-- 'Creation of machine-readable version.: Anonymous'
-- 'Markup update according to the SARIT-Guidelines.: Jinkyoung Choi'
+- 'Creation of machine-readable version: Anonymous'
+- 'Markup update according to the SARIT-Guidelines: Jinkyoung Choi, Liudmila Olalde'
 copyright: Copyright 2014-2018 SARIT
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/

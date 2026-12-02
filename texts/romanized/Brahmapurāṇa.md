@@ -7,11 +7,12 @@ sarit_id: brahmapurana
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/brahmapurana.xml
 script: iast
 author: Vyāsa
-source_edition: Brahmapurāṇa Tübingen Purâna Project Version Born digital. Peter Schreiner and Renate Söhnen ASCII text file ; approx. 2040000 bytes Tübingen Tübingen Purâna Project, Seminar for Indology and Comparative History of Religions of the University of Tübingen 1982-1988 The publishers would like to …
+source_edition: 'Peter Schreiner and Renate Söhnen (ed.). Brahmapurāṇa. Tübingen Purâna Project Version. Tübingen: Tübingen Purâna Project, Seminar for Indology and Comparative History of Religions of the University of Tübingen, 1982-1988'
 contributors:
 - 'Editing and conversion to Text Encoding Initiative (TEI) markup: Richard Mahoney, Indica et Buddhica'
-- 'Maintenance of file for SARIT.: Patrick McAllister (pma@rdorte.org)'
-funder: The British Association for South Asian Studies
+- 'Maintenance of file for SARIT: Patrick McAllister (pma@rdorte.org)'
+- 'Editing the TEI header: Dominik Wujastyk'
+funder: The British Association for South Asian Studies; The British Academy
 copyright: Copyright 2014-2018 SARIT
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/

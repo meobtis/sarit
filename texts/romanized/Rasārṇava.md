@@ -6,10 +6,9 @@ language: sa
 sarit_id: rasarnava
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/rasarnava.xml
 script: iast
-author: Edition by Praphulla Chandra Ray and Hariśhchandra Kaviratna
 source_edition: 'Praphulla Chandra Ray and Hariśhchandra Kaviratna (ed.). The Rasārnavam or the Ocean of Mercury and Other Metals and Minerals. Calcutta: The Asiatic Society of Bengal, 1910'
 contributors:
-- 'Creation of machine-readable version.: Oliver Hellwig'
+- 'Creation of machine-readable version: Oliver Hellwig'
 copyright: Copyright Oliver Hellwig and SARIT
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/

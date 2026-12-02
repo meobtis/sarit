@@ -9,7 +9,7 @@ script: iast
 author: Nityanātha Siddha
 source_edition: 'Yādavaśarmā Trivikrama Ācārya and Rāmacandraśāstrī Paṇaśīkara (ed.). Śrīnityanāthasiddhaviracitaḥ Rasaratnākarāntargataś caturthaḥ Rasāyanakhaṇḍaḥ = Rasâyanakhanda, Fourth Part of Rasaratnākara of Śrī Nitya Nātha Siddha edited by Vaidya Jâdavjî Tricumjî Âchârya. Banaras: Caukhambā Saṃskṛta Pustakālaya, 1939'
 contributors:
-- 'Creation of machine-readable version.: Dagmar Wujastyk'
+- 'Creation of machine-readable version: Dagmar Wujastyk, The AyurYog.org Project'
 copyright: Copyright 2017-2018 SARIT and Dagmar Wujastyk
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/

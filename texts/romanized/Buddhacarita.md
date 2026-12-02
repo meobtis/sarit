@@ -9,7 +9,7 @@ script: iast
 author: Aśvaghoṣa
 source_edition: 'E. H. Johnston (ed.). The Buddhacarita: Or, Acts of the Buddha. Part I -- Sanskrit Text. Calcutta: Baptist Mission Press, 1935 (Panjab University Oriental Publications No. 31)'
 contributors:
-- 'Creation of machine-readable version.: Peter Schreiner'
+- 'Creation of machine-readable version: Peter Schreiner'
 copyright: Copyright 2017-2018 SARIT and Peter Schreiner
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/

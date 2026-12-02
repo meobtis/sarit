@@ -8,7 +8,7 @@ source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4
 script: iast
 source_edition: Aṣṭāvakra-Gītā bhāṣā-ṭīkā sahita. Ṭīkākāra Rāyabahādura Bābū Jālimasimha. Tejakumāra-Pres, Bukaḍipo, 1971
 contributors:
-- 'Creation of machine-readable version.: Suryansu Ray'
+- 'Creation of machine-readable version: Suryansu Ray'
 copyright: Copyright Suryansu Ray 2012
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/

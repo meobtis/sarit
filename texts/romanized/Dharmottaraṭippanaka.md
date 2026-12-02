@@ -6,11 +6,11 @@ language: sa
 sarit_id: dharmottaratippanaka
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/dharmottaratippanaka.xml
 script: iast
-source_edition: 'Hideomi Yaita (ed.). Three Sanskrit Texts from the Buddhis Pramāṇa-Tradition. The Hetuvidyā Section in the Yogācārabhūmi, the Darmottaraṭippanaka, and the Tarkarahasya. Narita: Naritasan Shinshoji, 2005'
+source_edition: 'Hideomi Yaita (ed.). Three Sanskrit Texts from the Buddhis Pramāṇa-Tradition. The Hetuvidyā Section in the Yogācārabhūmi, the Darmottaraṭippanaka, and the Tarkarahasya. Narita: Naritasan Shinshoji, 2005. pp. 128-260'
 contributors:
 - 'data entry by: Aurorachana, Auroville'
 - 'prepared for SARIT by: Liudmila Olalde'
-funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology" (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017'
+funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology" (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017; Institute for the Cultural and Intellectual History of Asia, Austrian Academy of Sciences'
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
@@ -78,13 +78,13 @@ nanv ābhyāṃ vyatiriktam api jñānam evaṃ bhaviṣyatīty āha+ [^141][^14
 
 ya evārtho darśyate sa eva [^163]prāpyate nānyathety uktaṃ [^164]pradarśitam arthaṃ prāpayad ity anena. na ca pītādiviṣayaṃ jñānaṃ yad eva darśayati tad eva prāpayati, kiṃ tarhy anyad eveti, kiṃ punas tad anyad ity āha [^165][^166]tatretyādi. pradarśitād [^167]yad bhinnākārādi tad anyad eva vastv iti sambandhaḥ. yadi nāmākārādayo bhinnāḥ kim etāvatā vastv api bhinnaṃ syād ity āha [^168]viruddhetyādi. bhavatu viruddha[^169]dharmasaṃsargād bhedaḥ kiṃ tu deśādibhedo viruddhadharmo na bhavatītyāha [^170]deśetyādi.
 
-[^171][^172]tasmād iti: yasmād evaṃ tasmāt [^173]kāraṇād ity arthaḥ. [^174]deśāntaretyādi, [^175]kālāntaretyādi, cakārau samuccayārthau. kālāntaretyādi, ayam atrārthaḥ: ardharātre svapnavijñānena kaś cit pumān divasapraharadvaye+upanītaṃ kena cid modakabhṛtasthālaṃ paśyati tenopagatanidraḥ san kathaṃ cid daivayogenānītaṃ tasminn evārdharātre tat prāpnotīti, tat samyagjñānaṃ na bhavati kālānyatvād ity arthaḥ. B[^176]
+[^171][^172]tasmād iti: yasmād evaṃ tasmāt [^173]kāraṇād ity arthaḥ. [^174]deśāntaretyādi, [^175]kālāntaretyādi, cakārau samuccayārthau. kālāntaretyādi, ayam atrārthaḥ: ardharātre svapnavijñānena kaś cit pumān divasapraharadvaye+upanītaṃ kena cid modakabhṛtasthālaṃ paśyati tenopagatanidraḥ san kathaṃ cid daivayogenānītaṃ tasminn evārdharātre tat prāpnotīti, tat samyagjñānaṃ na bhavati kālānyatvād ity arthaḥ. (B)[^176]
 
 nanu kṣaṇakṣayitvād vastunaḥ kathaṃ tad eva prāpaṇīyam ity āha+[^177][^178]abhedetyādi.
 
 nanu ca [^179]pūrvaśabdaḥ kāraṇaparyāyo na bhavati, tat kathaṃ [^180]samyagjñānaṃ pūrvaṃ kāraṇaṃ [^181]yasyā ity āśaṅkyottaram āha [^182]kāryād ityādi. yady evaṃ tad eva kiṃ noktam ity āha kāraṇetyādi.
 
-nanu vyavahitaṃ nāsty eva kāraṇaṃ tat kiṃ tadartham ucyate pūrvaśabda ity āha [^183][^184]dvividham ityādi. nanu yat pravartakaṃ tad api sākṣātkāraṇaṃ bhaviṣyatīty āha [^185]tac cetyādi. [^186]na tv iti, tuśabdaḥ punararthe. kuta etad ity āha [^187][^188]samyagjñāna ityādi. nanu pravartakād [^189]arthakriyānirbhāsaṃ sākṣāt prāptihetukaṃ atas tad eva parīkṣāyogyaṃ bhavatīty āha+[^190]arthetyādi. kasmān na parīkṣyata [^191]iti vyatirekeṇāha [^192]yatretyādi. nanv arthakriyānirbhāse [^193]'py evaṃ bhaviṣyatīty āha+[^194]arthetyādi. B
+nanu vyavahitaṃ nāsty eva kāraṇaṃ tat kiṃ tadartham ucyate pūrvaśabda ity āha [^183][^184]dvividham ityādi. nanu yat pravartakaṃ tad api sākṣātkāraṇaṃ bhaviṣyatīty āha [^185]tac cetyādi. [^186]na tv iti, tuśabdaḥ punararthe. kuta etad ity āha [^187][^188]samyagjñāna ityādi. nanu pravartakād [^189]arthakriyānirbhāsaṃ sākṣāt prāptihetukaṃ atas tad eva parīkṣāyogyaṃ bhavatīty āha+[^190]arthetyādi. kasmān na parīkṣyata [^191]iti vyatirekeṇāha [^192]yatretyādi. nanv arthakriyānirbhāse [^193]'py evaṃ bhaviṣyatīty āha+[^194]arthetyādi. (B)
 
 [^195][^196]puruṣetyādi. kaḥ punar asāv artha ity āha [^197][^198]heya ityādi. nanv arthyata ity artha uktaḥ, na ca heyo 'rthyata ity āha [^199]heya ityādi. [^200]hiśabdo [^201]'pyarthe. nanv anyo 'pi rāśir ābhyāṃ bhaviṣyati tat kathaṃ [^202]heya upādeyo vety evoktam ity āha [^203]na cetyādi. nanv asty evopekṣaṇīyas tat kathaṃ nāstīty ucyata ity āha+[^204]upekṣetyādi. nanu [^205][^206]siddhir utpattir ucyate tat kathaṃ [^207]hānam upādānaṃ cety āha [^208]hetvityādi. jñānanibandhanāpy evaṃ bhaviṣyatīty āha [^209]jñānetyādi.
 
@@ -94,13 +94,13 @@ nanu vyavahitaṃ nāsty eva kāraṇaṃ tat kiṃ tadartham ucyate pūrvaśabd
 
 atha [^235]vipratipattisaṃbhave+idaṃ vaktuṃ yujyate nānyathety āśaṅkyāha [^236]caturvidhetyādi.
 
-[^237][^238]dvividham ityādi. [^239]atha kimarthaṃ saṃkhyāpradarśanam ity āha [^240][^241]saṃkhyetyādi. vyaktibhedadarśanam api kimartham ity āha [^242][^243]vyaktibheda ityādi. nanv [^244]apradarśite 'pi vyaktibheda ekaṃ lakṣaṇaṃ kathayiṣyata ity āha+[^245]apradarśitetyādi. nanūktam evaikaṃ [^246]samyagjñānalakṣaṇam [^247]avisaṃvādakaṃ jñānaṃ samyagjñānaṃ [^248]*iti,* tat kim ucyate sakalavyaktyanuyāyi samyagjñānalakṣaṇam ekaṃ na śakyaṃ vaktum *iti.* tad ayuktam. sādhāraṇaṃ lakṣaṇaṃ taduktam, Bviśeṣalakṣaṇaṃ caivaṃ vaktuṃ na śakyam ity arthaḥ. [^249]tata iti, yasmād apradarśita ityādi tasmāt kāraṇād iti sambandhaḥ. atha bhavet lakṣaṇabhedakathanāṅgaṃ saṃkhyābhedaḥ yadi, saṃkhyābhedam antareṇa lakṣaṇabhedaḥ kathayituṃ na [^250]śakyeta, yāvatā tadantareṇāpi lakṣaṇabhedaḥ kathayituṃ śakyata evety [^251]āśaṅkyāha[^252]+[^253]apradarśita ityādi. nanu yadi lakṣaṇanirdeśāṅgaṃ saṃkhyā[^254]bhedakathanaṃ tadā yatra tatrāvasthitam apy aṅgatāṃ yāsyati, kim ādāv upādānenety āha [^255]lakṣaṇetyādi.
+[^237][^238]dvividham ityādi. [^239]atha kimarthaṃ saṃkhyāpradarśanam ity āha [^240][^241]saṃkhyetyādi. vyaktibhedadarśanam api kimartham ity āha [^242][^243]vyaktibheda ityādi. nanv [^244]apradarśite 'pi vyaktibheda ekaṃ lakṣaṇaṃ kathayiṣyata ity āha+[^245]apradarśitetyādi. nanūktam evaikaṃ [^246]samyagjñānalakṣaṇam [^247]avisaṃvādakaṃ jñānaṃ samyagjñānaṃ [^248]*iti,* tat kim ucyate sakalavyaktyanuyāyi samyagjñānalakṣaṇam ekaṃ na śakyaṃ vaktum *iti.* tad ayuktam. sādhāraṇaṃ lakṣaṇaṃ taduktam, (B)viśeṣalakṣaṇaṃ caivaṃ vaktuṃ na śakyam ity arthaḥ. [^249]tata iti, yasmād apradarśita ityādi tasmāt kāraṇād iti sambandhaḥ. atha bhavet lakṣaṇabhedakathanāṅgaṃ saṃkhyābhedaḥ yadi, saṃkhyābhedam antareṇa lakṣaṇabhedaḥ kathayituṃ na [^250]śakyeta, yāvatā tadantareṇāpi lakṣaṇabhedaḥ kathayituṃ śakyata evety [^251]āśaṅkyāha[^252]+[^253]apradarśita ityādi. nanu yadi lakṣaṇanirdeśāṅgaṃ saṃkhyā[^254]bhedakathanaṃ tadā yatra tatrāvasthitam apy aṅgatāṃ yāsyati, kim ādāv upādānenety āha [^255]lakṣaṇetyādi.
 
 [^256][^257][^258]pratyakṣam ityādi. nanu [^259]pratyakṣānumānagrahaṇenāpi dvaividhyaṃ labdham eva tat kiṃ [^260]dvividhaṃgrahaṇena. satyam. kiṃ tu niyamārthaṃ tena dvividham eva samyagjñānam ity arthaḥ. tena [^261]Cārvākābhihitam ekavidhaṃ tathā Vaiśeṣikādyabhihitaṃ tryādikaṃ pramāṇaṃ nirastaṃ bhavatīty arthaḥ.
 
 [^262][^263]pratyakṣam ityādi. ih[^264]ākṣaṃ prati pratyakṣam ity avyayī[^265]bhāvena bhavati, nityaṃ napuṃsakatvaprāptyā pratyakṣo ghaṭaḥ pratyakṣā śāṭikā+iti na syāt, yady evam akṣaśabdasya napuṃsakatve tatpuruṣasyottarapadapradhānatvena tatpuruṣe 'pi nityaṃ napuṃsakatvam eva prāpnotīty āha [^266][^267]prāptetyādi. nanu kecic [^268]chabdā vyutpattinimittapravṛttinimittakā yathā+indrādayaḥ, kecic ca [^269]vyutpattinimittāpravṛttinimittakā yathā maṇḍapādayaḥ, tataś ceha [^270]pratigatam [^271]āśritam akṣaṃ pratyakṣam ity akṣāśritatvaṃ tat kiṃ vyutpattinimittam evāhosvid vyutpattinimitta[^272]ṃ pravṛttinimittam apīty āha+ [^273][^274]akṣetyādi. kiṃ tarhi pravṛttinimittam ity āha+[^275]anena tv ityādi. [^276]ekasmin jñānalakṣaṇe 'rthe 'kṣāśritatvaṃ sākṣātkāritvaṃ ca samavetam, parābhiprāyeṇa tad abhihitaṃ, svamate tu tādātmyam eva. nanu yadi pravṛttinimittaṃ tat kim ity āha [^277]tataś cetyādi. nanu[^278] yadīdaṃ pravṛttinimittaṃ syāt tadā ko doṣa ity āha [^279][^280]yadi [^281]tv ityādi. nanv anyatra vyutpāditam asyānyatra kiṃ pravṛttir dṛṣṭā yenaivam ucya[^282]ta ity āha [^283]yathetyādi. evaṃ ca [^284]kim ity āha [^285]tathetyādi.
 
-[^286][^287]mīyata ityādi. yadi karmaṇi bhāve ca [^288]vyutpādyeta tadā viṣayaphalaṃ ca labhyeta, Bna pramāṇam ity arthaḥ.
+[^286][^287]mīyata ityādi. yadi karmaṇi bhāve ca [^288]vyutpādyeta tadā viṣayaphalaṃ ca labhyeta, (B)na pramāṇam ity arthaḥ.
 
 atha [^289]pratyakṣam anumānaṃ ceti cakāraḥ kimartham ity āha [^290][^291]cakāra ityādi.
 
@@ -120,11 +120,11 @@ nanv anyakalpanāsaṃbhave sati [^329]kīdṛśī punaḥ kalpaneha gṛhyata i
 
 yady evam [^360]indriyavijñānam apy arthanirapekṣatvāt pratibhāsaniyamahetor abhāvenāniyatapratibhāsatvād abhilāpasaṃsargayogyaṃ bhaviṣyatīty āśaṅkyāha+[^361]indriyetyādi. [^362]ata eveti: yata evārthodbhavatvena sannihitārthaviṣayam indriyavijñānam ata eva kāraṇāt. yady apy arthaśabdasvalakṣaṇayor [^363]vācyavācakabhāvo nāsti tathāpy abhyupagamyocyate 'vikalpakatvaṃ pratyakṣasyeti. anyathā sāmānyaviṣaye vācyavācakabhāve sati pratyakṣasya nirvikalpakatvasādhanam anarthakam eva bhavet svalakṣaṇaviṣayatvena sāmānyād anutpatter ity arthaḥ. yadi svalakṣaṇasya vācyavācakabhāvo 'bhyupagatas tarhi sarvaṃ vijñānajātaṃ savikalpakaṃ syād ity abhiprāyaśaṅktyāha [^364][^365][^366]yady apītyādi. yady api hīti nipātasamudāyo yadi [^367]nāmārthe vartate. indriyavijñānam apītthaṃ bhaviṣyatīty āśaṅkyāha [^368]na cetyādi.
 
-nanu tathāpi [^369]śrotrajñānasya śabdasvalakṣaṇagrāhi[^370]tvenābhilāpasa[^371]ṃsargayogyapratibhāsatve tadavastham eva savikalpakatvaṃ prāpnotīty Babhiprāyavān āha paraḥ [^372]śrotretyādi. yadi nāma śabdasvalakṣaṇagrāhi tathāpi tasya vācyavācakatvābhāve śrotrajñānam abhilāpasaṃsargayogyaṃ na bhaviṣyatīty āha [^373]śabdetyādi. [^374]yathā+[^375]adāb dādhau *ghv* ity atra dāśabdasvalakṣaṇaṃ dādhāsvalakṣaṇayoḥ, tataś ca yadā sakṛd vaktṛbhedenoccāritayoḥ [^376]śrutis tadābhilāpasaṃsargayogyatety arthaḥ. tataḥ kim ity āha [^377]tathā cetyādi. nanu saṃketakāladṛṣṭatvenāpi gṛhṇat vācyaṃ vācakaṃ ca vastu sannihitārthagrāhi vijñānaṃ syāt, tataś ca yathā saṃketa[^378]kāladṛṣṭatvena sannihitārthagrāhakaṃ [^379]sad nirvikalpakaṃ tadvat saṃketakāladṛṣṭatvenāpi sannihitārthagrāhakaṃ sad nirvikalpakaṃ syāt, yad vā [^380]saṃketakāladṛṣṭatvena sannihitārthagrāhakaṃ sat, yathā savikalpakaṃ [^381]tathā saṃketakāladṛṣṭatvenāpi sannihitārthagrāhakaṃ sat savikalpakaṃ syād ity āha [^382][^383]na cetyādi. nanv itthaṃ śrotrajñānam api grahīṣyatīty āśaṅkyāha [^384]tata ityādi.
+nanu tathāpi [^369]śrotrajñānasya śabdasvalakṣaṇagrāhi[^370]tvenābhilāpasa[^371]ṃsargayogyapratibhāsatve tadavastham eva savikalpakatvaṃ prāpnotīty (B)abhiprāyavān āha paraḥ [^372]śrotretyādi. yadi nāma śabdasvalakṣaṇagrāhi tathāpi tasya vācyavācakatvābhāve śrotrajñānam abhilāpasaṃsargayogyaṃ na bhaviṣyatīty āha [^373]śabdetyādi. [^374]yathā+[^375]adāb dādhau *ghv* ity atra dāśabdasvalakṣaṇaṃ dādhāsvalakṣaṇayoḥ, tataś ca yadā sakṛd vaktṛbhedenoccāritayoḥ [^376]śrutis tadābhilāpasaṃsargayogyatety arthaḥ. tataḥ kim ity āha [^377]tathā cetyādi. nanu saṃketakāladṛṣṭatvenāpi gṛhṇat vācyaṃ vācakaṃ ca vastu sannihitārthagrāhi vijñānaṃ syāt, tataś ca yathā saṃketa[^378]kāladṛṣṭatvena sannihitārthagrāhakaṃ [^379]sad nirvikalpakaṃ tadvat saṃketakāladṛṣṭatvenāpi sannihitārthagrāhakaṃ sad nirvikalpakaṃ syāt, yad vā [^380]saṃketakāladṛṣṭatvena sannihitārthagrāhakaṃ sat, yathā savikalpakaṃ [^381]tathā saṃketakāladṛṣṭatvenāpi sannihitārthagrāhakaṃ sat savikalpakaṃ syād ity āha [^382][^383]na cetyādi. nanv itthaṃ śrotrajñānam api grahīṣyatīty āśaṅkyāha [^384]tata ityādi.
 
 atha kiṃ [^385][^386]tayā rahitam ity etasya yad abhrāntaṃ tat pratyakṣam ity anena sambandhaḥ kriyata ity āha [^387]kalpanetyādi. tām eva sāpekṣatāṃ darśayati tayetyādinā. etad evopasaṃharati+ ityādinā. [^388][^389]itis tasmādarthe. darśitam ity atra draṣṭavyam iti śeṣaḥ.
 
-atha+āśugrahaṇena kim iti bhramaṇaṃ viśeṣyata ity āha [^390][^391][^392]mandam ityādi. [^393]nanv evam apy anarthakaṃ, yataḥ sāmarthyād evāśubhramaṇaṃ labhyate, anyathā bhrāntihetur eva na bhavet. satyam. kaṣṭapratipattiḥ syād iti kartavyam āśugrahaṇam iti. [^394]etac ceti [^395]cakāraḥ punararthe. evam uttaro 'pi. atha kasmād [^396]yānaśabdena naur [^397]viśiṣyata ity āha [^398][^399]gacchetyādi. nanu yānagrahaṇam evāstāṃ kiṃ naugrahaṇena. ucyate. naugrahaṇaṃ vinā bāhyāśrayaṃ vibhramakāraṇaṃ na labhyeta, yato yānty aneneti yānam aśvādigamanarahitam apy ucyate. atha gamanarahitaṃ vibhramahetur eva na syād iti sāmarthyāt tadyuktam eva gamyate. satyam. pūrvavat kaṣṭaṃ syād iti bhāvaḥ. [^400][^401]saṃkṣobha ity udriktatā vātādīnāṃ. atha na tatsaṃkṣobho vibhramakāraṇam ato 'narthakaṃ [^402]saṃkṣobhagrahaṇam ity āha [^403]vātādiṣv ityādi. B
+atha+āśugrahaṇena kim iti bhramaṇaṃ viśeṣyata ity āha [^390][^391][^392]mandam ityādi. [^393]nanv evam apy anarthakaṃ, yataḥ sāmarthyād evāśubhramaṇaṃ labhyate, anyathā bhrāntihetur eva na bhavet. satyam. kaṣṭapratipattiḥ syād iti kartavyam āśugrahaṇam iti. [^394]etac ceti [^395]cakāraḥ punararthe. evam uttaro 'pi. atha kasmād [^396]yānaśabdena naur [^397]viśiṣyata ity āha [^398][^399]gacchetyādi. nanu yānagrahaṇam evāstāṃ kiṃ naugrahaṇena. ucyate. naugrahaṇaṃ vinā bāhyāśrayaṃ vibhramakāraṇaṃ na labhyeta, yato yānty aneneti yānam aśvādigamanarahitam apy ucyate. atha gamanarahitaṃ vibhramahetur eva na syād iti sāmarthyāt tadyuktam eva gamyate. satyam. pūrvavat kaṣṭaṃ syād iti bhāvaḥ. [^400][^401]saṃkṣobha ity udriktatā vātādīnāṃ. atha na tatsaṃkṣobho vibhramakāraṇam ato 'narthakaṃ [^402]saṃkṣobhagrahaṇam ity āha [^403]vātādiṣv ityādi. (B)
 
 nanu cendriyavikārajanakam eva bhrāntihetus timirādi yuktaṃ vaktum, nānyat tasye[^404]ndriyāvikārakatvād ity āha [^405][^406]sarvair evetyādi.
 
@@ -145,7 +145,7 @@ yogipratyakṣaṃ ca [^418]CārvākaMīmāṃsakair nābhyupagataṃ yoginām e
 
 [^430][^431][^432]īdṛśeneti: [^433]svaviṣayānantaraviṣayasahakāriṇeti. ālambanapratyayabhūtenāpīti: yady apy upādānabhūtaṃ na bhavati tathāpīty arthaḥ. yad vāpiśabdo [^434]bhinnakrame: tena yogijñānam apīty arthaḥ. [^435][^436][^437]tad iti tasmāt. aneneti: [^438]samanantarapratyayagrahaṇena. samanantarapratyaya upādānapratyayaḥ. [^439]tata iti: yasmād indriyavijñānamanovijñānayor ekasamtānāntargatayor janyajanakabhāve manovijñānasya pratyakṣatoktā samanantarapratyayagrahaṇena, tasmād [^440]yogijñānaṃ parasantānavarti nirastam ity arthaḥ.
 
-nanu gṛhītagrāhitvād aprāmāṇyadoṣāndhavadhirādyabhāvaprasaṅgadoṣau [^441]yau pareṇoktau tau kathaṃ nirasyete ity āha [^442][^443]yadā cetyādi. nanv [^444]indriyagrahaṇasāmarthyād bhavat[^445]āndhabadhirādyabhāvadoṣo nirākṛtaḥ, anyathā vijñānena [^446][^447]svaviṣayānantaraviṣayasahakāriṇety ukte vikalpavijñānasyāpi Bmanovijñānapratyakṣatā syāt, tato 'ndhavadhirādīnām abhāvaḥ syāt. tac cāyuktam, vikalpavijñānānāṃ nirviṣayatvena [^448]svaviṣayānantaraviṣayasahakāriṇeti viśeṣaṇasyāghaṭamānakatvāt, iti sāmarthyād indriyajñānam eva labhyate. kim indriyagrahaṇena. satyam, sukhapratipattyartham iti. atha kasmin kāla idaṃ pratyakṣākhyāṃ svīkarotīty āha [^449][^450]etac cetyādi. nanv indriyavijñānavyatiriktasya lakṣasyādarśanāl [^451]lakṣaṇam ayuktam evety āha [^452][^453]etac cetyādi. nanu yadi sādhakaṃ pramāṇaṃ nāsti tat kiṃ lakṣaṇenāpy uktenety āha evamityādi.
+nanu gṛhītagrāhitvād aprāmāṇyadoṣāndhavadhirādyabhāvaprasaṅgadoṣau [^441]yau pareṇoktau tau kathaṃ nirasyete ity āha [^442][^443]yadā cetyādi. nanv [^444]indriyagrahaṇasāmarthyād bhavat[^445]āndhabadhirādyabhāvadoṣo nirākṛtaḥ, anyathā vijñānena [^446][^447]svaviṣayānantaraviṣayasahakāriṇety ukte vikalpavijñānasyāpi (B)manovijñānapratyakṣatā syāt, tato 'ndhavadhirādīnām abhāvaḥ syāt. tac cāyuktam, vikalpavijñānānāṃ nirviṣayatvena [^448]svaviṣayānantaraviṣayasahakāriṇeti viśeṣaṇasyāghaṭamānakatvāt, iti sāmarthyād indriyajñānam eva labhyate. kim indriyagrahaṇena. satyam, sukhapratipattyartham iti. atha kasmin kāla idaṃ pratyakṣākhyāṃ svīkarotīty āha [^449][^450]etac cetyādi. nanv indriyavijñānavyatiriktasya lakṣasyādarśanāl [^451]lakṣaṇam ayuktam evety āha [^452][^453]etac cetyādi. nanu yadi sādhakaṃ pramāṇaṃ nāsti tat kiṃ lakṣaṇenāpy uktenety āha evamityādi.
 
 [^454]cittam ityādi. [^455][^456]cittam arthamātragrāhi, caittā viśeṣagrāhiṇaḥ. atha cittacaittavyatirekeṇa jñānaṃ nopalabhyate, tat kasya parigrahāya [^457][^458]sarvagrahaṇam ity āha [^459][^460]sukhādaya eveti. ayam abhiprāyaḥ: yā sāmānyaviśeṣajñānāvasthā sphuṭānubhūyate saiva [^461]*sva*saṃviditā, nānyā sūkṣma[^462]cittacaittāvasthā nopalabhyata iti yā+ āśaṅkā tasyā nivṛttyarthaṃ sarvagrahaṇam. nanu [^463]lakṣaṇaṃ lakṣyasya jñāpakaṃ [^464]notpādakam, tataś ca yadi vidyamānā anyā cittacaittāvasthā bhavet tadā tāṃ jñāpayat parāśaṅkāṃ nivartayen nānyathety āśaṅkyāha [^465][^466]nāstītyādi. etad eva bhāvayati [^467]yena hītyādinā. ātmeti jñānasvarūpam eveti. paraiś ca yo doṣo 'bhyadhāyi svātmani kriyāvirodhādilakṣaṇaḥ so [^468]'nyatraiva nirākṛta iti neha nirākriyate.
 
@@ -211,7 +211,7 @@ atha [^765][^766]sādhyadharmasāmānyena samāno 'rthaḥ sapakṣaḥ syāt [^
 
 Dharmakīrtiś ca trayāṇāṃ vipakṣatvaṃ darśayann āha [^784][^785]tata iti. na cānyaviruddhayoḥ prāktano doṣaḥ, vivakṣitadharmānāśrayeṇānyasyābhyupagatatvāt [^786]parasparaparihārasthitilakṣaṇatvena ca virodhasyāṅgīkaraṇāt. an[^787]yaviruddhayoś ca yathoktanyāye nāsapakṣatve tṛtīyapakṣokto doṣaḥ parihṛta eva. nanu [^788]na sapakṣo 'sapakṣaḥ prasahya najñābhāva[^789]syaiva pratipādanāt, anyaviruddhayoś ca bhāvarūpatvenābhāvatvāyogāt katham asapakṣatā+ity āśaṅkyāha [^790][^791]sapakṣād ityādi. nanu sarvatrāpy abhāvasya pratīyamānatvenābhāva evaiko 'sapakṣo yuktaḥ kim anyaviruddhayor ity āha+[^792][^793][^794]anyetyādi. [^795][^796]tata ityādi: yato 'nyatvaviruddha[^797]tvapratītisāmarthyād evābhāvarūpāv anyaviruddhau [^798]pratīyete na sākṣāt tataḥ kāraṇād ity arthaḥ. yataḥ sāmarthyād evābhāvatvaṃ pratīyate na sākṣāt [^799]tatas trayāṇām asapakṣatvam. anyathā mukhyatayābhāvasyaivāsapakṣatvaṃ syāt nānyaviruddhayoḥ sāmarthyapratītayor ity arthaḥ.
 
-[^800][^801][^802]uktenetyādinā liṅgavipratipattiṃ nirākaroti. tathā hi naiyāyikāḥ pañcadhā liṅgam icchanti. yathā ---- saṃyogī dhūmo vahninā saṃyuktatvāt; samavāyī viṣāṇitvādi[^803]r godravyasamavetatvāt; ekārthasamavāyī kṛtakatvādiḥ kṛtakatvā[^804]nityatvayor ekārthasamavetatvāt; virodhī [^805]vahnir vahniśītayor virodhāt; kāraṇaṃ meghonnatir vṛṣṭi[^806]kāryakāraṇatvāt ---- tat [^807][^808]trīṇy eva liṅgāni+iti darśayatā nirastaṃ bhavatīty arthaḥ. katham? ---- saṃyogo na gamakatvenāṅgīkāryaḥ saṃyogasyobhayaniṣṭhatve[^809]na vahner api B gamakatvaprasakteḥ; samavāyinaś ca svabhāvahetutvāt; ekārthasamavāyino 'pi svabhā[^810]vatvāt samavāyasya ca niṣiddhatvāt; virodhinaś cānupalabdhāv antarbhāvāt; kāraṇa[^811]liṅgasya ca vyabhicārāt ---- atas trayāṇām eva liṅgatvaṃ.
+[^800][^801][^802]uktenetyādinā liṅgavipratipattiṃ nirākaroti. tathā hi naiyāyikāḥ pañcadhā liṅgam icchanti. yathā ---- saṃyogī dhūmo vahninā saṃyuktatvāt; samavāyī viṣāṇitvādi[^803]r godravyasamavetatvāt; ekārthasamavāyī kṛtakatvādiḥ kṛtakatvā[^804]nityatvayor ekārthasamavetatvāt; virodhī [^805]vahnir vahniśītayor virodhāt; kāraṇaṃ meghonnatir vṛṣṭi[^806]kāryakāraṇatvāt ---- tat [^807][^808]trīṇy eva liṅgāni+iti darśayatā nirastaṃ bhavatīty arthaḥ. katham? ---- saṃyogo na gamakatvenāṅgīkāryaḥ saṃyogasyobhayaniṣṭhatve[^809]na vahner api (B) gamakatvaprasakteḥ; samavāyinaś ca svabhāvahetutvāt; ekārthasamavāyino 'pi svabhā[^810]vatvāt samavāyasya ca niṣiddhatvāt; virodhinaś cānupalabdhāv antarbhāvāt; kāraṇa[^811]liṅgasya ca vyabhicārāt ---- atas trayāṇām eva liṅgatvaṃ.
 
 tad [^812]eva traividhyaṃ darśayati [^813][^814]pratiṣedhyetyādi.
 
@@ -263,7 +263,7 @@ anena ca pratyakṣaṃ vidhipratiṣedhavikalpadvayaṃ [^1101]janayatu pramā�
 
 athānāgatāyā [^1141]apy anupalabdheḥ kasmād abhāvaniścayo na bhavatīty āha+[^1142][^1143]anāgatetyādi.
 
-[^1144][^1145]sā cetyādi. atha bhavatu prayogabhedād bhedo yadi prayogabhedaḥ siddhaḥ syād ity āha [^1146]śabdo[^1147] hītyādi. kvacid iti keṣucit, yathā [^1148]*1*nāsty atra śītaṃ [^1149]vahneḥ, *2*nāsty atra śītaṃ dhūmāt, *3*na dhruvabhāvī bhūtasyāpi bhāvasya vināśo hetvantarāpekṣaṇāt, *4*nehā[^1150]pratibaddh*asāmarthy*āni śītakāraṇāni santi vahneḥ, [^1151]*5*na tuṣārasya varṣo vahneḥ, *6*nāsya [^1152]romaharṣādiviśeṣāḥ santi sannihitadahanaviśeṣatvāt, *7*nāyaṃ pradeśaḥ romaharṣādiyuktapuruṣavān dhūmāt, [^1153]ity evaṃrūpeṣu *1*svabhāvaviruddhopalabdhi-*2*viruddhakāryopalabdhi-*3*viruddhavyāptopalabdhi-*4*kāryaviruddhopalabdhi-*5*vyāpakaviruddhopalabdhi-*6*[^1154]kāraṇaviruddhopalabdhi-*7*kāraṇaviruddhakāryopalabdhi-prayogeṣu saptasv [^1155]arthāntarābhidhāyī śabdaḥ. keṣu cit yathā *i*nāsty atra ghaṭo 'nupalabdheḥ, tathā [^1156]*ii*[^1157]nehāpratibaddha[^1158]sāmarthyāni dhūmakāraṇāni dhūmābhāvāt, *iii*nāsty atra dhūmo vahnyabhāvāt, *iv*nāsty atra śiṃśapā vṛkṣābhāvāt, ity e[^1159]vaṃrūpeṣu *i*svabhāvānupalabdhi-*ii*[^1160]kāryānupalabdhi-*iii*kāraṇānupalabdhi-*iv*vyāpakānupalabdhi-prayogeṣu [^1161]pratiṣedhāntarābhidhāyī. pratiṣedhyāpekṣayā [^1162]svabhāvāntarasya heturūpasya pratiṣedhāntarasya ca heturūpasyoktiḥ.
+[^1144][^1145]sā cetyādi. atha bhavatu prayogabhedād bhedo yadi prayogabhedaḥ siddhaḥ syād ity āha [^1146]śabdo[^1147] hītyādi. kvacid iti keṣucit, yathā [^1148]\(*1*)nāsty atra śītaṃ [^1149]vahneḥ, *(2*)nāsty atra śītaṃ dhūmāt, *(3*)na dhruvabhāvī bhūtasyāpi bhāvasya vināśo hetvantarāpekṣaṇāt, *(4*)nehā[^1150]pratibaddh*asāmarthy*āni śītakāraṇāni santi vahneḥ, [^1151]\(*5*)na tuṣārasya varṣo vahneḥ, *(6*)nāsya [^1152]romaharṣādiviśeṣāḥ santi sannihitadahanaviśeṣatvāt, *(7*)nāyaṃ pradeśaḥ romaharṣādiyuktapuruṣavān dhūmāt, [^1153]ity evaṃrūpeṣu *(1*)svabhāvaviruddhopalabdhi-*(2*)viruddhakāryopalabdhi-*(3*)viruddhavyāptopalabdhi-*(4*)kāryaviruddhopalabdhi-*(5*)vyāpakaviruddhopalabdhi-*(6*)[^1154]kāraṇaviruddhopalabdhi-*(7*)kāraṇaviruddhakāryopalabdhi-prayogeṣu saptasv [^1155]arthāntarābhidhāyī śabdaḥ. keṣu cit yathā *(i*)nāsty atra ghaṭo 'nupalabdheḥ, tathā [^1156]\(*ii*)[^1157]nehāpratibaddha[^1158]sāmarthyāni dhūmakāraṇāni dhūmābhāvāt, *(iii*)nāsty atra dhūmo vahnyabhāvāt, *(iv*)nāsty atra śiṃśapā vṛkṣābhāvāt, ity e[^1159]vaṃrūpeṣu *(i*)svabhāvānupalabdhi-*(ii*)[^1160]kāryānupalabdhi-*(iii*)kāraṇānupalabdhi-*(iv*)vyāpakānupalabdhi-prayogeṣu [^1161]pratiṣedhāntarābhidhāyī. pratiṣedhyāpekṣayā [^1162]svabhāvāntarasya heturūpasya pratiṣedhāntarasya ca heturūpasyoktiḥ.
 
 atha dṛśyānupalabdhibhedās [^1163]tadaivaite bhaveyur yadi dṛśyānupalabdhir eteṣu [^1164]dṛśyetety āśaṅkyāha [^1165][^1166]sarvatraivetyādi. atha sarva[^1167]traivetyāder granthasya gamyateparyantasya kiṃ tātparyam ity āha [^1168]itītyādi. ity evaṃprakāreṇeti.
 
@@ -323,7 +323,7 @@ yadi nāma dṛśyānupalaṃbhānuvāden[^1459]āsadvyavahāra[^1460]yogyatvavi
 
 [^1471]pramāṇeneti nimittāntarābhāvopadarśanena. tathā hy [^1472]anupalabdher liṅgād asadvyavahārapratipattinimittād anyad yad asadvyavahārapratipattau nimittaṃ buddhivyapadeśārthakriyāvirahādikaṃ kaiś cid abhyupagataṃ tan nimittāntaram, tasyābhāvopadarśanaṃ yat pramāṇaṃ tena. tac cedam. ye yadvyatiriktāsaṃbhavi[^1473]nimittāntarās te 'sanimittāntarāḥ, yathā+antyasāmagrīnimitto 'ṅkuraḥ, dṛśyānupalabdhivyatiriktā[^1474]saṃbhavinimittāntaraś cāsadvyavahāraḥ.
 
-na c[^1475]āyam asiddho hetur iti vācyam, nimittāntarāsaṃbhavasya yuktisiddhatvāt. tathā hi [^1476]*1* ghaṭajñānābhāvaḥ *2*ghaṭaśabdābhāvaś ca *3*jalāharaṇādikriyābhāvaś ca nimittāntaram ucyate. *1*tatra na tāvat ghaṭajñānābhāvo 'sadvyavahāraṃ prati nimittāntaraṃ saṃbhavati. yato [^1477]ghaṭajñānābhāvas tuccharūpo vā syāt paryudāsarūpo vā. *1a*tatra yadi tāvat tuccharūpa iti [^1478]pakṣo 'ṅgīkriyate. tad asaṃgatam, tuccharūpasyābhāvasya svayam evāsiddhatvāt tatsādhakapramāṇābhāvāt. *1b*atha [^1479]paryudāsasvarūpo 'pi bhūtalādigrāhipratyakṣajñānasvarūpa eva bhaṇanīyaḥ. sa cābhāvam eva karoti [^1480]nābhāvaṃ vyavahārayatīty uktaṃ prāk. *2*ghaṭaśabdābhāvo 'py asadvyavahāraṃ prati na nimittāntaraṃ saṃbhavati. yataḥ so 'pi tuccharūpo vā syāt paryudāsarūpo vā. *2a*na tāvat prathamaḥ pakṣaḥ pūrvayuktisamānanyāyatvāt. *2b*atha paryudāsa[^1481]rūpa iti pakṣaḥ so 'py asaṃgataḥ, yato ghaṭaśabdābhāvo bhūtalādiśabda[^1482]pravṛttirūpaḥ sa cāsadvyavahāra eva na tadvyatiriktaḥ kaścid iti katham asadvyavahāraṃ [^1483]prati nimittāntaraṃ syāt, na hi sādhyam eva sādhanaṃ bhavati. *3*jalāharaṇādikriyāviraho 'pi nāsadvyavahāraṃ prati nimittāntaram. yataḥ so 'pi tuccharūpo vā syāt [^1484]paryudāsarūpo vā. *3a*tatra na tāvat prathamaḥ pakṣaḥ, pūrva[^1485]ṃ yuktibhir nirastatvāt. *3b*atha dvitīyaḥ pakṣaḥ, tad apy asaṃgataṃ. yataḥ so 'pi jalāharaṇādikriyābhāvo niḥśaṅkagamanāgamanādikriyāsattākaḥ. sa cāsadvyavahāra eva. tatra ca prāktanaṃ dūṣaṇam.
+na c[^1475]āyam asiddho hetur iti vācyam, nimittāntarāsaṃbhavasya yuktisiddhatvāt. tathā hi [^1476]\(*1)* ghaṭajñānābhāvaḥ *(2*)ghaṭaśabdābhāvaś ca *(3*)jalāharaṇādikriyābhāvaś ca nimittāntaram ucyate. *(1*)tatra na tāvat ghaṭajñānābhāvo 'sadvyavahāraṃ prati nimittāntaraṃ saṃbhavati. yato [^1477]ghaṭajñānābhāvas tuccharūpo vā syāt paryudāsarūpo vā. *(1a*)tatra yadi tāvat tuccharūpa iti [^1478]pakṣo 'ṅgīkriyate. tad asaṃgatam, tuccharūpasyābhāvasya svayam evāsiddhatvāt tatsādhakapramāṇābhāvāt. *(1b*)atha [^1479]paryudāsasvarūpo 'pi bhūtalādigrāhipratyakṣajñānasvarūpa eva bhaṇanīyaḥ. sa cābhāvam eva karoti [^1480]nābhāvaṃ vyavahārayatīty uktaṃ prāk. *(2*)ghaṭaśabdābhāvo 'py asadvyavahāraṃ prati na nimittāntaraṃ saṃbhavati. yataḥ so 'pi tuccharūpo vā syāt paryudāsarūpo vā. *(2a*)na tāvat prathamaḥ pakṣaḥ pūrvayuktisamānanyāyatvāt. *(2b*)atha paryudāsa[^1481]rūpa iti pakṣaḥ so 'py asaṃgataḥ, yato ghaṭaśabdābhāvo bhūtalādiśabda[^1482]pravṛttirūpaḥ sa cāsadvyavahāra eva na tadvyatiriktaḥ kaścid iti katham asadvyavahāraṃ [^1483]prati nimittāntaraṃ syāt, na hi sādhyam eva sādhanaṃ bhavati. *(3*)jalāharaṇādikriyāviraho 'pi nāsadvyavahāraṃ prati nimittāntaram. yataḥ so 'pi tuccharūpo vā syāt [^1484]paryudāsarūpo vā. *(3a*)tatra na tāvat prathamaḥ pakṣaḥ, pūrva[^1485]ṃ yuktibhir nirastatvāt. *(3b*)atha dvitīyaḥ pakṣaḥ, tad apy asaṃgataṃ. yataḥ so 'pi jalāharaṇādikriyābhāvo niḥśaṅkagamanāgamanādikriyāsattākaḥ. sa cāsadvyavahāra eva. tatra ca prāktanaṃ dūṣaṇam.
 
 [^1486][^1487]tata evetyādi, tata iti nimittāntarābhāvopadarśanāt. yad vāsadvyavahāranimittam upalabdhilakṣaṇaprāptasya sattvaṃ tad asadvyavahāranimittād asattvān nimittāntaraṃ tasminn anupalabdher abhāvasyopadarśanaṃ yat pramāṇaṃ tena. [^1488]idaṃ ca tat pramāṇam. yad yanmātranimittaṃ [^1489]tat tasmin sati bhavaty eva. yathā bījādisāmagrīnimitto 'ṅkuraḥ. yathoktopalabdhilakṣaṇaprāptatāmātranimittaṃ ca sadvastuni pratyakṣam iti svabhāvahetuḥ, ity anena pramāṇena sādhyasyāsadvyavahārasyābhāve 'nupalabdhihetor abhāvaṃ [^1490]darśayann asadvyavahāreṇa vyāpto 'nupalabdhihetur iti darśayati, iti vyatirekaniścayadvāreṇānupalabdhihetor vyāptiniścayaḥ. [^1491]aneneti [^1492]yad upalabdhilakṣaṇetyādinā vākyena.
 
@@ -393,7 +393,7 @@ atha [^1636]bhavatāṃ [^1637][^1638]svayamātmaśabdau sambandhivacanau tathā
 
 [^1641]anyadharmasādhyatvasaṃbhavam eva bhāvayati [^1642]tathā hītyādinā. yena vādinā śāstram abhyupagataṃ tasya vādinaḥ sarva eva sādhyaḥ, tatsiddho dharma iti [^1643]śāstrasiddho dharma iti. aneneti [^1644]svayaṃ vādineti, anena katham apāsyata ity [^1645]āha+aneketyādi. [^1646][^1647]idam uktam iti idam iti svayaṃgrahaṇam iti.
 
-[^1648]yatrārtha ityādi. [^1649]yatrārtha ity anena padakadaṃbakena saha so 'rthaḥ sādhya iti padakadaṃbakasya sambandhaḥ. [^1650][^1651]anukto 'pi tv iti, [^1652]tuśabdas B tathāpyarthaḥ. tenāyam arthaḥ: yady api parārthānumāne ukta eva sādhyo bhavati [^1653]vacanātmakatvena tathāpy [^1654]anukto 'pi vacanena sādhya iti. anukto 'pīti apiśabdena yady apītyādyartho gamyate.
+[^1648]yatrārtha ityādi. [^1649]yatrārtha ity anena padakadaṃbakena saha so 'rthaḥ sādhya iti padakadaṃbakasya sambandhaḥ. [^1650][^1651]anukto 'pi tv iti, [^1652]tuśabdas (B) tathāpyarthaḥ. tenāyam arthaḥ: yady api parārthānumāne ukta eva sādhyo bhavati [^1653]vacanātmakatvena tathāpy [^1654]anukto 'pi vacanena sādhya iti. anukto 'pīti apiśabdena yady apītyādyartho gamyate.
 
 [^1655][^1656]anuktāv apīty apiśabdasya yady apy ātmetyādivyākhyānam. kathaṃ punar [^1657]anuktāv apy ātmārthatā sādhyā bhavatīty āha [^1658][^1659]tathā hītyādi. [^1660]Bauddhavādaṃ hetūkṛtyety aṅgīkṛtya. ata ityādi: yataḥ Sāṅkhyena Bauddhavādanirākaraṇāya sādhanam upanyastam ataḥ kāraṇād ity arthaḥ. yady evaṃ sākṣād ātmārthā iti kasmān nocyate ity āha śayanāsanetyādi. [^1661]pārārthyenāpy anvayaḥ siddho na bhaviṣyatīty āha pārārthyetyādi. tata iti: yataḥ [^1662]pārārthyamātreṇānvayas siddhas tataḥ kāraṇād ity arthaḥ. [^1663][^1664]vijñānam apīti na kevalaṃ cakṣurādaya ity apiśabdārthaḥ. yadi nāma vijñānam api parārthaṃ sādhayitum upakrāntaṃ tato 'pi kiṃ siddham ity āha [^1665]vijñān*ād* ityādi. tenetyādi. yena kāraṇenānuktam api sādhyaṃ saṃbhāvyate tena kāraṇenety arthaḥ. yadi noktamātram eva sādhyaṃ syāt tarhi kiṃ syād ity āha+api tv ityādi.
 
@@ -409,13 +409,13 @@ atha pratyakṣādibhir nirākṛtānām apakṣatve kiṃ siddhaṃ syād ity �
 
 atha kasya viruddhaḥ siddha ity āha [^1696][^1697]siddhaś cetyādi. yady evam asiddhaḥ sarvo 'pi sādhyaḥ syād ity āha+asiddho 'pītyādi. [^1698]evam ity ādinā saṅkṣipyoktasyaiva tātparyam āha [^1699]yaś cāyam ityādinā. yaś ceti co 'vadhāraṇaḥ. bhavatv evaṃbhūtaḥ sādhyaḥ tataḥ kim ity āha [^1700]yaś cetyādi.
 
-kathaṃ punas tat [^1701]trirūpaṃ liṅgaṃ sphuṭam uktaṃ bhavatīty āha+[^1702]evaṃ cetyādi. atha tat trirūpaṃ liṅgam ucyatāṃ tatpratirūpakena B ca kim uktenety āha heyetyādi.
+kathaṃ punas tat [^1701]trirūpaṃ liṅgaṃ sphuṭam uktaṃ bhavatīty āha+[^1702]evaṃ cetyādi. atha tat trirūpaṃ liṅgam ucyatāṃ tatpratirūpakena (B) ca kim uktenety āha heyetyādi.
 
 athāsiddhatve kiṃ siddham ity āha+[^1703][^1704]asiddhatvetyādi. apratipattihetur iti spaṣṭayati [^1705]na sādhy*asy*etyādinā. athāsiddhatvād apratipattihetutve sādhyapratipattir [^1706]evāsiddh*atv*ān na bhavatīty ayam evārtho labhyate tāvanmātre+evāpratipattihetutvasya caritārthatvād viruddhasya saṃśayasya pratipattir asmān na bhavatīti vyāptilakṣaṇo 'rthaḥ kuto gamyata ity āha+ayaṃ cetyādi. ayaṃ ceti na kasya cid ataḥ pratipattir evaṃrūpaḥ.
 
 [^1707]athākarmarūpam apy [^1708]āyur āgame [^1709]bhaṇitaṃ tat kasmān noktam ity āha [^1710]na cetyādi. [^1711]iheti: vastubalapravṛttānumānaprastāve. [^1712]ata iti: yata āgamabhaṇitam iha na yujyate 'taḥ kāraṇāt. yadi nāma [^1713]sattāpūrvako nirodhaḥ tataḥ kim ity āha [^1714]tataś cetyādi. yataḥ sattāpūrvo nirodhaḥ tasmāt kāraṇāt. tasmād ityādi. yato yo vijñānanirodham icchati teneṣṭavyaṃ taruṣu vijñānaṃ tasmāt kāraṇād iti. atha bhavatu [^1715]śoṣo maraṇaṃ paraṃ sa taruṣv asiddhaḥ syād ity āha [^1716]sa cetyādi. nanu śoṣa eva vijñānasattayā vyāptaḥ syād ity āha vijñānetyādi. tata ityādi: yato vijñāna[^1717]nirodharūpaṃ maraṇaṃ vijñānasattayā vyāptaṃ tataḥ kāraṇād iti. atha śoṣarūpaṃ maraṇaṃ taruṣu siddham evety āha yat tv ityādi.
 
-atha yadi maraṇam ahetus tadānīṃ [^1718]Digaṃbareṇa kim ity upanyastam ity āha [^1719]Digambaretyādi. tad ityādi: yasmād avivicya vādī maraṇamātraṃ hetuṃ brūte, tad iti tasmāt kāraṇāt. nanu hetubhūtaṃ maraṇaṃ prativādino 'py ajñātaṃ syāt tataś ca siddham B ity āha prativādītyādi. ata iti: yato jñātam ataḥ kāraṇād asiddham iti. atha yadā vādino 'pi hetubhūtaṃ maraṇaṃ jñātaṃ syāt tadā kiṃ siddham asiddhaṃ vā syād ity āha [^1720]yad*e*tyādi.
+atha yadi maraṇam ahetus tadānīṃ [^1718]Digaṃbareṇa kim ity upanyastam ity āha [^1719]Digambaretyādi. tad ityādi: yasmād avivicya vādī maraṇamātraṃ hetuṃ brūte, tad iti tasmāt kāraṇāt. nanu hetubhūtaṃ maraṇaṃ prativādino 'py ajñātaṃ syāt tataś ca siddham (B) ity āha prativādītyādi. ata iti: yato jñātam ataḥ kāraṇād asiddham iti. atha yadā vādino 'pi hetubhūtaṃ maraṇaṃ jñātaṃ syāt tadā kiṃ siddham asiddhaṃ vā syād ity āha [^1720]yad*e*tyādi.
 
 yadi sukhādayo 'cetanās tarhi caitanyaṃ kasya syād ity āha [^1721][^1722]caitanya*m* ityādi. nanu yad etad utpattimattvam anityatvaṃ vā tad yugpad dhetuḥ paryāyeṇa vety āśaṅkyāha+atra cetyādi. atra cety acetanatve sādhye. tac ceti caḥ punararthe. dvayam apīti na kevalam ekam ity apyarthaḥ. kuto [^1723]vādino 'siddham ity āha [^1724]paretyādi. atha parasya kiṃ svarūpam utpattimattvam anityatvaṃ vāsiddham ity āha parasyetyādi. nanu Sāṅkhyasya vādino 'py etad dvayaṃ siddhaṃ syāt tataḥ kathaṃ vādyasiddham ity ucyata ity āśaṅkyāha tādṛśam ityādi. kuta punar asiddhatvam ity āha+ihāpītyādi. ihāpīti na kevalaṃ prāktane sādhanavākya ity apy arthaḥ. atha siddhaṃ tad [^1725]vādinaḥ kathaṃ syād ity āha yadītyādi. tata ityādi: yato 'nityatvotpattimattvayo[^1726]ḥ pramāṇaparijñāne tad anityatvam utpattimattvaṃ ca siddhaṃ syān naivam eva tataḥ kāraṇād ity arthaḥ.
 
@@ -511,7 +511,7 @@ kasya punar anumānasyāgama āśraya ity āha+[^1956][^1957]āgametyādi. [^195
 
 atha tatsambandhisvabhāvatā bhaviṣyati, na ca taddeśasannihitatā syād ity āśaṅkyāha [^1974][^1975]yasyetyādi. tata iti: yato yat yatsambandhisvabhāvaṃ [^1976]tan niyamena taddeśasannihitaṃ bhavati tataḥ kāraṇāt.
 
-[^1977]ya iti svāmī. yatreti godeśe. taddeśaṃ vivakṣitadeśaṃ gām iti. atha yathā svāmī godeśe 'vidyamāno na taṃ gāṃ vyāpnoti[^1978] ātmanā, evaṃ sāmānyam api sambandhideśe 'vidyamānaṃ na tān sambandhina [^1979]ātmanā [^1980]vyāp*no*tīty āśaṅkyāha+[^1981][^1982]ihetyādi. iheti sāmānyavicāre. tadvatāṃ ceti caḥ samuccaye. atha samavāyalakṣaṇaḥ sambandho 'pi bhinnadeśānām eva syād ity āha sa cetyādi. teneti: yenābhinnadeśasyaiva vyāpakatvaṃ svarūpeṇa tena kāraṇena. yatreti vyaktisvarūpe, yad iti sāmānyam, tad iti vyaktisvarūpam, tad iti sāmānyam. atha samavāyirūpadeśe svātmānaṃ niveśayet sāmānyaṃ yadi taddeśe svakīyaṃ rūpaṃ sannidadhyān na kroḍīkaraṇenety āha [^1983]taddeśetyādi. taddeśa iti vyaktideśe. tatkroḍīkaraṇaṃ vyaktikroḍīkaraṇam. tata iti taddeśarūpaniveśanāt. tatsamavāya iti tāsu vyaktiṣu samavāyas tatsamavāyaḥ. [^1984]tasmād iti samavāyāt. yad iti sāmānyam, yatreti vyaktau, tad iti sāmānyam, tad iti vyaktidravyam. taddeśe vyaktideśe. [^1985][^1986]tad ityādi, tad iti teṣām [^1987]yat sarvadeśāvasthitair ityādīnām. ayaṃ Ā vakṣyamāṇas tātparyārthaḥ. asti ceti caśabdo yasmādarthe. yato 'sti vyāpanam atas taddeśasannihitatvam. tad iti: yasmād evaṃ tat tasmāt kāraṇāt.
+[^1977]ya iti svāmī. yatreti godeśe. taddeśaṃ vivakṣitadeśaṃ gām iti. atha yathā svāmī godeśe 'vidyamāno na taṃ gāṃ vyāpnoti[^1978] ātmanā, evaṃ sāmānyam api sambandhideśe 'vidyamānaṃ na tān sambandhina [^1979]ātmanā [^1980]vyāp*no*tīty āśaṅkyāha+[^1981][^1982]ihetyādi. iheti sāmānyavicāre. tadvatāṃ ceti caḥ samuccaye. atha samavāyalakṣaṇaḥ sambandho 'pi bhinnadeśānām eva syād ity āha sa cetyādi. teneti: yenābhinnadeśasyaiva vyāpakatvaṃ svarūpeṇa tena kāraṇena. yatreti vyaktisvarūpe, yad iti sāmānyam, tad iti vyaktisvarūpam, tad iti sāmānyam. atha samavāyirūpadeśe svātmānaṃ niveśayet sāmānyaṃ yadi taddeśe svakīyaṃ rūpaṃ sannidadhyān na kroḍīkaraṇenety āha [^1983]taddeśetyādi. taddeśa iti vyaktideśe. tatkroḍīkaraṇaṃ vyaktikroḍīkaraṇam. tata iti taddeśarūpaniveśanāt. tatsamavāya iti tāsu vyaktiṣu samavāyas tatsamavāyaḥ. [^1984]tasmād iti samavāyāt. yad iti sāmānyam, yatreti vyaktau, tad iti sāmānyam, tad iti vyaktidravyam. taddeśe vyaktideśe. [^1985][^1986]tad ityādi, tad iti teṣām [^1987]yat sarvadeśāvasthitair ityādīnām. ayaṃ (Ā) vakṣyamāṇas tātparyārthaḥ. asti ceti caśabdo yasmādarthe. yato 'sti vyāpanam atas taddeśasannihitatvam. tad iti: yasmād evaṃ tat tasmāt kāraṇāt.
 
 [^1988][^1989]eteneti [^1990]yadupalabdhītyādinā. tata iti dṛśyānupalabdhyanuvādenāsadvyavahāravidhānāt. atha vyaktyantarālaśabdena vyaktiśūnyākāśapratīter na gosāmānyasyāśvādiṣv abhāvaḥ sidhyatīty āha [^1991]vyakter ityādi. [^1992]vyaktiśūnyaṃ ceti caḥ samuccaye. kasmāt punaḥ kāraṇād vyaktyantarālaśabdena [^1993]vyaktyantaraṃ vyaktiśūnyaṃ [^1994]cākāśaṃ bhaṇyate ity āha dṛśyam apītyādi. apiśabdo yasmādarthe. [^1995]pūrvoktaś ceti caḥ samuccaye. ekasmin dharmiṇīti sāmānyalakṣaṇe. kasmāt punar ubhayārthasyobhābhyāṃ hetubhyāṃ niścaya eva na syād ity āha na hītyādi. atha parasparaviruddhasādhyatve na hītyādi dūṣaṇaṃ laget, na ca parasparaviruddhasādhyatvaṃ syād ity āha ekenetyādi. ekeneti svabhāvahetunā. vyaktiśūnye ceti caḥ samuccaye. apareṇa ceti caḥ punararthe. atha [^1996]sattvāsattve ekasyāpi bhaviṣyata ity āha na cetyādi. [^1997]ekasyeti sāmānyasya, ekadety ekasmin kāle, ekatrety ekasmin deśe. tad iti: yasmāt sattvāsattve parasparaviruddhe tat tasmāt kāraṇāt. atha parasparaviruddhāvyabhicārihetudoṣaḥ Kaṇādaśiṣyayor eva syāt, na Kaṇādasyety āha [^1998]yata it*yādi.* abhisambandhitvaṃ ca, dṛśyatvaṃ ceti [^1999]*cau* samuccaye. tata iti sarvasambandhitvādinā samānādhikaraṇaḥ. sarvagatatvam ity atrāpy abhyupagatam iti draṣṭavyam. asarvagatatvam ity atrāpy abhyupagatam iti dṛśyam. tata iti sarvasambandhitvāt sarvagatatvābhyupagamād dṛśyatvād antarālānupalambhād asarvagatatvābhyupagamāc ca. atha yathāgamokte 'rthe [^2000]'sya sambhava evaṃ vastuny api syād ity āha na cetyādi.
 
@@ -572,10 +572,10 @@ maṅgalaṃ mahāśrīḥ||
 
 [^1]: This list is based on Hideomi Yaita, "Bibliography and Abbreviations," in Three Sanskrit Texts from the Buddhis Pramāṇa-Tradition. The Hetuvidyā Section in the Yogācārabhūmi, the Darmottaraṭippanaka, and the Tarkarahasya (Narita: Naritasan Shinshoji 2005), pp. 457-476 .
 [^2]: NB 1
-[^3]: NB I s.1: samyagjñānapūrvikā sarvapuruṣārthasiddhir iti tad vyutpādyate. NBT 5,1: samyagjñānapūrviketyādināsya\* prakaraṇasyābhidheyaprayojanam ucyate. \* NBT-B adds sarva and reads: samyagjñānapūrvikā sarvetyādināsya.
+[^3]: NB I s.1: samyagjñānapūrvikā sarvapuruṣārthasiddhir iti tad vyutpādyate. NBT 5,1: samyagjñānapūrviketyādināsya\* prakaraṇasyābhidheyaprayojanam ucyate. ( )\* NBT-B adds sarva and reads: samyagjñānapūrvikā sarvetyādināsya.
 [^4]: NBT 7,1: dvividhaṃ hi prakaraṇaśarīram, śabdo 'rthaś ca.
 [^5]: NBT 7,1
-[^6]: A: dvividhaprakaraśarīraṃ. P: …*broken*… prakaraṇaśarīraṃ.
+[^6]: A: dvividhaprakaraśarīraṃ. P: …(*broken*)… prakaraṇaśarīraṃ.
 [^7]: A: tatraiveti. P: broken. I omit eva because it does not make sense in this context. Cf. NBT 7,2: tatra śabdasya svābhidheyapratipādanam eva prayojanam, nānyat. atas tan na nirūpyate. Cf. NBT-T: de la sgra'i dgos pa ni…
 [^8]: athā…āha: Quoted by Malvania in fn. 4 at DhPr p.7.
 [^9]: NBT 7,3
@@ -588,10 +588,10 @@ maṅgalaṃ mahāśrīḥ||
 [^16]: NBT 8,2
 [^17]: ādivākya = NB I s.1. Cf. Tātparya 3b: tasmād iti: yasmād abhidheyaṃ niḥprayojanaṃ, na tatparīkṣā+āraṃbhaṇīyā prekṣāvatā tasmād asyetyādi. darśayatā kathayatā. anenety ādivākyena.
 [^18]: NBT 8,2
-[^19]: NBT 8,2-3: yasmāt samyagjñānapūrvikā sarvapuruṣārthasiddhiḥ, tasmāt tatpratipattaya\* idam ārabhyata ity ayam atra vākyārthaḥ. \*NBT-B: tatpratipattyartham. Cf. Tātparya 3b: tatpratipattaya iti samyagjñānapratipattaye. atreti ādivākye…
+[^19]: NBT 8,2-3: yasmāt samyagjñānapūrvikā sarvapuruṣārthasiddhiḥ, tasmāt tatpratipattaya\* idam ārabhyata ity ayam atra vākyārthaḥ. (\*NBT-B: tatpratipattyartham.) Cf. Tātparya 3b: tatpratipattaya iti samyagjñānapratipattaye. atreti ādivākye…
 [^20]: NBT 8,3
 [^21]: NBT 8,4
-[^22]: Malvania quotes similar passages from Ṭi sic. in fn.1 at DhPr p.9: nanu abhidheyaprayojanābhidhāne pi…kim uttaram ity āha asmiṃś cārthe.
+[^22]: Malvania quotes similar passages from Ṭi (sic.) in fn.1 at DhPr p.9: nanu abhidheyaprayojanābhidhāne pi…kim uttaram ity āha asmiṃś cārthe.
 [^23]: NBT 8,4: atra ca prakaraṇābhidheyasya samyagjñānasya sarvapuruṣārthasiddhihetutvaṃ prayojanam uktam.
 [^24]: NBT 9,1
 [^25]: NBT 9.1: asmiṃś cārtha ucyamāne sambandhaprayojanābhidheyāny uktāni bhavanti.
@@ -608,33 +608,33 @@ maṅgalaṃ mahāśrīḥ||
 [^36]: NBT 10,4
 [^37]: NBT 10,4-6: na tv idam ekaṃ vākyaṃ sambandham abhidheyaṃ prayojanaṃ ca vaktuṃ sākṣāt samartham, ekaṃ tu vadat trayaṃ sāmarthyād darśayati.
 [^38]: yadi…taddarśane ityāha: Quoted by Malvania in fn.3 at DhPr p.10. Cf. Tātparya 4a: yadi sākṣān na samarthaṃ katham samartham ity āha ekaṃ tu…
-[^39]: Malvania:…taddarśane ity āha…P:…taddarśa…broken…ha ekam ityādi. samarthya-. A: samarthataddarśana…broken…marthya-.
+[^39]: Malvania:…taddarśane ity āha…P:…taddarśa…(broken)…ha ekam ityādi. samarthya-. A: samarthataddarśana…(broken)…marthya-.
 [^40]: NBT 10,5
 [^41]: NB 1
 [^42]: NB I s.1:…tad vyutpādyate. NBT 11,1: tad ity abhidheyapadam. vyutpādyata iti prayojanapadam.
-[^43]: Malvania quotes the following passage from Ṭi sic.: atha vārttikena sāmarthyalabdham abhidheyaṃ prayojanaṃ cāha See fn.4 at DhPr p.10.
+[^43]: Malvania quotes the following passage from Ṭi (sic.): atha vārttikena sāmarthyalabdham abhidheyaṃ prayojanaṃ cāha See fn.4 at DhPr p.10.
 [^44]: Cf. Tātparya 4a: nanu tadvyutpattih kriyata iti yuktaṃ vaktum, tat kim iti ṇicā nirddeśyata ity āśaṅkya ṇicā nirdeśasya phalam āha prayojanaṃ cātretyādi. Cf. NBTT 4,15-16: kim iti tad vyutpādyata iti ṇicā nirdeśa iti. tatphalam āha prayojanaṃ cātretyādi.
 [^45]: NBT 11,1
 [^46]: NBT 11,1f.: prayojanaṃ cātra vaktuḥ prakaraṇakaraṇavyāpārasya cintyate, śrotuś ca śravaṇavyāpārasya. tathā hi sarve prekṣāvantaḥ pravṛttiprayojanam…
 [^47]: A: tāṃ na vyutpadyamānācāryaḥ.
-[^48]: All A,B,P: neyaṇicarūpam idam. B8a begins with neyaṇicarūpam idam.
+[^48]: All (A,B,P): neyaṇicarūpam idam. B8a begins with neyaṇicarūpam idam.
 [^49]: NBT 11,3
-[^50]: nanu yathābhidheya-…sambandhādisic. darśyatām ity āha: Quoted by Malvania in fn.1 at DhPr p. 12. A:…yathābhidheyasya prayojane.
+[^50]: nanu yathābhidheya-…sambandhādi(sic.) darśyatām ity āha: Quoted by Malvania in fn.1 at DhPr p. 12. A:…yathābhidheyasya prayojane.
 [^51]: NBT 12,1
 [^52]: NBT 12,1f.: sambandhapradarśanapadaṃ tu na vidyate, sāmarthyād eva tu sa pratipattavyaḥ. prekṣāvatā hi samyagjñānavyutpādanāya…
-[^53]: A: sāmarthasic.…broken…thaṃ sāmarthyād ava°.
+[^53]: A: sāmartha(sic.)…(broken)…thaṃ sāmarthyād ava°.
 [^54]: NBT 12,1
 [^55]: NBT 12,2
 [^56]: NBT 13,3-14,1: aśrute prakaraṇe kathitāny api na niścīyante. ukteṣu tv apramāṇakeṣv apy abhidheyādiṣu saṃśaya utpadyate, saṃśayāc ca pravartante. artha- saṃśayo 'pi hi pravṛttyaṅgaṃ prekṣāvatām. anarthasaṃśayo 'pi nivṛttyaṅgam. ata eva śāstrakāreṇaiva…
 [^57]: NBT 13,3
 [^58]: NBT 13,3
-[^59]: A,Psaṃśayetyādi nanu yadi prakṛtyaṃgaṃsic.…B: saṃśaye ityādi. Cf. Tātparya 5b: yady api saṃśayasic. utpadyante tathāpi teṣāṃ kathaṃ pravṛttyaṃgatetysic. āha saṃśayāc cetyādi. DhPr 13,19: saṃśayāc ca. NBT-T 4,14: the tshom las kyaṅ…
+[^59]: A,Psaṃśayetyādi nanu yadi prakṛtyaṃgaṃ(sic.)…B: saṃśaye ityādi. Cf. Tātparya 5b: yady api saṃśaya(sic.) utpadyante tathāpi teṣāṃ kathaṃ pravṛttyaṃgatety(sic.) āha saṃśayāc cetyādi. DhPr 13,19: saṃśayāc ca. NBT-T 4,14: the tshom las kyaṅ…
 [^60]: NBT 13,4
 [^61]: NBT 13,4
 [^62]: NBT 14,1
 [^63]: NBT 14,1:
 [^64]: Cf. Tātparya 5b: śāstrakāreṇaiveti, evakāreṇa vyākhyātṝṇāṃ nivṛttiḥ.
-[^65]: NBT 14,2f.: \*vyākhyātṝṇāṃ hi vacanaṃ krīḍādyartham\*\* anyathāpi sambhāvyate. śāstrakṛtāṃ tu prakaraṇaprārambhe na viparītābhidheyādyabhidhāne prayojanam utpaśyāmo nāpi pravṛttim. atas teṣu saṃśayo yuktaḥ. anukteṣu tu pratipattṛbhir …aśakyānuṣṭhānaṃ vā jvaraharatakṣakacūḍāratnālaṅkāropadeśavad. \*NBT-B2,20: ākhyātṝṇāṃ. \*\* NBT-B ibid.: krīḍārtham
+[^65]: NBT 14,2f.: \*vyākhyātṝṇāṃ hi vacanaṃ krīḍādyartham\*\* anyathāpi sambhāvyate. śāstrakṛtāṃ tu prakaraṇaprārambhe na viparītābhidheyādyabhidhāne prayojanam utpaśyāmo nāpi pravṛttim. atas teṣu saṃśayo yuktaḥ. anukteṣu tu pratipattṛbhir …aśakyānuṣṭhānaṃ vā jvaraharatakṣakacūḍāratnālaṅkāropadeśavad. (\*NBT-B(2,20): ākhyātṝṇāṃ. \*\* NBT-B (ibid.): krīḍārtham)
 [^66]: A: vyākhetyarthaḥ….śāstrakartṝṇāṃ.
 [^67]: NBT 14,2
 [^68]: NBT 14,2
@@ -644,41 +644,41 @@ maṅgalaṃ mahāśrīḥ||
 [^72]: A omits nā.
 [^73]: NBT 14,4
 [^74]: NBT 14,5
-[^75]: A omits ka takṣaka and ta vartata.
+[^75]: A omits ka (takṣaka) and ta (vartata).
 [^76]: NBT 14,5
 [^77]: bhavatu…iti ced āha: Quoted by Malvania in fn.1 at DhPr p.15.
 [^78]: A: dūṣaṇaṃ saṃbhavanā.
-[^79]: NBT 15,1f.: etāsu cānarthasambhāvanāsv ekasyām apy anarthasambhāvanāyāṃ na prekṣāvantaḥ pravartante. \*abhidheyādiṣu tūkteṣv arthasaṃbhāvanā+anarthasambhāvanāviruddhā+utpadyate. tayā prekṣāvantaḥ pravartante iti prekṣāvatām …\*NBT-B3,2: ukteṣu tv abhidheyādiṣv artha-. DhT: ukteṣv ityādi accords with the reading of NBT-B. But cp. Tātparya 7a: tataś…evety āha abhidheyādiṣv ityādi. Cf. NBT-T5,12: brjod par bya ba la sogs pa smras na ni…
+[^79]: NBT 15,1f.: etāsu cānarthasambhāvanāsv ekasyām apy anarthasambhāvanāyāṃ na prekṣāvantaḥ pravartante. \*abhidheyādiṣu tūkteṣv arthasaṃbhāvanā+anarthasambhāvanāviruddhā+utpadyate. tayā prekṣāvantaḥ pravartante iti prekṣāvatām …(\*NBT-B(3,2): ukteṣu tv abhidheyādiṣv artha-. DhT: ukteṣv ityādi accords with the reading of NBT-B. But cp. Tātparya 7a: tataś…evety āha abhidheyādiṣv ityādi. Cf. NBT-T(5,12): brjod par bya ba la sogs pa smras na ni…)
 [^80]: NBT 15,1
-[^81]: Malvania quotes a similar passage from Ṭi sic. in fn.2 at DhPr p.16: nanv abhidheyābhidhāne 'py anarthasambhāvanayā na pravṛttir bhaviṣyatīty āha.
+[^81]: Malvania quotes a similar passage from Ṭi (sic.) in fn.2 at DhPr p.16: nanv abhidheyābhidhāne 'py anarthasambhāvanayā na pravṛttir bhaviṣyatīty āha.
 [^82]: NBT 16,1
 [^83]: NBT 16,1
 [^84]: Cf. Tātparya 7b: itis tasmādarthe, yasmāt tayārthasambhāvanayā prekṣāvantaḥ pravartante, tasmāt pravṛttyaṅgam iti…
 [^85]: NBT 16,2
-[^86]: B,P omit s. Malvania quotes from Ṭi sic. in fn.4 at DhPr p.16: iti tasmādarthe.
-[^87]: Cf. NBT-Vi 33,14-18: de ni re źig bsdu ba'i don = samudāyārtha yin no. yan lag gi don = avayavārtha ni yaṅ dag pa'i śes pa sṅon du 'gro ba can yin pas na = s.1 źes bya ba la 'dir mi slu ba'i śes pa ni yaṅ dag pa'i śes pa ste. Cf. DhPr 17,4-5: evam anena prabandhena samyagjñānetyādivākyasya samudāyārthaṃ vyākhyāyāvayavārtham idānīm avisamvādakam ityādinā vyācaṣṭe. Cf. Tātparya 7b: ity asya samudāyārtho darśitaḥ. sampraty avayavārtha ucyate 'visaṃvādakam ityādinā. Cf. NBTT 7,15f.: evaṃ samudāyena vākyasya tātparyaṃ vyākhyāyāvayavārthaṃ darśayitum āha+avisaṃvādakam ity ādi.
-[^88]: A: samudārthārtha. P omits va avayavā°.
-[^89]: NBT 17,1-3: avisaṃvādakaṃ jñānaṃ samyagjñānam. loke ca pūrvam upadarśitam arthaṃ prāpayan saṃvādaka ucyate. tadvaj jñānam api svayaṃ\* pradarśitam arthaṃ prāpayat saṃvādakam ucyate. \*NBT-B3,6 omits svayaṃ.
+[^86]: B,P omit s. Malvania quotes from Ṭi (sic.) in fn.4 at DhPr p.16: iti tasmādarthe.
+[^87]: Cf. NBT-Vi 33,14-18: de ni re źig bsdu ba'i don (= samudāyārtha) yin no. yan lag gi don (= avayavārtha) ni yaṅ dag pa'i śes pa sṅon du 'gro ba can yin pas na (= s.1) źes bya ba la 'dir mi slu ba'i śes pa ni yaṅ dag pa'i śes pa ste. Cf. DhPr 17,4-5: evam anena prabandhena samyagjñānetyādivākyasya samudāyārthaṃ vyākhyāyāvayavārtham idānīm avisamvādakam ityādinā vyācaṣṭe. Cf. Tātparya 7b: ity asya samudāyārtho darśitaḥ. sampraty avayavārtha ucyate 'visaṃvādakam ityādinā. Cf. NBTT 7,15f.: evaṃ samudāyena vākyasya tātparyaṃ vyākhyāyāvayavārthaṃ darśayitum āha+avisaṃvādakam ity ādi.
+[^88]: A: samudārthārtha. P omits va (avayavā°).
+[^89]: NBT 17,1-3: avisaṃvādakaṃ jñānaṃ samyagjñānam. loke ca pūrvam upadarśitam arthaṃ prāpayan saṃvādaka ucyate. tadvaj jñānam api svayaṃ\* pradarśitam arthaṃ prāpayat saṃvādakam ucyate. (\*NBT-B(3,6) omits svayaṃ.)
 [^90]: NBT 17,1
-[^91]: Malvania quotes from Ṭi sic. in fn.1 at DhPr p.17: athāvisaṃvādakam iti kaḥ śabdārtha ity āha. Cf. Tātparya 7b: kaḥ punar api saṃvādanārtha ity āha loke cetyādi. Cf. DhPr 17,15-16: tat kutas tatra saṃvādakaśabda ity āha loke ca iti.
+[^91]: Malvania quotes from Ṭi (sic.) in fn.1 at DhPr p.17: athāvisaṃvādakam iti kaḥ śabdārtha ity āha. Cf. Tātparya 7b: kaḥ punar api saṃvādanārtha ity āha loke cetyādi. Cf. DhPr 17,15-16: tat kutas tatra saṃvādakaśabda ity āha loke ca iti.
 [^92]: B: athāvisaṃvādakaḥ śabdārtha.
 [^93]: NBT 17,2
 [^94]: NBT 17,2
-[^95]: Quoted by Malvania in fn.3 at DhPr p.17 nanu…ity āśaṅkyāha|| yad vā… aikyaṃ pradarśayann āha. Malvania omits the following words: pravartakaprāpakayos tāvad aikyam āpādayann, and pradarśitetyādi, and ekasminn evārthe.
+[^95]: Quoted by Malvania in fn.3 at DhPr p.17 (nanu…ity āśaṅkyāha|| yad vā… aikyaṃ pradarśayann āha.) Malvania omits the following words: pravartakaprāpakayos tāvad aikyam āpādayann, and pradarśitetyādi, and ekasminn evārthe.
 [^96]: NBT 17,3
 [^97]: All: pradarśitetyādi. NBT 17,3f.: pradarśite cārthe pravartakatvam eva prāpakatvam, nānyat….Cf. DhPr 18,3-6: nanu…na caikasyaite vyāpārāḥ sambhavanti. yato…
 [^98]: Only P reads ekasminn evārthe. It is written in the margin in P, probably by a different hand. Cf. Tātparya 7b: nīlādāv ekasminn arthe pravartakabhedabhinnānāṃ prāmāṇyam iṣṭaṃ pareṇa, tan nirākartum āha pradarśite cārtha ityādi. Cf. NBTT 8,3-5: ekasminn evārthe trayāṇāṃ jñānānāṃ pradarśakapravartakaprāpakabhedena prāmāṇyam iṣṭaṃ pareṇa, tan nirākartum āha pradarśite cārtha ity.
 [^99]: B,P: darśayann.
 [^100]: NBT 17,3
 [^101]: B. dvāraṇe.
-[^102]: A omits ḥ prāptiḥ. P,B: pravartakeṃtar°.
+[^102]: A omits ḥ (prāptiḥ). P,B: pravartakeṃtar°.
 [^103]: B: vidhīyeta. A: jñānety.
 [^104]: NBT 17,3-18,2: tathā hi na jñānaṃ janayad arthaṃ prāpayati, api tv arthe puruṣaṃ pravartayat prāpayaty artham. pravartakatvam api pravṛttiviṣayapradarśakatvam eva. na hi puruṣaṃ haṭhāt pravartayituṃ śaknoti vijñānam. Cf. NB I ss.18-19.
 [^105]: NBT 17,3
 [^106]: NBT 18,1
 [^107]: A: kasmā. A and P omit eva pravartakatvam.
 [^108]: NBT 18,2
-[^109]: NBT 19,1-3: ata eva cārthādhigatir eva pramāṇaphalam. adhigate cārthe pravartitaḥ puruṣaḥ prāpitaś cārthaḥ. tathā ca saty arthādhigamāt samāptaḥ pramāṇavyāpāraḥ. ata eva \*cānadhigataviṣayaṃ pramāṇam.\*NBT-B3,10 omits ca.
+[^109]: NBT 19,1-3: ata eva cārthādhigatir eva pramāṇaphalam. adhigate cārthe pravartitaḥ puruṣaḥ prāpitaś cārthaḥ. tathā ca saty arthādhigamāt samāptaḥ pramāṇavyāpāraḥ. ata eva \*cānadhigataviṣayaṃ pramāṇam.(\*NBT-B(3,10) omits ca.)
 [^110]: NBT 19,1
 [^111]: A: cevam. All: adhigatetyādi.
 [^112]: NBT 19,1
@@ -687,20 +687,20 @@ maṅgalaṃ mahāśrīḥ||
 [^115]: A: abhedo.
 [^116]: P: siddhaṃ.
 [^117]: A: pramāṇa.
-[^118]: NBT 19,3-4: yenaiva hi jñānena prathamam adhigato 'rthaḥ tenaiva pravartitaḥ puruṣaḥ prāpitaś cārthaḥ. tatraiva \*cātha…\*\*ato 'dhigataviṣayam apramāṇam. \*NBT-B 3,12 omits ca. \*\* NBT-B ibid.: tato.
+[^118]: NBT 19,3-4: yenaiva hi jñānena prathamam adhigato 'rthaḥ tenaiva pravartitaḥ puruṣaḥ prāpitaś cārthaḥ. tatraiva \*cātha…\*\*ato 'dhigataviṣayam apramāṇam. (\*NBT-B (3,12) omits ca. \*\* NBT-B (ibid.): tato.)
 [^119]: NBT 19,3
-[^120]: Cf. NBT 17,2-3: tadvaj jñānam api svayaṃ pradarśitam arthaṃ prāpayat saṃvādakam ucyate. Cf. DhPr 20,6-9: nanu ca prabandhenānena pravṛttiviṣayopadarśakaṃ samyagjñānam iti darśitam. vakṣyamāṇayā nītyā pratyakṣānumānanāmanīsic. dve samyagjñāne,…iti bhedo na syāt….evaṃ ca kasya kathaṃ tad iti vaktavyam ity āha tatreti. Cf. Tātparya 9a: dve ca pramāṇe vakṣyamāṇayā nītyā. nanu kaḥ pratyakṣasyānumānasya ca pravṛttiviṣaya iti praśne idam āha tatretyādi.
+[^120]: Cf. NBT 17,2-3: tadvaj jñānam api svayaṃ pradarśitam arthaṃ prāpayat saṃvādakam ucyate. Cf. DhPr 20,6-9: nanu ca prabandhenānena pravṛttiviṣayopadarśakaṃ samyagjñānam iti darśitam. vakṣyamāṇayā nītyā pratyakṣānumānanāmanī(sic.) dve samyagjñāne,…iti bhedo na syāt….evaṃ ca kasya kathaṃ tad iti vaktavyam ity āha tatreti. Cf. Tātparya 9a: dve ca pramāṇe vakṣyamāṇayā nītyā. nanu kaḥ pratyakṣasyānumānasya ca pravṛttiviṣaya iti praśne idam āha tatretyādi.
 [^121]: A: artha.
 [^122]: All: tatreti. NBT 20,1-3: tatra yo 'rtho dṛṣṭatvena jñātaḥ sa pratyakṣeṇa pravṛttiviṣayīkṛtaḥ. yasmād yasminn arthe pratyakṣasya sākṣātkāritvavyāpāro vikalpenānugamyate tasya pradarśakaṃ pratyakṣam, tasmād dṛṣṭatayā jñātaḥ pratyakṣadarśitaḥ. anumānaṃ tu liṅgadarśanān niścinvat pravṛttiviṣayaṃ darśayati|
 [^123]: NBT 20,1
-[^124]: Cf. NBTT 9,4-6 Malvania quotes at p.20, fn.1: evaṃ sāmānyena saṃvādakaṃ samyagjñānaṃ pratipādya viśeṣeṇa ca pratyakṣānumāne svavyāpāraṃ kurvatī samyagjñāne bhavata iti darśayann āha tatra yo 'rtha ityādinā.
+[^124]: Cf. NBTT 9,4-6 (Malvania quotes at p.20, fn.1): evaṃ sāmānyena saṃvādakaṃ samyagjñānaṃ pratipādya viśeṣeṇa ca pratyakṣānumāne svavyāpāraṃ kurvatī samyagjñāne bhavata iti darśayann āha tatra yo 'rtha ityādinā.
 [^125]: pratyakṣānumāne…kathaṃ na: written in the margin by a different hand in P.
 [^126]: NBT 20,1
 [^127]: B omits tatreti.
 [^128]: Cf. DhPr 20,9-10: tayoḥ pratyakṣānumānayor madhye, dṛṣṭatvena jñāto niścitaḥ. Cf. Tātparya 9a: tatreti tayoḥ pratyakṣānumānaviṣayor madhye….dṛṣṭatvena jñāto niścitaḥ. Cf. NBTT 9,6-7: tatra tayor madhye….dṛṣṭatvena jñāto dṛṣṭatvena niścitaḥ.
 [^129]: NBT 20,1
 [^130]: NBT 20,3
-[^131]: NBT 21,1-2: tathā ca pratyakṣaṃ pratibhāsamānaṃ\* niyatam arthaṃ darśayati. anumānaṃ ca liṅgasambaddhaṃ niyatam arthaṃ darśayati. ata ete niyatasyārthasya pradarśake. tena te pramāṇe, nānyad vijñānam.\*NBT-B3,16 adds mā.
+[^131]: NBT 21,1-2: tathā ca pratyakṣaṃ pratibhāsa(mā)naṃ\* niyatam arthaṃ darśayati. anumānaṃ ca liṅgasambaddhaṃ niyatam arthaṃ darśayati. ata ete niyatasyārthasya pradarśake. tena te pramāṇe, nānyad vijñānam.(\*NBT-B(3,16) adds mā.)
 [^132]: NBT 21,1
 [^133]: A omits di.
 [^134]: NBT 21,2
@@ -710,14 +710,14 @@ maṅgalaṃ mahāśrīḥ||
 [^138]: NBT 21,3
 [^139]: NBT 21,3
 [^140]: B: prāpakatvam.
-[^141]: NBT 22,1-3: ābhyāṃ pramāṇābhyām anyena ca\* jñānena \*\*darśito 'rthaḥ kaścid atyantaviparyastaḥ, yathā marīcikāsu jalam. sa cāsattvāt prāptum aśakyaḥ. kaścid aniyato bhāvābhāvayoḥ, yathā saṃśayārthaḥ. na ca bhāvābhāvābhyāṃ yukto 'rtho jagaty asti, tataḥ prāptum aśakyas tādṛśaḥ. \*NBT-B3,18 omits ca. \*\* NBT-B3,18: pradarśito.
+[^141]: NBT 22,1-3: ābhyāṃ pramāṇābhyām anyena ca\* jñānena \*\*darśito 'rthaḥ kaścid atyantaviparyastaḥ, yathā marīcikāsu jalam. sa cāsattvāt prāptum aśakyaḥ. kaścid aniyato bhāvābhāvayoḥ, yathā saṃśayārthaḥ. na ca bhāvābhāvābhyāṃ yukto 'rtho jagaty asti, tataḥ prāptum aśakyas tādṛśaḥ. (\*NBT-B(3,18) omits ca. \*\* NBT-B(3,18): pradarśito.)
 [^142]: NBT 22,1
 [^143]: A: nāmaivaṃparyayasto.
 [^144]: P: śakyata iti.
 [^145]: NBT 22,2
 [^146]: NBT 22,3
 [^147]: All omit j.
-[^148]: A: sarva ityādi. B;P: sarvetyādi. NBT 22,4-23,4: sarveṇa cāliṅgena vikalpena niyāmakam adṛṣṭvā pravṛttena bhāvābhāvayor aniyata evārtho darśayitavyaḥ. sa ca prāptum aśakyaḥ. tasmād aśakyaprāpaṇam atyantaviparītaṃ bhāvābhāvāniyataṃ cārthaṃ darśayad apramāṇam anyaj jñānam. arthakriyārthibhiś cārthakriyāsamarthavastu\*prāptinimittaṃ jñānaṃ mṛgyate. yac ca tair mṛgyate tad eva śāstre vicāryate. tato 'rthakriyāsamarthavastupradarśakaṃ samyagjñānam. \*NBT-B3,23 omits vastu.
+[^148]: A: sarva ityādi. B;P: sarvetyādi. NBT 22,4-23,4: sarveṇa cāliṅgena vikalpena niyāmakam adṛṣṭvā pravṛttena bhāvābhāvayor aniyata evārtho darśayitavyaḥ. sa ca prāptum aśakyaḥ. tasmād aśakyaprāpaṇam atyantaviparītaṃ bhāvābhāvāniyataṃ cārthaṃ darśayad apramāṇam anyaj jñānam. arthakriyārthibhiś cārthakriyāsamarthavastu\*prāptinimittaṃ jñānaṃ mṛgyate. yac ca tair mṛgyate tad eva śāstre vicāryate. tato 'rthakriyāsamarthavastupradarśakaṃ samyagjñānam. (\*NBT-B(3,23) omits vastu.)
 [^149]: NBT 22,4
 [^150]: A: bhāvābhāvaniyato.
 [^151]: NBT 23,1
@@ -732,7 +732,7 @@ maṅgalaṃ mahāśrīḥ||
 [^160]: A: evaṃkārārthaḥ| yatoyam…
 [^161]: B repeats tena darśitaṃ tad eva.
 [^162]: NBT 24,1
-[^163]: A: prāpyate ce nānyathety uktam. B;P:…cen nānyathety uktamP omits ktam.
+[^163]: A: prāpyate ce nānyathety uktam. B;P:…cen nānyathety uktam(P omits ktam).
 [^164]: Cf. NBT 17,1-2: tadvaj jñānam api svayaṃ pradarśitam arthaṃ prāpayat saṃvādakam ucyate. Also cf. NBT 31,4.
 [^165]: NBT 25,1-2: tatra pradarśitād anyad vastu bhinnākāraṃ bhinnadeśaṃ bhinnakālaṃ ca. viruddhadharmasaṃsargād dhy anyad vastu. deśakālākārabhedaś ca viruddhadharmasaṃsargaḥ.
 [^166]: NBT 25,1
@@ -742,29 +742,29 @@ maṅgalaṃ mahāśrīḥ||
 [^170]: NBT 25,2
 [^171]: NBT 25,3-7: tasmād anyākāravadvastugrāhi…, deśāntarasthagrāhi ca…, kālāntara- yuktagrāhi ca…, yathārdharātre madhyāhnakālavastugrāhi svapnajñānaṃ nārdharātrakāle vastuni pramāṇam.
 [^172]: NBT 25,3
-[^173]: A omits kāraṇād. P: d evaṃ tasmā written in the margin by a different hand.
+[^173]: A omits kāraṇād. P: d evaṃ tasmā (written in the margin by a different hand).
 [^174]: NBT 25,4
 [^175]: NBT 25,5
-[^176]: Bthe right side of 11b and the both sides of 12ab: broken.
+[^176]: B(the right side of 11b and the both sides of 12ab): broken.
 [^177]: NBT 26,4: abhedādhyavasāyāc ca santānagatam ekatvaṃ draṣṭavyam iti.
 [^178]: NBT 26,4
 [^179]: Cf. NB I s.1: samyagjñānapūrvikā sarvapuruṣārthasiddhir…
 [^180]: NBT 27,1-2: samyagjñānaṃ pūrvaṃ kāraṇaṃ yasyāḥ sā tathoktā. kāryāt pūrvaṃ bhavat kāraṇaṃ pūrvam uktam. kāraṇaśabdopādāne tu puruṣārthasiddheḥ… Cf. NB I s.1: samyagjñānapūrvikā sarvapuruṣārthasiddhir…
 [^181]: A;B: yasyām.
 [^182]: NBT 27,1
-[^183]: NBT 28,1-3: dvividhaṃ ca samyagjñānam, arthakriyānirbhāsam arthakriyāsamarthe ca pravartakam. tayor madhye\* yat pravartakaṃ tad iha parīkṣyate. tac ca pūrvamātram, na tu sākṣātkāraṇam. samyagjñāne hi sati pūrvadṛṣṭasmaraṇam. \*NBT-B4,14 omits madhye.
+[^183]: NBT 28,1-3: dvividhaṃ ca samyagjñānam, arthakriyānirbhāsam arthakriyāsamarthe ca pravartakam. tayor madhye\* yat pravartakaṃ tad iha parīkṣyate. tac ca pūrvamātram, na tu sākṣātkāraṇam. samyagjñāne hi sati pūrvadṛṣṭasmaraṇam. (\*NBT-B(4,14) omits madhye.)
 [^184]: NBT 28,1
 [^185]: NBT 28,2
 [^186]: NBT 28,2
 [^187]: All: samyagjñānetyādi.
 [^188]: NBT 28,2
-[^189]: NBT 29,1f.: arthakriyānirbhāsaṃ tu yady api sākṣāt prāpti*hetu*ḥ\* tathāpi tan na parīkṣaṇīyam. yatraiva hi prekṣāvanto 'rthinaḥ sāśaṅkās tat parīkṣyate. arthakriyānirbhāse ca jñāte sati siddhaḥ puruṣārthaḥ. \*NBT: prāptiḥ. NBT-T suggests prāptihetuḥ.: phrad pa'i rgyu yin mod kyi 9,17. Ms. C reads prāptihetuḥ See DhPr p.29. NBT-B: arthakriyānirbhāsāt tu…prāptiḥ. It is noteworthy that DhPr 29,7f. clearly suggests that there were such two kinds of variant reading. Also cf. Tātparyā4a: sākṣāt prāptir iti kvacit pāṭhaḥ.
+[^189]: NBT 29,1f.: arthakriyānirbhāsaṃ tu yady api sākṣāt prāpti*hetu*ḥ\* tathāpi tan na parīkṣaṇīyam. yatraiva hi prekṣāvanto 'rthinaḥ sāśaṅkās tat parīkṣyate. arthakriyānirbhāse ca jñāte sati siddhaḥ puruṣārthaḥ. (\*NBT: prāptiḥ. NBT-T suggests prāptihetuḥ.: phrad pa'i rgyu yin mod kyi (9,17). Ms. C reads prāptihetuḥ (See DhPr p.29). NBT-B: arthakriyānirbhāsāt tu…prāptiḥ. It is noteworthy that DhPr (29,7f.) clearly suggests that there were such two kinds of variant reading. Also cf. Tātparyā4a: sākṣāt prāptir iti kvacit pāṭhaḥ.)
 [^190]: NBT 29,1
 [^191]: A omits iti.
 [^192]: NBT 29,1
-[^193]: A: yoyaṃ? instead of py evaṃ. Cf. DhPr 29,15-16: arthakriyānirbhāse 'pi te tathāvṛttaya ity āha arthakriyeti.
+[^193]: A: yoyaṃ(?) instead of py evaṃ. Cf. DhPr 29,15-16: arthakriyānirbhāse 'pi te tathāvṛttaya ity āha arthakriyeti.
 [^194]: NBT 29,2
-[^195]: NBT 30,1f.: puruṣasyārthaḥpuruṣārthaḥs.1\*. arthyata ity arthaḥ, kāmyata iti yāvat, heyo 'rtha upādeyo vā. heyo hy artho hātum iṣyate, upādeyo 'py upādātum. na ca heyopādeyābhyām anyo rāśir asti. \*\*upekṣaṇīyo hy anupādeyatvāt heya eva. \*NBT-B and NBT-T do not read the sūtra\*\*Cf. NBT-Vi 35,4f.: 'dod pa daṅ mi 'dod pa gñi ga las bzlog pa gaṅ yin pa de ni btaṅ sñoms su bya ba'o.
+[^195]: NBT 30,1f.: puruṣasyārthaḥpuruṣārthaḥ(s.1)\*. arthyata ity arthaḥ, kāmyata iti yāvat, heyo 'rtha upādeyo vā. heyo hy artho hātum iṣyate, upādeyo 'py upādātum. na ca heyopādeyābhyām anyo rāśir asti. \*\*upekṣaṇīyo hy anupādeyatvāt heya eva. (\*NBT-B and NBT-T do not read the sūtra)(\*\*Cf. NBT-Vi 35,4f.: 'dod pa daṅ mi 'dod pa gñi ga las bzlog pa gaṅ yin pa de ni btaṅ sñoms su bya ba'o.)
 [^196]: NBT 30,1
 [^197]: All: heyetyādi.
 [^198]: NBT 30,1
@@ -774,12 +774,12 @@ maṅgalaṃ mahāśrīḥ||
 [^202]: A: heye. P: heya upapādeyo.
 [^203]: NBT 30,2
 [^204]: NBT 30,3
-[^205]: NBT 30,3f.: tasya siddhirs.1 hānam upādānaṃ ca. hetunibandhanā hi siddhir utpattir ucyate. jñānanibandhanā tu siddhir anuṣṭhānam. heyasya ca\* hānam anuṣṭhānam upādeyasya copādānam. \*NBT-B omits ca.
+[^205]: NBT 30,3f.: tasya siddhir(s.1) hānam upādānaṃ ca. hetunibandhanā hi siddhir utpattir ucyate. jñānanibandhanā tu siddhir anuṣṭhānam. heyasya ca\* hānam anuṣṭhānam upādeyasya copādānam. (\*NBT-B omits ca.)
 [^206]: P,B: siddher.
 [^207]: A: hānavam.
 [^208]: NBT 30,3
 [^209]: NBT 30,4
-[^210]: NBT 31,1-4: sarvās.1 cāsau puruṣārthasiddhiśs.1 ceti. sarvaśabda iha dravyakārtsnye vṛttaḥ, na tu\* prakārakārtsnye. tato nāyam arthaḥ: dviprakārāpi siddhiḥ samyagjñānanibandhanaiveti.\*\* api tv ayam arthaḥ: yā kācit siddhiḥ sā sarvā kṛtsnaivāsau samyagjñānanibandhaneti.\*\* mithyājñānād dhi kākatālīyā'pi nāsty arthasiddhiḥ. \*NBT-B omits tu. \*\*NBT-B omits eva. Cf. NBT-Vi 35,6.: skyes bu'i don de thams cad kyi rgyu ni yaṅ dag pa'i śes pa yin te.
+[^210]: NBT 31,1-4: sarvā(s.1) cāsau puruṣārthasiddhiś(s.1) ceti. sarvaśabda iha dravyakārtsnye vṛttaḥ, na tu\* prakārakārtsnye. tato nāyam arthaḥ: dviprakārāpi siddhiḥ samyagjñānanibandhanaiveti.\*\* api tv ayam arthaḥ: yā kācit siddhiḥ sā sarvā kṛtsnaivāsau samyagjñānanibandhaneti.\*\* mithyājñānād dhi kākatālīyā'pi nāsty arthasiddhiḥ. (\*NBT-B omits tu. \*\*NBT-B omits eva.) Cf. NBT-Vi 35,6.: skyes bu'i don de thams cad kyi rgyu ni yaṅ dag pa'i śes pa yin te.
 [^211]: NBT 31,1
 [^212]: A: sadi. B: gṛhyate.
 [^213]: A: siddhir. Cf. NBT-Vi 35,12f.: des ni 'di skad du skyes bu'i *don 'grub par ṅes pa daṅ ldan pa* gaṅ ji sñed pa de thams cad gyi rgyu ni yaṅ dag pa'i śes pa yin no źes bstan par 'gyur ro.
@@ -804,16 +804,16 @@ maṅgalaṃ mahāśrīḥ||
 [^232]: A,B omit samyag. P adds in the margin: samyag-.
 [^233]: NBT 34,5f.: yady api ca samāse guṇībhūtaṃ samyagjñānaṃ tathāpīha prakaraṇe vyutpādayitavyatvāt pradhānam. tatas tasyaiva tacchabdena sambandhaḥ.
 [^234]: NBT 34,5
-[^235]: NBT 34,7-35,1: vyutpādyata iti vipratipattinirākaraṇena pratipādyate \*iti. caturvidhā cātra vipratipattiḥ saṃkhyālakṣaṇagocaraphalaviṣayā. \*NBT-B adds vyutpādyata.
+[^235]: NBT 34,7-35,1: vyutpādyata iti vipratipattinirākaraṇena pratipādyate \*iti. caturvidhā cātra vipratipattiḥ saṃkhyālakṣaṇagocaraphalaviṣayā. (\*NBT-B adds vyutpādyata.)
 [^236]: NBT 35,1
 [^237]: NB I s.2: dvividhaṃ samyagjñānam. NBT 35,4f.: dvididham iti dvau vidhau prakārāv asyeti dvividham. saṃkhyāpradarśanadvāreṇa ca vyaktibhedo darśito bhavati.
 [^238]: NB 2
 [^239]: A: arthakimarthasaṃ-.
 [^240]: NBT 35,4
 [^241]: A omits: saṃkhyetyādi.
-[^242]: All: vyaktibhedetyādi. NBT 36,1f.: vyaktibhede ca\* pradarśite prativyaktiniyataṃ samyagjñānalakṣaṇam ākhyātuṃ śakyam. apradarśite tu vyaktibhede sakalavyaktyanuyāyi samyagjñānalakṣaṇam ekaṃ na śakyaṃ vaktum. tato lakṣaṇakathanāṅgam\*\* eva saṃkhyābhedakathanam. \*NBT-B omits ca. \*\* NBT-B adds bheda. Most of the manuscripts of the Nyāyabinduṭīkā read: lakṣaṇabhedakathanāṅgam, like the DhT p.15\*,1 below and unlike the NBT36,3. See DhPr p.36, n.4. NBT-T has no equivalent for bheda.
+[^242]: All: vyaktibhedetyādi. NBT 36,1f.: vyaktibhede ca\* pradarśite prativyaktiniyataṃ samyagjñānalakṣaṇam ākhyātuṃ śakyam. apradarśite tu vyaktibhede sakalavyaktyanuyāyi samyagjñānalakṣaṇam ekaṃ na śakyaṃ vaktum. tato lakṣaṇakathanāṅgam\*\* eva saṃkhyābhedakathanam. (\*NBT-B omits ca. \*\* NBT-B adds bheda. Most of the manuscripts of the Nyāyabinduṭīkā read: lakṣaṇabhedakathanāṅgam, like the DhT (p.15\*,1 below) and unlike the NBT(36,3). See DhPr p.36, n.4. NBT-T has no equivalent for bheda.)
 [^243]: NBT 36,1
-[^244]: A: athapradarśitetyādi?.
+[^244]: A: athapradarśitetyādi(?).
 [^245]: NBT 36,2
 [^246]: A omits: samyagjñānam.
 [^247]: NBT 17,1
@@ -861,11 +861,11 @@ maṅgalaṃ mahāśrīḥ||
 [^289]: NB 3
 [^290]: All: cakāretyādi. NBT 40,1f.: cakāraḥ pratyakṣānumānayos tulyabalatvaṃ samuccinoti….
 [^291]: NBT 40,1
-[^292]: NBT 41,5-42,1: abhrāntam arthakriyākṣame vasturūpe 'viparyastam ucyate. artha- kriyākṣamaṃ ca\* vasturūpaṃ sanniveśopādhivarṇātmakam. \*NBT-B omits ca.
+[^292]: NBT 41,5-42,1: abhrāntam arthakriyākṣame vasturūpe 'viparyastam ucyate. artha- kriyākṣamaṃ ca\* vasturūpaṃ sanniveśopādhivarṇātmakam. (\*NBT-B omits ca.)
 [^293]: NBT 42,1
 [^294]: A: ātmano.
 [^295]: A: -pādānenaity.
-[^296]: NBT 44,1f.: etac ca lakṣaṇadvayaṃ vipratipattinirāsārtham\*, na tv anumānanivṛttyartham….tatrāsaty abhrāntagrahaṇe gacchadvṛkṣadarśanādi pratyakṣaṃ kalpanāpoḍhatvāt syāt. tato hi pravṛttena vṛkṣamātram avāpyata iti saṃvādakatvāt samyagjñānam, kalpanāpoḍhatvāc ca pratyakṣam iti syād āśaṅkā….tad dhi bhrāntatvāt na pratyakṣam. trirūpaliṅgajatvābhāvāc ca nānumānam. na ca pramāṇāntaram asti. \*NBT-B: -nirākaraṇārtham.
+[^296]: NBT 44,1f.: etac ca lakṣaṇadvayaṃ vipratipattinirāsārtham\*, na tv anumānanivṛttyartham….tatrāsaty abhrāntagrahaṇe gacchadvṛkṣadarśanādi pratyakṣaṃ kalpanāpoḍhatvāt syāt. tato hi pravṛttena vṛkṣamātram avāpyata iti saṃvādakatvāt samyagjñānam, kalpanāpoḍhatvāc ca pratyakṣam iti syād āśaṅkā….tad dhi bhrāntatvāt na pratyakṣam. trirūpaliṅgajatvābhāvāc ca nānumānam. na ca pramāṇāntaram asti. (\*NBT-B: -nirākaraṇārtham.)
 [^297]: NBT 44,1
 [^298]: A: parokṣaṃ instead of paraṃ.
 [^299]: NBT 45,2
@@ -873,12 +873,12 @@ maṅgalaṃ mahāśrīḥ||
 [^301]: NB 4
 [^302]: B:…nivāryate. A: pratyakṣato nivāryeta| ity.
 [^303]: NBT 45,3
-[^304]: A: ityādi ityāhi? instead of ity āha.
+[^304]: A: ityādi (ityāhi?) instead of ity āha.
 [^305]: NBT 45,4
 [^306]: NBT 45,4
-[^307]: NBT 46,6f.: \*tathā+abhrāntagrahaṇenāpy anumāne nivartite kalpanāpoḍhagrahaṇaṃ vipratipattinirākaraṇārtham.\* bhrāntaṃ hy anumānaṃ svapratibhāse 'narthe 'rthādhyavasāyena pravṛttatvāt. pratyakṣaṃ tu grāhye rūpe na viparyastam.\*NBT-B omits tathā…-nirākaraṇārtham.
+[^307]: NBT 46,6f.: \*tathā+abhrāntagrahaṇenāpy anumāne nivartite kalpanāpoḍhagrahaṇaṃ vipratipattinirākaraṇārtham.\* bhrāntaṃ hy anumānaṃ svapratibhāse 'narthe 'rthādhyavasāyena pravṛttatvāt. pratyakṣaṃ tu grāhye rūpe na viparyastam.(\*NBT-B omits tathā…-nirākaraṇārtham.)
 [^308]: NB 4
-[^309]: A omits ṃ anumānaṃ.
+[^309]: A omits ṃ (anumānaṃ).
 [^310]: NBT 47,1
 [^311]: All: svapratibhāsetyādi.
 [^312]: NBT 47,1
@@ -888,22 +888,22 @@ maṅgalaṃ mahāśrīḥ||
 [^316]: NBT 47,3f.: na tv avisaṃvādakam abhrāntam iha grahītavyam.
 [^317]: NBT 47,3
 [^318]: A: nanvityādi| natvityādi.
-[^319]: The long paragraph, that is, nanu yad…Dharmakīrtir ity anavadyam abhrāntagrahaṇam p.18\*,16-19,\*14 is quoted by Malvania: see DhPr pp.263-264.
+[^319]: The long paragraph, that is, nanu yad…Dharmakīrtir ity anavadyam abhrāntagrahaṇam (p.18\*,16-19,\*14) is quoted by Malvania: see DhPr pp.263-264.
 [^320]: NBT 46,4
 [^321]: Malvania: bhrāntagrahaṇaṃ.
 [^322]: Malvania: dṛśyate.
 [^323]: NBT 45,2
-[^324]: On the view of Ekadeśīya, cf. T.Funayama's paper in print: *Kamalaśīla's interpretation of non-erroneous in the definition of direct perception and related problems* Read at the Third International Dharmakīrti Conference in Hiroshima, 1997.
+[^324]: On the view of Ekadeśīya, cf. T.Funayama's paper (in print): *Kamalaśīla's interpretation of non-erroneous in the definition of direct perception and related problems* (Read at the Third International Dharmakīrti Conference in Hiroshima, 1997.)
 [^325]: Cf. TSP 482,26: ata evācāryaDiṅnāgena lakṣaṇe na kṛtam abhrāntagrahaṇam. On this problem, cf. T.Funayama's paper cited above.
 [^326]: A,B omit dignāganāmnā. P reads it in the margin. Malvania reads it.
 [^327]: A: -grahaṇenakṛtam iti pratipattās.
-[^328]: A omits ṃ bhrāntiṃ.
+[^328]: A omits ṃ (bhrāntiṃ).
 [^329]: NBT 47,8
-[^330]: nāmājātyādikalpanāḥ. Cf. PS I v.3dnāmajātyādiyojanā; PV III vv.145;174.
-[^331]: NBT 48,6-7: tatra+abhilāpasaṃsṛṣṭābhāsā kalpanety uktāv avyutpannasaṅketasya kalpanā\* na gṛhyate, yogyagrahaṇe tu sāpi saṃgṛhyate.\*NBT-B omits kalpanā. Cf. NB I s.5: abhilāpasaṃsargayogyapratibhāsā pratītiḥ kalpanā.
+[^330]: nāmājātyādikalpanāḥ. Cf. PS I v.3d(nāmajātyādiyojanā); PV III vv.145;174.
+[^331]: NBT 48,6-7: tatra+abhilāpasaṃsṛṣṭābhāsā kalpanety uktāv avyutpannasaṅketasya kalpanā\* na gṛhyate, yogyagrahaṇe tu sāpi saṃgṛhyate.(\*NBT-B omits kalpanā.) Cf. NB I s.5: abhilāpasaṃsargayogyapratibhāsā pratītiḥ kalpanā.
 [^332]: NBT 48,6
 [^333]: NBT 48,7
-[^334]: NBT 48,8f.: yady apy abhilāpasaṃsṛṣṭābhāsā na bhavati tad aharjātasya bālakasya\* kalpanā, abhilāpasaṃsargayogyapratibhāsā tu bhavaty eva. yā cābhilāpasaṃsṛṣṭā sāpi yogyā. tata ubhayor api yogyagrahaṇena saṃgrahaḥ. \*NBT-B omits bālakasya.
+[^334]: NBT 48,8f.: yady apy abhilāpasaṃsṛṣṭābhāsā na bhavati tad aharjātasya bālakasya\* kalpanā, abhilāpasaṃsargayogyapratibhāsā tu bhavaty eva. yā cābhilāpasaṃsṛṣṭā sāpi yogyā. tata ubhayor api yogyagrahaṇena saṃgrahaḥ. (\*NBT-B omits bālakasya.)
 [^335]: A: bālakalpanaivam.
 [^336]: NBT 48,8
 [^337]: All: grahaṇam.
@@ -929,21 +929,21 @@ maṅgalaṃ mahāśrīḥ||
 [^357]: NBT 51,3
 [^358]: NBT 51,3: tādṛśaṃ instead of īdṛśaṃ.
 [^359]: A: tenadṛśatvād.
-[^360]: NBT 52,1-3: indriyavijñānaṃ tu sannihitārtha\*mātragrāhitvād arthasāpekṣam. arthasya ca pratibhāsaniyamahetutvān niyatapratibhāsam. tato nābhilāpasaṃsargayogyam. ata eva svalakṣaṇasyāpi vācyavācakabhāvam abhyupagamyaitad avikalpakatvam ucyate.\*NBT-B omits artha.
+[^360]: NBT 52,1-3: indriyavijñānaṃ tu sannihitārtha\*mātragrāhitvād arthasāpekṣam. arthasya ca pratibhāsaniyamahetutvān niyatapratibhāsam. tato nābhilāpasaṃsargayogyam. ata eva svalakṣaṇasyāpi vācyavācakabhāvam abhyupagamyaitad avikalpakatvam ucyate.(\*NBT-B omits artha.)
 [^361]: NBT 52,1
 [^362]: NBT 52,3
 [^363]: = Tātparya 23a-b: nārthaśabdaviśeṣasya vācyavācakateti yadi nāmaivaṃ tathāpy abhyupagamyocyate nirvikalpakatvam, avaśyaṃ caivam anyathā śabdasāmānyaṃ vācyam ity asmin pakṣe nirvikalpakatvasādhanam nirarthakam eva bhavet.
-[^364]: NBT 52,3f.: yady api hi svalakṣaṇam eva vācyaṃ vācakaṃ ca bhavet tathāpy abhilāpasaṃsṛṣṭārtha\*vijñānaṃ savikalpakam. na cendriyavijñānam arthena niyamitapratibhāsatvād abhilāpasaṃsargayogyapratibhāsaṃ bhavatīti nirvikalpakam.\*NBT-B: °rthaṃ.
+[^364]: NBT 52,3f.: yady api hi svalakṣaṇam eva vācyaṃ vācakaṃ ca bhavet tathāpy abhilāpasaṃsṛṣṭārtha\*vijñānaṃ savikalpakam. na cendriyavijñānam arthena niyamitapratibhāsatvād abhilāpasaṃsargayogyapratibhāsaṃ bhavatīti nirvikalpakam.(\*NBT-B: °rthaṃ.)
 [^365]: = Tātparya 23b:…ity āha yady apīti. yady api hīti nipātasamudāyah yadi nāmety atrārthe vartate. =DhPr 52,22-23:…ity āha yady apihīti. yady api hīti nipātasamudāyo yadi nāmaśabdasyārthe vartate.
 [^366]: NBT 52,3
 [^367]: A repeats nāmārthe.
 [^368]: NBT 52,5
-[^369]: NBT 52,7f.: śrotrajñānaṃ tarhi śabdasvalakṣaṇagrāhi, śabdasvalakṣaṇaṃ ca\* kiñcid vācyaṃ kiñcid vācakam ity abhilāpasaṃsargayogyapratibhāsaṃ syāt, tathā ca savikalpakaṃ syāt. naiṣa doṣaḥ….\*NBT-B omits ca.
+[^369]: NBT 52,7f.: śrotrajñānaṃ tarhi śabdasvalakṣaṇagrāhi, śabdasvalakṣaṇaṃ ca\* kiñcid vācyaṃ kiñcid vācakam ity abhilāpasaṃsargayogyapratibhāsaṃ syāt, tathā ca savikalpakaṃ syāt. naiṣa doṣaḥ….(\*NBT-B omits ca.)
 [^370]: A: -tvena nābhi°.
-[^371]: A omits ṃ -yogyaṃ.
+[^371]: A omits ṃ (-yogyaṃ).
 [^372]: NBT 52,7
 [^373]: NBT 52,7
-[^374]: = Tātparya 23b: yathā dāvdādhau dā ity atra dāśabdasvalakṣanaṃ vācyaṃ dādhāsvalakṣaṇayor ataś ca yadā sakṛd vaktrabhedenoccāritayos tayoḥ stutis tadā śrotradhīr vikalpikā syād ity arthaḥ. sic.
+[^374]: = Tātparya 23b: yathā dāvdādhau dā ity atra dāśabdasvalakṣanaṃ vācyaṃ dādhāsvalakṣaṇayor ataś ca yadā sakṛd vaktrabhedenoccāritayos tayoḥ stutis tadā śrotradhīr vikalpikā syād ity arthaḥ. (sic.)
 [^375]: Cf. AA 1,1,20: dādhā ghv adāp. A,P,Tātparya: dā instead of ghv. B: illegible.
 [^376]: B adds tataś ca yadāsakta before śrutis.
 [^377]: NBT 52,8
@@ -959,7 +959,7 @@ maṅgalaṃ mahāśrīḥ||
 [^387]: NBT 54,3
 [^388]: NBT 54,4
 [^389]: = Tātparya 24a: itis tasmādartho darśitam ity arthe drastavyam iti śeṣaḥ. Cf. DhPr 54,31: itīityādinaiva copasaṃharati. yasmād evam itis tasmāt.
-[^390]: NBT 55,2-3: mandaṃ hi\* bhramyamāṇe 'lātādau na cakrabhrāntir utpadyate. tadartham āśugrahaṇena viśeṣyate bhramaṇam. etac ca viṣayagataṃ vibhramakāraṇam. \*NBT-B omits ca.
+[^390]: NBT 55,2-3: mandaṃ hi\* bhramyamāṇe 'lātādau na cakrabhrāntir utpadyate. tadartham āśugrahaṇena viśeṣyate bhramaṇam. etac ca viṣayagataṃ vibhramakāraṇam. (\*NBT-B omits ca.)
 [^391]: All: mandetyādi.
 [^392]: NBT 55,2
 [^393]: = Tātparya 24b: nanv evam apy anarthakam yato 'nyathā na vibhramahetur ataḥ sāmarthyād āśubhramanam labhyate. satyaṃ.…
@@ -969,22 +969,22 @@ maṅgalaṃ mahāśrīḥ||
 [^397]: A: viśasyata. P: viśeṣyata.
 [^398]: NBT 55,3-5: gacchantyāṃ nāvi sthitasya gacchadvṛkṣādibhrāntir utpadyata iti yānagrahaṇam. etac ca bāhyāśrayasthitaṃ vibhramakāraṇam.
 [^399]: NBT 55,3
-[^400]: = Tātparya 24b: samkṣobho vaiṣamyam udri tvādsic. vātādīnām. atha tatsamkṣobho vibhramahetur atas tad anarthakam ity āha vātādītisic..
+[^400]: = Tātparya 24b: samkṣobho vaiṣamyam udri tvād(sic.) vātādīnām. atha tatsamkṣobho vibhramahetur atas tad anarthakam ity āha vātādīti(sic.).
 [^401]: NBT 55,5f.: samkṣobho vātapittaśleṣmaṇām. vātādiṣu hi kṣobhaṃ gateṣu jvalitastambhādibhrāntir utpadyate…
 [^402]: A: saṃkṣobho instead of saṃkṣobha.
 [^403]: NBT 55,5
 [^404]: A: °ṃdriyā 'vikāraka-.
 [^405]: NBT 55,7: sarvair eva ca vibhramakāraṇair indriyaviṣayabāhyādhyātmikāśrayagatair indriyam eva vikartavyam.
 [^406]: NBT 55,7
-[^407]: NBT 56,1: tad evaṃ lakṣaṇam ākhyāya yair indriyam eva draṣṭṛkalpitam, mānasa- pratyakṣalakṣaṇe ca doṣa udbhāvitaḥ…teṣāṃ vipratipattinirākaraṇārthaṃ prakārabhedaṃ pratyakṣasya darśayann āha: tac caturvidhams.7.
+[^407]: NBT 56,1: tad evaṃ lakṣaṇam ākhyāya yair indriyam eva draṣṭṛkalpitam, mānasa- pratyakṣalakṣaṇe ca doṣa udbhāvitaḥ…teṣāṃ vipratipattinirākaraṇārthaṃ prakārabhedaṃ pratyakṣasya darśayann āha: tac caturvidham(s.7).
 [^408]: NBT 56,1
 [^409]: A: yaireti.
 [^410]: = AK I v.42. The verse is quoted at Tātparya 26a, TR 41\*,25-26, etc. The first pāda is quoted at NBTT 26,9f. and DhPr 56,21f.
 [^411]: Cf. AKBh 30,5-6: sabhāgaṃsavijñānakaṃ yadā bhavati tadā paśyaty anyadā neti.
-[^412]: = Tātparya 26a: atra doṣa ity andhabadhirādyabhāvaprasaṅgalakṣanagṛhītosic. grāhitvād aprāmāṇya lakṣaṇaś ca. Cf. NBT 61,1-4: yadā…tadā gṛhītagrahaṇād āsañjito 'prāmānyadoṣo nirastaḥ. yadā…viṣayāntarasya grahaṇād andhabadhirādyabhāvadoṣaprasaṅgo nirastaḥ. Cf. DhPr 56,22-26: yair Mīmāṃsakair ācāryaDignāgīye mānasapratyakṣalakṣaṇe gṛhītagrāhitvalakṣaṇo 'prāmānyanimittaṃ doṣa udbhāvitaḥ,…yo doṣo 'ndhabadhirādyabhāvalakṣaṇaḥ so 'pi draṣṭavyaḥ. Cf. NBTT 26,12f.: tan manojñānaṃ yadīndriyavijñānaviṣaye pravartate tadā gṛhītagrāhitayāpramānaṃ….ity andhabadhirādyabhāvacodyaṃ kṛtam. Cf. TR 41\*,27: mānase 'ndhabadhirādyabhāvadoṣaḥ.
+[^412]: = Tātparya 26a: atra doṣa ity andhabadhirādyabhāvaprasaṅgalakṣanagṛhīto(sic.) grāhitvād aprāmāṇya lakṣaṇaś ca. Cf. NBT 61,1-4: yadā…tadā gṛhītagrahaṇād āsañjito 'prāmānyadoṣo nirastaḥ. yadā…viṣayāntarasya grahaṇād andhabadhirādyabhāvadoṣaprasaṅgo nirastaḥ. Cf. DhPr 56,22-26: yair Mīmāṃsakair ācāryaDignāgīye mānasapratyakṣalakṣaṇe gṛhītagrāhitvalakṣaṇo 'prāmānyanimittaṃ doṣa udbhāvitaḥ,…yo doṣo 'ndhabadhirādyabhāvalakṣaṇaḥ so 'pi draṣṭavyaḥ. Cf. NBTT 26,12f.: tan manojñānaṃ yadīndriyavijñānaviṣaye pravartate tadā gṛhītagrāhitayāpramānaṃ….ity andhabadhirādyabhāvacodyaṃ kṛtam. Cf. TR 41\*,27: mānase 'ndhabadhirādyabhāvadoṣaḥ.
 [^413]: NBT 56,1
-[^414]: A: doṣāṃvapavirādy-?.
-[^415]: = Tātparya 26a: svasamvedanaṃ ca nābhyupagataṃ svātmani kāritvavirodhād iti| na hi suśikṣito 'pi capalabatuh svayaṃ svaṃ skandham ārodhuṃ kṣama iti. Cf. DhPr 56,25-26: yaiś ca Mīmāṃsakaiḥ Kumārilamatānusāribhir NaiyāyikaVaiśeṣikaiś ca svātmani kriyāvirodhena svasaṃvedanaṃ nābhyupagatam. Cf. NBTT 27,4: na svasaṃvedanaṃ siddhaṃ, svātmani kāritvavirodhāt. Cf. TR 31\*,7 iti cācāryāḥ svātmani kriyāvirodhaṃ parihṛtavantaḥ; 41\*,27f. svasaṃvedane svātmani kriyāvirodhaḥ.
+[^414]: A: doṣāṃvapavirādy-(?).
+[^415]: = Tātparya 26a: svasamvedanaṃ ca nābhyupagataṃ svātmani kāritvavirodhād iti| na hi suśikṣito 'pi capalabatuh svayaṃ svaṃ skandham ārodhuṃ kṣama iti. Cf. DhPr 56,25-26: yaiś ca Mīmāṃsakaiḥ Kumārilamatānusāribhir NaiyāyikaVaiśeṣikaiś ca svātmani kriyāvirodhena svasaṃvedanaṃ nābhyupagatam. Cf. NBTT 27,4: na svasaṃvedanaṃ siddhaṃ, svātmani kāritvavirodhāt. Cf. TR 31\*,7 (iti cācāryāḥ svātmani kriyāvirodhaṃ parihṛtavantaḥ); 41\*,27f. (svasaṃvedane svātmani kriyāvirodhaḥ).
 [^416]: A omits sva.
 [^417]: A omits 'pi.
 [^418]: Cf. DhPr 56,26-27: yaiś ca CārvākaMīmāṃsakair yogina eva na sambhavanti kutas teṣāṃ jñānam iti vādibhir yogijñānaṃ ca nābhyupagatam iti vartate. Cf. Tātparya 26a: yogina eva na santi, kiṃ punas teṣāṃ viśiṣṭaṃ jñānam iti bhāvo MīmāṃsakaCārvākayos… Cf. NBTT 27,5: Mīmāṃsakādaya evam āhuḥ. yogina eva na saṃprati pramāṇābhāvāt. Cf. TR 41\*,28: sarvajñe 'sambhavaḥ sāmagryāḥ.
@@ -999,13 +999,13 @@ maṅgalaṃ mahāśrīḥ||
 [^427]: NBT 58,4
 [^428]: NBT 58,5
 [^429]: NBT 59,1
-[^430]: NBT 59,2f.: īdṛśenendriyavijñānenālambanapratyaya\*bhūtenāpi yogijñānaṃ janyate.\*Malvania omits pratyaya. Cf. DhPr 59,n.5. But most Mss and NBT-T read it.
+[^430]: NBT 59,2f.: īdṛśenendriyavijñānenālambanapratyaya\*bhūtenāpi yogijñānaṃ janyate.(\*Malvania omits pratyaya. Cf. DhPr 59,n.5. But most Mss and NBT-T read it.)
 [^431]: = Tātparya 26b: īdṛśeneti svaviṣayānantaraviṣayasahakārinā.
 [^432]: NBT 59,2
 [^433]: NB 9
 [^434]: A: bhinnakrama. P: 'bhinnakrame.
 [^435]: Cf. Tātparya 26b: tad iti hetau…
-[^436]: NBT 60,1f.: tad anenaikasantānāntarbhūtayor evendriyajñānamanovijñānayor\* janyajanakabhāve manovijñānaṃ pratyakṣam ity uktaṃ bhavati. tato yogijñānaṃ parasantānavarti nirastam.\*NBT-B: -manovijñānayor. NBT-T: yid kyi rnam par śes pa.
+[^436]: NBT 60,1f.: tad anenaikasantānāntarbhūtayor evendriyajñānamanovijñānayor\* janyajanakabhāve manovijñānaṃ pratyakṣam ity uktaṃ bhavati. tato yogijñānaṃ parasantānavarti nirastam.(\*NBT-B: -manovijñānayor. NBT-T: yid kyi rnam par śes pa.)
 [^437]: NBT 60,1
 [^438]: NB 9
 [^439]: NBT 60,2
@@ -1031,14 +1031,14 @@ maṅgalaṃ mahāśrīḥ||
 [^459]: NBT 64,4f.: sukhādaya eva sphuṭānubhavatvāt svasaṃviditāḥ, nānyā cittāvasthety etadāśaṅkānivṛttyarthaṃ sarvagrahaṇaṃ kṛtam.
 [^460]: NBT 64,4
 [^461]: All omit sva. All: °vasthāyā.
-[^462]: Cf. Tātparya 30b: viśeṣākārā cittacaittāvasthāyā nopalabhyate. śāstīti*sic.* nāstīti? yeyam āśaṅkā tasyāḥ nivṛttir arthaḥ.
+[^462]: Cf. Tātparya 30b: viśeṣākārā cittacaittāvasthāyā nopalabhyate. śāstīti(*sic.* nāstīti?) yeyam āśaṅkā tasyāḥ nivṛttir arthaḥ.
 [^463]: A: lakṣaṇa instead of lakṣyasya.
 [^464]: A omits notpādakam.
 [^465]: NBT 64,5-7: nāsti sā kācit cittāvasthā yasyām ātmanaḥ saṃvedanaṃ na pratyakṣaṃ syāt. yena hi rūpeṇātmā vedyate tad rūpam ātmasaṃvedanaṃ pratyakṣam.
 [^466]: NBT 64,5
 [^467]: NBT 64,7
-[^468]: anyatra. See p.25\*-26\* above A20a-2;B19a;P21a.
-[^469]: NBT 65,1f.: iha ca rūpādau vastuni dṛśyamāne āntaraḥ\* sukhādyākāras tulyakālaṃ saṃvedyate. na ca gṛhyamāṇākāro nīlādiḥ sātarūpo\*\* vedyata iti śakyaṃ vaktum, \*\*\* yato nīlādiḥ sātarūpeṇānubhūyata iti na niścīyate. \*NBT-B: antaraḥ. \*\*NBT-B: sātādirūpo. NBT-T reads ādi. \*\*\*NBT-B: vaktuṃ śakyam.
+[^468]: anyatra. See p.25\*-26\* above (A20a-2;B19a;P21a).
+[^469]: NBT 65,1f.: iha ca rūpādau vastuni dṛśyamāne āntaraḥ\* sukhādyākāras tulyakālaṃ saṃvedyate. na ca gṛhyamāṇākāro nīlādiḥ sātarūpo\*\* vedyata iti śakyaṃ vaktum, \*\*\* yato nīlādiḥ sātarūpeṇānubhūyata iti na niścīyate. (\*NBT-B: antaraḥ. \*\*NBT-B: sātādirūpo. NBT-T reads ādi. \*\*\*NBT-B: vaktuṃ śakyam.)
 [^470]: NBT 65,1
 [^471]: Cf. Tātparya 32a: nanu yathāyam anantarokto 'rthaḥ pratyakṣasiddha ity ucyate tvayā, tathāyam apy ucyate nīlādirūpo vedyate pratyakṣeṇeti tat kiṃ…
 [^472]: A: yathāntaraṃ.
@@ -1046,7 +1046,7 @@ maṅgalaṃ mahāśrīḥ||
 [^474]: NBT 65,1
 [^475]: Cf. Tātparya 32a: kuto na śakyata ity āha yata ityādi. kadā punar evam śakyam vaktum ity āha yadīti.
 [^476]: NBT 65,2
-[^477]: NBT 65,4-66,3: yadi hi sātarūpo\* 'yaṃ nīlādir anubhūyata iti niścīyeta, syāt…na ca nīlasya sātarūpatvam anugamyate. tasmād asātān nīlādyarthād anyad eva sātam anubhūyate nīlānubhavakāle. tac ca jñānam eva. tato 'sti jñānānubhavaḥ. tac ca jñānarūpavedanam ātmanaḥ sākṣātkāri nirvikalpakam abhrāntaṃ ca, tataḥ\*\*\* pratyakṣam.\*NBT-B: sātādirūpo. NBT-T26,11 does not read ādi. \*\*NBT-B: jñānarūpaṃ vedanam. \*\*\* NBT-B: tasmāt.
+[^477]: NBT 65,4-66,3: yadi hi sātarūpo\* 'yaṃ nīlādir anubhūyata iti niścīyeta, syāt…na ca nīlasya sātarūpatvam anugamyate. tasmād asātān nīlādyarthād anyad eva sātam anubhūyate nīlānubhavakāle. tac ca jñānam eva. tato 'sti jñānānubhavaḥ. tac ca jñānarūpavedanam ātmanaḥ sākṣātkāri nirvikalpakam abhrāntaṃ ca, tataḥ\*\*\* pratyakṣam.(\*NBT-B: sātādirūpo. NBT-T(26,11) does not read ādi. \*\*NBT-B: jñānarūpaṃ vedanam. \*\*\* NBT-B: tasmāt.)
 [^478]: NBT 65,4
 [^479]: B,P: -rūpādyanubhava.
 [^480]: NBT 66,1
@@ -1056,28 +1056,28 @@ maṅgalaṃ mahāśrīḥ||
 [^484]: NBT 66,2
 [^485]: A: bhavaty. A omits sva.
 [^486]: NBT 66,3
-[^487]: NBT 67,3f.: bhūtaḥ sadbhūto 'rthaḥ. pramāṇena dṛṣṭaś ca sadbhūtaḥ. yathā catvāry āryasatyāni….prakarṣasya paryanto yadā sphuṭābhatvam īṣad asampūrṇaṃ bhavati, yāvad dhi sphuṭābhatvam aparipūrṇaṃ tāvat tasya prakarṣagamanam\*. …tataḥ sampūrṇāvasthāyāḥ prāktany avasthā sphuṭābhatvaṃ\*\* prakarṣaparyanta ucyate….\*NBT-B: prakarṣagatiḥ. \*\* = NBT-B. NBT omits ṃ.
+[^487]: NBT 67,3f.: bhūtaḥ sadbhūto 'rthaḥ. pramāṇena dṛṣṭaś ca sadbhūtaḥ. yathā catvāry āryasatyāni….prakarṣasya paryanto yadā sphuṭābhatvam īṣad asampūrṇaṃ bhavati, yāvad dhi sphuṭābhatvam aparipūrṇaṃ tāvat tasya prakarṣagamanam\*. …tataḥ sampūrṇāvasthāyāḥ prāktany avasthā sphuṭābhatvaṃ\*\* prakarṣaparyanta ucyate….(\*NBT-B: prakarṣagatiḥ. \*\* = NBT-B. NBT omits ṃ.)
 [^488]: NB I s.11: bhūtārthabhāvanāprakarṣaparyantajaṃ yogijñānaṃ ceti.
 [^489]: NB 11
-[^490]: All read: pramāṇetyādi. NBT67,3 & NBT-B11,18 read: pramāṇena dṛṣṭaś ca sadbhūtaḥ. Our text of DhT suggests a better reading, i.e. pramāṇadṛṣṭaś ca sadbhūtaḥ.
+[^490]: All read: pramāṇetyādi. NBT(67,3) & NBT-B(11,18) read: pramāṇena dṛṣṭaś ca sadbhūtaḥ. Our text of DhT suggests a better reading, i.e. pramāṇadṛṣṭaś ca sadbhūtaḥ.
 [^491]: NBT 67,3
 [^492]: NBT 67,4
 [^493]: A: -mārganirodhāḥ.
 [^494]: = Tātparya 33a: kasmāt punar bhāvyamānasyārthābhāsasya jñānasya yasyām avasthāyām sphutābhatvam īsad asampūrnaṃ bhavati, sāvasthā prakarsaparyanta- śabdenocyata ity āha yāvad dhīti.
 [^495]: A omits ucyata.
 [^496]: NBT 67,6
-[^497]: = Tātparya 33a: nanu yadi prakarṣaparyantaśabdasya prakarṣagamanam arthaḥ syāt tadā sampūrnāvasthāyāḥ prāktany avasthā sphuṭābhatvaprakarṣaparyantaśabda- vācyā syāt, yāvatā prakarṣagamanābhidhāyitvam asiddham yato na gatyādiṣu iti. pramergativacanāt hasisrbhiś cemām midamilūsūdhūcibhyastaniti tan na, noyam antaśabdaḥ vyutpāditaḥ parisamantādamanam iti vigṛhya kugatiprādaya \*AA 2,2,18 iti samāsaḥ sannihitasyeveti. sic. \* my note.
+[^497]: = Tātparya 33a: nanu yadi prakarṣaparyantaśabdasya prakarṣagamanam arthaḥ syāt tadā sampūrnāvasthāyāḥ prāktany avasthā sphuṭābhatvaprakarṣaparyantaśabda- vācyā syāt, yāvatā prakarṣagamanābhidhāyitvam asiddham yato na gatyādiṣu iti. pramergativacanāt hasisrbhiś cemām midamilūsūdhūcibhyastaniti tan na, noyam antaśabdaḥ vyutpāditaḥ parisamantādamanam iti vigṛhya kugatiprādaya (\*AA 2,2,18) iti samāsaḥ sannihitasyeveti. (sic.) (\* my note.)
 [^498]: A omits ḥ.
 [^499]: A: °cyate.
 [^500]: = UṇS 353: hasimṛgriṇvāmidamilūpūdhurvibhyas tan.
-[^501]: Only P reads the avagraha. A,P: hasigṛmriṇvami-. B: hasigṛsiṇvami-. sic.
+[^501]: Only P reads the avagraha. A,P: hasigṛmriṇvami-. B: hasigṛsiṇvami-. (sic.)
 [^502]: Cf. DhPr 68,22f. paryantaś ca…parisamantād anta iti prādisamāsena niḥśeṣagamanam evocyate.
 [^503]: Cf. Tātparya 33a: bhāvanā-prakarṣa-paryantajānāṃ trayāṇāṃ śabdānām śisyasya sukhena grahaṇārtham upasamhāravyājena punar artham ācaṣṭe tad ityādinā. Cf. DhPr 68,29f.: uktam eva bhāvanāprakarṣārthaṃ tatparyantārthaṃ tajjñānaṃ copasamhāravyājena sukhapratipatty artham punar darśayati tad iti.
 [^504]: NBT 68,4f.: tad iha…tad yoginaḥ pratyakṣam, tad dhi sphuṭābham.
 [^505]: NBT 68,4
 [^506]: NBT 69,2
 [^507]: All: arthaiva.
-[^508]: NBT 69,3f.: sphuṭābhatvād eva ca nirvikalpakam. vikalpavijñānaṃ hi saṅketakāladṛṣṭatvena vastu gṛhṇac chabdasaṃsargayogyaṃ gṛhṇīyāt. saṅketakāladṛṣṭatvaṃ ca saṅketakālotpannajñānaviṣayatvam, yathā ca…tad asadrūpaṃ vastuno gṛhṇad asannihitārthagrāhitvād asphuṭābhaṃ\* *sa*vikalpakam\*\*. tataḥ sphuṭābhatvān nirvikalpakam. \*NBT-B adds asphuṭābhatvād eva ca. NBT,DhPr: vikalpakam instead of savikalpakam. NBT-T: rnam par rtog pa ni mi gsal bar snaṅ ba yin no.
+[^508]: NBT 69,3f.: sphuṭābhatvād eva ca nirvikalpakam. vikalpavijñānaṃ hi saṅketakāladṛṣṭatvena vastu gṛhṇac chabdasaṃsargayogyaṃ gṛhṇīyāt. saṅketakāladṛṣṭatvaṃ ca saṅketakālotpannajñānaviṣayatvam, yathā ca…tad asadrūpaṃ vastuno gṛhṇad asannihitārthagrāhitvād asphuṭābhaṃ\* *sa*vikalpakam\*\*. tataḥ sphuṭābhatvān nirvikalpakam. (\*NBT-B adds asphuṭābhatvād eva ca. NBT,DhPr: vikalpakam instead of savikalpakam. NBT-T: rnam par rtog pa ni mi gsal bar snaṅ ba yin no.)
 [^509]: NBT 69,3
 [^510]: All omit iti.
 [^511]: NBT 69,3
@@ -1089,7 +1089,7 @@ maṅgalaṃ mahāśrīḥ||
 [^517]: All read sphuṭatvān and omit ābha.
 [^518]: NBT 70,1: pramāṇaśuddhārthagrāhitvāc ca saṃvādakam.
 [^519]: NBT 70,1
-[^520]: NB I s.12: tasya viṣayaḥ svalakṣaṇam.NBT 70,7f.: tasya caturvidhasya\* pratyakṣasya viṣayo boddhavyaḥ svalakṣaṇam. svam asādhāraṇaṃ lakṣaṇaṃ tattvaṃ svalakṣaṇam. vastuno hy asādhāraṇaṃ ca tattvam asti sāmānyaṃ ca. tatra\*\* yad asādhāraṇaṃ tat pratyakṣasya\* grāhyam.\*NBT-B omits sya. \*\*NBT-B and NBT-T omit tatra.
+[^520]: NB I s.12: tasya viṣayaḥ svalakṣaṇam.NBT 70,7f.: tasya caturvidhasya\* pratyakṣasya viṣayo boddhavyaḥ svalakṣaṇam. svam asādhāraṇaṃ lakṣaṇaṃ tattvaṃ svalakṣaṇam. vastuno hy asādhāraṇaṃ ca tattvam asti sāmānyaṃ ca. tatra\*\* yad asādhāraṇaṃ tat pratyakṣasya\* grāhyam.(\*NBT-B omits sya. \*\*NBT-B and NBT-T omit tatra.)
 [^521]: NB 12
 [^522]: NBT 70,7
 [^523]: After svalakṣa, A repeats: asādhāraṇaṃ vastuna iti gamyate. nanu vastuno yadi dve rūpe syātāṃ tadā tasya viṣayaḥ svalakṣa.
@@ -1101,18 +1101,18 @@ maṅgalaṃ mahāśrīḥ||
 [^529]: NBT 71,1
 [^530]: All: dvividhetyādi.
 [^531]: NBT 71,2
-[^532]: A: kathama…?B: broken. Pfol.25 is not available.
-[^533]: A,B: pratyakṣetyādi. Pfol.25 is not available. Cf. Tātparya 35a: anyatām evāha pratyakṣasyeti.
+[^532]: A: kathama…?B: broken. P(fol.25) is not available.
+[^533]: A,B: pratyakṣetyādi. P(fol.25) is not available. Cf. Tātparya 35a: anyatām evāha pratyakṣasyeti.
 [^534]: NBT 71,2
 [^535]: Cf. Tātparya 35a: nanu yadi nāma pratyakṣabalotpannena niścayena santānam evādhyavaseyam tathāpi kathaṃ sa eva prāpanīyo yenaivam ucyate: prāpanīyaś ca yam adhyavasyatīty āha santāna evetyādi
 [^536]: A omits: ṇīyo na bhaviṣyati tenedam ayuktaṃ prāpa.
 [^537]: NBT 71,1
-[^538]: A,B: sa evetyādi instead of santāna evetyādi. Pfol.25 is not available. NBT 71,3 and Tātparya 35a See my footnote above. read: santāna eva ca. NBT-T 29,11f.: …yaṅ rgyun ñid yin no. DhT: sa eva A,B may not be a variant reading but a mistake.
+[^538]: A,B: sa evetyādi instead of santāna evetyādi. P(fol.25) is not available. NBT 71,3 and Tātparya 35a (See my footnote above.) read: santāna eva ca. NBT-T 29,11f.: …yaṅ rgyun ñid yin no. DhT: sa eva (A,B) may not be a variant reading but a mistake.
 [^539]: NBT 71,2
 [^540]: NBT 71,5f.: tathānumānam api svapratibhāse 'narthe 'rthādhyavasāyena pravṛtter anarthagrāhi. sa punar āropito 'rtho gṛhyamāṇaḥ svalakṣaṇatvenāvasīyate yataḥ tataḥ…tad atra pramāṇasya grāhyaṃ viṣayaṃ darśayatā…
 [^541]: NBT 71,5
 [^542]: NBT 72,1
-[^543]: NBT 74,3f.: yasyārthasyetyādi. arthaśabdo…tasmāt sannidhānād asannidhānāc ca jñānapratibhāsasya grāhyākārasya bhedaḥ sphuṭatvāsphuṭatvābhyām. yo hi jñāna\*viṣayaḥ sannihitaḥ san…tat svalakṣaṇam. sarvāṇy eva hi vastūni dūrād asphuṭāni dṛśyante,…\*NBT-B: jñānasya.
+[^543]: NBT 74,3f.: yasyārthasyetyādi. arthaśabdo…tasmāt sannidhānād asannidhānāc ca jñānapratibhāsasya grāhyākārasya bhedaḥ sphuṭatvāsphuṭatvābhyām. yo hi jñāna\*viṣayaḥ sannihitaḥ san…tat svalakṣaṇam. sarvāṇy eva hi vastūni dūrād asphuṭāni dṛśyante,…(\*NBT-B: jñānasya.)
 [^544]: NBT 74,4
 [^545]: NB I s.13: yasyārthasya sannidhānāsannidhānābhyāṃ jñānapratibhāsabhedas tat svalakṣaṇam.
 [^546]: NB 13
@@ -1139,18 +1139,18 @@ maṅgalaṃ mahāśrīḥ||
 [^567]: After eveti, A adds paramārtha eveti.
 [^568]: NBT 77,3
 [^569]: NBT 77,4
-[^570]: Cf. Tātparya 38a: nanu yadi vikalpajñānaviṣayaḥ svalakṣaṇatvalakṣaṇatvāsic. na syāt tadā syāt svalakṣaṇād anyo yāvatā anyabhāva eva siddha ity āha vikalpajñāneti.
+[^570]: Cf. Tātparya 38a: nanu yadi vikalpajñānaviṣayaḥ svalakṣaṇatvalakṣaṇatvā(sic.) na syāt tadā syāt svalakṣaṇād anyo yāvatā anyabhāva eva siddha ity āha vikalpajñāneti.
 [^571]: P: svalakṣaṇayogitā. A: svalakṣaṇalakṣaṇāyogitā.
 [^572]: A omits syāt tada.
-[^573]: NBT 77,9f.: \*vikalpajñānenāvasīyamāno hy arthaḥ sannidhānāsannidhānābhyāṃ jñānapratibhāsaṃ na bhinatti. tathā hy āropyamāṇo vahnir āropād asti. āropāc ca dūrastho nikaṭasthaś ca. tasya samāropitasya sannidhānāsannidhānāc ca…\*NBT-B14,5: vikalpavijñānenā°. NBT-T32,7f.: rnam par rtog pa'i śes pas.
+[^573]: NBT 77,9f.: \*vikalpajñānenāvasīyamāno hy arthaḥ sannidhānāsannidhānābhyāṃ jñānapratibhāsaṃ na bhinatti. tathā hy āropyamāṇo vahnir āropād asti. āropāc ca dūrastho nikaṭasthaś ca. tasya samāropitasya sannidhānāsannidhānāc ca…(\*NBT-B(14,5): vikalpavijñānenā°. NBT-T(32,7f.): rnam par rtog pa'i śes pas.)
 [^574]: NBT 77,9
 [^575]: NBT 77,10
 [^576]: A omits tathā hītyādi.
-[^577]: = Tātparya 38b: nanv anumānajñānapratibhāsino rūpasya sādhāranarūpataiva siddhāsic., tataś cāsaṃbhavy viśeṣaṇam sāmānyalakṣaṇam ity āha samāropya- māṇaṃ hītyādi.
+[^577]: = Tātparya 38b: nanv anumānajñānapratibhāsino rūpasya sādhāranarūpataiva siddhā(sic.), tataś cāsaṃbhavy viśeṣaṇam sāmānyalakṣaṇam ity āha samāropya- māṇaṃ hītyādi.
 [^578]: A: rūpyasya.
 [^579]: NBT 77,12f.: sāmānyena lakṣaṇaṃ sāmānyalakṣaṇam sādhāraṇaṃ rūpam ity arthaḥ. samāropyamāṇaṃ hi rūpaṃ sakalavahnisādhāraṇam. tataḥ tat sāmānyalakṣaṇam.
 [^580]: NBT 77,14
-[^581]: NBT 78,1f.: tac cānumānasya grāhyaṃ darśayitum āha so 'numānasya viṣayaḥ s.17.…sāmānyalakṣaṇam anumānasya viṣayaṃ vyākhyātukāmenāyaṃ svalakṣaṇasvarūpākhyānagrantha āvartanīyaḥ syāt. tato lāghavārthaṃ pratyakṣapariccheda evānumānaviṣaya uktaḥ.
+[^581]: NBT 78,1f.: tac cānumānasya grāhyaṃ darśayitum āha so 'numānasya viṣayaḥ (s.17).…sāmānyalakṣaṇam anumānasya viṣayaṃ vyākhyātukāmenāyaṃ svalakṣaṇasvarūpākhyānagrantha āvartanīyaḥ syāt. tato lāghavārthaṃ pratyakṣapariccheda evānumānaviṣaya uktaḥ.
 [^582]: NBT 78,1
 [^583]: = Tātparya 38b: nanv asmin paricchede pratyakṣasyaiva viṣayavipratipattir nirākartuṃ yuktā, anumānasya tu tatpariccheda evāha sāmānyalakṣaṇam iti.
 [^584]: Cf. NBT 79,1f.: viṣayavipratipattiṃ nirākṛtya phalavipratipattiṃ nirākartum āha: tad eva… s.18.
@@ -1161,11 +1161,11 @@ maṅgalaṃ mahāśrīḥ||
 [^589]: NBT 79,11
 [^590]: A: sa evetyādi.
 [^591]: A omits yadanuṣṭhānaṃ.
-[^592]: NBT 79,11f.: uktaṃ ca purastāt pravṛttiviṣayapradarśanam eva prāpakasya prāpakavyāpāro nāma. tad eva ca pratyakṣam arthapratītirūpam arthapra\*darśanarūpam. atas tad eva pramāṇaphalam. \*NBT-B omits pra. Cf. NBT 18,1-2: pravartakatvam api pravṛttiviṣayopadarśakatvam eva. Cf. DhPr 80,11f.
+[^592]: NBT 79,11f.: uktaṃ ca purastāt pravṛttiviṣayapradarśanam eva prāpakasya prāpakavyāpāro nāma. tad eva ca pratyakṣam arthapratītirūpam arthapra\*darśanarūpam. atas tad eva pramāṇaphalam. (\*NBT-B omits pra.) Cf. NBT 18,1-2: pravartakatvam api pravṛttiviṣayopadarśakatvam eva. (Cf. DhPr 80,11f.)
 [^593]: NBT 79,11
 [^594]: = Tātparya 40b: nanu yat tat pravṛttiviṣayapradarśakam prāpakam abhimatam tat pratyakṣam eva na bhavatīty āha tad eva ca pratyakṣam iti.
 [^595]: NBT 79,13
-[^596]: NBT 81,4f.: tac ca sārūpyaṃ\* sādṛśyam ākāra ity ābhāsa ity api vyapadiśyate. nanu ca jñānād avyatiriktaṃ sādṛśyam, tathā ca sati tad eva jñānaṃ pramāṇaṃ tad eva ca\*\* pramāṇaphalam. na caikaṃ vastu…\*NBT-B omits sārūpyaṃ. \*\*NBT-B omits ca.
+[^596]: NBT 81,4f.: tac ca sārūpyaṃ\* sādṛśyam ākāra ity ābhāsa ity api vyapadiśyate. nanu ca jñānād avyatiriktaṃ sādṛśyam, tathā ca sati tad eva jñānaṃ pramāṇaṃ tad eva ca\*\* pramāṇaphalam. na caikaṃ vastu…(\*NBT-B omits sārūpyaṃ. \*\*NBT-B omits ca.)
 [^597]: NB I s.20: arthasārūpyam asya pramāṇam.
 [^598]: NB 20
 [^599]: A: na viro ity āha.
@@ -1179,7 +1179,7 @@ maṅgalaṃ mahāśrīḥ||
 [^607]: NBT 82,4
 [^608]: = Tātparya 41b: nanūktam prāk kathaṃ ekasyaiva sādhyatvaṃ sādhanatvam ceti tat kathaṃ parihriyata ity āha na cātreti.
 [^609]: uktaṃ prāk. See NBT 81,7: na caikaṃ vastu sādhyaṃ sādhanaṃ copapadyate. tat kathaṃ sārūpyaṃ pramāṇam…
-[^610]: NBT 82,7f.: na cātra janyajanakabhāvanibandhanaḥ sādhyasādhanabhāvaḥ, yenaikasmin vastuni virodhaḥ syāt, api tu vyavasthāpyavyavasthāpana\*bhāvena. \*NBT-B: °paka-.
+[^610]: NBT 82,7f.: na cātra janyajanakabhāvanibandhanaḥ sādhyasādhanabhāvaḥ, yenaikasmin vastuni virodhaḥ syāt, api tu vyavasthāpyavyavasthāpana\*bhāvena. (\*NBT-B: °paka-.)
 [^611]: NBT 82,7
 [^612]: NBT 83,2f.: vyavasthāpyavyavasthāpakabhāvo 'pi katham ekasya jñānasyeti cet, ucyate….niścayapratyayena ca tajjñānaṃ nīlalsaṃvedanam avasthāpyamānaṃ vyavasthāpyam. tasmād asārūpyavyāvṛttyā sārūpyaṃ jñānasya…
 [^613]: NBT 83,4
@@ -1189,49 +1189,49 @@ maṅgalaṃ mahāśrīḥ||
 [^617]: A: tannityādi.
 [^618]: Cf. Tātparya 41b: nanu nīlabodharūpaṃ jñānaṃ svasamvedanapratyakṣasiddham tat kim ucyate na nirvikalpakatvāt pratyakṣam eva nīlabodham ātmānam avasthāpayituṃ śaknotīty āha niścayapratyayenetyādi.
 [^619]: NBT 84,2
-[^620]: NBT 84,5f.: tasmād adhyavasāyaṃ kurvad eva pratyakṣaṃ pramāṇaṃ bhavati, akṛte tv adhyavasāye nīlabodharūpatvenāvyavasthāpitaṃ bhavati vijñānam. tathā ca pramāṇaphalam arthādhigamarūpam\* aniṣpannam. \*NBT-B: -rūpatvam.
+[^620]: NBT 84,5f.: tasmād adhyavasāyaṃ kurvad eva pratyakṣaṃ pramāṇaṃ bhavati, akṛte tv adhyavasāye nīlabodharūpatvenāvyavasthāpitaṃ bhavati vijñānam. tathā ca pramāṇaphalam arthādhigamarūpam\* aniṣpannam. (\*NBT-B: -rūpatvam.)
 [^621]: A: niyama kim.
 [^622]: NBT 84,5
 [^623]: A: nanu vyavasthāpite.
 [^624]: NBT 84,6
 [^625]: A,B: utpanne tv ityādi. P reads utpannetyādi and adds by a different hand in the margin: janitenetyādi. Cf. Tātparya 42a: utpanne tv avasthā yenāyam doṣa ity āha janiteti.
-[^626]: NBT 85,1f.: janitena tv adhyavasāyena sārūpyavaśān nīlabodharūpe jñāne \*vyavasthāpyamāne sārūpyaṃ vyavasthāpanahetutvāt pramāṇaṃ siddhaṃ bhavati. \*NBT-B: avasthāpyamāne.
+[^626]: NBT 85,1f.: janitena tv adhyavasāyena sārūpyavaśān nīlabodharūpe jñāne \*vyavasthāpyamāne sārūpyaṃ vyavasthāpanahetutvāt pramāṇaṃ siddhaṃ bhavati. (\*NBT-B: avasthāpyamāne.)
 [^627]: NBT 85,1
 [^628]: = Tātparya 42a: nanu yadi nāma pratyakṣabalotpannenāvasāyena dṛṣṭatvenārtho 'dhyavasīyate notprekṣitatvena tathāpi katham adhyavasāyasahitam pramāṇaṃ na bhavatīty āha darśanaṃ ceti.
 [^629]: NBT 85,3f.: yady evam adhyavasāyasahitam eva pratyakṣaṃ pramāṇaṃ syāt, na kevalam iti cet, naitad evam. yasmāt pratyakṣabalotpannenādhyavasāyena dṛṣṭatvenārtho 'vasīyate notprekṣitatvena. darśanaṃ cārthasākṣātkaraṇākhyaṃ pratyakṣavyāpāraḥ.
 [^630]: A: tathā vyavasāyāsahitaṃ.
 [^631]: NBT 85,4
 [^632]: NB II s.1: anumānaṃ dvidhā. P omits ṃ.
-[^633]: B omits ir iṣṭaṃ pū broken. P repeats sāmānya.
+[^633]: B omits ir iṣṭaṃ pū (broken). P repeats sāmānya.
 [^634]: mīmāṃsakaiḥ. A,P omit ḥ.
 [^635]: B omits yato.
 [^636]: liṅgaṃ. A: liṃ is written in the margin. B: aṃgaṃ. P: ?
-[^637]: B omits thābhūtam eva pa broken.
+[^637]: B omits thābhūtam eva pa (broken).
 [^638]: A: uccāriyatīti.
-[^639]: A,Ppṛthag. B: prathak?. A: vyutpādayanīyam.
-[^640]: B omits kiṃ prabhedakathane broken.
-[^641]: A: °ttāagny°. P: °ttā'gny°. B: °nnāgny°?.
+[^639]: A,Ppṛthag. B: prathak(?). A: vyutpādayanīyam.
+[^640]: B omits kiṃ prabhedakathane (broken).
+[^641]: A: °ttāagny°. P: °ttā'gny°. B: °nnāgny°(?).
 [^642]: All: pratipādyate.
-[^643]: B omits pekṣayāpi broken.
+[^643]: B omits pekṣayāpi (broken).
 [^644]: P: vipratipatyādikaṃ.
 [^645]: NBT 87,5-6: tayor atyantabhedāt naikaṃ lakṣaṇam asti. tatas tayoḥ pratiniyataṃ lakṣaṇam ākhyātuṃ prakārabhedaḥ kathyate.
 [^646]: NBT 87,6
 [^647]: A repeats prakāra.
-[^648]: thane 'pi yāvad…prakārabheda: repeated in A28b1-3.
-[^649]: A28a2;28b 1: kathayitu. P: kathayatuṃ.
+[^648]: thane 'pi yāvad…prakārabheda: repeated in A(28b1-3).
+[^649]: A(28a2;28b 1): kathayitu. P: kathayatuṃ.
 [^650]: NBT 87,6-7: prakārabhedo hi vyaktibhedaḥ.
 [^651]: NBT 87,6
-[^652]: A28a3,B: pratiniyatalakṣaṇaṃ. Cf. NBT 87,6: pratiniyataṃ lakṣaṇam ākhyātuṃ.
-[^653]: B omits ākhyātuṃ na śakyate broken. P omits pi.
+[^652]: A(28a3),B: pratiniyatalakṣaṇaṃ. Cf. NBT 87,6: pratiniyataṃ lakṣaṇam ākhyātuṃ.
+[^653]: B omits ākhyātuṃ na śakyate (broken). P omits pi.
 [^654]: NBT 87,7-8: vyaktibhede ca kathite prativyaktiniyataṃ lakṣaṇaṃ śakyate vaktum, nānyathā. tato lakṣaṇanirdeśāṅgam eva prakārabhedakathanam.
 [^655]: NBT 87,7
-[^656]: A28a4|28b3 omits bheda.
-[^657]: …prakārabhedalines 3-9: repeated in A28b1-3. B omits kṣaṇanirde broken.
+[^656]: A(28a4|28b3) omits bheda.
+[^657]: …prakārabheda(lines 3-9): repeated in A(28b1-3). B omits kṣaṇanirde (broken).
 [^658]: NBT 87,8-9: aśakyatāṃ ca prakārabhedakathanam antareṇa lakṣaṇanirdeśasya jñātvā prāk prakārabhedaḥ kathyate.
 [^659]: NBT 87,8
 [^660]: B omits nanu yathā…ity abhiprāyaḥ.
 [^661]: Cf. NB I s.4: tatra pratyakṣaṃ kalpanāpoḍham abhrāntam.
-[^662]: P omits ṃ. A: tatoto: margin instead of na. P: na or ta?. B: lacuna.
+[^662]: P omits ṃ. A: tato( )to: margin( ) instead of na. P: na or ta(?). B: lacuna.
 [^663]: A omits na. B: lacuna.
 [^664]: A,P-nimittasyety. Tentatively corrected by. A: liṅgā. A omits jñānam iti. P reads it in the margin. B: lacuna.
 [^665]: NBT 90,1: tasmāt trirūpāl liṅgād yaj jātaṃ jñānam ity etad dhetudvāreṇa viśeṣaṇam. NB II s.3: … trirūpāl liṅgād yad anumeye jñānaṃ…
@@ -1259,18 +1259,18 @@ maṅgalaṃ mahāśrīḥ||
 [^687]: NBT 91,5
 [^688]: NBT 91,5-6: pratyakṣaparicchede tu gocaravipratipattir nirākṛtā. Cf. NB I ss.16-17: anyat sāmānyalakṣaṇam. so 'numānasya viṣayaḥ.
 [^689]: NBT 91,5
-[^690]: B omits vāto nātrā broken.
-[^691]: NBT 91,6f.: lakṣaṇanirdeśaprasaṅgena tu trirūpaṃ liṅgaṃ prastutam. tad eva vyākhyātum āha: trairūpyaṃ punar liṅgasyānumeye sattvam eva sapakṣa eva sattvam asapakṣe cāsattvam eva niścitam.s.5
+[^690]: B omits vāto nātrā (broken).
+[^691]: NBT 91,6f.: lakṣaṇanirdeśaprasaṅgena tu trirūpaṃ liṅgaṃ prastutam. tad eva vyākhyātum āha: trairūpyaṃ punar liṅgasyānumeye sattvam eva sapakṣa eva sattvam asapakṣe cāsattvam eva niścitam.(s.5)
 [^692]: NBT 91,6
 [^693]: NB 5
-[^694]: A: evati. B: eveti caṇite?.
+[^694]: A: evati. B: eveti caṇite(?).
 [^695]: Cf. NBT 91,10f.: tasmin liṅgasya sattvam eva niścitam: ekaṃ rūpam.
-[^696]: B omits niścitagrahaṇā broken.
+[^696]: B omits niścitagrahaṇā (broken).
 [^697]: NBT 91,11-12: yady api cātra niścitagrahaṇaṃ na kṛtam, tathāpy ante kṛtam. prakrāntayor dvayor api rūpayor apekṣaṇīyam.
 [^698]: NBT 91,11
 [^699]: NBT 91,12-92,5: yato na yogyatayā liṅgaṃ parokṣajñānasya nimittam,…, iti sarveṣu rūpeṣu niścitagrahaṇam apekṣaṇīyam.
 [^700]: NBT 91,12
-[^701]: A: yogyatāyāḥ parokṣe. B omits ttaṃ na syāl liṅgaṃ tathā broken.
+[^701]: A: yogyatāyāḥ parokṣe. B omits ttaṃ na syāl liṅgaṃ tathā (broken).
 [^702]: NBT 92,1f.: nāpi svaviṣayajñānāpekṣaṃ parokṣārthaprakāśanam,…dṛṣṭād…
 [^703]: NBT 92,1
 [^704]: A omits atha. A: jñānam…parokṣaṃ.
@@ -1279,42 +1279,42 @@ maṅgalaṃ mahāśrīḥ||
 [^707]: NBT 92,6-93,2: tatrasattvavacanenāsiddhaṃ cākṣuṣatvādi nirastam, evakāreṇa …, pakṣīkṛteṣu taruṣu patrasaṃkocalakṣaṇaḥ svāpa ekadeśe na siddhaḥ.…
 [^708]: NBT 92,6
 [^709]: teṣu. A: taṣu.
-[^710]: A: sarvasu. B omits ty āha na hītyādi broken.
+[^710]: A: sarvasu. B omits ty āha na hītyādi (broken).
 [^711]: Cf. NBT 92,8-93,1: na hi sarve vṛkṣā rātrau patrasaṃkocabhājaḥ kin tu kecid eva. sattvavacanasya paścātkṛtenaivakāreṇāsādhāraṇo dharmo nirastaḥ. yadi…
 [^712]: NBT 92,8
-[^713]: B omits ity āha yadītyādi broken.
+[^713]: B omits ity āha yadītyādi (broken).
 [^714]: NBT 93,1
 [^715]: NBT 93,3: sapakṣo vakṣyamāṇalakṣaṇaḥ. NB II s.5:…sapakṣa eva sattvam… All: sapakṣetyādi.
 [^716]: NBT 93,3
 [^717]: NBT 93,3-94,1: ihāpisattvagrahaṇena viruddho nirastaḥ.
 [^718]: NBT 93,3
-[^719]: B omits sa ity āha sa broken.
+[^719]: B omits sa ity āha sa (broken).
 [^720]: NBT 94,1: sa hi nāsti sapakṣe. evakāreṇa sādhāraṇānaikāntikaḥ.
 [^721]: NBT 94,1
 [^722]: NBT 94,2: sa hi na sapakṣa eva vartate kiṃ tūbhayatrāpi.
 [^723]: NBT 94,2
 [^724]: NBT 94,2
 [^725]: B: avadhārasya. A omits sya.
-[^726]: NBT 94,2-3: sattvagrahaṇāt pūrvāvadhāraṇavacanena…prayatnānantarīyakasya hetutvaṃ kathitam. B omits ttvavacanāt paścātkṛte 'va broken.
+[^726]: NBT 94,2-3: sattvagrahaṇāt pūrvāvadhāraṇavacanena…prayatnānantarīyakasya hetutvaṃ kathitam. B omits ttvavacanāt paścātkṛte 'va (broken).
 [^727]: NBT 94,2
-[^728]: A,P omit kiṃ. B: kiṃ na syāt. A: naivam ucyata vam ucyata?.
+[^728]: A,P omit kiṃ. B: kiṃ na syāt. A: naivam ucyata vam ucyata(?).
 [^729]: NBT 94,3-6: paścād avadhāraṇe…niścitavacanena sandigdhānvayo 'naikāntiko nirastaḥ, yathā sarvajñāḥ kaścid vaktṛtvāt. vaktṛtvaṃ hi sapakṣe sandigdham.
 [^730]: NBT 94,3
 [^731]: NBT 94,4
 [^732]: A,B: niścayavacanenety-.
-[^733]: A: nāsiddhaṃ. B omits vāsya na siddhaṃ tat kathaṃ ni broken.
+[^733]: A: nāsiddhaṃ. B omits vāsya na siddhaṃ tat kathaṃ ni (broken).
 [^734]: NBT 94,5
 [^735]: NBT 94,7:asapakṣo vakṣyamāṇalakṣaṇaḥ. NB II s.5: …asapakṣe cāsattvam eva niścitam.
 [^736]: P reads sapakṣa, but the letter a is added in the margin by a different hand.
 [^737]: NBT 94,7
 [^738]: NBT 94,7-9: tatrāsattvagrahaṇena viruddhasya nirāsaḥ, viruddho hi vipakṣe 'sti. evakāreṇa sādhāraṇasya vipakṣaikadeśavṛtter nirāsaḥ.
-[^739]: B omits so yadi viruddho vipa broken.
+[^739]: B omits so yadi viruddho vipa (broken).
 [^740]: NBT 94,8
 [^741]: NBT 94,8
 [^742]: NBT 94,9-95,1: prayatnānantarīyakatve sādhye hy anityatvaṃ vipakṣaikadeśe vidyudādau asti, ākāśādau nāsti….asattvaśabdād dhi pūrvasminn avadhāraṇe 'yam arthaḥ syāt -- vipakṣa eva yo nāsti sa hetuḥ. tathā ca prayatnānantarīyakatvaṃ sapakṣe 'pi sarvatra nāsti,…
 [^743]: NBT 94,9
 [^744]: NBT 94,10
-[^745]: A: attvetyādi. B omits ttvetyādi nanu vipakṣa eva broken.
+[^745]: A: attvetyādi. B omits ttvetyādi nanu vipakṣa eva (broken).
 [^746]: NBT 94,11
 [^747]: NBT 95,5-6: aniyate hi dvayor api prayoge 'yam arthaḥ syāt -- sapakṣe yo 'sti vipakṣe ca yo nāsti sa hetur iti.
 [^748]: NBT 95,5
@@ -1329,72 +1329,72 @@ maṅgalaṃ mahāśrīḥ||
 [^757]: NBT 96,3
 [^758]: NBT 95,5-6: ayam arthaḥ syāt: sapakṣe yo 'sti vipakṣe ca yo nāsti sa hetur iti.
 [^759]: A: sapakṣa.
-[^760]: A: gamyatety. B: gamyete ity. P: gamyatety?. B omits arthaḥ broken.
-[^761]: NBT 96,4f.: tatra ko 'numeya ity āha: anumeyo 'tra jijñāsitaviśeṣo dharmīs.6. Ibid. 97,1-2: atra hetulakṣaṇe niścetavye dharmī+anumeyaḥ. anyatra tu sādhyapratipattikāle samudāyo 'numeyaḥ.
+[^760]: A: gamyatety. B: gamyete ity. P: gamyatety(?). B omits arthaḥ (broken).
+[^761]: NBT 96,4f.: tatra ko 'numeya ity āha: anumeyo 'tra jijñāsitaviśeṣo dharmī(s.6). Ibid. 97,1-2: atra hetulakṣaṇe niścetavye dharmī+anumeyaḥ. anyatra tu sādhyapratipattikāle samudāyo 'numeyaḥ.
 [^762]: NBT 96,4
 [^763]: NB 6
 [^764]: NBT 97,1.
 [^765]: NB II s.7: sādhyadharmasāmānyena samāno 'rthaḥ sapakṣaḥ. B: samānyena.
 [^766]: NB 7
-[^767]: B omits yadi broken.
+[^767]: B omits yadi (broken).
 [^768]: NBT 98,2-3: na ca viśeṣaḥ sādhyaḥ, api tu sāmānyam.
 [^769]: NBT 98,2
 [^770]: P: nanu is written in the margin by a different hand.
 [^771]: NBT 98,7: sapakṣo yo na bhavati so 'sapakṣaḥ.
 [^772]: 98.7
 [^773]: NB II ss.8-9: na sapakṣo 'sapakṣaḥ. tato 'nyas tadviruddhas tadabhāvaś ceti.
-[^774]: B omits paḥ ta broken.
+[^774]: B omits paḥ ta (broken).
 [^775]: Cf. Tātparya fol.55: yadi sapakṣād anyo 'sapakṣas tadā sarvo hetur ahetuḥ syāt, …tato yaḥ sapakṣaḥ sa evānyadharmayogād asapakṣa iti. tatra vartamāno hetur vipakṣavṛttir iti hetvabhāvaḥ. Cf. DhPr 98,21-22.
-[^776]: A: tastatra. B omits tatra varta broken.
+[^776]: A: tastatra. B omits tatra varta (broken).
 [^777]: A: sahana-. Cf. NB III ss.72-74: dvividho hi padārthānāṃ virodhaḥ. avikalakāraṇasya bhavato 'nyabhāve 'bhāvād virodhagatiḥ. śītoṣṇasparśavat. Cf. NBT 199,3: sahānavasthānavirodhaś cāyam…Cf. PV III 88; PVSV 5,12f.
 [^778]: Tātparya fol.55:…, agnilakṣaṇo hetur auṣṇyaṃ na gamayet. Cf. DhPr 98,22f.
 [^779]: A,B: auṣṇasya.
-[^780]: B omits ga broken.
-[^781]: Cf. Tātparya fol.55: tadāpy anyaviruddhayor asapakṣatvaṃ na syāt iti manyamānaḥ? pṛcchati kaś cetyādi.
+[^780]: B omits ga (broken).
+[^781]: Cf. Tātparya fol.55: tadāpy anyaviruddhayor asapakṣatvaṃ na syāt iti manyamānaḥ(?) pṛcchati kaś cetyādi.
 [^782]: NBT 98,8: kaś ca sapakṣo na bhavati.
 [^783]: NBT 98,8
 [^784]: NB II s.9: tato 'nyas tadviruddhas tadabhāvaś ceti. Cf. NBT 100,2: tatas trayāṇām apy asapakṣatvam.
 [^785]: NB 9
 [^786]: Cf. DhPr 99,7f. Cf. NB III s.75: parasparaparihārasthitalakṣaṇatayā vā bhāvābhāvavat.
-[^787]: B omits yaviruddhayo broken.
-[^788]: A omits na. P: prasajya?
-[^789]: A°syeva…viruddhoyoś. B omits ś ca bhāvarū broken.
+[^787]: B omits yaviruddhayo (broken).
+[^788]: A omits na. P: prasajya(?)
+[^789]: A°syeva…viruddhoyoś. B omits ś ca bhāvarū (broken).
 [^790]: NBT 99,3: sapakṣād anyatvaṃ tadviruddhatvaṃ ca na tāvat pratyetuṃ śakyaṃ yāvat sapakṣasvabhāvābhāvo na vijñātaḥ.
 [^791]: NBT 99,3
 [^792]: NBT 100,1-2: anyaviruddhau tu sāmarthyād abhāvarūpau pratīyete. tatas trayāṇām apy asapakṣam.
 [^793]: NBT 100,1
-[^794]: A,B omit anyetyādi. B omits viruddhayo broken.
+[^794]: A,B omit anyetyādi. B omits viruddhayo (broken).
 [^795]: NBT 99,4-100,1: tasmād anyatvaviruddhatvapratītisāmarthyāt sapakṣābhāvarūpau pratītāv anyaviruddhau. tato 'bhāvaḥ sākṣāt sapakṣābhāvarūpaḥ pratīyate.
 [^796]: NBT 100,1
 [^797]: P: 2nd tva is written in the margin by a different hand. A,B: °rūpo 'nya. P: °rūpau 'nya.
-[^798]: A: pratīyate. B omits ṇād ity arthaḥ broken. P: sāsākṣāt.
+[^798]: A: pratīyate. B omits ṇād ity arthaḥ (broken). P: sāsākṣāt.
 [^799]: NBT 100,2: tatas trayāṇām apy asapakṣatvam.
-[^800]: NBT 100,4f.: uktena trairūpyeṇa trirūpāṇi ca trīṇy eva liṅgānis.10iti…
+[^800]: NBT 100,4f.: uktena trairūpyeṇa trirūpāṇi ca trīṇy eva liṅgāni(s.10)iti…
 [^801]: NBT 100,4
-[^802]: B omits uktene broken.
-[^803]: A omits r in °tvādir. B omits godravya broken.
+[^802]: B omits uktene (broken).
+[^803]: A omits r in °tvādir. B omits godravya (broken).
 [^804]: A: °nityatayor.
-[^805]: B omits vahnir. A: meghaunnatiḥ. B omits vṛṣṭikā broken.
+[^805]: B omits vahnir. A: meghaunnatiḥ. B omits vṛṣṭikā (broken).
 [^806]: P omits kārya. A: kāryakāraṇātvāt.
 [^807]: NB II s.10: trirūpāṇi ca trīṇy eva liṅgāni.
 [^808]: NB 10
-[^809]: B omits na vahner api gamakatvaprasa broken.
-[^810]: P omits vatvāt, samavāyasya ca niṣi broken.
-[^811]: A omits 1st liṅga. B omits sya ca vyabhicārā broken.
+[^809]: B omits na vahner api gamakatvaprasa (broken).
+[^810]: P omits vatvāt, samavāyasya ca niṣi (broken).
+[^811]: A omits 1st liṅga. B omits sya ca vyabhicārā (broken).
 [^812]: eva. A: evaṃ.
-[^813]: A,B: pratiṣedhetyādiP:broken. NBT 100,9-10: pratiṣedhyasya sādhyasyānupalabdhis trirūpā, vidheyasya sādhyasya svabhāvaś ca trirūpaḥ, kāryaṃ ca. Cf. NB II s.11: anupalabdhiḥ svabhāvaḥ kāryaṃ ceti.
+[^813]: A,B: pratiṣedhetyādi(P:broken). NBT 100,9-10: pratiṣedhyasya sādhyasyānupalabdhis trirūpā, vidheyasya sādhyasya svabhāvaś ca trirūpaḥ, kāryaṃ ca. Cf. NB II s.11: anupalabdhiḥ svabhāvaḥ kāryaṃ ceti.
 [^814]: NBT 100,9
 [^815]: A: athe pratipatva-.
-[^816]: NBT 101,5: viśiṣyata iti viśeṣaḥs.12 pratipattṛpratyakṣaḥ, tādṛśaś ca na sarvaḥ pradeśaḥ. tad āha kvacids.12 iti. NB II s.12: tatrānupalabdhir yathā ---- na pradeśaviśeṣe kvacid ghaṭaḥ, upalabdhilakṣaṇaprāptasyānupalabdher iti.
-[^817]: All: tādṛśetyādi. B omits d ity anena broken.
+[^816]: NBT 101,5: viśiṣyata iti viśeṣaḥ(s.12) pratipattṛpratyakṣaḥ, tādṛśaś ca na sarvaḥ pradeśaḥ. tad āha kvacid(s.12) iti. NB II s.12: tatrānupalabdhir yathā ---- na pradeśaviśeṣe kvacid ghaṭaḥ, upalabdhilakṣaṇaprāptasyānupalabdher iti.
+[^817]: All: tādṛśetyādi. B omits d ity anena (broken).
 [^818]: NBT 101,5
 [^819]: NB 12
-[^820]: B omits deśa eva broken.
+[^820]: B omits deśa eva (broken).
 [^821]: A: evārmī.
 [^822]: NBT 101,6: pratipattṛpratyakṣe kvacid eva pradeśa iti dharmī. na ghaṭa iti sādhyam.
 [^823]: NBT 101,7: upalabdhir jñānam, tasyā lakṣaṇaṃ janikā sāmagrī, tayā hy upalabdhir lakṣyate.
 [^824]: NBT 101,7
-[^825]: B omits yā hītyā broken.
+[^825]: B omits yā hītyā (broken).
 [^826]: B: °rūpa. A: dṛśye samāropi. A omits yaś cetyādi.
 [^827]: NBT 101,11: yaś caivaṃ sambhāvyate yady asāv atra bhaved iti…
 [^828]: NBT 101,11
@@ -1416,40 +1416,40 @@ maṅgalaṃ mahāśrīḥ||
 [^844]: A omits tasmāt kāraṇād ity arthaḥ. P: ekendriyajanite jñāne.
 [^845]: NBT 102,3-4: tasmāt sa eva ghaṭaviviktapradeśas tadālambanaṃ ca jñānaṃ dṛśyānupalambhaniścayahetutvāt dṛśyānupalambha ucyate.
 [^846]: NBT 102,3
-[^847]: A: nunu instead of nanu. B omits nanu kathaṃ broken.
+[^847]: A: nunu instead of nanu. B omits nanu kathaṃ (broken).
 [^848]: A: dṛśetyādi.
 [^849]: NBT 102,4
-[^850]: B omits yahetutvena broken.
+[^850]: B omits yahetutvena (broken).
 [^851]: NBT 102,5f.: yāvad dhy ekajñānasaṃsargi vastu na niścitaṃ tajjñānaṃ ca, na tāvad dṛśyānupalambhaniścayaḥ.
 [^852]: NBT 102,5
 [^853]: A: pradarśananivṛttir.
-[^854]: B omits nupalaṃbho bhavati broken. B: bhavan instead of ca tan-.
+[^854]: B omits nupalaṃbho bhavati (broken). B: bhavan instead of ca tan-.
 [^855]: NBT 102,6: darśananivṛttimātraṃ tu svayam aniścitatvād agamakam.
 [^856]: NBT 102,6
-[^857]: B: anumānaliṅgā°. P omits t aparānupalabdhyā sādhane a broken.
-[^858]: P omits jñānaṃ ca svasaṃvedanapratyakṣeṇātas te eva dṛśyā broken.
+[^857]: B: anumānaliṅgā°. P omits t aparānupalabdhyā sādhane a (broken).
+[^858]: P omits jñānaṃ ca svasaṃvedanapratyakṣeṇātas te eva dṛśyā (broken).
 [^859]: NBT 102,7-8: tato dṛśyaghaṭarahitaḥ pradeśaḥ tajñānaṃ ca vacanasāmarthyād eva dṛśyānupalambharūpam uktaṃ draṣṭavyam.
 [^860]: NBT 102,7
-[^861]: P omits d dṛśyānupalaṃbhavacanasā broken.
+[^861]: P omits d dṛśyānupalaṃbhavacanasā (broken).
 [^862]: Quoted at Stcherbatsky II p.65,n.1. Cf. Tātparya fol.61bf.: nanu yadi nāmopalabdhilakṣaṇaprāptiśabdena pratyayāntarasākalyādir ucyate….piśāco 'pi samānajātīyair upalabhyate, deśakālaviprakṛṣṭā api taddeśakālair upalabhyanta evāto 'pārthakaṃ viśeṣaṇam ity āha tad ayam artha iti.
 [^863]: A,B omit pra. P: pra is written in the margin by a different hand.
-[^864]: A: -puruṣātyapiśāca-. B: -puruṣāṇyapiśācarūpatāpekṣayā. P omits vartipuruṣa…pi° broken. Stcherbatsky II: -puruṣasya.
+[^864]: A: -puruṣātyapiśāca-. B: -puruṣāṇyapiśācarūpatāpekṣayā. P omits vartipuruṣa…pi° (broken). Stcherbatsky II: -puruṣasya.
 [^865]: A: pratyakṣāś ca teṣām. Stcherbatsky II: apratyakṣāś ca teṣām.
 [^866]: NB 12
 [^867]: NBT 104,5f.: tad ayam atrārthaḥ -- ekapratipattrapekṣam idaṃ pratyakṣalakṣaṇam. tathā ca sati draṣṭuṃ pravṛttasyaikasya draṣṭur dṛśyamāna ubhayavān bhāvaḥ. adṛśyamānās tu deśakālasvabhāvaviprakṛṣṭāḥ svabhāvaviśeṣarahitāḥ pratyayā- ntarasākalyavantas tu. yair hi pratyayaiḥ sa draṣṭā paśyati te sannihitāḥ.
 [^868]: NBT 104,5
-[^869]: A: yervādayo…-vanta syur…adṛśety…B omits rvādayo broken.
+[^869]: A: yervādayo…-vanta syur…adṛśety…B omits rvādayo (broken).
 [^870]: NBT 104,6
 [^871]: NBT 104,7
-[^872]: P: ha is written in the margin by a different hand. A omits lyavanta i broken.
+[^872]: P: ha is written in the margin by a different hand. A omits lyavanta i (broken).
 [^873]: NBT 104,7
 [^874]: B: yer hīty.
 [^875]: Quoted at Stcherbatsky II p.65,n.3.
 [^876]: NBT 104,8f.: ataś ca sannihitā yad draṣṭuṃ pravṛttaḥ saḥ. draṣṭum apravṛttasya tu yogyadeśasthā api draṣṭuṃ te na śakyāḥ pratyayāntaravaikalyavantaḥ svabhāvaviśeṣayuktās tu.
-[^877]: A: ātaś cety. P: tataś. A omits ādi na broken. B omits āha ataś ce broken. B: pratipattāḥ.
+[^877]: A: ātaś cety. P: tataś. A omits ādi na (broken). B omits āha ataś ce (broken). B: pratipattāḥ.
 [^878]: NBT 104,8
 [^879]: NBT 105,1
-[^880]: A omits sthā dra broken.
+[^880]: A omits sthā dra (broken).
 [^881]: NBT 105,1
 [^882]: NBT 105,2f.: dūradeśakālās tv ubhayavikalāḥ. tad evaṃ paśyataḥ kasyacin na pratyayāntaravikalo nāma…
 [^883]: NBT 105,2
@@ -1459,7 +1459,7 @@ maṅgalaṃ mahāśrīḥ||
 [^887]: NBT 106,3
 [^888]: B: svabhāvahetur. A: ityati tu-.
 [^889]: NBT 106,5
-[^890]: NBT 106,11f.: tatra\* pracuraśiṃśape deśe…\*NBT: yatra. But perhaps it is a misprint for tatra. NBT-B: tatra. Tib.: de la.
+[^890]: NBT 106,11f.: tatra\* pracuraśiṃśape deśe…(\*NBT: yatra. But perhaps it is a misprint for tatra. NBT-B: tatra. Tib.: de la.)
 [^891]: NBT 106,11
 [^892]: A: tatratyevaṃ-. P: eva.
 [^893]: NBT 106,13
@@ -1485,24 +1485,24 @@ maṅgalaṃ mahāśrīḥ||
 [^913]: NBT 109,4
 [^914]: NBT 109,5
 [^915]: A: tatviti.
-[^916]: kasmād ityādiNBT 109,6-7 introduces ss.19-20 svabhāvapratibandhe hi saty artho 'rthaṃ gamayet. tadapratibaddhasya tadavyabhicāraniyamābhāvāt.
+[^916]: kasmād ityādi(NBT 109,6-7) introduces ss.19-20 (svabhāvapratibandhe hi saty artho 'rthaṃ gamayet. tadapratibaddhasya tadavyabhicāraniyamābhāvāt.)
 [^917]: NBT 109,6
 [^918]: A: pratiṣedhaḥ instead of pratibandhaḥ.
-[^919]: Bcaikaikasamāsena. Cf. NBT 110,2-3See next page.
+[^919]: Bcaikaikasamāsena. Cf. NBT 110,2-3(See next page).
 [^920]: A: kartuṃ tu pāryate.
 [^921]: NBT 110,2-3: kāraṇe svabhāve ca sādhye svabhāvena pratibandhaḥ kāryasvabhāvayor aviśiṣṭa ity ekena samāsena dvayor api saṃgrahaḥ.
 [^922]: NBT 110,2
 [^923]: NBT 110,3
-[^924]: NBT 110,12: tad ayam arthah. But NBT-B 25,17 reads no tad. Cf. NB II s.20: tadapratibaddhasya tadavyabhicāraniyamābhāvāt.
+[^924]: NBT 110,12: tad ayam arthah. But NBT-B (25,17) reads no tad. Cf. NB II s.20: tadapratibaddhasya tadavyabhicāraniyamābhāvāt.
 [^925]: NBT 110,12
 [^926]: NBT 110,13f.: avyabhicāraniyamāc ca gamyagamakabhāvaḥ.
 [^927]: NBT 110,13
 [^928]: A: 'yogyatayāvyabhicāri-…'pi tirthānuprakāśayaty. P: prakāśayatoeva.
-[^929]: NBT 111,1-3: na hi yogyatayā pradīpavat parokṣārthapratipattinimittam iṣṭaṃ liṅgam, api tv avyabhicāritvena niścitam. tataḥ svabhāvapratibandhe saty avinābhāvitvaniścayaḥ, tato gamyagamakabhāvaḥ. tasmāt svabhāvapratibandhe saty artho arthaṃ gamayen= s.19 nānyatheti sthitam.
+[^929]: NBT 111,1-3: na hi yogyatayā pradīpavat parokṣārthapratipattinimittam iṣṭaṃ liṅgam, api tv avyabhicāritvena niścitam. tataḥ svabhāvapratibandhe saty avinābhāvitvaniścayaḥ, tato gamyagamakabhāvaḥ. tasmāt svabhāvapratibandhe saty artho arthaṃ gamayen(= s.19) nānyatheti sthitam.
 [^930]: NBT 111,1
 [^931]: B: abhīṣṭaliṅgam.
 [^932]: NBT 111,2
-[^933]: A: ādhyāhāraḥ?. B: °bhyupagaṃmate.
+[^933]: A: ādhyāhāraḥ(?). B: °bhyupagaṃmate.
 [^934]: NB II s.19: svabhāvapratibandhe hi saty artho 'rthaṃ gamayet.
 [^935]: NB 19
 [^936]: A: -pratibandhaḥ.
@@ -1515,15 +1515,15 @@ maṅgalaṃ mahāśrīḥ||
 [^943]: NBT 112,2: sādhyas tv artho 'parāyattatvāt pratibandhaviṣayo na tu pratibaddha ity arthaḥ. Cf. NB II s.21: sa ca pratibandhaḥ sādhye 'rthe liṅgasya.
 [^944]: NBT 112,2
 [^945]: All: pratibaddha-. Corrected.
-[^946]: NBT 112,2-3: tatrāyam arthaḥ. tādātmyāviśeṣe 'pi yat pratibaddhaṃ tad gamakam, yatsic.pratibandhaviṣayaḥ tad gamyam.
+[^946]: NBT 112,2-3: tatrāyam arthaḥ. tādātmyāviśeṣe 'pi yat pratibaddhaṃ tad gamakam, yat(sic.)pratibandhaviṣayaḥ tad gamyam.
 [^947]: NBT 112,2
 [^948]: B inserts after bhavatu: bhedena vyavasthāpanīyau.
 [^949]: All: pratibaddha-. Corrected. B: -āpratibaddha'viṣayāv eva.
 [^950]: A: vyavasthāpyanīyau.
-[^951]: NBT 112,4: yasya ca dharmasya yanniyataḥ\* svabhāvaḥ sa tatpratibaddhaḥ,…\*NBT: yo niyataḥ. Corrected. NBT-B26,5 reads yanniyataḥ.
+[^951]: NBT 112,4: yasya ca dharmasya yanniyataḥ\* svabhāvaḥ sa tatpratibaddhaḥ,…(\*NBT: yo niyataḥ. Corrected. NBT-B(26,5) reads yanniyataḥ.)
 [^952]: NBT 112,4
 [^953]: A: yanniyataniyato niścito.
-[^954]: NBT 112,5-6: yasya tu sa cānyaś ca svabhāvaḥ sa\* pratibandhaviṣayaḥ, na tu pratibaddhaḥ, yathānityatvākhyaḥ prayatnānantarīyakatvākhye. \*NBT:ca Corrected. NBT-B26,6: sa. NBT-T: de ni.
+[^954]: NBT 112,5-6: yasya tu sa cānyaś ca svabhāvaḥ sa\* pratibandhaviṣayaḥ, na tu pratibaddhaḥ, yathānityatvākhyaḥ prayatnānantarīyakatvākhye. (\*NBT:ca Corrected. NBT-B(26,6): sa. NBT-T: de ni.)
 [^955]: NBT 112,5
 [^956]: NBT 112,5
 [^957]: caḥ. All: co.
@@ -1531,7 +1531,7 @@ maṅgalaṃ mahāśrīḥ||
 [^959]: NBT 112,6
 [^960]: A: niścayopekṣo.
 [^961]: B: parasparanaiyatya-.
-[^962]: NBT 112,6-8: prayatnānantarīyakatvam\* eva cānityatvasvabhāvaṃ niścitam. atas tad evānityatve pratibaddham. tasmān niyataviṣaya eva gamyagamakabhāvaḥ nānyatheti. \*NBT: prayatnāntarīyakatvam. Corrected.
+[^962]: NBT 112,6-8: prayatnānantarīyakatvam\* eva cānityatvasvabhāvaṃ niścitam. atas tad evānityatve pratibaddham. tasmān niyataviṣaya eva gamyagamakabhāvaḥ nānyatheti. (\*NBT: prayatnāntarīyakatvam. Corrected.)
 [^963]: NBT 112,6
 [^964]: NBT 112,7
 [^965]: Cf. NB II s.22: vastutas tādātmyāt tadutpatteś ca. A: vastunaḥ.
@@ -1547,7 +1547,7 @@ maṅgalaṃ mahāśrīḥ||
 [^975]: NBT 114,8
 [^976]: NBT 114,9
 [^977]: A: bhavatu,B: bhavatas.
-[^978]: NBT 116,4-5 on s.24: yasmāt svabhāve kārye eva ca tādātmyatadutpattī sthite tannibandhanaś ca gamyagamakabhāvas tasmāt tābhyām eva kāryasvabhāvābhyāṃ vastuno vidheḥ siddhiḥ.
+[^978]: NBT 116,4-5 (on s.24): yasmāt svabhāve kārye eva ca tādātmyatadutpattī sthite tannibandhanaś ca gamyagamakabhāvas tasmāt tābhyām eva kāryasvabhāvābhyāṃ vastuno vidheḥ siddhiḥ.
 [^979]: NBT 116,5
 [^980]: All: -nibandhanetyādi. A: tasmānnibandhana eva.
 [^981]: Cf. NBT 117,7-8: iha pratyayāntarasākalyāt svabhāvaviśeṣāc copalabdhilakṣaṇaprāpto 'rtha uktaḥ. dvayor ekaikasyāpy abhāve 'nupalabdhilakṣaṇaprāpto 'rtha ucyate. Cf. NB II s.13.
@@ -1565,11 +1565,11 @@ maṅgalaṃ mahāśrīḥ||
 [^993]: B omits saṃbhāvitatvenokto 'smāt kāraṇād ity arthaḥ.
 [^994]: A: -jñāna ca|.
 [^995]: P: ucyeta. B: tajñānād vā ghaṭabhāvaḥ.
-[^996]: NBT 118,8-10: tato hi dṛśyamānād arthāt tadbuddheś ca samagradarśanasāmagrīkatvena pratyakṣatayā sambhāvitasya nivṛttir avasīyate. tasmād arthajñāne *du.Nom.* eva pratyakṣasya ghaṭasyābhāva ucyate. na tu nivṛttimātram ihābhāvaḥ. nivṛttimātrād dṛśyanivṛttyaniścayāt.
+[^996]: NBT 118,8-10: tato hi dṛśyamānād arthāt tadbuddheś ca samagradarśanasāmagrīkatvena pratyakṣatayā sambhāvitasya nivṛttir avasīyate. tasmād arthajñāne (*du.Nom.*) eva pratyakṣasya ghaṭasyābhāva ucyate. na tu nivṛttimātram ihābhāvaḥ. nivṛttimātrād dṛśyanivṛttyaniścayāt.
 [^997]: NBT 118,8
 [^998]: A: -bhūtalādesvajñānāc.
 [^999]: NBT 118,9
-[^1000]: Quoted at Stcherbatsky II,p.81,n.1-2. tuśabdaḥ…liṅgaprastāve.
+[^1000]: Quoted at Stcherbatsky II,p.81,n.1-2. (tuśabdaḥ…liṅgaprastāve.)
 [^1001]: A: -mātrasaṃbhavo.
 [^1002]: NBT 118,10
 [^1003]: Quoted at Stcherbatsky II,p.81,n.3-6.
@@ -1592,57 +1592,57 @@ maṅgalaṃ mahāśrīḥ||
 [^1020]: A: dṛśyāsaṃbhāvyate.
 [^1021]: P: vatā is written in the margin by a different hand.
 [^1022]: A: dṛśyānupalabhān niścayaḥ. P: dṛśyānupalabhaniścayaḥ.
-[^1023]: NBT 119,3: dṛśyānupalabdhi\*niścayasāmartyād eva ca dṛśyābhāvo niścitaḥ. \*Ms. C & D read dṛśyānupalambha-. See Malvania, p.119,n.2
+[^1023]: NBT 119,3: dṛśyānupalabdhi\*niścayasāmartyād eva ca dṛśyābhāvo niścitaḥ. (\*Ms. C & D read dṛśyānupalambha-. See Malvania, p.119,n.2)
 [^1024]: NBT 119,3
 [^1025]: NBT 119,3-4: yadi hi dṛśyas tatra bhaved dṛśyānupalambho na bhavet.
 [^1026]: 119,3-4
-[^1027]: A: ata evaṃbhūtā na dṛśyā°…sāmānyādhikaraṇyam. B omits bhaniścayābroken.
+[^1027]: A: ata evaṃbhūtā na dṛśyā°…sāmānyādhikaraṇyam. B omits bhaniścayā(broken).
 [^1028]: NBT 119,4
 [^1029]: A: dṛśyāghaṭābhāvo.
 [^1030]: A: dṛśetyādi.
 [^1031]: NBT 119,5
 [^1032]: NBT 119,5: dṛśyānupalambhena vyavahartavyaḥ.
-[^1033]: NBT 119,6-7: tasmād arthāntaram ekajñānasaṃsargi dṛśyamānaṃ tajjñānaṃ ca pratyakṣanivṛttiniścayahetutvāt pratyakṣanivṛttir uktaṃ draṣṭavyam. Cf. NBT 118,7: ekajñānasaṃsargī dṛśyamāno 'rthas tajñānaṃ ca pratyakṣanivṛttir ucyate. See p.18\* above.
+[^1033]: NBT 119,6-7: tasmād arthāntaram ekajñānasaṃsargi dṛśyamānaṃ tajjñānaṃ ca pratyakṣanivṛttiniścayahetutvāt pratyakṣanivṛttir uktaṃ draṣṭavyam. (Cf. NBT 118,7: ekajñānasaṃsargī dṛśyamāno 'rthas tajñānaṃ ca pratyakṣanivṛttir ucyate. See p.18\* above.)
 [^1034]: NBT 119,6
 [^1035]: NBT 120,1-3: yathā caikajñānasaṃsargiṇi pratyakṣe ghaṭasya pratyakṣatvam āropitam asato 'pi tathā tasminn ekajñānasaṃsargiṇy atīte cāmūḍhasmṛtisaṃskāre vartamāne ca ghaṭasya tattadrūpam āropitam asata iti draṣṭavyam.
 [^1036]: NBT 120,1
 [^1037]: A: athāekajñāna-.
 [^1038]: A: tadrūpasatīnatva-.
 [^1039]: P: samāropitadraṣṭavyam.
-[^1040]: Cf. DhPr 121,13-14: nanu dṛśyānupalabdhiḥ kasmin kāle pramāṇaṃ kiṃsvabhāvā kiṃvyāpārā ceti = NBT 118,1 on II s.28 tritayaṃ pṛṣṭa ācāryas tatrānena kim ākhyātam ācāryeṇety āśaṅkām apākurvann āha+aneneti.
-[^1041]: P: ki instead of kiṃ2nd.
+[^1040]: Cf. DhPr 121,13-14: nanu dṛśyānupalabdhiḥ kasmin kāle pramāṇaṃ kiṃsvabhāvā kiṃvyāpārā ceti (= NBT 118,1 on II s.28) tritayaṃ pṛṣṭa ācāryas tatrānena kim ākhyātam ācāryeṇety āśaṅkām apākurvann āha+aneneti.
+[^1041]: P: ki instead of kiṃ(2nd).
 [^1042]: A: -vyāpārādheyaṃ iti; B,P: -vyāpārāveya iti.
 [^1043]: A: abhyudhāyi.
 [^1044]: NB 28
-[^1045]: B omits: palabdheḥ svabhāvaḥ broken.
-[^1046]: Cf. NBT 118,7;119,6f. quoted in my note to p.20\*,15 above.; DhPr 121,14-15: anenapratipattṛpratyakṣasya nivṛttirs.28 iti vacanena.
+[^1045]: B omits: palabdheḥ svabhāvaḥ (broken).
+[^1046]: Cf. NBT 118,7;119,6f. (quoted in my note to p.20\*,15 above.); DhPr 121,14-15: anenapratipattṛpratyakṣasya nivṛttir(s.28) iti vacanena.
 [^1047]: NBT 120,3
 [^1048]: NB 28
 [^1049]: A omits amūḍhetyādi tatra ca kenā°…ity anenety arthaḥ yad vā.
 [^1050]: NB 28
-[^1051]: NB II s.28:…abhāvavyavahārapravartanī\*. \*Most of the manuscripts of NBT read -sādhanī. See Malvania, p.120, note 2. Cf. NBT 122,4; 123,5
-[^1052]: B omits ti paryantasya kas broken. B: tātparyāyārtha.
-[^1053]: Cf. Tātparya fol.75a: amūḍhetyādeḥ pravṛttinītyetadantasya vārttikasyasic. tātparyārtham āha+anenetyādi.
+[^1051]: NB II s.28:…abhāvavyavahārapravartanī\*. (\*Most of the manuscripts of NB(T) read -sādhanī. See Malvania, p.120, note 2). Cf. NBT 122,4; 123,5
+[^1052]: B omits ti paryantasya kas (broken). B: tātparyāyārtha.
+[^1053]: Cf. Tātparya fol.75a: amūḍhetyādeḥ pravṛttinītyetadantasya vārttikasya(sic.) tātparyārtham āha+anenetyādi.
 [^1054]: NBT 120,3
-[^1055]: Quoted at Stcherbatsky II,p.83,n.4. atha…ceti.
+[^1055]: Quoted at Stcherbatsky II,p.83,n.4. (atha…ceti.)
 [^1056]: NB 28
 [^1057]: Stcherbatsky II: parokṣanivṛtti-.
 [^1058]: Cf. NBT 118,9-10: … na tu nivṛttimātram ihābhāvaḥ, nivṛttimātrād dṛśyanivṛttyaniścayāt.
-[^1059]: B omits ttimātratuccharū broken, and pānupalabdhi-…sā ce is written by a different hand.
-[^1060]: NBT 120,3-4: sā ca siddhā. tena na ghaṭābhāvaḥ sādhyaḥ, api tu abhāvavyavahāras.28ity uktam. Cf. NBT 118,5.
+[^1059]: B omits ttimātratuccharū (broken), and pānupalabdhi-…sā ce is written by a different hand.
+[^1060]: NBT 120,3-4: sā ca siddhā. tena na ghaṭābhāvaḥ sādhyaḥ, api tu abhāvavyavahāra(s.28)ity uktam. Cf. NBT 118,5.
 [^1061]: NBT 120,3
 [^1062]: NBT 120,4
 [^1063]: B: yena kāraṇenāsiddhā.
-[^1064]: B omits bhāvasya siddhatvā broken.
+[^1064]: B omits bhāvasya siddhatvā (broken).
 [^1065]: NB 28
 [^1066]: A. °mānayo.
 [^1067]: NBT 121,1-5: amūḍho 'bhraṣṭo…, amūḍhasmṛtisaṃskāragrahaṇaṃ tu na vartamānaviśeṣaṇam. yasmād atīte ghaṭaviviktapradeśadarśane smṛtisaṃskāro mūḍho dṛśyaghaṭānupalambhe, dṛśye ca ghaṭe mūḍho bhavati.
 [^1068]: NBT 121,1
-[^1069]: All: amūḍhetyādi. Corrected. B omits nasyotātītasyety ā broken.
+[^1069]: All: amūḍhetyādi. (Corrected.) B omits nasyotātītasyety ā (broken).
 [^1070]: NBT 121,3
 [^1071]: NBT 121,4
 [^1072]: A,Pbhūtalam ity. B: bhūtale ity uktaṃ| ata eve atha…
-[^1073]: A: bhavaty evaṃ vartamāne py evaṃ bhavi°. P: bhavatyeti vartamāneBut tye is cancelled. B omits viṣyatīty āśaṅkyāleaf broken.
+[^1073]: A: bhavaty evaṃ vartamāne py evaṃ bhavi°. P: bhavatyeti vartamāne(But tye is cancelled). B omits viṣyatīty āśaṅkyā(leaf broken).
 [^1074]: NBT 121,4-8: vartamāne tu ghaṭarahitapradeśadarśane na smṛtisaṃskāramohaḥ. ata eva na ghaṭābhāve nāpi ghaṭānupalambhe mohaḥ. tasmān na vartamāna- niṣedhyaviśeṣaṇam amūḍhasmṛtisaṃskāragrahaṇaṃ….ata eva vartamānasya ceti caśabdaḥ kṛtaḥ….
 [^1075]: NBT 121,4
 [^1076]: NBT 121,5
@@ -1650,7 +1650,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1078]: NBT 121,6
 [^1079]: NB 28
 [^1080]: A,B: abhyadhāya.
-[^1081]: NBT 121,9-11: tad ayam arthaḥ -- atīto 'nupalambhaḥ sphuṭaṃ\* smaryamāṇaḥ pramāṇaṃ vartamānaś ca. tato nāsīd iha ghaṭaḥ, anupalabdhatvāt, nāsty anupalabhyamānatvād iti śakyaṃ jñātum, na tu na bhaviṣyaty atra ghaṭaḥ, anupalapsyamānatvād iti śakyaṃ jñātum. \*NBT: sphuṭaḥ. But NBT-T: sphuṭaṃ; NBT-T: gsal bar.
+[^1081]: NBT 121,9-11: tad ayam arthaḥ -- atīto 'nupalambhaḥ sphuṭaṃ\* smaryamāṇaḥ pramāṇaṃ vartamānaś ca. tato nāsīd iha ghaṭaḥ, anupalabdhatvāt, nāsty anupalabhyamānatvād iti śakyaṃ jñātum, na tu na bhaviṣyaty atra ghaṭaḥ, anupalapsyamānatvād iti śakyaṃ jñātum. (\*NBT: sphuṭaḥ. But NBT-T: sphuṭaṃ; NBT-T: gsal bar.)
 [^1082]: NBT 121,9
 [^1083]: NBT 121,9
 [^1084]: Psphuṭa.
@@ -1671,23 +1671,23 @@ maṅgalaṃ mahāśrīḥ||
 [^1099]: NBT 122,6
 [^1100]: NBT 122,7
 [^1101]: A: janayitu. P: janayat.
-[^1102]: All: pratyakṣakṛtatvam abhāvasya. I have added niścaya following the wording of NBT. But it is possible that Mallavādin identified them cf.p.25\*,10f..
+[^1102]: All: pratyakṣakṛtatvam abhāvasya. I have added niścaya following the wording of NBT. But it is possible that Mallavādin identified them (cf.p.25\*,10f.).
 [^1103]: NBT 123,1-2: kiṃ ca dṛśyānupalambhaniścayakaraṇasāmarthyād eva pūrvoktayā nītyā pratyakṣeṇaivābhāvo niścitaḥ. Cf. NBT 119,1-5: …dṛśyānupalabdhiniścayasāmarthyād eva ca dṛśyābhāvo niścitaḥ…
 [^1104]: NBT 123,1
-[^1105]: Quoted at Stcherbatsky II p.85,n.2 dṛśyā°…coktam.
-[^1106]: Cf. DhPr 123,17-18: yady ayaṃ pratyakṣakṛtas tadā pratyakṣapravartito 'pi tat kiṃ dṛśyānupalambhena kriyata ity āśaṅkyāha kiṃ cetiNBT 123,1…
+[^1105]: Quoted at Stcherbatsky II p.85,n.2 (dṛśyā°…coktam.)
+[^1106]: Cf. DhPr 123,17-18: yady ayaṃ pratyakṣakṛtas tadā pratyakṣapravartito 'pi tat kiṃ dṛśyānupalambhena kriyata ity āśaṅkyāha kiṃ ceti(NBT 123,1)…
 [^1107]: NBT 123,2: kevalam adṛṣṭānām api sattvasaṃbhavāt sattvaśaṅkayā na śaknoty asattvaṃ vyavahartum.
 [^1108]: NBT 123,2
 [^1109]: NBT 123,3: ato 'nupalambho 'bhāvaṃ vyavahārayati -- dṛśyo yato 'nupalabdhaḥ tasmān nāsti+iti.
 [^1110]: NBT 123,3
 [^1111]: NBT 123,3-4: ato dṛśyānupalambho 'bhāvajñānaṃ kṛtaṃ pravartayati,…
 [^1112]: NBT 123,3
-[^1113]: A: pratyakṛte. All: abhāve. I have added niścaya. See the preceding page.
-[^1114]: A: alaṃpalaṃbho ataḥ kāraṇāvityarthaḥsic..
+[^1113]: A: pratyakṛte. All: abhāve. I have added niścaya. (See the preceding page.)
+[^1114]: A: alaṃpalaṃbho ataḥ kāraṇāvityarthaḥ(sic.).
 [^1115]: NBT 123,4-5: …ity abhāvaniścayo 'nupalambhāt pravṛtto 'pi pratyakṣeṇa kṛto 'nupalambhena pravartita ukta ity abhāvavyavahārapravartany anupalabdhiḥ.
 [^1116]: NBT 123,4
 [^1117]: A omits anupalambhād.
-[^1118]: In place of hetoḥ…nācāryābhiprāyeṇa, B38a3-4 reads: kevalabhūtajñānān sic. kevalabhūtalāc cety uktaṃ pravṛtto 'pīti jñātaḥ saṃpanna ity arthaḥ. nanu yo 'nupalaṃbhāj jñātaḥ sa pratyakṣakṛtaḥ kathaṃ syān na pratyakṣātmakatvād anupalaṃbhasyety arthah. ity apiśabdena sūcitam.
+[^1118]: In place of hetoḥ…nācāryābhiprāyeṇa, B(38a3-4) reads: kevalabhūtajñānān (sic.) kevalabhūtalāc cety uktaṃ pravṛtto 'pīti jñātaḥ saṃpanna ity arthaḥ. nanu yo 'nupalaṃbhāj jñātaḥ sa pratyakṣakṛtaḥ kathaṃ syān na pratyakṣātmakatvād anupalaṃbhasyety arthah. ity apiśabdena sūcitam.
 [^1119]: A omits jñāto 'pi.
 [^1120]: A: -vyāpārānuprāsaraṇāt pratyakṣataḥ saṃmācāryā°.
 [^1121]: Cf. NBT 119,5:…na vyavahṛta iti dṛśyānupalambhena vyavahartavyaḥ. Cf. p.20\*,11-14above.
@@ -1707,7 +1707,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1135]: NBT 122,5
 [^1136]: A: abhāvāniścayasya.
 [^1137]: A,Pcodito.
-[^1138]: Quoted at Stcherbatsky II p.86. tathāpī°…uktam iti.
+[^1138]: Quoted at Stcherbatsky II p.86. (tathāpī°…uktam iti.)
 [^1139]: NBT 122,5
 [^1140]: A,B,Stcherbatsky II omit vyavahāra.
 [^1141]: B omits apy. A reads athānupalabdheḥ instead of apy anupalabdheḥ.
@@ -1726,9 +1726,9 @@ maṅgalaṃ mahāśrīḥ||
 [^1154]: A omits kāraṇaviruddhopalabdhi.
 [^1155]: NBT 124,5
 [^1156]: Cf. NB II ss.31,32,39,33.
-[^1157]: P omits nehā…dhūmabhā broken.
+[^1157]: P omits nehā…dhūmabhā (broken).
 [^1158]: B,P omit sāmarthyāni.
-[^1159]: P omits vaṃrūpeṣu svabhāvānupalabdhi broken.
+[^1159]: P omits vaṃrūpeṣu svabhāvānupalabdhi (broken).
 [^1160]: B-kāryonupalabdhi-.
 [^1161]: NBT 124,5
 [^1162]: P: sva cancelled.
@@ -1744,7 +1744,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1172]: A: heto.
 [^1173]: NBT 125,2: ayaṃ ca hetuḥ pūrvavad vyākhyeyaḥ.
 [^1174]: NBT 125,2
-[^1175]: NBT 125,3: pratiṣedhyasya yat kāryaṃ tasyānupalabdhir udāhriyate: s.32.
+[^1175]: NBT 125,3: pratiṣedhyasya yat kāryaṃ tasyānupalabdhir udāhriyate: (s.32).
 [^1176]: NBT 125,3
 [^1177]: A omits kāraṇānā.
 [^1178]: NBT 126,1-4: kāraṇāni ca nāvaśyaṃ kāryavanti bhavantīti kāryādarśanād apratibaddhasāmarthyānām evābhāvaḥ sādhyaḥ,…apratibaddhaśaktīni cāntyakṣaṇabhāviny eva,…kāryānupalabdhiś ca yatra kāraṇam adṛśyaṃ tatra prayujyate. dṛśye tu kāraṇe dṛśyānupalabdhir eva gamikā.
@@ -1762,18 +1762,18 @@ maṅgalaṃ mahāśrīḥ||
 [^1190]: NBT 126,7
 [^1191]: A omits sau.
 [^1192]: NBT 126,8
-[^1193]: B omits tadsecond.
+[^1193]: B omits tad(second).
 [^1194]: P: kiṃ'pramāṇo.
 [^1195]: NBT 126,10-127,5.: tadgṛhāṅgaṇadeśaṃ…svayaṃ pratipattavyaḥ.
 [^1196]: NBT 126,10
 [^1197]: NBT 127,1
-[^1198]: NBT 126,10f.: …saha dharmiṇaṃ karoti. tasmād dṛśyamānādṛśyamānākāśadeśāvayavaḥ…dharmī, na dṛśyamāna eva. ihas.32 iti tu pratyakṣanirdeśo dṛśyamānabhāgāpekṣaḥ. na kevalam ihaiva dṛśyādṛśyasamudāyo dharmī, api tv anyatrāpi….yathā cātra dharmī…dṛśyādṛśyāvayavo darśitas tadvad uttareṣv api prayogeṣu svayaṃ pratipattavyaḥ.
+[^1198]: NBT 126,10f.: …saha dharmiṇaṃ karoti. tasmād dṛśyamānādṛśyamānākāśadeśāvayavaḥ…dharmī, na dṛśyamāna eva. iha(s.32) iti tu pratyakṣanirdeśo dṛśyamānabhāgāpekṣaḥ. na kevalam ihaiva dṛśyādṛśyasamudāyo dharmī, api tv anyatrāpi….yathā cātra dharmī…dṛśyādṛśyāvayavo darśitas tadvad uttareṣv api prayogeṣu svayaṃ pratipattavyaḥ.
 [^1199]: NBT 127,2
 [^1200]: A reads dṛśyamānāvayavo. P: dṛṣṭa syāt.
 [^1201]: NBT 127,3
 [^1202]: NBT 127,4
-[^1203]: Quoted at Stcherbatsky II p.92. athaivaṃ…āśaṅkya.
-[^1204]: A: athevaṃ?…dṛśyaiśiṃśapātve. Stcherbatsky II: dṛśyaśiṃśapātve.
+[^1203]: Quoted at Stcherbatsky II p.92. (athaivaṃ…āśaṅkya).
+[^1204]: A: athevaṃ(?)…dṛśyaiśiṃśapātve. Stcherbatsky II: dṛśyaśiṃśapātve.
 [^1205]: NB 33
 [^1206]: Stcherbatsky II:cety. A: dṛśyāṃ.
 [^1207]: NBT 129,4-5: iyam apy anupalabdhir vyāpyasya śiṃśapātvasyādṛśyasyābhāve prayujyate. upalabdhilakṣaṇaprāpte tu vyāpye dṛśyānupalabdhir gamikā.
@@ -1789,7 +1789,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1217]: NB II s.34: svabhāvaviruddhopalabdhir yathā nātra śītasparśo vahner iti.
 [^1218]: NB 34
 [^1219]: A,P°palabdhi kiṃ. B omits kiṃ.
-[^1220]: NBT 129,12f.: iyaṃ cānupalabdhis tatra prayoktavyā yatra śītasparśo 'dṛśyaḥ, dṛśye tu\* dṛśyānupalabdhiprayogāt. \*NBT omits tu. But Ms.B,C,D read tu.
+[^1220]: NBT 129,12f.: iyaṃ cānupalabdhis tatra prayoktavyā yatra śītasparśo 'dṛśyaḥ, dṛśye tu\* dṛśyānupalabdhiprayogāt. (\*NBT omits tu. But Ms.B,C,D read tu.)
 [^1221]: NBT 129,12
 [^1222]: NBT 129,13
 [^1223]: B: vahniḥ.
@@ -1798,7 +1798,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1226]: NBT 131,2: dvayor api tu parokṣatve viruddhakāryopalabdhiḥ prayujyate.
 [^1227]: NBT 131,2
 [^1228]: A: dvarādeśe.
-[^1229]: P: śītābhāvā?.
+[^1229]: P: śītābhāvā(?).
 [^1230]: A: vaiyādhikaraṇyam.
 [^1231]: NBT 131,4-5: iha dṛśyamānadvārapradeśasahitaḥ sarvo 'pavarakābhyantaradeśo dharmī,…
 [^1232]: NBT 131,4
@@ -1816,18 +1816,18 @@ maṅgalaṃ mahāśrīḥ||
 [^1244]: Quoted by Malvania in the notes 12 & 8 of DhPr p.132.
 [^1245]: Malvania: atha na vastvekatvavirodho. A: ekatva.
 [^1246]: Cf. NBT 131,10: …dhruvabhāvitvaniṣedhaḥ sādhyaḥ.
-[^1247]: A: sa yadya'dṛśyatve. Malvania: yadyayā?sic.dṛśyatve…nāsyānupalabdheḥ.
+[^1247]: A: sa yadya'dṛśyatve. Malvania: yadyayā(?)(sic.)dṛśyatve…nāsyānupalabdheḥ.
 [^1248]: Malvania: -rūpā.
 [^1249]: NBT 132,8-133,6: tathā ca sati parasparaparihāravator dvayor yadaikaṃ dṛśyate tatra dvitīyasya tādātmyaniṣedhaḥ kāryaḥ….tathā cāsyaivaṃjātīyakasya prayogasya svabhāvānupalabdhāv antarbhāvaḥ.
 [^1250]: NBT 132,8
 [^1251]: NBT 132,9f.: tādātmyaniṣedhaś ca dṛśyatayābhyupagatasya sambhavati. yata evaṃ tādātmyaniṣedhaḥ kriyate
 [^1252]: NBT 132,9
-[^1253]: A: niṣedhadṛśyatayaiva. P: dṛthaśyatayaiva?
+[^1253]: A: niṣedhadṛśyatayaiva. P: dṛthaśyatayaiva(?)
 [^1254]: NBT 132,10
-[^1255]: B: lacuna na svabhāvānupalabdhiḥ…ity āha tathā ce.
+[^1255]: B: lacuna (na svabhāvānupalabdhiḥ…ity āha tathā ce).
 [^1256]: NBT 132,11f.: evaṃ ca pratiṣedhyasya nityatvasya dṛśyamānātmakatvam abhyupagamya pratiṣedhaḥ kṛto bhavati. vastuno 'py adṛśyasya piśācāder yadi dṛśyaghaṭātmakatvaniṣedhaḥ kriyate dṛśyātmakatvam abhyupagamya kartavyaḥ.
 [^1257]: NBT 132,11
-[^1258]: Quoted by Malvania in the note 12 of DhPr p.132 atha bhavatu…ity āha.
+[^1258]: Quoted by Malvania in the note 12 of DhPr p.132 (atha bhavatu…ity āha).
 [^1259]: P: bhatu.
 [^1260]: NBT 132,12
 [^1261]: NBT 133,2f.: …iti dṛśyātmatvābhyupagamapūrvako dṛśyamāne ghaṭādau vastuni vastuno 'vastuno vā dṛśyasyādṛśyasya ca tādātmyapratiṣedhaḥ. tathā ca sati yathā…tadvat sarvasya parasparaparihāravato 'nyatra dṛśyamāne niṣedho dṛśyānupalambhād eva. tathā cāsyaivaṃjātīyakasya prayogasya svabhāvānupalabdhāv antarbhāvaḥ.
@@ -1839,15 +1839,15 @@ maṅgalaṃ mahāśrīḥ||
 [^1267]: NB 37
 [^1268]: NBT 134,6-9: yatra śītakāraṇāny adṛśyāni śītasparśo 'py adṛśyaḥ tatrāyaṃ hetuḥ prayoktavyaḥ. dṛśyatve tu śītasparśasya tatkāraṇānāṃ vā kāryānupalabdhir dṛśyānupalabdhir vā gamikā. tasmād eṣāpy abhāvasādhanī. tato yasmin… tatrāyaṃ prayoga iti.
 [^1269]: NBT 134,6
-[^1270]: B omits tyādi atha yadibroken. P: -tatkārayor.
+[^1270]: B omits tyādi atha yadi(broken). P: -tatkārayor.
 [^1271]: NBT 134,6
 [^1272]: NBT 134,7
-[^1273]: B: yasmād asadṛśyasyānayā. B omits t kāraṇad ity a broken. P: adṛśyasyāneyā.
+[^1273]: B: yasmād asadṛśyasyānayā. B omits t kāraṇad ity a (broken). P: adṛśyasyāneyā.
 [^1274]: All: ukta.
 [^1275]: NBT 134,8
 [^1276]: NB II s.38: vyāpakaviruddhopalabdhir yathā nātra tuṣārasparśo vahner iti.
 [^1277]: NB 38
-[^1278]: NBT 135,4-8: yatra vyāpyas tuṣārasparśo vyāpakaś ca śītasparśo na dṛśyas tatrāyaṃ hetuḥ. tayor dṛśyatve svabhāvasya vyāpakasya cānupalabdhir yataḥ\* prayoktavyā. tathā ca saty abhāvasādhanīyam. \*sic. NBT-T: 'di ltar
+[^1278]: NBT 135,4-8: yatra vyāpyas tuṣārasparśo vyāpakaś ca śītasparśo na dṛśyas tatrāyaṃ hetuḥ. tayor dṛśyatve svabhāvasya vyāpakasya cānupalabdhir yataḥ\* prayoktavyā. tathā ca saty abhāvasādhanīyam. (\*sic. NBT-T: 'di ltar)
 [^1279]: NBT 135,4
 [^1280]: A: dṛśyātā.
 [^1281]: NBT 135,4
@@ -1871,7 +1871,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1299]: B reads asmāt for ataḥ.
 [^1300]: NBT 136,4f.: vahnis tu yadi tasyāmbhasa upari plavamāno bhavet prajvalito rūpaviśeṣād evopalabdho bhavet. ajvalitas tv indhanamadhyaniviṣṭo bhavet tatrāpi dahanādhikaraṇam indhanaṃ pratyakṣam, iti svarūpeṇa+ādhārarūpeṇa vā dṛśya eva vahnir…
 [^1301]: NBT 136,4
-[^1302]: B: lacuna ādi. atha…nātiriktataraṃ kiṃ.
+[^1302]: B: lacuna (ādi. atha…nātiriktataraṃ kiṃ).
 [^1303]: A,Pajvalitetyādi. B: lacuna.
 [^1304]: NBT 136,5
 [^1305]: NBT 136,5
@@ -1885,7 +1885,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1313]: A: saṃbhāvyatā…romaharṣaviśeṣa-.
 [^1314]: NBT 137,9f.: romaharṣādiviśeṣasya dṛśyatve dṛśyānupalabdhiḥ prayoktavyā, śītasparśasya dṛśyatve kāraṇānupalabdhiḥ. tasmād abhāvasādhano 'yam. rūpaviśeṣād dhi dūrād dahanaṃ paśyati….
 [^1315]: P: kasmān for syān.
-[^1316]: P inserts itarād…?…dṛśyatvam before ity.
+[^1316]: P inserts itarād…(?)…dṛśyatvam before ity.
 [^1317]: NBT 137,9
 [^1318]: NBT 137,10
 [^1319]: Cf. NB II s.41: kāraṇaviruddhakāryopalabdhir yathā na romaharṣādiviśeṣayuktapuruṣavān ayaṃ pradeśaḥ dhūmād iti.
@@ -1903,7 +1903,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1331]: NBT 139,5
 [^1332]: A,Pdhūmamātretyādi. B: lacuna.
 [^1333]: NB II s.42: ime sarve kāryānupalabdhyādayo daśānupalabdhiprayogāḥ svabhāvānupalabdhau saṃgraham upayānti.
-[^1334]: A: imetyādi| ima iti pradipāditesic.. P: ime ityādi| ima iti prati°. B: lacuna.
+[^1334]: A: imetyādi| ima iti pradipādite(sic.). P: ime ityādi| ima iti prati°. B: lacuna.
 [^1335]: NB 42
 [^1336]: NBT 140,5-7: tatra kiyatām api grahaṇe prasakta āha kāryānupalabdhyādaya iti. kāryānupalabdhyādīnām api trayāṇāṃ caturṇāṃ vā grahaṇe prasakta āha daśeti. tatra daśānām apy udāhṛtamātrāṇāṃ grahaṇaprasaṅge saty āha sarva iti.
 [^1337]: NBT 140,5
@@ -1912,14 +1912,14 @@ maṅgalaṃ mahāśrīḥ||
 [^1340]: NBT 140,6
 [^1341]: NBT 140,8
 [^1342]: NBT 140,8-10: daśagrahaṇam antareṇa sarvagrahaṇe kriyamāṇe prayuktodāharaṇakārtsnyaṃ gamyeta. daśagrahaṇāt tūdāharaṇakārtsnye 'vagate sarvagrahaṇam atiricyamānam udāhṛtasadṛśakārtsnyāvagataye jāyate.
-[^1343]: P: pi *lacuna*ktaprayoge. B: lacuna.
+[^1343]: P: pi (*lacuna*)ktaprayoge. B: lacuna.
 [^1344]: A: kiṃcity.
 [^1345]: NBT 140,9
 [^1346]: P: yadyate.
 [^1347]: NBT 142,3-4: na sākṣād ete prayogā dṛśyānupalabdhim abhidadhati, dṛśyānupalabdhyavyabhicāriṇaṃ tv arthāntarasya vidhiṃ niṣedhaṃ vābhidadhati. tataḥ praṇālikayā+amīṣāṃ svabhāvānupalabdhau saṃgrahaḥ, na sakāṣād iti.
 [^1348]: A: °labdhinābhidadhati.
 [^1349]: NBT 142,3
-[^1350]: NBT 142,6-7: yadi prayogabhedād eṣa bhedaḥ parārthānumāne vaktavya eṣaḥ. śabdabhedo hi prayogabhedaḥ. śabdaś ca parārthānumānam ity āśaṅkyāha prayoga…. s.44. See next page.
+[^1350]: NBT 142,6-7: yadi prayogabhedād eṣa bhedaḥ parārthānumāne vaktavya eṣaḥ. śabdabhedo hi prayogabhedaḥ. śabdaś ca parārthānumānam ity āśaṅkyāha prayoga…. (s.44. See next page.)
 [^1351]: B: āśaṅkyate.
 [^1352]: NBT 142,6
 [^1353]: NBT 142,7
@@ -1935,9 +1935,9 @@ maṅgalaṃ mahāśrīḥ||
 [^1363]: NB 44
 [^1364]: NB II s.45:…evopalabdhir anupalabdhiś ca veditavyā;NBT 144,15-17: …ity āha+upalabdhir ityādi….teṣām avaśyam evopalabdhir upalabdhipūrvā cānupalabdhir veditavyā jñātavyā. upalabdhyanupalabdhī ca dve yeṣāṃ stas te dṛśyā eva.
 [^1365]: NBT 144,17
-[^1366]: NBT 145,7-8: virodhakāryakāraṇabhāvābhāvāsiddheḥs.46 kāraṇād upalabdhyanupalabdhimanta evaṃ viruddhādayo niṣedhyāḥ, ubhayavantaś ca dṛśyā eva. tasmād dṛśyānām eva pratiṣedhaḥ.
+[^1366]: NBT 145,7-8: virodhakāryakāraṇabhāvābhāvāsiddheḥ(s.46) kāraṇād upalabdhyanupalabdhimanta evaṃ viruddhādayo niṣedhyāḥ, ubhayavantaś ca dṛśyā eva. tasmād dṛśyānām eva pratiṣedhaḥ.
 [^1367]: NBT 145,8
-[^1368]: All: tad ayam arthetyādi. NBT 145,9f.: tad ayam arthaḥ: virodhaś ca kāryakāraṇabhāvaś ca…ca dṛśyānupalabdher eveti. ekasaṃnidhāv\* aparābhāvapratītau jñāto virodhaḥ….\*Ms. C.: °saṃnidhāne parā°. See Malvania p.145, note 6. But cf. p.38\*,10 below: ekasaṃnidhāv.
+[^1368]: All: tad ayam arthetyādi. NBT 145,9f.: tad ayam arthaḥ: virodhaś ca kāryakāraṇabhāvaś ca…ca dṛśyānupalabdher eveti. ekasaṃnidhāv\* aparābhāvapratītau jñāto virodhaḥ….(\*Ms. C.: °saṃnidhāne parā°. See Malvania p.145, note 6. But cf. p.38\*,10 below: ekasaṃnidhāv.)
 [^1369]: NBT 145,9
 [^1370]: NBT 145,10
 [^1371]: All: ekasannidhānetyādi.
@@ -1945,7 +1945,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1373]: NBT 146,1f.: tatra vyāpyavyāpakabhāvapratīter nimittam abhāvaḥ pratipattavyaḥ.
 [^1374]: A: esiddhatvād.
 [^1375]: ity uktaṃ prāk. Cf. p.22\*,2f. above. Cf. NBT 118,9; 120,3.
-[^1376]: NBT 146,1: vyāpyavyāpakabhāvapratīterSee the last note in p.37\* above. A: vyāpavyāpakābhāvasya.
+[^1376]: NBT (146,1): vyāpyavyāpakabhāvapratīter(See the last note in p.37\* above). A: vyāpavyāpakābhāvasya.
 [^1377]: NBT 146,1
 [^1378]: A: virodhakāryekāraṇa-.
 [^1379]: B: abhāvopalabdha. A: abhāvopalabdhi. P: ?
@@ -1963,7 +1963,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1391]: NBT 146,5-7: dṛśyānupalabdhyasmaraṇe virodhādīnām asmaraṇam. tathā ca sati na viruddhādividhipratiṣedhābhyām itarābhāvapratītiḥ syāt. virodhādigrahaṇakālabhāvinyāṃ ca dṛśyānupalabdhāv avaśyasmartavyāyāṃ tata evābhāvapratītiḥ.
 [^1392]: NBT 146,5
 [^1393]: NBT 146,5
-[^1394]: NBT 146,8f.: tatra yady api saṃprati\* nāsti dṛśyānupalabdhir virodhādigrahaṇakāle tv āsīt. yā dṛśyānupalabdhiḥ saṃprati smaryamāṇā saivābhāvapratipattinibandhanam. tataḥ saṃprati nāsti dṛśyānupalabdhiḥ. ity abhāvasādhanatvena dṛśyānupalabdhiprayogād bhidyante kāryānupalabdhyādiprayogāḥ. \*NBT: saṃpratitanīsic. nāsti.
+[^1394]: NBT 146,8f.: tatra yady api saṃprati\* nāsti dṛśyānupalabdhir virodhādigrahaṇakāle tv āsīt. yā dṛśyānupalabdhiḥ saṃprati smaryamāṇā saivābhāvapratipattinibandhanam. tataḥ saṃprati nāsti dṛśyānupalabdhiḥ. ity abhāvasādhanatvena dṛśyānupalabdhiprayogād bhidyante kāryānupalabdhyādiprayogāḥ. (\*NBT: saṃpratitanī(sic.) nāsti.)
 [^1395]: NBT 146,6
 [^1396]: P fol.51ab is missing.
 [^1397]: NBT 146,8
@@ -1989,9 +1989,9 @@ maṅgalaṃ mahāśrīḥ||
 [^1417]: NBT 149,9
 [^1418]: NB 1
 [^1419]: NBT 150,6
-[^1420]: A,B: vacanetyādi. Corrected. P fol.51ab is not available in our photoprint. NBT 150,6f: kiṃ punas tat. vacanam. vacanena hi trirūpaṃ liṅgam ākhyāyate. NB III s.1: trirūpaliṅgākhyānaṃ parārtham anumānam.
+[^1420]: A,B: vacanetyādi. Corrected. P fol.51(ab) is not available in our photoprint. NBT 150,6f: kiṃ punas tat. vacanam. vacanena hi trirūpaṃ liṅgam ākhyāyate. NB III s.1: trirūpaliṅgākhyānaṃ parārtham anumānam.
 [^1421]: B: -artho.
-[^1422]: NBT 150,11f: trirūpaliṅgābhidhānāt trirūpaliṅgasmṛtir utpadyate. smṛteś cānumānam. Cf. NBT-T93,12f.: tshul gsum pa'i rtags brjod pa las tshul gsum gyi rtags dran pa skye'o dran pa las rjes su dpag pa yin te.
+[^1422]: NBT 150,11f: trirūpaliṅgābhidhānāt trirūpaliṅgasmṛtir utpadyate. smṛteś cānumānam. Cf. NBT-T(93,12f.): tshul gsum pa'i rtags brjod pa las tshul gsum gyi rtags dran pa skye'o dran pa las rjes su dpag pa yin te.
 [^1423]: A,B: -liṅgālambanāt. We delete t. The Mss. of NBT C,D,B read trirūpaliṅgālambanā instead of trirūpaliṅgābhidhānāt. See DhPr p.150, n.7.
 [^1424]: A: tadanumānasya.
 [^1425]: NBT 150,12
@@ -2024,14 +2024,14 @@ maṅgalaṃ mahāśrīḥ||
 [^1452]: NBT 153,6
 [^1453]: All: anvayetyādinā. A: ityādi|sāhir…
 [^1454]: All omit tata iti. Added by us.
-[^1455]: A: sāganyarthagamyosic..
+[^1455]: A: sāganyarthagamyo(sic.).
 [^1456]: NBT 153,7
 [^1457]: NBT 153,8
 [^1458]: B: yadyarthe.
 [^1459]: NBT 154,6f: anenāsadvyavahārayogyatvasya vidhiḥ kṛtaḥ. tataś cāsadvyavahārayogyatve…
 [^1460]: A: -yogatve vidhis.
 [^1461]: NBT 154,7
-[^1462]: All: vyāptītyādi. NBT 155,1: vyāptir vyāpakasya tatra bhāva eva vyāpyasya vā tatraiva bhāvaḥ = HB 2\*,7-8 iti.
+[^1462]: All: vyāptītyādi. NBT 155,1: vyāptir vyāpakasya tatra bhāva eva vyāpyasya vā tatraiva bhāvaḥ (= HB 2\*,7-8) iti.
 [^1463]: NBT 155,1
 [^1464]: NB 8
 [^1465]: P: vyākhyāyeta.
@@ -2045,7 +2045,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1473]: A: -nimittāntarā.
 [^1474]: B,P: 'sannimittāntarāḥ. A omits ta. A: -sāmagrīnimittāṃkuro.
 [^1475]: A,P omit ayam.
-[^1476]: Such numbers as 1, 2, etc. are added by us for convenience' sake.
+[^1476]: Such numbers as (1), (2), etc. are added by us for convenience' sake.
 [^1477]: A: ghaṭajñānabhāvas tuccharūpā.
 [^1478]: A: pakṣe.
 [^1479]: A adds arthaparyudāsarūpaḥ nanu before paryudāsarūpo, and omits atha. P reads: atha paryudāsarūpo, and adds in the margin: rūpaḥ| nanu paryudāsa between paryudāsa and rūpo. B: -svarūpaḥ| sopi.
@@ -2057,7 +2057,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1485]: B,P omit ṃ in pūrvaṃ.
 [^1486]: NBT 155,6f: tata eva pramāṇād anena vākyenābhidhīyamānā vyāptir jñātavyā.
 [^1487]: NBT 155,6
-[^1488]: = Tātparya fol.97a: idam taṃ tat pramāṇam yad yanmātre nimittam tat tasmin sati niyamena bhavati| tad yathā bījādisāmagrīmātranimitto 'ṅkurah yathoktopalabdhiḥsic. lakṣaṇaprāptatāmātranimittam ca sati vastuni tathāpi pratyakṣam iti svabhāvahetuḥ anena pramānenāsvabhāvānupalabdhau sādhyābhāve 'bhāvalakṣaṇo vyatireko niścīyate.
+[^1488]: = Tātparya fol.97a: idam taṃ tat pramāṇam yad yanmātre nimittam tat tasmin sati niyamena bhavati| tad yathā bījādisāmagrīmātranimitto 'ṅkurah yathoktopalabdhiḥ(sic.) lakṣaṇaprāptatāmātranimittam ca sati vastuni tathāpi pratyakṣam iti svabhāvahetuḥ anena pramānenāsvabhāvānupalabdhau sādhyābhāve 'bhāvalakṣaṇo vyatireko niścīyate.
 [^1489]: A omits tat.
 [^1490]: A: darśayati|.
 [^1491]: NBT 155,6
@@ -2075,8 +2075,8 @@ maṅgalaṃ mahāśrīḥ||
 [^1503]: NBT 157,9
 [^1504]: NB III s.10: yad utpattimat tad anityam iti svabhāvabhūtadharmabhedena svabhāvasya prayogaḥ. NBT 157,10f.: anutpannebhyo hi vyāvṛttim āśrityotpanno bhāva ity ucyate. saiva vyāvṛttir yadā…tayā ca vyatiriktayevotpattyā viśiṣṭaṃ vastūtpattimad uktam.
 [^1505]: NBT 157,11
-[^1506]: A: thaasa? instead of atha.
-[^1507]: A: bhinna- instead of abhinna-. B: ? broken
+[^1506]: A: thaasa(?) instead of atha.
+[^1507]: A: bhinna- instead of abhinna-. B: ? (broken)
 [^1508]: A: bhinnaviśeṣasyety instead of bhinnaviśeṣaṇasyety.
 [^1509]: NBT 158,6f.: iha kadācic chuddha evārtha ucyate, kadācid avyatiriktena viśeṣaṇena viśiṣṭaḥ, kadācid vyatiriktena….tadvat sattvaṃ śuddham,…kṛtakatvaṃ vyatiriktaviśeṣaṇam.
 [^1510]: NBT 158,6
@@ -2108,14 +2108,14 @@ maṅgalaṃ mahāśrīḥ||
 [^1536]: A61a ends with -viśe. A61b is not available in our photoprint. The leaf A61a has been photographed twice.
 [^1537]: NBT 162,4f.: tatra sāmānyasmaraṇaṃ liṅgajñānam, viśiṣṭasya tu śabdagatakṛtakatvasya…smaraṇam anumānajñānam. tathā ca saty avinābhāvitvajñānam eva parokṣārthapratipādakatvaṃ nāma. tena niścitatanmātrānubandhe…
 [^1538]: NBT 162,4
-[^1539]: B: -tvaṃ?
+[^1539]: B: -tvaṃ(?)
 [^1540]: = Tātparya fol.101b: teneti: yena kāranena sādhyāvinābhāvitvaniścayanam eva pratipādakatvavyāpāras tena hetunā.
 [^1541]: NBT 162,6
 [^1542]: NBT 162,8
 [^1543]: NB 16
 [^1544]: NBT 162,12
 [^1545]: NBT 162,13
-[^1546]: P: svabhāva*tvaṃ* parantatsādhana-sic.. tvaṃ is added in the margin. B: ? broken A: missing.
+[^1546]: P: svabhāva*tvaṃ* parantatsādhana-(sic.). tvaṃ is added in the margin. B: ? (broken) A: missing.
 [^1547]: B: sādhyetyādi. P reads sādhyetyādi. But a different hand suggests sādhanetyādi in the margin. NBT 162,16: … sādhyaḥ kartavyaḥ yaḥ sādhanasya svabhāvaḥ syāt. sādhanadharmamātrānubandhavāṃś ca svabhāvo nānyaḥ.
 [^1548]: NBT 162,19f.: vastutaḥparamārthataḥ sādhyasādhanayos tādātmyam. samāropitas tu sādhyasādhanabhedaḥ. sādhyasādhanabhāvo hi niścayārūḍhe rūpe. niścayārūḍhaṃ ca rūpaṃ samāropitena bhedenetaretaravyāvṛttikṛtena bhinnam iti anyat sādhanam anyat sādhyam.
 [^1549]: A: samāropyetyādi?
@@ -2133,14 +2133,14 @@ maṅgalaṃ mahāśrīḥ||
 [^1561]: A: tanniṣpattāvavaniṣpannas. Cf. NB III s.19 cited above.
 [^1562]: NB 20
 [^1563]: NBT 164,1
-[^1564]: Between ityādi and yasmāt, B adds yatas tanniṣpattāv aniṣpannas tatsvabhāvo na bhavati tasmāt See 1. 2 above.
+[^1564]: Between ityādi and yasmāt, B adds yatas tanniṣpattāv aniṣpannas tatsvabhāvo na bhavati tasmāt (See 1. 2 above).
 [^1565]: NBT 164,1f: …na pūrvaniṣpannasya paścānniṣpannaḥ sādhyaḥ. tasmāt sādhanadharmamātrānubandhy eva svabhāvaḥ. sa eva ca sādhyaḥ. tathā ca…
 [^1566]: Between vyabhicāryte and tasmāt, All add ca. P cancels ca.
 [^1567]: NBT 164,6f: yatra dhūma iti dhūmam anūdya tatrāgnir ity agner vidhiḥ. tathā ca niyamārthaḥ pūrvavad avagantavyaḥ. tad anena kāryakāraṇabhāvanimittā vyāptir darśitā.
 [^1568]: NBT 164,7
 [^1569]: NB 21
 [^1570]: NBT 164,9f: mahānasādau hi pratyakṣānupalambhābhyāṃ kāryakāraṇabhāvātmāvinābhāvo niścitaḥ.
-[^1571]: A: pramāṇenavinābhāvo niritasic..
+[^1571]: A: pramāṇenavinābhāvo nirita(sic.).
 [^1572]: A omits stu.
 [^1573]: NB 22
 [^1574]: NBT 164,14
@@ -2173,11 +2173,11 @@ maṅgalaṃ mahāśrīḥ||
 [^1601]: A,B omit yat. P: yat is added in the margin by a different hand.
 [^1602]: NB III s.31: sa ca dviprakāraḥ sarvasya…
 [^1603]: NB 31
-[^1604]: NBT 170,3f.: …svabhāvaḥ kāraṇaṃ vā syāt, anyasmin pratibaddhatvānupapatteḥ. tasmād dviprakāraḥ sa ity uktam. sa ca\* sādhye 'rthe liṅgasyaNB II s.21 ity atrāntare 'bhihitaḥ. \*NB II s.21 here adds pratibandhaḥ.
+[^1604]: NBT 170,3f.: …svabhāvaḥ kāraṇaṃ vā syāt, anyasmin pratibaddhatvānupapatteḥ. tasmād dviprakāraḥ sa ity uktam. sa ca\* sādhye 'rthe liṅgasya(NB II s.21) ity atrāntare 'bhihitaḥ. (\*NB II s.21 here adds pratibandhaḥ.)
 [^1605]: NBT 170,3
 [^1606]: NBT 170,9f.: …sādhyasya nivṛttau sādhanasya nivṛttiṃ kathayatā pratibandho nivartyanivartakayor darśanīyaḥ. yadi hi sādhanaṃ sādhye pratibaddhaṃ bhaved evaṃ sādhyanivṛttau tanniyamena nivarteta. yataś ca tasya pratibandho darśanīyaḥ tasmāt sādhyanivṛttau yat sādhananivṛttivacanaṃ tenākṣiptaṃ pratibandhopa…
 [^1607]: NBT 170,10
-[^1608]: NBT 170,12f.: yac ca tadākṣiptaṃ pratibandhopadarśanaṃ tad evānvayavacanams.32. pratibandhaś ced avaśyaṃ darśayitavyo na vaktavyas tarhy anvayaḥ. yasmād dṛṣṭānte pramāṇena pratibandho darśyamāna evānvayo nāparaḥ kaścit tasmān nivartyanivartakayoḥ pratibandho jñātavyaḥ. tathā cānvaya eva jñāto bhavati. itiśabdo hetau. yasmād anvaye 'pi vyatirekagatiḥ vyatireke cānvayagatiḥ, tasmād ekenāpi sapakṣe cāsapakṣe ca…
+[^1608]: NBT 170,12f.: yac ca tadākṣiptaṃ pratibandhopadarśanaṃ tad evānvayavacanam(s.32). pratibandhaś ced avaśyaṃ darśayitavyo na vaktavyas tarhy anvayaḥ. yasmād dṛṣṭānte pramāṇena pratibandho darśyamāna evānvayo nāparaḥ kaścit tasmān nivartyanivartakayoḥ pratibandho jñātavyaḥ. tathā cānvaya eva jñāto bhavati. itiśabdo hetau. yasmād anvaye 'pi vyatirekagatiḥ vyatireke cānvayagatiḥ, tasmād ekenāpi sapakṣe cāsapakṣe ca…
 [^1609]: NBT 170,12
 [^1610]: NBT: ākṣiptaṃ prati-. Some Mss. of NBT read ākṣiptaprati-. See NBT p.170, n.9.
 [^1611]: All: pratibandhetyādi. Corrected by us.
@@ -2235,7 +2235,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1663]: NBT 181,6f.: cakṣurādaya ity atrādigrahaṇād vijñānam api parārthaṃ sādhayitum iṣṭam. vijñānāc ca para ātmaiva syāt….teneṣṭasādhyatvavacanena noktamātram, api tu…
 [^1664]: NBT 181,6
 [^1665]: All: vijñānetyādi. Corrected.
-[^1666]: NBT 183,5f.: … iti pratijñātārthaḥ\*. ayaṃ ca pratītyā nirākṛtaḥ. \*Mss. C,D read pratijñārthaḥ. See DhPr p.183, n.3.
+[^1666]: NBT 183,5f.: … iti pratijñātārthaḥ\*. ayaṃ ca pratītyā nirākṛtaḥ. (\*Mss. C,D read pratijñārthaḥ. See DhPr p.183, n.3.)
 [^1667]: NBT 183,6
 [^1668]: NBT 183,6f.: pratīto 'rtha ucyate vikalpavijñānaviṣayaḥ. pratītiḥ pratītatvaṃ vikalpavijñānaviṣayatvam ucyate. tena vikalpajñānena pratītirūpeṇa śaśinaś candraśabdavācyatvaṃ siddham eva. tathā hi…
 [^1669]: A,P repeat śabdavācya. A: sādhatā instead of svabhāvatā. P: broken.
@@ -2243,13 +2243,13 @@ maṅgalaṃ mahāśrīḥ||
 [^1671]: NBT 184,1
 [^1672]: NBT 184,2
 [^1673]: NBT 184,3f.: ataḥ pratītirūpeṇa vikalpavijñānaviṣayatvena siddhaṃ candraśabdavācyatvam acandratvasya bādhakam. svabhāvahetuś ca pratītiḥ.
-[^1674]: NBT 185,3f.: sa nānumānaṃ pramāṇams.52b ity anena svavācakena vākyena bādhyate. vākyaṃ hi etat prayujyamānaṃ vaktuḥ śābdapratyayasya sadarthatvam iṣṭaṃ sūcayati. tathā hi madvākyād yo 'rthasampratyayas tavotpadyate so 'satyārtha iti darśayan vākyam eva noccārayed vaktā. vacanārthaś ced asatyaḥ pareṇa jñātavyo vacanam apārthakam.
+[^1674]: NBT 185,3f.: sa nānumānaṃ pramāṇam(s.52b) ity anena svavācakena vākyena bādhyate. vākyaṃ hi etat prayujyamānaṃ vaktuḥ śābdapratyayasya sadarthatvam iṣṭaṃ sūcayati. tathā hi madvākyād yo 'rthasampratyayas tavotpadyate so 'satyārtha iti darśayan vākyam eva noccārayed vaktā. vacanārthaś ced asatyaḥ pareṇa jñātavyo vacanam apārthakam.
 [^1675]: NBT 185,4
 [^1676]: = Tātparya fol.109b: nanu mithyā bravīmīti jñāpayitum vacanoccāraṇam yadā tadā katham apārthakam ity āha yo 'pīti.
 [^1677]: A,Pśabdapratyayasya.
 [^1678]: NBT 185,7f.: yo 'pi hi sarvaṃ mithyā bravīmīti vakti so 'py asya vākyasya satyārthatvam ādarśayann eva vākyam uccārayati. yady etad…etad eva tu yady asatyārtham anyāny asatyārthāni na darśitāni bhavanti. tataś ca na kiṃcid uccāraṇasya phalam iti noccārayet….tathā ca sati bāhyavastunāntarīyakaṃ śabdaṃ darśayatā śabdajaṃ vijñānaṃ satyārthaṃ darśayitavyam. tato bāhyārtha-…
 [^1679]: NBT 185,7
-[^1680]: NBT 186,1f.: tasmād nānumānaṃ pramāṇams.52biti bruvatā śābdasya pratyayasyāsann artho grāhya uktaḥ. asadarthatvam eva hy aprāmāṇyam ucyate nānyat. śabdoccāraṇasāmarthyāc cārthāvinābhāvī svaśabdo darśitaḥ. tathā ca sann artho darśitaḥ. tataḥ kalpitād arthakāryāc chabdāc chābdapratyayārthasyānumitaṃ sattvaṃ pratijñāyamānam asattvaṃ pratibadhnāti. tad evaṃ svavacanānumitena sattvenāsattvaṃ bādhyamānaṃ svavacanena bādhitam uktam ity ayam atrārthaḥ.
+[^1680]: NBT 186,1f.: tasmād nānumānaṃ pramāṇam(s.52b)iti bruvatā śābdasya pratyayasyāsann artho grāhya uktaḥ. asadarthatvam eva hy aprāmāṇyam ucyate nānyat. śabdoccāraṇasāmarthyāc cārthāvinābhāvī svaśabdo darśitaḥ. tathā ca sann artho darśitaḥ. tataḥ kalpitād arthakāryāc chabdāc chābdapratyayārthasyānumitaṃ sattvaṃ pratijñāyamānam asattvaṃ pratibadhnāti. tad evaṃ svavacanānumitena sattvenāsattvaṃ bādhyamānaṃ svavacanena bādhitam uktam ity ayam atrārthaḥ.
 [^1681]: NBT 186,1
 [^1682]: A: grāhyam.
 [^1683]: All: asadarthatvetyādi. Corrected.
@@ -2258,12 +2258,12 @@ maṅgalaṃ mahāśrīḥ||
 [^1686]: NBT 187,2
 [^1687]: A: tadgrāhaṇedānumānaṃ nirākṛta.
 [^1688]: NB III s.50a: anumānanirākṛto…
-[^1689]: A: bhede|nābhidhānaṃ?
+[^1689]: A: bhede|nābhidhānaṃ(?)
 [^1690]: NBT 187,4f.: bāhyavastupratyāyanāya ca śabdaḥ prayujyate. tan na śabdasyā-.
 [^1691]: A: -pratyāyaneneti.
 [^1692]: NBT 187,5f.: api ca na svābhiprāyanivedanāya śabda uccāryate, api tu bāhyasattvapratipādanāya. tasmād bāhyavastvavinābhāvitvābhyupagamapūrvakaḥ śabdaprayogaḥ.
 [^1693]: B: yadāpi.
-[^1694]: A: yasmādarthe|avyayaṃ?. B: yasmādartho avyayaṃ?. Malvania quotes from ṭi: api ca iti yasmādarthe'vyayam. See DhPr p.187,n.3.
+[^1694]: A: yasmādarthe|avyayaṃ(?). B: yasmādartho avyayaṃ(?). Malvania quotes from ṭi: api ca iti yasmādarthe'vyayam. See DhPr p.187,n.3.
 [^1695]: NBT 187,9
 [^1696]: NBT 188,6f.: siddhaś ca viparīto 'siddhasya. tasmād asiddhaḥ sādhyaḥ. asiddho 'pi na sarvo 'pi tu…
 [^1697]: NBT 188,6
@@ -2289,7 +2289,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1717]: B: -nirodhaḥ rūpaṃ.
 [^1718]: NBT 191,10f.: Digambaras tu sādhyena vyāptam avyāptaṃ vā maraṇam avivicya maraṇamātraṃ hetum āha. tad asya vādino hetubhūtaṃ maraṇaṃ na jñātam.… prativādinas tu jñātam ato 'siddham. yadā tu vādino 'pi jñātaṃ tadā vādino 'py asiddhaṃ syād iti nyāyaḥ.
 [^1719]: NBT 191,10
-[^1720]: NBT 191,12: yadā. A: yad ityādi. B,P: ?broken.
+[^1720]: NBT 191,12: yadā. A: yad ityādi. B,P: ?(broken).
 [^1721]: NBT 192,5f.: …sukhādayas tasmād acetanāḥ. caitanyaṃ tu puruṣasya svarūpam. atra cotpattimattvam anityatvaṃ vā paryāyeṇa hetur na yugapat. tac ca dvayam api Sāṅkhyasya vādino na siddham. parārtho hi hetūpanyāsaḥ.
 [^1722]: NBT 192,5
 [^1723]: B: vādinaḥ siddham.
@@ -2303,7 +2303,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1731]: NBT 194,7
 [^1732]: NB 65
 [^1733]: NBT 194,13f.: niṣkriyaś cātmā. tataś ca yadi vyāpī na bhavet kathaṃ…tasmāt sarvagata ātmā. All: niḥkriyetyādi.
-[^1734]: A: niḥkriya instead of niḥkriyaḥ2nd.
+[^1734]: A: niḥkriya instead of niḥkriyaḥ(2nd).
 [^1735]: NBT 194,13
 [^1736]: tataś ceti. A,P omit ti. B: niḥnikriyatvāt.
 [^1737]: NBT 194,16f.: pūrvam āśrayaṇasandehena dharmiṇi sandeha uktaḥ.
@@ -2314,7 +2314,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1742]: A: tathāpītyādi.
 [^1743]: NBT 196,17: nityās tu paramāṇavo Vaiśeṣikair abhyupagamyante, tataḥ sapakṣāntar- gatāḥ.
 [^1744]: NBT 196,17
-[^1745]: A,B: tatra instead of tata. A: nityābhyupapagamyaṃtesic..
+[^1745]: A,B: tatra instead of tata. A: nityābhyupapagamyaṃte(sic.).
 [^1746]: NBT 197,10
 [^1747]: NBT 197,10: vāgrahaṇaṃ rāgādimattvasya pṛthaksādhyatvakhyāpanārtham. tato.
 [^1748]: B: rāmādi-.
@@ -2322,7 +2322,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1750]: A omits va in vacanādeḥ.
 [^1751]: NBT 197,16
 [^1752]: NBT 198,1
-[^1753]: NBT 198,9f.: sādhyābhāvarūpaṃ sarvajñatvam anūdya…iti sādhanasya vaktṛtvasyābhāvo vidhīyate. tena…vyāptimān īdṛśo vyatireko virodhe sati vaktṛtvasarvajñatvayoḥ sidhyet. na cāsti virodhaḥ, tasmān na sidhyatītis.71.
+[^1753]: NBT 198,9f.: sādhyābhāvarūpaṃ sarvajñatvam anūdya…iti sādhanasya vaktṛtvasyābhāvo vidhīyate. tena…vyāptimān īdṛśo vyatireko virodhe sati vaktṛtvasarvajñatvayoḥ sidhyet. na cāsti virodhaḥ, tasmān na sidhyatīti(s.71).
 [^1754]: NBT 198,7
 [^1755]: NBT 198,10
 [^1756]: NBT 198,21f.: nanu ca yasyāpi kāraṇasākalyaṃ tasyāpi nivṛttir aśakyā kenacid api kartum….evaṃ tarhy avikalakāraṇasyāpi yatkṛtāt kāraṇavaikalyād abhāvas tena virodhagatiḥ.
@@ -2339,7 +2339,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1767]: NBT 200,1
 [^1768]: B: janayati vartayati.
 [^1769]: A: tataś instead of ataś.
-[^1770]: B: yaditi yasmin. NBT200,4: yadi instead of yad. NBT-T: ci ste.
+[^1770]: B: yaditi yasmin. NBT(200,4): yadi instead of yad. NBT-T: ci ste.
 [^1771]: NBT 200,5f.: janyajanakabhāvāc ca santānayor virodho na kṣaṇayoḥ. yady api ca na santāno nāma vastu tathāpi santānino vastubhūtāḥ. tato 'yaṃ…
 [^1772]: NBT 201,1f.: santānayor nivartyanivartakatvanimitte ca virodhe sthite sarveṣāṃ paramāṇūnāṃ saty apy ekadeśāvasthānābhāve na virodhaḥ,…gatidharmā cāloko yām diśam ākrāmati taddigvartino virodhisantānān nivartayati. tato apavarakaikadeśasthā…
 [^1773]: NBT 201,1
@@ -2347,7 +2347,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1775]: NBT 201,3
 [^1776]: NBT 203,1
 [^1777]: NBT 203,1f.: kāraṇapūrvikā tu kāryavṛttiḥ. ato vāstava eva….dahananimittaṃ tu śītasparśasya kṣaṇāntarajananāsāmarthyam. ato virodho 'pi vāstava eva.
-[^1778]: B adds ādi after iti1st.
+[^1778]: B adds ādi after iti(1st).
 [^1779]: A,B: dahanānimittāt.
 [^1780]: A: ata instead of atha.
 [^1781]: NB 74
@@ -2360,7 +2360,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1788]: NBT 204,4
 [^1789]: A: yojanayo 'niyatākāraṃ.
 [^1790]: A76a ends with 'niyatākāro. A76a is duplicated in our photoprint and A76b is not available to us.
-[^1791]: NBT 204,6: yataḥ instead of ata. But Mss. D,E read ataḥ. See DhPr p.204, n.7. NBT-T160,2: de bas na.
+[^1791]: NBT 204,6: yataḥ instead of ata. But Mss. D,E read ataḥ. See DhPr p.204, n.7. NBT-T(160,2): de bas na.
 [^1792]: NBT 205,2f.: …kalpito 'bhāvaḥ. tato dṛṣṭaṃ kalpitaṃ vā niyataṃ rūpam anyatrāsad ity avasīyate, nāniyatam. evaṃ nityatva-…ekātmatvavirodhaś cāyam. yayor hi…tayor ekatvābhāvaḥ.
 [^1793]: NBT 205,2
 [^1794]: evaṃ cetyādi. NBT 205,3 omits ca.
@@ -2369,7 +2369,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1797]: NBT 206,1
 [^1798]: A: lakṣaṇiko. B: lākṣiṇikā.
 [^1799]: A omits nā.
-[^1800]: Malvania quotes from ṭi: atha yat tadabhāvavat pāpītādi tat kathaṃ vyavacchidyate ity āha. See DhPr p.206, n.1.
+[^1800]: Malvania quotes from ṭi: atha yat tadabhāvavat pā(pī)tādi tat kathaṃ vyavacchidyate ity āha. See DhPr p.206, n.1.
 [^1801]: NBT 206,5f.: …tadabhāvo dṛśyo vyavacchidyate. yac ca tadabhāvan niyatākāraṃ rūpaṃ tad api dṛśyaṃ vyavacchidyate. tataḥ svapracyutivat…saty apy cāsmin virodhe sahāvashānaṃ syād api.
 [^1802]: NBT 207,1
 [^1803]: NBT 207,5
@@ -2381,7 +2381,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1809]: A omits ḥ.
 [^1810]: NBT 208,4f.: na ca vaktṛtvaparihāreṇa sarvajñatvam avasthitam….nāpi sarvajñatvaparihāreṇa vaktṛtvam.…tata evāvirodhād vaktṛtvavidher na sarvajñatvaniṣedhaḥ.
 [^1811]: NBT 208,4
-[^1812]: P omits sarvajñatva2nd.
+[^1812]: P omits sarvajñatva(2nd).
 [^1813]: NBT 208,7f.: syād etat yadi nāsty eva virodho ghaṭapaṭayor iva syād api tayoḥ sahāvasthitidarśanam, sahāvasthityadarśanāt tu virodhagatiḥ. virodhāc cābhāvagatir …
 [^1814]: NBT 208,7
 [^1815]: A,B: sahādarśanaṃ. P: sahadarśanaṃ. Corrected.
@@ -2396,7 +2396,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1824]: NBT 209,11f.: mā bhūd rāgādikāryaṃ vacanam, sahacāri tu bhavati. tato rāgādau …
 [^1825]: NBT 209,11
 [^1826]: NBT 209,15
-[^1827]: NBT 210,7f.: trīṇi ca rūpāṇi santi. tato viśeṣajñāpanārtham āha kayor dvayoḥs.82.
+[^1827]: NBT 210,7f.: trīṇi ca rūpāṇi santi. tato viśeṣajñāpanārtham āha kayor dvayoḥ(s.82).
 [^1828]: NB 82
 [^1829]: NBT 210,7
 [^1830]: NBT 210,13f.: prayatnānantarīyakatvam iti kāryahetuḥ….tad iha prayatnāntaraṃ jñānaṃ gṛhyate. tena kāryahetuḥ.
@@ -2415,15 +2415,15 @@ maṅgalaṃ mahāśrīḥ||
 [^1843]: NBT 212,13f.: idam ātmanaḥ siddhaye pramāṇam āha. tasmād…ayaṃ tu hetur viparyayavyāptaḥ. yasmād yo yasyopakāraḥ sa tasya janakaḥ. janyamānaś ca yugapat krameṇa vā bhavati saṃhataḥ. tasmāt…
 [^1844]: NBT 212,13
 [^1845]: A: viparyayavyāptau.
-[^1846]: A: viṣayavyāptir. B: viparyavyāptirsic.. P: ?
+[^1846]: A: viṣayavyāptir. B: viparyavyāptir(sic.). P: ?
 [^1847]: A omits prastute.
 [^1848]: NBT 213,1
 [^1849]: NBT 213,9
 [^1850]: A: -viparyaye.
-[^1851]: NBT 213,13f.: …iṣṭoktayoḥs.92 parasparasmāt sādhyatvena na kaścid viśeṣo bheda iti….prativādino hi yaj…
+[^1851]: NBT 213,13f.: …iṣṭoktayoḥ(s.92) parasparasmāt sādhyatvena na kaścid viśeṣo bheda iti….prativādino hi yaj…
 [^1852]: NBT 213,15
 [^1853]: NBT 214,6
-[^1854]: NBT 214,10f.: …sarvajñatvavītarāgayoḥ sattvam asattvaṃ vā sandigdhams.95. tataś ca…
+[^1854]: NBT 214,10f.: …sarvajñatvavītarāgayoḥ sattvam asattvaṃ vā sandigdham(s.95). tataś ca…
 [^1855]: NBT 214,9
 [^1856]: A omits ir.
 [^1857]: NBT 214,17f.: jīvadgrahaṇaṃ dharmiviśeṣaṇam, mṛte hy ātmānaṃ necchati.
@@ -2432,12 +2432,12 @@ maṅgalaṃ mahāśrīḥ||
 [^1860]: NBT 215,1
 [^1861]: A omits vṛtti.
 [^1862]: A omits tha.
-[^1863]: NBT 215,2f.: yakābhyāṃSee the preceding note.hy ākārābhyāṃ sarvaṃ vastu na saṃgṛhyate tayor ākārayor na saṃśayaḥ. prakārāntarasambhave hi pakṣadharmo dharmiṇam aviyuktaṃ dvayor ekena dharmeṇa darśayituṃ na śaknuyāt. ato na saṃśayahetuḥ. dvayor dharmayor aniyataṃ bhāvaṃ darśayan saṃśayahetuḥ. dvayos tv aniyatam api bhāvaṃ darśayitum aśakto 'pratipattihetuḥ. niyataṃ tu …
-[^1864]: P: yābhyāṃtyādisic.. NBT 215,2: yābhyāṃ. But Mss. of NBT A,B,C,D,P,H,N read yakābhyāṃ. See DhPr p.215, n.1. The same sentence will be quoted below soon. See lines 11-12 in this page.
+[^1863]: NBT 215,2f.: ya(kā)bhyāṃ(See the preceding note.)hy ākārābhyāṃ sarvaṃ vastu na saṃgṛhyate tayor ākārayor na saṃśayaḥ. prakārāntarasambhave hi pakṣadharmo dharmiṇam aviyuktaṃ dvayor ekena dharmeṇa darśayituṃ na śaknuyāt. ato na saṃśayahetuḥ. dvayor dharmayor aniyataṃ bhāvaṃ darśayan saṃśayahetuḥ. dvayos tv aniyatam api bhāvaṃ darśayitum aśakto 'pratipattihetuḥ. niyataṃ tu …
+[^1864]: P: yābhyāṃtyādi(sic.). NBT 215,2: yābhyāṃ. But Mss. of NBT A,B,C,D,P,H,N read yakābhyāṃ. (See DhPr p.215, n.1). The same sentence will be quoted below soon. See lines 11-12 in this page.
 [^1865]: A omits ḥ.
 [^1866]: A: dvayor ekenaciddharmeṇaviyukta-.
 [^1867]: A omits bhāvaṃ.
-[^1868]: B omits yo after nanu.
+[^1868]: B omits yo (after nanu).
 [^1869]: A omits yati.
 [^1870]: All omit tasmād iti. Added by us.
 [^1871]: See NBT 215,2f cited above.
@@ -2449,7 +2449,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1877]: NB III s.99: ātmano vṛttivyavacchedābhyāṃ sarvasaṃgrahāt. Ms. C reads ātmavṛtti-. See DhPr p.216, n.5.
 [^1878]: NB 99
 [^1879]: NBT 216,11
-[^1880]: NBT 217,3f.: nāpy anayoḥs.100 satmakānātmakayor madhya ekatra sātmake 'nātmake vā vṛtteḥ sadbhāvasya niścayo 'sti. dvāv api rāśī tyaktvā na vartate prāṇādiḥ vastudharmatvāt. tataś cānayor eva vartate ity etāvad eva jñātam. viśeṣe tu vṛttiniścayo nāstīty ayam arthaḥ.
+[^1880]: NBT 217,3f.: nāpy anayoḥ(s.100) satmakānātmakayor madhya ekatra sātmake 'nātmake vā vṛtteḥ sadbhāvasya niścayo 'sti. dvāv api rāśī tyaktvā na vartate prāṇādiḥ vastudharmatvāt. tataś cānayor eva vartate ity etāvad eva jñātam. viśeṣe tu vṛttiniścayo nāstīty ayam arthaḥ.
 [^1881]: NBT 217,4
 [^1882]: All omit tata iti. Added by us.
 [^1883]: A omits va in eva.
@@ -2460,7 +2460,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1888]: NBT 218,1f.: pakṣadharmaś ca bhavan sarvaḥ sādhāraṇo 'sādhāraṇo vā bhavaty anaikāntikaḥ. tasmād…
 [^1889]: NBT 218,1
 [^1890]: Cf. NB III s.100: nāpy anayor ekatra vṛttiniścayaḥ.
-[^1891]: A: vṛttiniścayā. B,P: vṛttiniścayo. NBT 218,6: nivṛttiniścayas instead of vṛttiniścayas. nivṛttiniścayas must be a misreading. NBT-T177,5: gnas par ṅes pa. NBT 218, 5f.: yasmāt tayor ekatrāpi na nivṛttiniścayas tasmāt…DhPr 218,21: vṛttiniścayas.
+[^1891]: A: vṛttiniścayā. B,P: vṛttiniścayo. NBT 218,6: nivṛttiniścayas instead of vṛttiniścayas. nivṛttiniścayas must be a misreading. NBT-T(177,5): gnas par ṅes pa. NBT 218, 5f.: yasmāt tayor ekatrāpi na nivṛttiniścayas tasmāt…DhPr 218,21: vṛttiniścayas.
 [^1892]: A omits ḥ in vyatirekaḥ.
 [^1893]: NBT 218,7f.: vastudharmo hi sarvavastuvyāpinoḥ prakārayor ekatra niyatasadbhāvo niścitaḥ prakārāntarād nivarteta. ata evāha sātmakād anātmakā ca…
 [^1894]: NBT 218,7
@@ -2481,7 +2481,7 @@ maṅgalaṃ mahāśrīḥ||
 [^1909]: NBT 219,9
 [^1910]: NB 105
 [^1911]: NBT 220,1
-[^1912]: A,B omit ti in iti after anātmakād.
+[^1912]: A,B omit ti in iti (after anātmakād).
 [^1913]: NBT 220,13f.: anvayavyatirekau bhāvābhāvau. bhāvābhāvau ca parasparavyavacchedarūpau. yasya vyavacchedena yat paricchidyate tat tatparihāreṇa vyavasthitam. svābhāvavyavacchedena ca bhāvaḥ paricchidyate. tasmāt svābhāvavyavacchedena bhāvo vyavasthitaḥ. abhāvo hi nīrūpo yādṛśo vikalpena darśitaḥ. nīrūpatāṃ ca …
 [^1914]: NBT 220,13
 [^1915]: A,P add tau cetyādi vā between ityādi and atha.
@@ -2499,12 +2499,12 @@ maṅgalaṃ mahāśrīḥ||
 [^1927]: A omits vyatirekābhāve cānvayas tataḥ kāraṇāt vyatirekā.
 [^1928]: NBT 221,1
 [^1929]: A: niścita instead of niścite.
-[^1930]: All omit itiin italics.
+[^1930]: All omit iti(in italics).
 [^1931]: A: kasyanvaya-.
-[^1932]: A: bhāvābhānirodhātsic..
+[^1932]: A: bhāvābhānirodhāt(sic.).
 [^1933]: NBT 221,4f.: na ca prativādyanurodhāt sātmakānātmake vastunī sadasatī, kiṃ tu pramāṇānurodhāt. ity ubhe sandigdhe. tatas tayoḥ prāṇādimattvasya sadasattvasaṃśayaḥ.
 [^1934]: NBT 221,4
-[^1935]: A: prativādyanirodhāsic..
+[^1935]: A: prativādyanirodhā(sic.).
 [^1936]: NBT 221,6f.: yata eva kvacid anvayavyatirekayor na bhāvaniścayo nāpy abhāvaniścayaḥ tata evānvayavyatirekayoḥ sandehaḥ.
 [^1937]: NBT 221,6
 [^1938]: NBT 221,8f.: yadi tu kvacid apy anvayavyatirekayor ekasyāpy abhāvaniścayaḥ syāt, sa eva dvitīyasya bhāvaniścaya ity anvayavyatirekasandeha eva na syāt. yataś ca na kvacid bhāvābhāvaniścayas tata evānvayavyatirekayoḥ sandehaḥ. sandehāc cānaikāntikaḥ.
@@ -2534,11 +2534,11 @@ maṅgalaṃ mahāśrīḥ||
 [^1962]: NB 115
 [^1963]: NBT 227,11f.: na hetuṣu kalpanayā hetutvavyavasthā, api tu vastusthityā. tato…
 [^1964]: NBT 227,11
-[^1965]: B,P: vastunītyādihetutva-.di is cancelled in P.A: vastunītyāhetutva-. Corrected.
-[^1966]: NBT 227,13f.: … yeṣāṃ te yathāvasthitavastusthitayaḥ. te hi yathā vastu sthitaṃ tathā sthitāḥsthāpitāḥ: C,D, na kalpanayā. tatas teṣu…
+[^1965]: B,P: vastunītyādihetutva-.(di is cancelled in P.)A: vastunītyāhetutva-. Corrected.
+[^1966]: NBT 227,13f.: … yeṣāṃ te yathāvasthitavastusthitayaḥ. te hi yathā vastu sthitaṃ tathā sthitāḥ(sthāpitāḥ: C,D), na kalpanayā. tatas teṣu…
 [^1967]: NB 116
 [^1968]: All omit sthitava. Added by us.
-[^1969]: NBT 227,14: sthitāḥ. But Mss. C,D read sthāpitāḥ. See DhPr p.227, n.12.
+[^1969]: NBT (227,14): sthitāḥ. But Mss. C,D read sthāpitāḥ. See DhPr p.227, n.12.
 [^1970]: NBT 228,4f.: …iti sarvadeśāvasthitair abhisambadhyamānatvaṃ sāmānyasyānūdya sarvagatatvaṃ vidhīyate. tena…
 [^1971]: NBT 228,5
 [^1972]: B omits ta in sarvagatatvena.
@@ -2560,10 +2560,10 @@ maṅgalaṃ mahāśrīḥ||
 [^1988]: NBT 231,11f.: etena dṛśyānupalabdhim anūdya na tat tatrāstīty asadvyavahāryatvaṃ vihitam. tato…
 [^1989]: NBT 231,11
 [^1990]: NB 120
-[^1991]: A,B: vyaktir instead of vyakter. NBT232,1: vyaktyantarālam. But Mss. of NBT A,B,P,H read vyakter antarālam. See DhPr p.232, n.1. NBT 232,1f.: vyaktyantarālam, vyaktyantaraṃ ca vyaktiśūnyaṃ cākāśam. dṛśyam api kasyāṃcid vyaktau gosāmānyam aśvādiṣu vyaktyantareṣu vyaktiśūnye cākāśe nopalabhyate.
+[^1991]: A,B: vyaktir instead of vyakter. NBT(232,1): vyaktyantarālam. (But Mss. of NBT A,B,P,H read vyakter antarālam. See DhPr p.232, n.1). NBT 232,1f.: vyaktyantarālam, vyaktyantaraṃ ca vyaktiśūnyaṃ cākāśam. dṛśyam api kasyāṃcid vyaktau gosāmānyam aśvādiṣu vyaktyantareṣu vyaktiśūnye cākāśe nopalabhyate.
 [^1992]: NBT 232,1
-[^1993]: B: vyaktantaraṃsic.. A,P: ? illegible
-[^1994]: Around here ends Ms. A fol.86b, and fol.87ab is not available to us.
+[^1993]: B: vyaktantaraṃ(sic.). A,P: ? (illegible)
+[^1994]: Around here ends Ms. A fol.86b, and fol.87(ab) is not available to us.
 [^1995]: NBT 232,4
 [^1996]: NBT 232,6f.: na caikasyaikadaikatra sattvam asattvaṃ ca yuktam, tayor virodhāt. tad…
 [^1997]: NBT 233,1
@@ -2577,7 +2577,7 @@ maṅgalaṃ mahāśrīḥ||
 [^2005]: NBT 234,7f.: nocyate hetur adṛṣṭāntaka eva. api tu na…hetvantarbhūta eva dṛṣṭāntaḥ. ata evoktaṃ…
 [^2006]: NBT 234,8
 [^2007]: B: hetutvaṃtarbhūto.
-[^2008]: NBT 235,1f.: yady evaṃ hetūpayogino 'pi lakṣaṇaṃ vaktavyam evety āha gatārthatvāt s.151. gato 'rthaḥ prayojanam abhidheyaṃ vā yasya dṛṣṭāntalakṣaṇasya.
+[^2008]: NBT 235,1f.: yady evaṃ hetūpayogino 'pi lakṣaṇaṃ vaktavyam evety āha gatārthatvāt (s.151). gato 'rthaḥ prayojanam abhidheyaṃ vā yasya dṛṣṭāntalakṣaṇasya.
 [^2009]: Cf. NBT 234,7-8 cited above.
 [^2010]: NBT 235,1
 [^2011]: B: abhidheyeyaṃ.
@@ -2586,7 +2586,7 @@ maṅgalaṃ mahāśrīḥ||
 [^2014]: B omits api.
 [^2015]: B: dṛṣṭāntetyādi.
 [^2016]: A omits hetu. B omits hetulakṣaṇād.
-[^2017]: NBT 235,16f.: sapakṣa evas.122 yat sattvam, vipakṣāc ca sarvasmād vyāvṛttir yā, rūpadvayam etad abhedenoktam. Cf. NB III s.122: hetoḥ sapakṣa eva sattvam asapakṣāc ca sarvato vyāvṛttī rūpam uktam abhedena….
+[^2017]: NBT 235,16f.: sapakṣa eva(s.122) yat sattvam, vipakṣāc ca sarvasmād vyāvṛttir yā, rūpadvayam etad abhedenoktam. Cf. NB III s.122: hetoḥ sapakṣa eva sattvam asapakṣāc ca sarvato vyāvṛttī rūpam uktam abhedena….
 [^2018]: NBT 235,16
 [^2019]: NBT 235,18f.: na ca sāmānyam uktam api śakyaṃ jñātum. atas tad eva viśeṣaniṣṭhaṃ vaktavyam. ataḥ punar api viśeṣeṇa…kāryasya janma jñātavyam uktam. janmani hi jñāte…
 [^2020]: NBT 236,2f.: tanmātra bhāvitvam eva hi sādhanasya tādātmyam. sādhanasya…
@@ -2614,7 +2614,7 @@ maṅgalaṃ mahāśrīḥ||
 [^2042]: B: darśane.
 [^2043]: NBT 239,1
 [^2044]: B omits caḥ.
-[^2045]: NBT 239,5:ca instead of vā But Mss. A,B,D,P,H,E,N: vā. See DhPr p.239, n.6. NBT-T199,14: yaṅ.
+[^2045]: NBT 239,5:ca instead of vā But Mss. A,B,D,P,H,E,N: vā. See DhPr p.239, n.6. NBT-T(199,14): yaṅ.
 [^2046]: NBT 239,8
 [^2047]: B: vyaktiriktaṃ.
 [^2048]: B: tathāhītyādi| nā.
@@ -2624,33 +2624,33 @@ maṅgalaṃ mahāśrīḥ||
 [^2052]: B: athasarvetyādi.
 [^2053]: B: āha| sarvetyādi.
 [^2054]: B,P omit tata iti. Added by us.
-[^2055]: NBT 241,3f.: rathyāpuruṣes.125 dṛṣṭānte sandigdhaṃ sādhanam. sādhyaṃ tu niścitaṃ maraṇadharmatvam iti. asarvajña iti. asarvajñātvaṃ sādhyam. rāgādimattvād iti hetuḥ. tadubhayam api rathyāpuruṣe dṛṣṭānte sandigdham.
+[^2055]: NBT 241,3f.: rathyāpuruṣe(s.125) dṛṣṭānte sandigdhaṃ sādhanam. sādhyaṃ tu niścitaṃ maraṇadharmatvam iti. asarvajña iti. asarvajñātvaṃ sādhyam. rāgādimattvād iti hetuḥ. tadubhayam api rathyāpuruṣe dṛṣṭānte sandigdham.
 [^2056]: NBT 241,4
 [^2057]: B: tadvitayaṃ instead of tadubhayaṃ.
 [^2058]: NBT 241,9
-[^2059]: NBT 241,12f.: yo vaktetis.126vaktṛtvam anūdya sa rāgādimān iti rāgādimattvaṃ vihitam. tato vaktṛtvasya rāgādimattvaṃ prati niyamaḥ, tena vyāptir uktā. iṣṭapuruṣavad iti, iṣṭagrahaṇena prativādy api saṃgṛhyate vādy api. tena vaktṛtvarāgādimattvayoḥ sattvamātram iṣṭe puruṣe siddham. vyāptis tu na siddhā, tena…
+[^2059]: NBT 241,12f.: yo vakteti(s.126)vaktṛtvam anūdya sa rāgādimān iti rāgādimattvaṃ vihitam. tato vaktṛtvasya rāgādimattvaṃ prati niyamaḥ, tena vyāptir uktā. iṣṭapuruṣavad iti, iṣṭagrahaṇena prativādy api saṃgṛhyate vādy api. tena vaktṛtvarāgādimattvayoḥ sattvamātram iṣṭe puruṣe siddham. vyāptis tu na siddhā, tena…
 [^2060]: NBT 241,13
 [^2061]: P adds ti to apī, and reads: apīti.
-[^2062]: P: asiddhatrety?. B? broken. A: missing.
-[^2063]: NBT 241,16f.: …kṛtakatvāds.126 iti hetuḥ. ghaṭavad iti dṛṣṭānte na pradarśito 'nvayaḥ. iha yady api kṛtakatvena ghaṭasadṛśaḥ śabdas tathāpi nānityatvenāpi sadṛśaḥ pratyetuṃ śakyate 'tiprasaṅgāt. yadi tu kṛtakatvam anityatvasvabhāvaṃ vijñātaṃ bhavati, evaṃ kṛtakatvād anityatvapratītiḥ. syāt.
+[^2062]: P: asiddhatrety(?). B? (broken). A: missing.
+[^2063]: NBT 241,16f.: …kṛtakatvād(s.126) iti hetuḥ. ghaṭavad iti dṛṣṭānte na pradarśito 'nvayaḥ. iha yady api kṛtakatvena ghaṭasadṛśaḥ śabdas tathāpi nānityatvenāpi sadṛśaḥ pratyetuṃ śakyate 'tiprasaṅgāt. yadi tu kṛtakatvam anityatvasvabhāvaṃ vijñātaṃ bhavati, evaṃ kṛtakatvād anityatvapratītiḥ. syāt.
 [^2064]: NBT 242,1
 [^2065]: NBT 242,4f.: sa ca pradarśitānvaya eva. anena tv anvayavākyam anuktvaiva dṛṣṭānta upāttaḥ. īdṛśaś ca sādharmyamātreṇaivopayogī. na ca sādharmyāt sādhyasiddhiḥ. ato 'nvayārtho dṛṣṭāntas tadarthaś cānena nopāttaḥ. sādharmyārthaś copātto nirupayoga iti vaktṛdoṣād ayaṃ dṛṣṭāntadoṣaḥ. vaktrā hy atra paraḥ pratipādayitavyaḥ. tato…
 [^2066]: B: anityatvaṃ…
-[^2067]: yataḥ. P omits ta. B?broken.
+[^2067]: yataḥ. P omits ta. B?(broken).
 [^2068]: NBT 243,1
-[^2069]: With nāma or around there ends Ms. B fol.74b, and B fol.75ab is not available to us.
+[^2069]: With nāma or around there ends Ms. B fol.74b, and B fol.75(ab) is not available to us.
 [^2070]: NBT 243,5f.: kṛtakatvam anityatvaniyataṃ dṛṣṭānte darśanīyam. evaṃ kṛtakatvād anityatvagatiḥ syāt. atra tv anityatvaṃ kṛtakatve niyataṃ darśitam. kṛtakatvaṃ tv aniyatam evānityatve. tato…
 [^2071]: niyataṃ. P omits ṃ. A,B: missing.
 [^2072]: NBT 243,5
-[^2073]: evaṃ ca. NBT 243,5 omits ca NBT-T2054: de ltar na ni.
-[^2074]: P omits taka in italics ?
-[^2075]: NBT 243,7f.: tathā hi:yad anityams.127ity anityatvam anūdya tat kaṛtakam iti kṛtakatvaṃ vihitam. ato 'nityatvaṃ niyatam uktaṃ kṛtakatve, na tu kṛtakatvam anityatve.
+[^2073]: evaṃ ca. NBT (243,5) omits ca NBT-T(2054): de ltar na ni.
+[^2074]: P omits taka in italics (?)
+[^2075]: NBT 243,7f.: tathā hi:yad anityam(s.127)ity anityatvam anūdya tat kaṛtakam iti kṛtakatvaṃ vihitam. ato 'nityatvaṃ niyatam uktaṃ kṛtakatve, na tu kṛtakatvam anityatve.
 [^2076]: NBT 244,1f.: yady api ca kṛtakatvaṃ vastusthityānityatve niyataṃ tathāpy aniyataṃ vaktrā darśitam. ataḥ svayam aduṣṭam api vaktṛdoṣād duṣṭam. tasmād viparītānvayo 'pi…parārthānumāne ca vaktur api doṣaś cintyata iti.
 [^2077]: NBT 244,1
 [^2078]: P omits dva.
 [^2079]: NBT 244,7
 [^2080]: NBT 244,11
-[^2081]: NBT 245,15f.: pramāṇātiśayos.130jyotirjñānopadeśa ihābhipretaḥ. yadi hi kapilādayaḥ sarvajñā āptā vā syus tadā jyotirjñānādikaṃ kasmān nopadiṣṭavantaḥ. na ca…
+[^2081]: NBT 245,15f.: pramāṇātiśayo(s.130)jyotirjñānopadeśa ihābhipretaḥ. yadi hi kapilādayaḥ sarvajñā āptā vā syus tadā jyotirjñānādikaṃ kasmān nopadiṣṭavantaḥ. na ca…
 [^2082]: NBT 245,15
 [^2083]: NBT 246,2
 [^2084]: P omits caḥ. Added by us.
@@ -2659,27 +2659,27 @@ maṅgalaṃ mahāśrīḥ||
 [^2087]: NBT 247,12
 [^2088]: P omits hir. P omits caḥ. Added by us.
 [^2089]: NBT 247,13f.: gautamādibhyo rāgādimattvasya sādhanasya nivṛttiḥ sandigdhā. yady api…
-[^2090]: svīkṛtaṃ ceti. Not identified in NBT. Cf. NBT 248,6: svīkṛtaṃ na muñcantiNBT-T 212,13f: bdag gir byas pa rnams mi gtoṅ bas.
-[^2091]: NBT 248,8-10: +etasmād ṛṣabhāder dṛṣṭāntād avītarāgatvasya sādhyasya parigrahāgrahayogasya ca sādhanasya nivṛttiḥ sandigdhā. Cf. NBT-T213,2f.: bsgrub par bya ba ste 'dod chags daṅ bral ba ma yin pa ñid daṅ, sgrub par byed pa ste yoṅs su 'dsin pa daṅ kun tu 'dsin pa daṅ, khyu mchog la sogs pa'i dpe de dag las ldog pa la the tshom za ba yin te.
+[^2090]: svīkṛtaṃ ceti. Not identified in NBT. Cf. NBT 248,6: svīkṛtaṃ na muñcanti(NBT-T 212,13f: bdag gir byas pa rnams mi gtoṅ bas).
+[^2091]: NBT 248,8-10: +etasmād ṛṣabhāder dṛṣṭāntād avītarāgatvasya sādhyasya parigrahāgrahayogasya ca sādhanasya nivṛttiḥ sandigdhā. Cf. NBT-T(213,2f.): bsgrub par bya ba ste 'dod chags daṅ bral ba ma yin pa ñid daṅ, sgrub par byed pa ste yoṅs su 'dsin pa daṅ kun tu 'dsin pa daṅ, khyu mchog la sogs pa'i dpe de dag las ldog pa la the tshom za ba yin te.
 [^2092]: NBT 248,9
 [^2093]: NBT 248,9: nivṛttiḥ instead of vyāvṛttiḥ. But Mss. C,E: vyāvṛttiḥ. See Malvania p.248, n.3. NBT-T: ldog pa.
 [^2094]: NBT 249,10f.: tayā vyatireko na siddhaḥ. asya cārthasya prasiddhaye dṛṣṭāntaḥ. tat…
 [^2095]: NBT 249,10
 [^2096]: NBT 250,3f.: iha parārthānumāne parasmād arthaḥ pratipattvyaḥ. sa śuddho 'pi svato yadi pareṇāśuddhaḥ khyāpyate sa…prakāśitaś ca hetuḥ. ato vaktur aparādhād api parārthānumāne hetur dṛṣṭānto vā duṣṭaḥ syād api. na ca sādṛśyād asādṛśyād vā sādhyapratipattiḥ, api tu sādhyaniyatād dhetoḥ. ataḥ…sa tathokto dṛṣṭāntena siddho darśayitavyaḥ. tasmād dṛṣṭānto nāmānvayavyatirekavākyārthapradarśanaḥ. na ceha vyatirekavākyaṃ prayuktam. ato vaidharmyadṛṣṭānta ihāsādṛśyamātreṇa sādhaka upanyastaḥ. na ca tathā sādhakaḥ. vyatirekaviṣayatvena sa sādhakaḥ, na ca tathopanyasta iti…
 [^2097]: NBT 250,3
-[^2098]: Bpartially broken:…?…yehetuḥ syād.
+[^2098]: B(partially broken):…(?)…yehetuḥ syād.
 [^2099]: NBT 251,1
 [^2100]: Btata instead of ata. B vyaktireka- instead of vyatireka-.
 [^2101]: Bathāsadṛśyamātreṇāpi.
 [^2102]: NBT 251,3
 [^2103]: NBT 252,1f.: ihānvayavyatirekābhyāṃ sādhyaniyato hetur darśayitavyaḥ. yadā ca sādhyaniyato…sādhyābhāvaḥ sādhanābhāve niyato darśayitavyaḥ. evaṃ hi hetuḥ…yadi tu sādhyābhāvaḥ. sādhanābhāve niyato nākhyāyate sādhanasattvāyām api sādhyābhāvaḥ saṃbhāvyeta. tathā…tasmāt sādhyābhāvaḥ sādhanābhāve niyato vaktavyaḥ. viparītavyatireke ca
 [^2104]: NBT 252,1
-[^2105]: -bhāve 'niyataḥ. P: …?…yana.
-[^2106]: NBT 252,6f.: tathā hiyad akṛtakams.135 iti sādhanābhāvam anūdya tan nityam iti sādhyābhāvavidhiḥ. tato 'yam arthaḥ. akṛtako nitya eva, tathā ca saty akṛtakatvaṃ nityatve sādhyābhāve niyatam uktam, na nityatvaṃ sādhanābhāve. tato na…
+[^2105]: -bhāve 'niyataḥ. P: …(?)…yana.
+[^2106]: NBT 252,6f.: tathā hiyad akṛtakam(s.135) iti sādhanābhāvam anūdya tan nityam iti sādhyābhāvavidhiḥ. tato 'yam arthaḥ. akṛtako nitya eva, tathā ca saty akṛtakatvaṃ nityatve sādhyābhāve niyatam uktam, na nityatvaṃ sādhanābhāve. tato na…
 [^2107]: NBT 252,8
-[^2108]: B: kiya…ṃ? instead of kiṃ. P: ?
+[^2108]: B: kiya…ṃ(?) instead of kiṃ. P: ?
 [^2109]: NBT 253,5
-[^2110]: hīti…B,P: illegible broken.
+[^2110]: hīti…B,P: illegible (broken).
 [^2111]: NBT 253,8f.: viśeṣalakṣaṇam eva tu śakyam ebhiḥ pratipādayitum.
 [^2112]: P adds na before śakyata.
 [^2113]: NBT 253,8
@@ -2687,11 +2687,11 @@ maṅgalaṃ mahāśrīḥ||
 [^2115]: NBT 256,3-4: katipayapadavastuvyākhyayā yan mayāptaṃ kuśalam amalam indor aṃśuvan nyāyabindoḥ| padam ajaram avāpya jñānadharmottaraṃ yaj jagadupakṛtimātravyāpṛtaḥ syām ato 'ham||
 [^2116]: NBT 256,3
 [^2117]: B: vyāvṛtaḥ instead of vyāpṛtaḥ.
-[^2118]: P: -upakṛtavyā…broken. B: -vyāvṛtaḥ. NBT256,4: vyāpṛtiḥ. But Mss. C,D read vyāpṛtaḥ. See DhPr p.256, n.2.
-[^2119]: yad…pustakaṃ likhitam iti|54\*,13-55\*4. These sentences have been shown in the Patan Catalogue p.375.
+[^2118]: P: -upakṛtavyā…(broken). B: -vyāvṛtaḥ. NBT(256,4): vyāpṛtiḥ. But Mss. C,D read vyāpṛtaḥ. See DhPr p.256, n.2.
+[^2119]: yad…pustakaṃ likhitam iti|(54\*,13-55\*4.) These sentences have been shown in the Patan Catalogue p.375.
 [^2120]: With -kṛte or around there ends Ms.B fol.77a, and fol.77b is not available to us.
-[^2121]: There is a folio consisting of only a line, in our photoprint. The script in it looks like same as that in the fol. 83b and is different from that of the previous leaves of Ms. P. It is not regarded as the P fol. 83a in the Patan Catalogue p.375. The line reads something like this:…?dārakiraṭivāsacaśiraḥ| ka…?…lālapatraśriyaṃ| pratyatojvalapāṇijayutilasaktiṃjalkala. The letters are often illegible.
-[^2122]: Patan Catalogue p.375 omits vya ◦ va cāhaḍeḥ.
-[^2123]: Patan Catalogue p.375: dharmārthaṃ.
-[^2124]: Patan Catalogue p.375: yādṛśyaṃ, etc.
-[^2125]: Very illegible. Patan Catalogue p.375: hitaṃ, etc.
+[^2121]: There is a folio consisting of only a line, in our photoprint. The script in it looks like same as that in the fol. 83b and is different from that of the previous leaves of Ms. P. It is not regarded as the P fol. 83a in the Patan Catalogue p.375. The line reads something like this:…(?)dārakiraṭivāsacaśiraḥ| ka…(?)…lālapatraśriyaṃ| pratyatojvalapāṇijayutilasaktiṃjalkala. The letters are often illegible.
+[^2122]: Patan Catalogue (p.375) omits vya ◦ va cāhaḍeḥ.
+[^2123]: Patan Catalogue (p.375): dharmārthaṃ.
+[^2124]: Patan Catalogue (p.375): yādṛśyaṃ, etc.
+[^2125]: Very illegible. Patan Catalogue (p.375): hitaṃ, etc.

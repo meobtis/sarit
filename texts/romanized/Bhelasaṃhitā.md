@@ -7,7 +7,7 @@ sarit_id: bhelasamhita
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/bhelasamhita.xml
 script: iast
 source_edition: 'V.S.Venkatasubramania Sastri and C. Raja Rajeswara Sarma (ed.). Bhelasaṃhitā. New Delhi: Central Council for Research in Indian Medicine and Homoeopathy, 1977'
-copyright: Copyright (C) Tsutomu Yamashita|
+copyright: Copyright (C) Tsutomu Yamashita
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363

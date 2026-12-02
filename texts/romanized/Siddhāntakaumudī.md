@@ -12,10 +12,10 @@ transliteration:
   from: Devanagari
   to: IAST
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
-source_edition: Siddhāntakaumudī. Unknown, Unknown
+source_edition: Siddhāntakaumudī
 contributors:
 - 'Creation and updation of XML: Dr. Dhaval Patel'
-- 'Supply of base docx file.: Dr. H. N. Bhat'
+- 'Supply of base docx file: Dr. H. N. Bhat'
 copyright: Copyright 2017 Dr. Dhaval Patel
 licence: MIT
 licence_url: https://opensource.org/license/mit
@@ -65,7 +65,7 @@ udāttānudāttatve varṇadharmau samāhriyete yasminso'c svaritasaṃjñaḥ s
 
 tasyādita udāttamardhahrasvam || 8 || (1-2-32)
 
-hrasvagrahaṇamatantram | svaritasyādito'rdhamudāttaṃ bodhyam | uttarārdhaṃ tu pariśeṣādanudāttam | tasya codāttasvaritaparatve śravaṇaṃ spaṣṭam | anyatra tūdāttaśrutiḥ prātiśākhye prasiddhā | kva1 vo'śvāḥ | rathānāṃ na ye2rāḥ || śa̱taca̍kra̱ṃ yo̱̍3 hyaḥ || ityādiṣvanudāttaḥ || a̱gnimī̍l̤e ityādāvudāttaśrutiḥ || sa navavidho'pi pratyekamanunāsikānanunāsikatvābhyāṃ dvidhā ||
+hrasvagrahaṇamatantram | svaritasyādito'rdhamudāttaṃ bodhyam | uttarārdhaṃ tu pariśeṣādanudāttam | tasya codāttasvaritaparatve śravaṇaṃ spaṣṭam | anyatra tūdāttaśrutiḥ prātiśākhye prasiddhā | kva1 vo'śvāḥ | rathānāṃ na ye2rāḥ || śa̱taca̍kra̱ṃ yo̱̍3 hyaḥ || ityādiṣvanudāttaḥ || a̱gnimī̍ḷe ityādāvudāttaśrutiḥ || sa navavidho'pi pratyekamanunāsikānanunāsikatvābhyāṃ dvidhā ||
 
 mukhanāsikāvacano'nunāsikaḥ || 9 || (1-1-8)
 
@@ -615,9 +615,9 @@ nṝnpe || 141 || (8-3-10)
 
 nṝnityasya ruḥ syādvā pakāre pare ||
 
-kupvoḥ kapau ca || 142 || (8-3-37)
+kupvoḥ ẖkaḫpau ca || 142 || (8-3-37)
 
-kavarge pavarge ca pare visarjanīyasya kramājjihvāmūlīyopadhmānīyau staḥ | cādvisargaḥ | yena nāprāpta iti nyāyena visarjanīyasya sa SKsandarbhaḥ 138 ityasyāpavādo'yam | na tu śarpare visarjanīya SKsandarbhaḥ 150 ityasya | tena vāsaḥ kṣaumamityādau visarga eva | nṝm̐ pāhi | nṝṃ pāhi | nṝm̐ḥpāhi | nṝnpāhi ||
+kavarge pavarge ca pare visarjanīyasya kramājjihvāmūlīyopadhmānīyau staḥ | cādvisargaḥ | yena nāprāpta iti nyāyena visarjanīyasya sa SKsandarbhaḥ 138 ityasyāpavādo'yam | na tu śarpare visarjanīya SKsandarbhaḥ 150 ityasya | tena vāsaḥ kṣaumamityādau visarga eva | nṝm̐ḫ pāhi | nṝṃḫ pāhi | nṝm̐ḥpāhi | nṝnpāhi ||
 
 kānāmreḍite || 143 || (8-3-12)
 
@@ -625,7 +625,7 @@ kānnakārasya ruḥ syādāmreḍite pare | saṃpuṃkānāmiti saḥ | yadvā
 
 kaskādiṣu ca || 144 || (8-3-48)
 
-eṣviṇa uttarasya visargasya ṣaḥ syādanyatra tu saḥ | kapayorapavādaḥ | iti saḥ | kām̐skān | kāṃskān | kaskaḥ | kotaskutaḥ | sarpiṣkuṇḍikā | dhanuṣkapālam | ākṛtigaṇo'yam ||
+eṣviṇa uttarasya visargasya ṣaḥ syādanyatra tu saḥ | ẖkaḫpayorapavādaḥ | iti saḥ | kām̐skān | kāṃskān | kaskaḥ | kotaskutaḥ | sarpiṣkuṇḍikā | dhanuṣkapālam | ākṛtigaṇo'yam ||
 
 saṃhitāyām || 145 || (6-1-72)
 
@@ -8823,7 +8823,7 @@ prakāre guṇavacanasya || 2147 || (8-1-12)
 
 sādṛśye dyotye guṇavacanasya dve stastacca karmadhārayavat | karmadhārayavaduttareṣu- SKsandarbhaḥ 2146 ityadhikārāt | tena pūrvabhāgasya puṃvadbhāvaḥ 'samāsasya' SKsandarbhaḥ 3734 ityantodātatvaṃ ca | paṭupaṭvī | paṭupaṭuḥ | paṭusadṛśaḥ | īṣatpaṭuriti yāvat | guṇopasarjanadravyavācinaḥ kevalaguṇavācinaśceha gṛhyante | śuklaśuklaṃ rūpam | śuklaśuklaḥ paṭaḥ ||ānupūrvye dve aācye' (vā) || mūle mūle sthūlaḥ ||sambhrameṇa pravṛttau yatheṣṭamanekadhā prayogo nyāyasiddhaḥ (vā) || sarpa sarva, budhyasva budhyasva | sarpa sarpa sarpa budhyasva budhyasva budhyasva | 'kriyāsamabhihāre ca' (vā) lunīhi lunīhītyevāyaṃ lunāti | 'nityavīpsayoḥ' SKsandarbhaḥ 2140 iti siddhe bhṛśārthe dvitvārthamidam |
 
-paunaḥpunye'pi loṭā saha sam_ŭcitya dyotakatāṃ labdhuṃ vā ||karmavyatihāre sarvanāmno dve vācye, samāsavacca bahulam (vā) || bahulagrahaṇādanyaparayorna samāsavat | itaraśabdasya tu nityam ||asamāsavadbhāve pūrvapadasthasya supaṃ survaktavyaḥ (vā) | anyo'nyaṃ viprā namanti anyo'nyau | anyo'nyān | anyo'nyena kṛtam | anyo'nyasmai dattamityādi | 'anyo'nyeṣāṃ puṣkarairāmṛśantaḥ' iti māghaḥ | evaṃ parasparam | atra kaskāditvādvisargasya saḥ | itaretaram | itaretareṇetyādi ||strīnapuṃsakayoruttarapadasthāyā vibhakterāmbhāvo vā vaktavyaḥ (vā) || anyonyām-anyonyam | parasparām-parasparam | itaretarām-itaretaraṃ vā | ime brāhmaṇyau kule vā bhojayataḥ |
+paunaḥpunye'pi loṭā saha samucitya dyotakatāṃ labdhuṃ vā ||karmavyatihāre sarvanāmno dve vācye, samāsavacca bahulam (vā) || bahulagrahaṇādanyaparayorna samāsavat | itaraśabdasya tu nityam ||asamāsavadbhāve pūrvapadasthasya supaṃ survaktavyaḥ (vā) | anyo'nyaṃ viprā namanti anyo'nyau | anyo'nyān | anyo'nyena kṛtam | anyo'nyasmai dattamityādi | 'anyo'nyeṣāṃ puṣkarairāmṛśantaḥ' iti māghaḥ | evaṃ parasparam | atra kaskāditvādvisargasya saḥ | itaretaram | itaretareṇetyādi ||strīnapuṃsakayoruttarapadasthāyā vibhakterāmbhāvo vā vaktavyaḥ (vā) || anyonyām-anyonyam | parasparām-parasparam | itaretarām-itaretaraṃ vā | ime brāhmaṇyau kule vā bhojayataḥ |
 
 atra kecit | āmādeśo dvitīyāyā eva | bhāṣyādau tathaivodāhṛtatvāt | tena strīnapuṃsakayorapi tṛtīyādiṣu puṃvadeva rūpamityāhuḥ | anye tūdāharaṇasya diṅmātratvātsarvavibhaktīnāmādeśamāhuḥ | daladvaye ṭābabhāvaḥ klībe cādḍvirahaḥ svamoḥ | samāse soralukceti siddhaṃ bāhulakāttrayam|| tathāhi | anyo'nyaṃ parasparamityatra daladvaye'pi ṭāpprāptaḥ | na ca sarvanāmno vṛttimātre (vā) || iti puṃvadbhāvaḥ | anyaparayorasamāsavadbhāvāt | na ca dvirvacanameva vṛttiḥ | 'yāṃ yāṃ priyaḥ praikṣata kātarākṣī sā sā' ityādāvatiprasaṅgāt | 'anyo'nyamitaretaram' ityatra ca 'adḍḍatarādibhyaḥ-' SKsandarbhaḥ 315 ityadḍ prāptaḥ | 'anyo'nyasaṃsaktamahastriyāmam' 'anyo'nyāśrayaḥ', 'parasparākṣisādṛśyam' 'aparasparaiḥ' ityādau sorlukca prāptaḥ | sarvaṃ bāhulakabalena samādheyam | prakṛtavārtikabhāṣyodāharaṇam 'striyām' SKsandarbhaḥ 453 iti sūtre 'anyo'nyasaṃśrayaṃ tvetad' iti bhāṣyaṃ cātra pramāṇamiti |
 
@@ -9461,7 +9461,7 @@ baśādiḥ | hiṭetyeke 318 iṭa 319 kiṭa 320 kaṭī gatau | eṭati | ke�
 
 iritvādaṅvā | asphuṭat | asphoṭīt | sphuṭi ityapi kecit | idittvānnum | sphuṇṭati | 330 paṭha vyaktāyāṃ vāci | peṭhatuḥ | peṭhitha | apaṭhīt | apāṭhīt | 331 vaṭha sthaulye | vavaṭhatuḥ | vavaṭhitha | 332 maṭha madanivāsayoḥ | 333 kaṭha kṛcchrajīve | 334 raṭa paribhāṣaṇe | raṭhetyeke | 335 haṭha plutiśaṭhatvayoḥ | balātkāra ityeke | haṭhati | jahāṭha | 336 ruṭha 337 luṭha 338 uṭha upaghāte | oṭhati | ūṭhetyeke | ūṭhati | ūṭhāṃcakāra | 339 piṭha hiṃsāsaṃkleśanayoḥ | 340 śaṭha kaitave ca | 341 śuṭha pratighāte | śoṭhati | śuṭhīti svāmī | śuṇṭhati | 342 kuṭhi ca | kuṇṭhati | 343 luṭhi ālasye pratighāte ca | 344 śuṭhi śoṣaṇe | 345 ruṭhi 346 luṭhi gatau | 347 cuḍḍa bhāvakaraṇe | bhāvakaraṇamabhiprāyasūcanam |
 
-cuḍḍati | cucuḍḍa | 348 aḍḍa abhiyoge | aḍḍati | ānaḍḍa | 349 kaḍḍa kārkaśye | kaḍḍati | cuḍḍādayasrayo dopadhāḥ | tena kvipi, cut | at | kat | ityādi | 350 krīḍṛ vihāre | cikrīḍa | 351 tuḍṛ toḍane | toḍati | tutoḍa | tūḍa ityeke | 352 huḍṛ 353 hūḍṛ 354 hoḍṛ gatau | huḍyāt | hūḍyāt | hoḍyāt | 355 rauḍṛ anādare | 356 roḍṛ 357 loḍṛ unmāde | 358 aḍa udyame | aḍati | āḍa | āḍatuḥ | āḍuḥ | 359 laḍa vilāse | laḍati | laḍayorlal̤ayoścaikatvasmaraṇāllalatīti svamyādayaḥ | 360 kaḍa made | kaḍati | kaḍi ityeke | kaṇḍati | 361 gaḍi vadanaikadeśe | gaṇḍati | iti ṭavargīyāntāḥ || atha pavargīyāntāḥ | tatrānudāttetaḥ stobhatyantāścatustriṃśat | 362 tipṛ 363 tepṛ 364 ṣṭipṛ 365 ṣṭepṛ kṣaraṇārthāḥ | ādyo'nudāttaḥ | kṣīrasvāmī tvayaṃ seḍiti babhrāma | tepate | titipe | krādiniyamādiṭ | titipiṣe | teptā | tepsyate |
+cuḍḍati | cucuḍḍa | 348 aḍḍa abhiyoge | aḍḍati | ānaḍḍa | 349 kaḍḍa kārkaśye | kaḍḍati | cuḍḍādayasrayo dopadhāḥ | tena kvipi, cut | at | kat | ityādi | 350 krīḍṛ vihāre | cikrīḍa | 351 tuḍṛ toḍane | toḍati | tutoḍa | tūḍa ityeke | 352 huḍṛ 353 hūḍṛ 354 hoḍṛ gatau | huḍyāt | hūḍyāt | hoḍyāt | 355 rauḍṛ anādare | 356 roḍṛ 357 loḍṛ unmāde | 358 aḍa udyame | aḍati | āḍa | āḍatuḥ | āḍuḥ | 359 laḍa vilāse | laḍati | laḍayorlaḷayoścaikatvasmaraṇāllalatīti svamyādayaḥ | 360 kaḍa made | kaḍati | kaḍi ityeke | kaṇḍati | 361 gaḍi vadanaikadeśe | gaṇḍati | iti ṭavargīyāntāḥ || atha pavargīyāntāḥ | tatrānudāttetaḥ stobhatyantāścatustriṃśat | 362 tipṛ 363 tepṛ 364 ṣṭipṛ 365 ṣṭepṛ kṣaraṇārthāḥ | ādyo'nudāttaḥ | kṣīrasvāmī tvayaṃ seḍiti babhrāma | tepate | titipe | krādiniyamādiṭ | titipiṣe | teptā | tepsyate |
 
 liṅsicāvātmanepadeṣu || 2300 || (1-2-11)
 
@@ -17223,7 +17223,7 @@ cleścaṅ na | mā tvāyato jarituḥ kāmamūnayīḥ (mā tvā̍ya̱to ja̍ri
 
 kṛmṛdṛruhibhyaśchandasi || 3406 || (3-1-59)
 
-cleraṅ vā | idaṃ tebhyo'karaṃ namaḥ (i̱daṃ tebhyo̍​'kara̱ṃ nama̍ḥ) | amarat | adarat | yatsānoḥ sānumāruhat (yatsāno̱ḥ sānu̱māru̍hat) ||
+cleraṅ vā | idaṃ tebhyo'karaṃ namaḥ (i̱daṃ tebhyo̍'kara̱ṃ nama̍ḥ) | amarat | adarat | yatsānoḥ sānumāruhat (yatsāno̱ḥ sānu̱māru̍hat) ||
 
 chandasi niṣṭarkyadevahūyapraṇīyonnīyocchiṣyamaryastaryādhvaryakhanyakhānyadevayajyāpṛcchyapratiṣīvyabrahmavādyabhāvyastāvyopacāyyāpṛḍāni || 3407 || (3-1-123)
 
@@ -17247,7 +17247,7 @@ eṣu vaherñyuṭ syācchandasi | kavyavāhanaḥ | purīṣavāhanaḥ | purī
 
 havye'nantaḥ pādam || 3412 || (3-2-66)
 
-agniśca havyavāhanaḥ (a̱gniśca̍ havya̱vāha̍naḥ) | pādamadhye tu vahaśca SKsandarbhaḥ 3410 iti ṇvireva | havyavāl̤agnirajaraḥ pitā naḥ (ha̱vya̱vāl̤a̱gnira̱jara̍ḥ pi̱tā na̍ḥ) ||
+agniśca havyavāhanaḥ (a̱gniśca̍ havya̱vāha̍naḥ) | pādamadhye tu vahaśca SKsandarbhaḥ 3410 iti ṇvireva | havyavāḷagnirajaraḥ pitā naḥ (ha̱vya̱vāḷa̱gnira̱jara̍ḥ pi̱tā na̍ḥ) ||
 
 janasanakhanakramagamo viṭ || 3413 || (3-2-67)
 
@@ -17659,7 +17659,7 @@ khida dainye | aseyaica ādvā syāt | cikhāda | cikhedetyarthaḥ ||
 
 vā chandasi || 3515 || (6-1-106)
 
-dīrghājjasi ici ca pūrvasavarṇadīrgho vā syāt | vārāhī | vārāhyau | mānuṣīrīl̤ate viśaḥ (mānu̍ṣīrīl̤ate̱ viśa̍ḥ) | uttarasūtradvaye'pīdaṃ vākyabhedena saṃbadhyate | tenāmi pūrvatvaṃ vā syāt | śamīṃ ca śamyaṃ ca | sūrmaṃ suṣirāmiva (sū̱rma̍ṃ suṣi̱rāmi̍va) | saṃprasāraṇācca SKsandarbhaḥ 330 iti pūrvarūpamapi vā | ijyamānaḥ | yajyamānaḥ ||
+dīrghājjasi ici ca pūrvasavarṇadīrgho vā syāt | vārāhī | vārāhyau | mānuṣīrīḷate viśaḥ (mānu̍ṣīrīḷate̱ viśa̍ḥ) | uttarasūtradvaye'pīdaṃ vākyabhedena saṃbadhyate | tenāmi pūrvatvaṃ vā syāt | śamīṃ ca śamyaṃ ca | sūrmaṃ suṣirāmiva (sū̱rma̍ṃ suṣi̱rāmi̍va) | saṃprasāraṇācca SKsandarbhaḥ 330 iti pūrvarūpamapi vā | ijyamānaḥ | yajyamānaḥ ||
 
 śeśchandasi bahulam || 3516 || (6-1-70)
 
@@ -17671,7 +17671,7 @@ bibhetyasmāditi bhayyaḥ | veteḥ pravayyā iti striyāmeva nipātanam | prav
 
 prakṛtyāntaḥ pādamavyapare || 3518 || (6-1-115)
 
-ṛkpādamadhyastha eṅ prakṛtyā syādati pare na tu vakārayakārapare'ti | upaprayanto adhvaram (u̱pa̱pra̱yanto̍ adhva̱ram) | sujāte aśvasūnṛte (sujā̍te aśva̍sūnṛte) | antaḥpādaṃ kim | etāsa ete'rcanti (e̱tāsa̍ e̱te'rca̍nti) | avyapare kim | te'vadan (te̍​'vadan) ||
+ṛkpādamadhyastha eṅ prakṛtyā syādati pare na tu vakārayakārapare'ti | upaprayanto adhvaram (u̱pa̱pra̱yanto̍ adhva̱ram) | sujāte aśvasūnṛte (sujā̍te aśva̍sūnṛte) | antaḥpādaṃ kim | etāsa ete'rcanti (e̱tāsa̍ e̱te'rca̍nti) | avyapare kim | te'vadan (te̍'vadan) ||
 
 avyādavadyādavakramuravratāyamavantvavasyuṣu ca || 3519 || (6-1-116)
 
@@ -17695,7 +17695,7 @@ kavargadhakārapare anudātte'ti pare eṅ prakṛtyā yajuṣi | ayaṃ so agni
 
 avapathāsi ca || 3524 || (6-1-121)
 
-anudātte akāradau avapathāḥśabde pare yajuṣi eṅ prakṛtyā | trīruṃdrebhyo avapathāḥ (trīru̱ṃdrebhyo̍ avapathāḥ) | vapesthāsi laṅi tiṅṅatiṅaḥ - SKsandarbhaḥ 3935 ityanudāttatvam | anudātte kim | yadrudrebhyo'vapathāḥ (yadrudrebhyo̍​'vapathāḥ) | nipātairyadyadi - SKsandarbhaḥ 3937 iti nighāto na ||
+anudātte akāradau avapathāḥśabde pare yajuṣi eṅ prakṛtyā | trīruṃdrebhyo avapathāḥ (trīru̱ṃdrebhyo̍ avapathāḥ) | vapesthāsi laṅi tiṅṅatiṅaḥ - SKsandarbhaḥ 3935 ityanudāttatvam | anudātte kim | yadrudrebhyo'vapathāḥ (yadrudrebhyo̍'vapathāḥ) | nipātairyadyadi - SKsandarbhaḥ 3937 iti nighāto na ||
 
 āṅo'nunāsikaśchandasi || 3525 || (6-1-126)
 
@@ -17723,7 +17723,7 @@ pathiśabde uttarapade koḥ kavaṃ kādeśaśca | kavapathaḥ | kāpathaḥ |
 
 sāḍhyai sāḍhvā sāḍheti nigame || 3531 || (6-3-113)
 
-saheḥ ktvāpratyaye ādyaṃ dvayaṃ tṛni tṛtīyaṃ nipātyate | marudbhirugraḥ pṛtanāsu sāhlā (ma̱rudbhi̍ru̱graḥ pṛta̍nāsu̱ sāhlā̍) | acormadhyasthasya ḍasya l̤aḥ ḍhasya hlāśca prātiśākhye vihitaḥ | āhahi | dvayoścāsya svarayormadhyametya saṃpadyate sa ḍakāro l̤akāraḥ hlākāratāmeti sa eva cāsya ḍhakāraḥ sannūṣmaṇā saṃprayukta iti |
+saheḥ ktvāpratyaye ādyaṃ dvayaṃ tṛni tṛtīyaṃ nipātyate | marudbhirugraḥ pṛtanāsu sāhlā (ma̱rudbhi̍ru̱graḥ pṛta̍nāsu̱ sāhlā̍) | acormadhyasthasya ḍasya ḷaḥ ḍhasya hlāśca prātiśākhye vihitaḥ | āhahi | dvayoścāsya svarayormadhyametya saṃpadyate sa ḍakāro ḷakāraḥ hlākāratāmeti sa eva cāsya ḍhakāraḥ sannūṣmaṇā saṃprayukta iti |
 
 chandasi ca || 3532 || (6-3-126)
 
@@ -18033,7 +18033,7 @@ bhuva iti (bhuva̱ iti̍) | bhavariti (bhuva̱riti̍) ||
 
 omabhyādāne || 3606 || (8-2-87)
 
-oṃśabdasya plutaḥ syādārambhe | o3m agnimīl̤e purohitam (o3m a̱gnimī̍l̤e pu̱rohi̍tam) | abhyādāne kim | omityekākṣaram |
+oṃśabdasya plutaḥ syādārambhe | o3m agnimīḷe purohitam (o3m a̱gnimī̍ḷe pu̱rohi̍tam) | abhyādāne kim | omityekākṣaram |
 
 ye yajñakarmaṇi || 3607 || (8-2-88)
 
@@ -18161,11 +18161,11 @@ pañcamyā ityeva | sūryo no divaspātu (sūryo̍ no di̱vaspā̍tu) |
 
 ṣaṣṭhyāḥ patiputrapṛṣṭhapārapadapayaspoṣeṣu || 3638 || (8-3-53)
 
-vācaspatiṃ viśvakarmāṇam (vā̱caspati̍ṃ vi̱śvaka̍rmāṇam) | divasputrāya sūryāya (di̱vaspu̍trāya sūryā̍ya) | divaspṛṣṭhaṃ bhanabhandamānaḥ (di̱vaspṛ̱ṣṭhaṃ bhanda̍mānaḥ) | tamasaspāramasya (tama̍saspā̱rama̱sya) | parivīta il̤aspade (pari̍vīta i̱l̤aspa̱de) | divaspayo didhiṣāṇāḥ (di̱vaspayo̱ didhi̍ṣāṇāḥ) | rāyaspoṣaṃ yajamāneṣu (rā̱yaspoṣa̱ṃ yaja̍māneṣu) |
+vācaspatiṃ viśvakarmāṇam (vā̱caspati̍ṃ vi̱śvaka̍rmāṇam) | divasputrāya sūryāya (di̱vaspu̍trāya sūryā̍ya) | divaspṛṣṭhaṃ bhanabhandamānaḥ (di̱vaspṛ̱ṣṭhaṃ bhanda̍mānaḥ) | tamasaspāramasya (tama̍saspā̱rama̱sya) | parivīta iḷaspade (pari̍vīta i̱ḷaspa̱de) | divaspayo didhiṣāṇāḥ (di̱vaspayo̱ didhi̍ṣāṇāḥ) | rāyaspoṣaṃ yajamāneṣu (rā̱yaspoṣa̱ṃ yaja̍māneṣu) |
 
 iḍāyā vā || 3639 || (8-3-54)
 
-patiputrādiṣu pareṣu | ilāyāsputraḥ (il̤ā̍yāsputraḥ) | il̤āyāḥ putraḥ | il̤āyāspade (il̤ā̍yāspa̱de) | il̤āyāḥ pade | nisastapatāvanāsevane SKsandarbhaḥ 2403 nisaḥ sakārasya mūrdhanyaḥ syāt | niṣṭaptaṃ rakṣo niṣṭaptā arātayaḥ (niṣṭa̍ptaṃ rakṣo̱ niṣṭa̍ptā̱ arā̍tayaḥ) | anāsevane kim | nistapati | punaḥpunastapatītyarthaḥ |
+patiputrādiṣu pareṣu | ilāyāsputraḥ (iḷā̍yāsputraḥ) | iḷāyāḥ putraḥ | iḷāyāspade (iḷā̍yāspa̱de) | iḷāyāḥ pade | nisastapatāvanāsevane SKsandarbhaḥ 2403 nisaḥ sakārasya mūrdhanyaḥ syāt | niṣṭaptaṃ rakṣo niṣṭaptā arātayaḥ (niṣṭa̍ptaṃ rakṣo̱ niṣṭa̍ptā̱ arā̍tayaḥ) | anāsevane kim | nistapati | punaḥpunastapatītyarthaḥ |
 
 yuṣmattattatakṣuṣvantaḥpādam || 3640 || (8-3-103)
 
@@ -18249,11 +18249,11 @@ udāttena sahaikādeśa udāttaḥ syāt | vo'śvāḥ | kvāvaraṃ bharutaḥ 
 
 svarito vānudātte padādau || 3659 || (8-2-6)
 
-anudātte padādau pare udāttena sahaikādeśaḥ svarito vā syāt | pakṣe pūrvasūtreṇodāttaḥ | vī1daṃ jyotirhradaye (vī̍1̱da̱ṃ jyoti̱rhṛda̍ye) | asya śloko divīyate (asya śloko̍ di̱vīya̍te) | vyavasthitavibhāṣātvādikārayoḥ svaritaḥ | dīrghapraveśe tūdāttaḥ | kiṃ ca eṅaḥ padāntāt-SKsandarbhaḥ 86 iti pūrvarūpe svarita eva | te'vadanam (te̍​'vadanam) | so 3 yamāgāt (so̱ 3̱̍ yamāgā̍t) | uktaṃ ca prātiśākhye | ikārayośca praśleṣe kṣaipābhinihateṣu ceti |
+anudātte padādau pare udāttena sahaikādeśaḥ svarito vā syāt | pakṣe pūrvasūtreṇodāttaḥ | vī1daṃ jyotirhradaye (vī̍1̱da̱ṃ jyoti̱rhṛda̍ye) | asya śloko divīyate (asya śloko̍ di̱vīya̍te) | vyavasthitavibhāṣātvādikārayoḥ svaritaḥ | dīrghapraveśe tūdāttaḥ | kiṃ ca eṅaḥ padāntāt-SKsandarbhaḥ 86 iti pūrvarūpe svarita eva | te'vadanam (te̍'vadanam) | so 3 yamāgāt (so̱ 3̱̍ yamāgā̍t) | uktaṃ ca prātiśākhye | ikārayośca praśleṣe kṣaipābhinihateṣu ceti |
 
 udāttādanudāttasya svaritaḥ || 3660 || (8-4-66)
 
-udāttātparasyānudāttasya svaritaḥ syāt | agnimīl̤e (a̱gnimī̍l̤e) | asyāpyasiddhatvāccheṣanighāto na | tamīśānāsaḥ (tamī̍śā̱nāsa̍ḥ) |
+udāttātparasyānudāttasya svaritaḥ syāt | agnimīḷe (a̱gnimī̍ḷe) | asyāpyasiddhatvāccheṣanighāto na | tamīśānāsaḥ (tamī̍śā̱nāsa̍ḥ) |
 
 nodāttasvaritodayamagārgyakāśyapagālavānām || 3661 || (8-4-67)
 
@@ -18313,7 +18313,7 @@ avidyamānodātte lasārvadhātuke pare'bhyastānāmādirudāttaḥ | dadhāsi r
 
 bhīhrībhṛhumadajanadhanadaridrājāgarāṃ pratyayātpūrvaṃ piti || 3675 || (6-1-192)
 
-bhīprabhṛtīnāmabhyastānāṃ piti lasārvadhātuke pare pratyayātpūrvamudāttaṃ syāt | yo'gnihotraṃ juhoti (yo̍​'gniho̱traṃ ju̱hoti̍) | mattu naḥ parijmā (ma̱mattu̍ na̱ḥ pari̍jmā) | mātā yadvīraṃ dadhanat (mā̱tā yadvī̱raṃ da̱dhanat) | jāgarṣitvam |
+bhīprabhṛtīnāmabhyastānāṃ piti lasārvadhātuke pare pratyayātpūrvamudāttaṃ syāt | yo'gnihotraṃ juhoti (yo̍'gniho̱traṃ ju̱hoti̍) | mattu naḥ parijmā (ma̱mattu̍ na̱ḥ pari̍jmā) | mātā yadvīraṃ dadhanat (mā̱tā yadvī̱raṃ da̱dhanat) | jāgarṣitvam |
 
 liti || 3676 || (6-1-193)
 
@@ -18405,7 +18405,7 @@ juṣṭārpite ca chandasi || 3697 || (6-1-209)
 
 nityaṃ mantre || 3698 || (6-1-210)
 
-etatsūtraṃ śakyamakartum | juṣṭo damūnāḥ (juṣṭo̱ damū̍nāḥ) | ṣal̤ara āhurarpitam (ṣal̤a̍ra āhu̱rarpi̍tam) | ityādeḥ pūrveṇaiva siddheḥ | chandasi pāṭhasya vyavasthitatayā viparītāpādanāyogāt | arpitāḥ ṣarṣṭirna ca lācalāsaḥ (a̱rpi̱tāḥ ṣa̱rṣṭirna ca̍lāca̱lāsa̍ḥ) | ityatrāntodāttadarśanācca |
+etatsūtraṃ śakyamakartum | juṣṭo damūnāḥ (juṣṭo̱ damū̍nāḥ) | ṣaḷara āhurarpitam (ṣaḷa̍ra āhu̱rarpi̍tam) | ityādeḥ pūrveṇaiva siddheḥ | chandasi pāṭhasya vyavasthitatayā viparītāpādanāyogāt | arpitāḥ ṣarṣṭirna ca lācalāsaḥ (a̱rpi̱tāḥ ṣa̱rṣṭirna ca̍lāca̱lāsa̍ḥ) | ityatrāntodāttadarśanācca |
 
 yuṣmadasmadorṅasi || 3699 || (6-1-211)
 
@@ -19703,7 +19703,7 @@ tiṅantātpadādgotrādīnyanudāttānyetayoḥ | pacati gotram | pacatipacati 
 
 tiṅṅatiṅaḥ || 3935 || (8-1-28)
 
-atiṅantātpadātparaṃ tiṅantaṃ nihanyate | agnimīl̤e (a̱gnimī̍l̤e) |
+atiṅantātpadātparaṃ tiṅantaṃ nihanyate | agnimīḷe (a̱gnimī̍ḷe) |
 
 na luṭ || 3936 || (8-1-29)
 
@@ -19875,9 +19875,9 @@ anudāttaḥ | abhyuddharati | gatiḥ kim | dattaḥ pacati | gatau kim | āman
 
 tiṅi codāttavati || 3978 || (8-1-71)
 
-gatiranudāttaḥ | yatprapacati | tiṅgrahaṇamudāttavataḥ parimāṇārtham | anyathā hi yatkriyāyuktāḥ prādayastaṃ pratyeva gatistatra dhātāvevodāttavati syāt pratyaye na syāt | udāttavati kim | prapacati || iti tiṅantasvarāḥ || atha vaidikavākyeṣu svarasañcāraprakāraḥ kathyate- 'agnimīl̤e' iti prathamark | tatrāgniśabdo'vyutpattipakṣe 'phiṣa..' (phiṭ 1) ityanodātta iti mādhavaḥ | vastutastu ghṛtāditvāt | vyutpattau tu nipratyayasvareṇa | amsuptvādanudāttaḥ | ami pūrvaḥ SKsandarbhaḥ 194 ityekādeśastu ekādeśa udāttena SKsandarbhaḥ 3658 ityudāttaḥ | īl̤e | tiṅṅatatiṅaḥ SKsandarbhaḥ 3135 iti nighātaḥ | saṃhitāyāṃ tu udāttādanudāttasya SKsandarbhaḥ 3660 itīkāraḥ svaritaḥ |
+gatiranudāttaḥ | yatprapacati | tiṅgrahaṇamudāttavataḥ parimāṇārtham | anyathā hi yatkriyāyuktāḥ prādayastaṃ pratyeva gatistatra dhātāvevodāttavati syāt pratyaye na syāt | udāttavati kim | prapacati || iti tiṅantasvarāḥ || atha vaidikavākyeṣu svarasañcāraprakāraḥ kathyate- 'agnimīḷe' iti prathamark | tatrāgniśabdo'vyutpattipakṣe 'phiṣa..' (phiṭ 1) ityanodātta iti mādhavaḥ | vastutastu ghṛtāditvāt | vyutpattau tu nipratyayasvareṇa | amsuptvādanudāttaḥ | ami pūrvaḥ SKsandarbhaḥ 194 ityekādeśastu ekādeśa udāttena SKsandarbhaḥ 3658 ityudāttaḥ | īḷe | tiṅṅatatiṅaḥ SKsandarbhaḥ 3135 iti nighātaḥ | saṃhitāyāṃ tu udāttādanudāttasya SKsandarbhaḥ 3660 itīkāraḥ svaritaḥ |
 
-svaritātsaṃhitāyām SKsandarbhaḥ 3668 iti 'l̤a' ityasya pracayāparaparyāyā ekaśrutiḥ | puraḥśabdo'ntodāttaḥ 'pūrvādharāvarāṇām-' SKsandarbhaḥ 1975 ityasipratyayasvarāt | hitaśabdo'pi dhāño niṣṭhāyām dadhāterhiḥ SKsandarbhaḥ 3076 iti hyādeśe pratyayasvareṇāntodāttaḥ | puro'vyayam SKsandarbhaḥ 768 iti gatisaṃjñāyāṃ kugati- SKsandarbhaḥ 761 iti samāse samāsāntodatte tatpuruṣe tulyārtha- SKsandarbhaḥ 3736 ityavyayapūrvapadaprakṛtisvare gatikārakopapadātkṛt SKsandarbhaḥ 3873 iti kṛduttarapadaprakṛtisvare thāthādisvare ca pūrvapūrvopamardena prāpte gatiranantaraḥ SKsandarbhaḥ 3783 iti pūrvapadaprakṛtisvaraḥ | puraḥśabdokārasya saṃhitāyāṃ pracaye prāpte udāttasvaritaparasya sannataraḥ SKsandarbhaḥ 3669 ityanudāttataraḥ |
+svaritātsaṃhitāyām SKsandarbhaḥ 3668 iti 'ḷa' ityasya pracayāparaparyāyā ekaśrutiḥ | puraḥśabdo'ntodāttaḥ 'pūrvādharāvarāṇām-' SKsandarbhaḥ 1975 ityasipratyayasvarāt | hitaśabdo'pi dhāño niṣṭhāyām dadhāterhiḥ SKsandarbhaḥ 3076 iti hyādeśe pratyayasvareṇāntodāttaḥ | puro'vyayam SKsandarbhaḥ 768 iti gatisaṃjñāyāṃ kugati- SKsandarbhaḥ 761 iti samāse samāsāntodatte tatpuruṣe tulyārtha- SKsandarbhaḥ 3736 ityavyayapūrvapadaprakṛtisvare gatikārakopapadātkṛt SKsandarbhaḥ 3873 iti kṛduttarapadaprakṛtisvare thāthādisvare ca pūrvapūrvopamardena prāpte gatiranantaraḥ SKsandarbhaḥ 3783 iti pūrvapadaprakṛtisvaraḥ | puraḥśabdokārasya saṃhitāyāṃ pracaye prāpte udāttasvaritaparasya sannataraḥ SKsandarbhaḥ 3669 ityanudāttataraḥ |
 
 yajñasya | naḍaḥ pratyayasvaraḥ | vibhakteḥ suptvādanudāttatve svaritatvam | devam | pacādyac | phiṭsvareṇa pratyayasvareṇa citsvareṇa vāntodāttaḥ | ṛtvikchabdaḥ kṛduttarapadaprakṛtisvareṇāntodāttaḥ | hotṛśabdastṛnpratyayānto nitsvareṇādyudāttaḥ | ratnaśabdo nabviṣayasya (phiṭ 26) ityādyudāttaḥ | ratnāni dadhātīti ratnadhāḥ | samāsasvareṇa kṛduttarapadaprakṛtisvareṇa vāntodāttaḥ | tamapaḥ pittvādanudattatve svaritapracayāvityādi yathāśāstramunneyam |
 

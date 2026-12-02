@@ -10,7 +10,7 @@ author: Āryadeva
 source_edition: 'Christian K. Wedemeyer (ed.). Āryadeva''s Lamp that Integrates the Practices (Caryāmelāpakapradīpa) : The Gradual Path of Vajrayāna Buddhism According to the Esoteric Community Noble Tradition - Part Three : Critically Edited Sanskrit Text of Āryadeva''s Caryāmelāpakapradīpa. New York: The American Institute of Buddhist Studies at Columbia University in New York with Columbia University''s Center for Buddhist Studies and Tibet House US, 2007 (Tengyur Translation Initiative, Treasury of the Buddhist Sciences series)'
 contributors:
 - 'Editing and conversion to Text Encoding Initiative (TEI) markup: Richard Mahoney, Indica et Buddhica'
-- 'Maintenance of file for SARIT.: Patrick McAllister (pma@rdorte.org)'
+- 'Maintenance of file for SARIT: Patrick McAllister (pma@rdorte.org)'
 funder: Indica et Buddhica Limited
 copyright: Copyright 2007-2017 Christian K. Wedemeyer
 licence: CC BY-SA 3.0

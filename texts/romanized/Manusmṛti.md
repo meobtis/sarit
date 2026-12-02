@@ -6,13 +6,13 @@ language: sa
 sarit_id: manusmrti
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/manusmrti.xml
 script: iast
-source_edition: 'Manusmṛti: with the Sanskrit commentary Manvartha-Muktāvalī of Kullūka Bhaṭṭa, edited by J. L. Shastri. With English introduction by S. C. Banerji J. L. Shastri Dillī Motīlāla Banārasīdāsa 1983 1st ed. SARIT transcript collated with: 1. Mānava Dharma-śāstra: the code of Manu Original Sanskrit text …'
+source_edition: 'J. L. Shastri (ed.). Manusmṛti: with the Sanskrit commentary Manvartha-Muktāvalī of Kullūka Bhaṭṭa, edited by J. L. Shastri. With English introduction by S. C. Banerji. Dillī: Motīlāla Banārasīdāsa, 1983'
 contributors:
-- 'Creation of machine-readable transcription.: Yano Michio'
+- 'Creation of machine-readable transcription: Yano Michio, Ikari Yasuke, Joint Seminar on "Law (dharma) and Society in Classical India", Institute for Research in Humanities, Kyoto University'
 - 'Initial editing and conversion to Text Encoding Initiative (TEI) markup: Richard Mahoney, Indica et Buddhica'
-- 'Maintenance of file for SARIT.: Patrick McAllister (pma@rdorte.org)'
+- 'Maintenance of file for SARIT: Patrick McAllister (pma@rdorte.org)'
 - 'Edits to file in SARIT: Dominik Wujastyk (wujastyk@gmail.com)'
-- 'Markup update according to the SARIT-Guidelines.: Jinkyoung Choi'
+- 'Markup update according to the SARIT-Guidelines: Jinkyoung Choi'
 copyright: Copyright (C) 1991-1996 members of the Joint Seminar on "Law (dharma) and Society in Classical India", coordinated by Yasuke Ikari at the Institute for Research in Humanities, Kyoto University and SARIT
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/
@@ -4198,7 +4198,7 @@ deśa.kālavidhānena dravyaṃ śraddhāsamanvitam | [^210]
 pātre pradīyate yat tu tad dharmasya prasādhanam || 87 || [^211][^212]
 
 sama.uttama.adhamai rājā tv āhūtaḥ pālayan prajāḥ |  
-na nivarteta saṅgrāmāt kṣātraṃ dharmam anusmaran || 87 || [M 88]
+na nivarteta saṅgrāmāt kṣātraṃ dharmam anusmaran || 87 || [M 87] [M 88]
 
 saṅgrāmeṣv anivartitvaṃ prajānāṃ ca-eva pālanam |  
 śuśrūṣā brāhmaṇānāṃ ca rājñāṃ śreyaskaraṃ param || 88 || [M 89]
@@ -4587,13 +4587,13 @@ tayor daivam acintyaṃ tu mānuṣe vidyate kriyā || 205 || [M 206]
 ##### 7.1.17.6. Political Strategy-II[^221]
 
 daivena vidhinā yuktaṃ mānuṣyaṃ yat pravartate | [^222]  
-parikleśena mahatā tadarthasya samādhakam || 207 || [^223]
+parikleśena mahatā tadarthasya samādhakam || 207 || [^223] [M 207]
 
 saṃyuktasya-api daivena puruṣakāreṇa varjitam | [^224]  
-vinā puruṣakāreṇa phalaṃ kṣetraṃ prayacchati || 208 || [^225]
+vinā puruṣakāreṇa phalaṃ kṣetraṃ prayacchati || 208 || [^225] [M 208]
 
 candrārka.ādyā grahā vāyur agnir āpas tathā-eva ca | [^226]  
-iha daivena sādhyante pauruṣeṇa prayatnataḥ || 209 || [^227]
+iha daivena sādhyante pauruṣeṇa prayatnataḥ || 209 || [^227] [M 209]
 
 saha vā-api vrajed yuktaḥ sandhiṃ kṛtvā prayatnataḥ |  
 mitraṃ hiraṇyaṃ bhūmiṃ vā sampaśyaṃs trividhaṃ phalam || 206 || [M 210]

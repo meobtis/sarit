@@ -9,7 +9,7 @@ script: iast
 author: Suśruta
 source_edition: 'Yādavaśarman Trivikramātmaja Ācārya (ed.). The Suśrutasaṃhitā of Suśruta, with the Nibandhsangraha Commentary of Śrī Ḍalhaṇācārya. Bombay: Pāndurang Jāvaji, 1931 (Revised second edition)'
 contributors:
-- 'Creation of machine-readable version.: Tsutomu Yamashita'
+- 'Creation of machine-readable version: Tsutomu Yamashita, Yasutaka Muroya'
 copyright: Copyright (C) Tsutomu Yamashita and Yasutaka Muroya and SARIT
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/
@@ -27,7 +27,7 @@ athāto vedotpattimadhyāyaṃ vyākhyāsyāmaḥ // 1.1.1 //
 
 yathovāca bhagavān dhanvantariḥ // 1.1.2 //
 
-atha khalu bhagavantamamaravaramṛṣigaṇaparivṛtamāśramasthaṃ kāśirājaṃ divodāsaṃ dhanvantarimaupadhenavavaitaraṇaurabhrapauṣkalāvata-†karavīryagopurarakṣitasuśrutaprabhṛtaya ūcuḥ // 1.1.3 //[^1]
+atha khalu bhagavantamamaravaramṛṣigaṇaparivṛtamāśramasthaṃ kāśirājaṃ divodāsaṃ dhanvantarimaupadhenavavaitaraṇaurabhrapauṣkalāvata-[^1]karavīryagopurarakṣitasuśrutaprabhṛtaya ūcuḥ // 1.1.3 //
 
 bhagavan śārīramānasāgantuvyādhibhirvividhavedanābhighātopadrutān sanāthānapyanāthavadviceṣṭamānān vikrośataśca mānavānabhisamīkṣya manasi naḥ pīḍā bhavati teṣāṃ sukhaiṣiṇāṃ rogopaśamārthamātmanaśca prāṇayātrārthaṃ pragāhitahetorāyurvedaṃ śrotumicchāma ihopadiśyamānaṃ atrā+āyattamaihikamāmuṣmikaṃ ca śreyaḥ tadbhagavantamupapannāḥ smaḥ śiṣyatveneti // 1.1.4 //
 
@@ -7497,7 +7497,7 @@ athātaḥ sarvabhūtacintāśārīraṁ vyākhyāsyāmaḥ // 3.1.1 //
 
 yathovāca bhagavān dhanvantariḥ // 3.1.2 //
 
-sarvabhūtānāṁ kāraṇamakāraṇaṁ sattvarajastamolakṣaṇamaṣṭarūpamakhilasya jagataḥ saṁbhavaheturavyaktaṁ nāma/ tadekaṁ †bahūnāṁ[^2] kṣetrajñānāmadhiṣṭhānaṁ samudra ivaudakānāṁ bhāvānām // 3.1.3 //
+sarvabhūtānāṁ kāraṇamakāraṇaṁ sattvarajastamolakṣaṇamaṣṭarūpamakhilasya jagataḥ saṁbhavaheturavyaktaṁ nāma/ tadekaṁ [^2]bahūnāṁ kṣetrajñānāmadhiṣṭhānaṁ samudra ivaudakānāṁ bhāvānām // 3.1.3 //
 
 tasmādavyaktānmahānutpadyate talliṅga eva; talliṅgācca mahatastallakṣaṇa evāhaṅkāra utpadyate, sa trividho vaikārikastaijaso bhūtādiriti; tatra vaikārikādahaṅkārāttaijasasahāyāttallakṣaṇānyenaikādaśendriyāṇyutpadyante, tadyathā---śrotratvakcakṣurjihvāghrāṇavāgghastopasthapāyupādamanāṁsīti, tatra pūrvāṇi pañca buddhīndriyāṇi, itarāṇi pañca karmendriyāṇi, ubhayātmakaṁ manaḥ; bhūtāderapi taijasasahāyāttallakṣaṇānyeva pañcatanmātrāṇyutpadyante, tadyathā---śabdatanmātraṁ, sparśatanmātraṁ, rūpatanmātraṁ, rasatanmātraṁ, gandhatanmātramiti; teṣāṁ viśeṣāṁ viśeṣāḥ śabdasparśarūparasagandhāḥ; tebhyo bhūtāni vyomānilānalajalorvyaḥ; evameṣā tattvacaturviśatirvyākhyātā // 3.1.4 //
 
@@ -7505,11 +7505,11 @@ tatra, buddhīndriyāṇāṁ śabdādayo viṣayāḥ; karmendriyāṇāṁ yat
 
 avyaktaṁ mahānahaṅkāraḥ pañcatanmātrāṇi cetyaṣṭau prakṛtayaḥ; śeṣāḥ ṣoḍaśa vikārāḥ // 3.1.6 //
 
-svaḥ svaścaiṣāṁ viṣayo+adhibhūtaṁ; svayamadhyātmaṁ; †adhidaivataṁ[^3] tu---budherbrahyā, ahaṅkārasyeśvaraḥ, manasaścandramāḥ, diśaḥ śrotrasya, tvaco vāyuḥ, sūryaścakṣuṣaḥ, rasanasyāpaḥ, pṛthivī ghrāṇasya, †vāco+agniḥ[^4], hastayorindraḥ, pādayorviṣṇuḥ, pāyormitraḥ, prajāpatirupasthasyeti // 3.1.7 //
+svaḥ svaścaiṣāṁ viṣayo+adhibhūtaṁ; svayamadhyātmaṁ; [^3]adhidaivataṁ tu---budherbrahyā, ahaṅkārasyeśvaraḥ, manasaścandramāḥ, diśaḥ śrotrasya, tvaco vāyuḥ, sūryaścakṣuṣaḥ, rasanasyāpaḥ, pṛthivī ghrāṇasya, [^4]vāco+agniḥ, hastayorindraḥ, pādayorviṣṇuḥ, pāyormitraḥ, prajāpatirupasthasyeti // 3.1.7 //
 
 tatra sarva evācetana eṣa vargaḥ, puruṣaḥ pañcaviṁśatitamaḥ kāryakāraṇasaṁyuktaścetayitā bhavati/ satyapyacaitanye pradhānasya puruṣakaivalyārthaṁ pravṛttimupadiśanti kṣīrādīṁścātra hetūnudāharanti // 3.1.8 //
 
-ata ūrdhvaṁ prakṛtipuruṣayoḥ sādharmyavaidharmye vyākhyāsyāmaḥ/ tadyathā---ubhāvapyanādī, ubhāvapyanantau, ubhāvapyaliṅgau, ubhāvapi nityau, †ubhāvapyanaparau[^5], ubhau ca sarvagatāviti; ekā tu prakṛtiracetanā triguṇā bījadharmiṇī prasavadharmiṇyamadhyasthadharmiṇī ceti, bahavastu puruṣāścetanāvanto+aguṇā abījadharmāṇo+aprasavadharmāṇo madhyasthadharmāṇaśceti // 3.1.9 //
+ata ūrdhvaṁ prakṛtipuruṣayoḥ sādharmyavaidharmye vyākhyāsyāmaḥ/ tadyathā---ubhāvapyanādī, ubhāvapyanantau, ubhāvapyaliṅgau, ubhāvapi nityau, [^5]ubhāvapyanaparau, ubhau ca sarvagatāviti; ekā tu prakṛtiracetanā triguṇā bījadharmiṇī prasavadharmiṇyamadhyasthadharmiṇī ceti, bahavastu puruṣāścetanāvanto+aguṇā abījadharmāṇo+aprasavadharmāṇo madhyasthadharmāṇaśceti // 3.1.9 //
 
 tatra kāraṇānurūpaṁ kāryamiti kṛtvā sarva evaite viśeṣāḥ sattvarajastamomayā bhavanti; tadañjanatvāttanmayatvācca tadguṇā eva puruṣā bhavantītyeke bhāṣante // 3.1.10 //
 
@@ -7538,13 +7538,13 @@ tatra sattvabahulamākāśaṁ, rajobahulo vāyuḥ, sattvarajobahulo+agniḥ, s
 anyonyānupraviṣṭāni sarvāṇyetāni nirdiśet/  
 sve sve dravye tu sarveṣāṁ vyaktaṁ lakṣaṇamiṣyate//
 
-aṣṭau prakṛtayaḥ proktā vikārāḥ ṣoḍaśaiva tu// kṣetrajñaśca samāsena †svatantraparatantrayoḥ[^6] // 3.1.22 //
+aṣṭau prakṛtayaḥ proktā vikārāḥ ṣoḍaśaiva tu// kṣetrajñaśca samāsena [^6]svatantraparatantrayoḥ // 3.1.22 //
 
 *iti suśrutasaṁhitāyāṁ śārīrasthāne sarvabhūtacintāśārīraṁ nāma prathamo+adhyāyaḥ //1//*
 
 ### dvitīyo+adhyāyaḥ/
 
-athātaḥ †śukraśoṇitaśuddhiṁ[^7] śārīraṁ vyākhyāsyāmaḥ // 3.2.1 //
+athātaḥ [^7]śukraśoṇitaśuddhiṁ śārīraṁ vyākhyāsyāmaḥ // 3.2.1 //
 
 yathovāca bhagavān dhanvantariḥ // 3.2.2 //
 
@@ -7558,7 +7558,7 @@ bhavanti cātra/ teṣvādyān śukradoṣāṁstrīn snehasvedādibhirjayet// k
 
 pāyayeta naraṁ sarpirbhiṣak kuṇaparetasi// dhātakīpuṣpakhadiradāḍimārjunasādhitam // 3.2.7 //
 
-pāyatedathavā sarpiḥ śālasārādisādhitam// granthibhūte †śaṭīsaiddhaṁ[^8] pālāśe vā+api bhasmani // 3.2.8 //
+pāyatedathavā sarpiḥ śālasārādisādhitam// granthibhūte [^8]śaṭīsaiddhaṁ pālāśe vā+api bhasmani // 3.2.8 //
 
 parūṣakavaṭādibhyāṁ pūyaprakhye ca sādhitam// prāguktaṁ vakṣyate yacca tat kāryaṁ kṣīṇaretasi // 3.2.9 //
 
@@ -7574,7 +7574,7 @@ granthibhūte pibet pāṭhāṁ tryūṣaṇaṁ vṛkṣakāṇi ca// †durga
 
 pibedbhadraśriyaḥ kvāthaṁ candanakvāthameva ca // śukradoṣaharāṇāṁ ca yathāsvamavacāraṇam // 3.2.15 //
 
-†yogānāṁ[^9] śuddhikaraṇaṁ śeṣāsvapyārtavārtiṣu//anne(nnaṁ) śāliyavaṁ madyaṁ hitaṁ māṁsaṁ ca pittalam // 3.2.16 //
+[^9]yogānāṁ śuddhikaraṇaṁ śeṣāsvapyārtavārtiṣu//anne(nnaṁ) śāliyavaṁ madyaṁ hitaṁ māṁsaṁ ca pittalam // 3.2.16 //
 
 śaśāsṛkpratimaṁ yattuy yadvā lākṣārasopamam// tadārtavaṁ praśaṁsanti yadvāso na virañjayet // 3.2.17 //
 
@@ -7588,29 +7588,29 @@ raktapittavidhānena yathāvat samupācaret// doṣairāvṛtamārgatvādārtava
 
 tatra matsyakulatthāmlatilamāṣasurā hitāḥ// pāne mūtramudaśvicca dadhi śuktaṁ ca bhojane // 3.2.22 //
 
-kṣīṇaṁ prāgīritaṁ raktaṁ salakṣaṇacikitsitam// †tathā+apyatra[^10] vidhātavyaṁ vidhānaṁ naṣṭaraktavat // 3.2.23 //
+kṣīṇaṁ prāgīritaṁ raktaṁ salakṣaṇacikitsitam// [^10]tathā+apyatra vidhātavyaṁ vidhānaṁ naṣṭaraktavat // 3.2.23 //
 
 evamaduṣṭaśukraḥ śuddhārtavā ca // 3.2.24 //
 
-ṛtau prathamadivasāt prabhṛti brahmacāriṇī divāsvapnāñjanāśrupātasnānānulepanābhyaṅganakhacchedanapradhāvanahasanakathanātiśabdaśravaṇāvalekhanānilāyāsān pariharet/ kiṁ kāraṇaṁ? divā svapanytāḥ svāpaśīlaḥ, añjanādandhaḥ, rodanāddhikṛtadṛṣṭiḥ, snānānulepanāhuḥkhaśīlaḥ, tailābhyaṅgāt kuṣṭhī, nakhāpakartanāt kunakhī pradhāvanāccañcalaḥ, hasanācchyāvadantauṣṭhatālujihvāḥ, pralāpī cātikathanāt, atiśabdaśravaṇādbadhiraḥ, avalekhanāt khalatiḥ, mārutāyāsasevanādunmatto garbho bhavatītyevametān pariharet/ darbhasaṁstaraśāyinīṁ karatalaśarāvaparṇānyatamabhojinīṁ haniṣyaṁ, tryahaṁ ca bhartuḥ saṁrakṣet/ tataḥ śuddhasnātāṁ caturthe+†ahanyahatavāsāṁ[^11] samalaṅkṛtāṁ kṛtamaṅgalasvastivācanāṁ bhartāraṁ darśayet/ tat kasya hetoḥ? // 3.2.25 //
+ṛtau prathamadivasāt prabhṛti brahmacāriṇī divāsvapnāñjanāśrupātasnānānulepanābhyaṅganakhacchedanapradhāvanahasanakathanātiśabdaśravaṇāvalekhanānilāyāsān pariharet/ kiṁ kāraṇaṁ? divā svapanytāḥ svāpaśīlaḥ, añjanādandhaḥ, rodanāddhikṛtadṛṣṭiḥ, snānānulepanāhuḥkhaśīlaḥ, tailābhyaṅgāt kuṣṭhī, nakhāpakartanāt kunakhī pradhāvanāccañcalaḥ, hasanācchyāvadantauṣṭhatālujihvāḥ, pralāpī cātikathanāt, atiśabdaśravaṇādbadhiraḥ, avalekhanāt khalatiḥ, mārutāyāsasevanādunmatto garbho bhavatītyevametān pariharet/ darbhasaṁstaraśāyinīṁ karatalaśarāvaparṇānyatamabhojinīṁ haniṣyaṁ, tryahaṁ ca bhartuḥ saṁrakṣet/ tataḥ śuddhasnātāṁ caturthe+[^11]ahanyahatavāsāṁ samalaṅkṛtāṁ kṛtamaṅgalasvastivācanāṁ bhartāraṁ darśayet/ tat kasya hetoḥ? // 3.2.25 //
 
 pūrvaṁ paśyedṛtusnātā yādṛśaṁ naramaṅganā// tādṛśaṁ janayet putraṁ bhartāraṁ darśayedataḥ // 3.2.26 //
 
 tato vidhānaṁ purtīyamupādhyāyaḥ samācaret// karmānte ca kramaṁ hyenamārabheta vicakṣaṇaḥ // 3.2.27 //
 
-tato+aparāhṇe pumān māsaṁ brahmacārī sarpiḥsnigdhaḥ sarpiḥkṣīrābhyāṁ śālyodanaṁ bhuktvā māsaṁ brahmacāriṇīṁ tailasnigdhāṁ tailamāṣottarāhārāṁ nārīmupeyādrātrau sāmādibhir-†abhiviśvāsya[^12]; vikalpayaivaṁ caturthyāṁ ṣāṣṭhyāmaṣṭamyāṁ daśamyāṁ dvādaśyāṁ copeyāditi putrakāmaḥ // 3.2.28 //
+tato+aparāhṇe pumān māsaṁ brahmacārī sarpiḥsnigdhaḥ sarpiḥkṣīrābhyāṁ śālyodanaṁ bhuktvā māsaṁ brahmacāriṇīṁ tailasnigdhāṁ tailamāṣottarāhārāṁ nārīmupeyādrātrau sāmādibhir-[^12]abhiviśvāsya; vikalpayaivaṁ caturthyāṁ ṣāṣṭhyāmaṣṭamyāṁ daśamyāṁ dvādaśyāṁ copeyāditi putrakāmaḥ // 3.2.28 //
 
 eṣūttarottaraṁ vidyādāyurārogyameva ca // prajāsaubhāgyamaiśvaryaṁ balaṁ ca divaseṣu vai // 3.2.29 //
 
 ataḥ paraṁ pañcamyāṁ saptamyāṁ navamyāmekādaśyāṁ ca strīkāmaḥ; trayodaśīprabhṛtayo nindyāḥ // 3.2.30 //
 
-tatra prathame divase ṛtumatyāṁ maithunagama(nama?)nāyuṣyaṁ puṁsāṁ bhavati, yaśca tatrādhīyate garbhaḥ sa prasavamāno †vimucyate[^13]; dvitīye+apyevaṁ sūtikāgṛhe vā; tṛtīye+apyevamasaṁpūrṇāṅgo+alpāyurvā bhavati; caturthe tu saṁpūrṇāṅgo dīrghāyuśca bhavati/ naca pravartamāne rakte bījaṁ praviṣṭaṁ guṇakaraṁ bhavati, yathā nadyāṁ pratisrotaḥ plāvidravyaṁ prakṣiptaṁ pratinivartate nordhnaṁ gacchati †tadvadeva[^14] draṣṭavyam/ tasmānniyamavatīṁ trirātraṁ pariharet/ ataḥ paraṁ māsādupeyāt // 3.2.31 //
+tatra prathame divase ṛtumatyāṁ maithunagama(nama?)nāyuṣyaṁ puṁsāṁ bhavati, yaśca tatrādhīyate garbhaḥ sa prasavamāno [^13]vimucyate; dvitīye+apyevaṁ sūtikāgṛhe vā; tṛtīye+apyevamasaṁpūrṇāṅgo+alpāyurvā bhavati; caturthe tu saṁpūrṇāṅgo dīrghāyuśca bhavati/ naca pravartamāne rakte bījaṁ praviṣṭaṁ guṇakaraṁ bhavati, yathā nadyāṁ pratisrotaḥ plāvidravyaṁ prakṣiptaṁ pratinivartate nordhnaṁ gacchati [^14]tadvadeva draṣṭavyam/ tasmānniyamavatīṁ trirātraṁ pariharet/ ataḥ paraṁ māsādupeyāt // 3.2.31 //
 
 labdhagarbhāyāścaiteṣvahaḥsu lakṣmaṇāvaṭaśuṅgāsahadevāviśvadevānāmanyatamaṁ kṣīreṇābhiṣutya trīṁścaturovā bindūn dadyāddakṣiṇe nāsāpuṭe †putrakāmāyai[†asyāgre+avāme duhitṛkāmāyai' ityadhikaṁ pathyate kvacitpustake/], na ca tānniṣṭhīvet // 3.2.32 //
 
 dhruvaṁ caturṇāṁ sānnidhyādgarbhaḥ syādvidhipūrvakaḥ// ṛtukṣetrāmbubījānāṁ sāmagryādaṅkuro yathā // 3.2.33 //
 
-evaṁ jātā rūpavantaḥ †sattvavantaścirāyuṣaḥ[^15]// bhavantyṛṇasya moktāraḥ satputrāḥ putriṇe(ṇo) hitāḥ // 3.2.34 //
+evaṁ jātā rūpavantaḥ [^15]sattvavantaścirāyuṣaḥ// bhavantyṛṇasya moktāraḥ satputrāḥ putriṇe(ṇo) hitāḥ // 3.2.34 //
 
 tatra tejodhātuḥ sarvavarṇānāṁ prabhavaḥ, sa yadā garbhotoattāvabdhātuprāyo bhavati tadā garbhaṁ gauraṁ karoti, pṛthivīdhātuprāyaḥ kṛṣṇaṁ, pṛthivyākāśadhātuprāyaḥ kṛṣṇaśyāmaṁ, toyākāśadhātuprāyo gauraśyāmam/ yādṛgvarṇamāhāramupasevate garbhiṇī tādṛgvarṇaprasavā bhavtītyeke bhāṣante/ tatra dṛṣṭibhāgamapratipannaṁ tejo jātyandhaṁ karoti, tadeva raktānugataṁ raktākṣaṁ, pittānugataṁ piṅgākṣaṁ, śleṣmānugataṁ śuklākṣaṁ, vātānugataṁ vikṛtākṣamiti // 3.2.35 //
 
@@ -7694,7 +7694,7 @@ stanayoḥ kṛṣṇamukhatā romarājyudgamastathā// akṣipakṣmāṇi cāp
 
 akāmataśchardayati gandhādudvijate śubhāt// prasekaḥ sadanaṁ cāpi garbhiṇyā liṅgamucyate // 3.3.15 //
 
-tadā †prabhṛti[^16] vyavāyaṁ vyāyāmamatitarpaṇamatikarśanaṁ divāsvapnaṁ rātrijāgaraṇaṁ śokaṁ †yānārohaṇaṁ[^17] bhayamutkaṭukāsanaṁ caikāntataḥ snehādikriyāṁ śoṇitamokṣaṇaṁ cākāle vegavidhāraṇaṁ ca na seveta // 3.3.16 //
+tadā [^16]prabhṛti vyavāyaṁ vyāyāmamatitarpaṇamatikarśanaṁ divāsvapnaṁ rātrijāgaraṇaṁ śokaṁ [^17]yānārohaṇaṁ bhayamutkaṭukāsanaṁ caikāntataḥ snehādikriyāṁ śoṇitamokṣaṇaṁ cākāle vegavidhāraṇaṁ ca na seveta // 3.3.16 //
 
 doṣābhighātairgarbhiṇyā yo yo bhāgaḥ prapīḍyate// sa sa bhāgaḥ śiśostasya garbhasthasya prapīḍyate // 3.3.17 //
 
@@ -7712,9 +7712,9 @@ dukūlapaṭṭakauśeyabhūṣaṇādiṣu dauhṛdāt// alaṅkāraiṣiṇa�
 
 āśrame saṁyatātmānaṁ dharmaśīlaṁ prasūyate// devatāpratimāyāṁ tu prasūte pārṣadopamam// darśane vyālajātīnāṁ hiṁsāśīlaṁ prasūyate // 3.3.24 //
 
-godhāmāṁsāśane putraṁ suṣupsuṁ †dhāraṇātmakam[^18]/ gavāṁ māṁse tu balinaṁ sarvakleśasahaṁ tathā // 3.3.25 //
+godhāmāṁsāśane putraṁ suṣupsuṁ [^18]dhāraṇātmakam/ gavāṁ māṁse tu balinaṁ sarvakleśasahaṁ tathā // 3.3.25 //
 
-māhiṣe daurhṛdācchūraṁ raktākṣaṁ †lomasaṁyutam[^19]// varāhamāṁsāt svapnāluṁ śūraṁ saṁjanayet sutam // 3.3.26 //
+māhiṣe daurhṛdācchūraṁ raktākṣaṁ [^19]lomasaṁyutam// varāhamāṁsāt svapnāluṁ śūraṁ saṁjanayet sutam // 3.3.26 //
 
 mārgādvikrāntajaṅghālaṁ sadā vanacaraṁ sutam// sṛmarādvignimanasaṁ nityabhītaṁ ca taittirāt // 3.3.27 //
 
@@ -7726,11 +7726,11 @@ pañcame manaḥpratibuddhataraṁ bhavati, ṣaṣṭhe buddhiḥ, saptame sarv
 
 mātustu khalu rasavahāyāṁ nāḍyāṁ garbhanābhināḍī pratibaddhā, sā+asya māturāhārarasavīryamabhivahati/ tenopasnehenāsyābhivṛddhirbhavati/ †asaṁjātāṅgapratyaṅgapravibhāgamāniṣekāt[†'asañjātāṅgapratyaṅgavibhāgaṁ tu garbhe niṣekāt prabhṛti'iti pā+] prabhṛti sarvaśarīrāvayavānusāriṇīnāṁ rasavahānāṁ tiryaggatānāṁ dhamanīnāmupasneho jīvayati // 3.3.31 //
 
-garbhasya khalu saṁbhavataḥ pūrvaṁ śiraḥ saṁbhavatītyāha śaunakaḥ, śiromūlatvāt-†pradhānendriyāṇāṁ[^21]; hṛdayamiti kṛtavīryo, buddhermanasaśca sthānatvāt; nābhiriti pārāśaryaḥ, tato hi vardhate deho dehinaḥ; pāṇipādamiti mārkaṇḍeyaḥ, tanmūlatvācceṣṭāyā garbhasya; madhyaśarīramiti subhūtirgautamaḥ, tannibaddhatvāt sarvagātrasaṁbhavasya/ tattu na samyak, sarvāṇyaṅgapratyaṅgāni yugapat saṁbhavantītyāha dhanvantariḥ, garbhasya sūkṣmatvānnopalabhyante vaṁśāṅkuravaccūtaphalavacca; tadyathā---cūtaphale paripakve keśaramāṁsāsthimajjānaḥ pṛthak pṛthag dṛśyante, kālaprakarṣāt; tānyeva taruṇe nopalabhyante, sūkṣmatvāt; teṣāṁ sūkṣmāṇāṁ keśarādīnāṁ kālaḥ pravyaktatāṁ karoti; etenaiva vaṁśāṅkuro+api vyākhyātaḥ/ evaṁ garbhasya tāruṇye sarveṣvaṅgapratyaṅgeṣu satsvapi saukṣmyādanupalabdhiḥ, tānyeva kālaprakarṣāt pravyaktāni bhavanti // 3.3.32 //
+garbhasya khalu saṁbhavataḥ pūrvaṁ śiraḥ saṁbhavatītyāha śaunakaḥ, śiromūlatvāt-[^21]pradhānendriyāṇāṁ; hṛdayamiti kṛtavīryo, buddhermanasaśca sthānatvāt; nābhiriti pārāśaryaḥ, tato hi vardhate deho dehinaḥ; pāṇipādamiti mārkaṇḍeyaḥ, tanmūlatvācceṣṭāyā garbhasya; madhyaśarīramiti subhūtirgautamaḥ, tannibaddhatvāt sarvagātrasaṁbhavasya/ tattu na samyak, sarvāṇyaṅgapratyaṅgāni yugapat saṁbhavantītyāha dhanvantariḥ, garbhasya sūkṣmatvānnopalabhyante vaṁśāṅkuravaccūtaphalavacca; tadyathā---cūtaphale paripakve keśaramāṁsāsthimajjānaḥ pṛthak pṛthag dṛśyante, kālaprakarṣāt; tānyeva taruṇe nopalabhyante, sūkṣmatvāt; teṣāṁ sūkṣmāṇāṁ keśarādīnāṁ kālaḥ pravyaktatāṁ karoti; etenaiva vaṁśāṅkuro+api vyākhyātaḥ/ evaṁ garbhasya tāruṇye sarveṣvaṅgapratyaṅgeṣu satsvapi saukṣmyādanupalabdhiḥ, tānyeva kālaprakarṣāt pravyaktāni bhavanti // 3.3.32 //
 
 tatra garbhasya pitṛjamātṛjarasajātmajasattvajasātmyajāni śarīralakṣaṇāni vyākhyāsyāmaḥ/ garbhasya, keśaśmaśrulomāsthinakhadantasirāsnāyudhamanīretaḥprabhṛtīni sthirāṇi pitṛjāni, māṁsaśoṇitamedomajjahṛnnābhiyakṛtplīhāntragudaprabhṛtīni mṛdūni mātṛjāni, śarīropacayo balaṁ varṇaḥ sthitirhāniśca rasajāni, indriyāṇi jñānaṁ vijñānamāyuḥ sukhaduḥkhādikaṁ cātmajāni, sattvajānyuttaratra vakṣyāmaḥ, vīryamārogyaṁ balavarṇau medhā ca sātmyajāni // 3.3.33 //
 
-tatra yasyā dakṣiṇe stane prāk payodarśanaṁ bhavati dakṣiṇākṣimahattvaṁ ca pūrvaṁ ca dakṣiṇaṁ sakthyutkarṣati vāhulyācca punnāmadheyeṣu dravyeṣu daurhṛdamabhidhyāyati svapneṣu copalabhate padmotpalakumudāmrātakādīni punnāmanyeva prasannamukhavarṇā ca bhavati tāṁ †brūyāt[^22] putramiyaṁ janayiṣyatīti, tadviparyaye kanyāṁ, yasyāḥ pārśvadvayamunnataṁ purastānnirgatamudaraṁ prāgabhihitalakṣaṇaṁ ca tasyā napuṁsakamiti vidyāt, yasyā madhye nimnaṁ droṇībhūtamudaraṁ sā yugmaṁ prasūyata iti // 3.3.34 //
+tatra yasyā dakṣiṇe stane prāk payodarśanaṁ bhavati dakṣiṇākṣimahattvaṁ ca pūrvaṁ ca dakṣiṇaṁ sakthyutkarṣati vāhulyācca punnāmadheyeṣu dravyeṣu daurhṛdamabhidhyāyati svapneṣu copalabhate padmotpalakumudāmrātakādīni punnāmanyeva prasannamukhavarṇā ca bhavati tāṁ [^22]brūyāt putramiyaṁ janayiṣyatīti, tadviparyaye kanyāṁ, yasyāḥ pārśvadvayamunnataṁ purastānnirgatamudaraṁ prāgabhihitalakṣaṇaṁ ca tasyā napuṁsakamiti vidyāt, yasyā madhye nimnaṁ droṇībhūtamudaraṁ sā yugmaṁ prasūyata iti // 3.3.34 //
 
 bhavanti cātra devatābrāhmaṇaparāḥ śaucācārahite ratāḥ// mahāguṇān prasūyante viparītāstu nirguṇān // 3.3.35 //
 
@@ -7750,7 +7750,7 @@ tasya khalvevaṁpravṛttasya †śukraśoṇitasyābhipacyamānasya[†'śukra
 
 yadetat pramāṇaṁ nirdiṣṭaṁ tanmāṁsaleṣvavakāśeṣu, na lalāṭe sūkṣmāṅgulyādiṣu; yato vakṣyatyudareṣu---vrīhimukhenāṅguṣṭhodarapramāṇamavagāḍhaṁ vidhyediti// [†'śarīre ṣaṭ tvacaḥ;-----'(ca.śā.a.7.sū.5)/ 'ṣaṣṭhī tu prāṇadharā' iti āṣṭāṅgasaṁgrahe pāṭhaḥ/ 'tvaco nāma---sarvadehāvaraṇarūpā bhūmiḥ sparśanevdriyasya srotasāñca svedavahānāṁ, romṇāmapi saromakūpānām/ tāḥ sthūladaṣṭyā staradvayavibhaktāḥ---bahistvagbhāgo+antarastvagbhāgaśceti/ tatra bahistvaṅnāmātīva tanvī kṛṣṇagaurādivarṇādhārā vahnisparśena ploṣapiḍakāvyañjanā ca/ antastvaḍnāma sthūlā śarīrābhirakṣaṇī snehādikarṣaṇī ca/ saiva pradhānāyatanaṁ sparśabhūmeḥ svedasrutāñca mārgāṇām'(pratyakṣaśārīra pra. bhā.pṛ+ 5-6)/] // 3.4.4 //
 
-kalāḥ khalvapi sapta †saṁbhavanti[^23] dhātvāśayāntaramaryādāḥ // 3.4.5 //
+kalāḥ khalvapi sapta [^23]saṁbhavanti dhātvāśayāntaramaryādāḥ // 3.4.5 //
 
 †bhavataścātra/[†'bhavanti cātra'iti pā+] yathā hi sāraḥ kāṣṭheṣu chidyamāneṣu dṛśyate// tathā dhāturhi māṁseṣu chidyamāneṣu dṛśyate // 3.4.6 //
 
@@ -7760,9 +7760,9 @@ tāsaṁ prathamā māṁsadhārā nāma; yasyāṁ †māṁse sirāsnāyudhama
 
 bhavati cātra/ yathā bisamṛṇālāni vivardhante samantataḥ// bhūmau paṅkodakasthāni tathā māṁse sirādayaḥ // 3.4.9 //
 
-dvitīyā raktadharā nāma māṁsasyābhyantarataḥ, tasyāṁ śoṇitaṁ viśeṣataśca sirāsu yakṛtplīhnośca †bhavati[^24] // 3.4.10 //
+dvitīyā raktadharā nāma māṁsasyābhyantarataḥ, tasyāṁ śoṇitaṁ viśeṣataśca sirāsu yakṛtplīhnośca [^24]bhavati // 3.4.10 //
 
-bhavati cātra/ vṛkṣādyathābhiprahatāt kṣīriṇaḥ †kṣīramāvahet[^25]// māṁsādevaṁ kṣatāt kṣipraṁ śoṇitaṁ †saṁprasicyate[^26] // 3.4.11 //
+bhavati cātra/ vṛkṣādyathābhiprahatāt kṣīriṇaḥ [^25]kṣīramāvahet// māṁsādevaṁ kṣatāt kṣipraṁ śoṇitaṁ [^26]saṁprasicyate // 3.4.11 //
 
 tṛtīyā medodharā nāma; medo hi sarvabhūtānāmudarasthamaṇvasthiṣu ca, mahatsu ca majjā †bhavati// [†'tadeva ca śirasi kapālapraticchannaṁ mastiṣkākhyaṁ mastuluṅgākhyaṁ ca' ityaṣṭāṅgasaṁgrahe+adhikaḥ pāṭhaḥ/ 'medo nāma---sāndrasarpistulyaḥ snehadhātuḥ śarīrasya/ tasya sthānamudarāntaḥ, tvacāmadhaśca/ vasā tu māṁsāntarānupraviṣṭaḥ snehastasyā medasyanupraveśastulyopādānatvāt/ majjā nāma asthimadhyagataḥ snehaḥ/ sa dvividhaḥ pīto raktaśca/ tatra pīto nalakāsthnāmantaḥ, raktastnitarāsthiṣu, prāntabhāheṣu ca nalakāsthnām/ so+ayaṁ sthūlasvarūpeṇa medaso+abhinno+apikarmavaiśeṣyātpṛthageva dhātuḥ,'(pratyakṣāśārīra pra. bhā.pṛ.10/] // 3.4.12 //
 
@@ -7782,7 +7782,7 @@ bhavati cātra/ aśitaṁ khāditaṁ pītaṁ koṣṭhagataṁ nṛṇām// ta
 
 saptamī śukradharā nāma; yā sarvaprāṇināṁ sarvaśarīravyāpinī // 3.4.20 //
 
-bhavanti cātra/ yathā payasi sarpistu †gūḍhaścekṣau[^27] raso yathā// śarīreṣu tathā śukraṁ nṛṇāṁ vidyādbhiṣagvaraḥ // 3.4.21 //
+bhavanti cātra/ yathā payasi sarpistu [^27]gūḍhaścekṣau raso yathā// śarīreṣu tathā śukraṁ nṛṇāṁ vidyādbhiṣagvaraḥ // 3.4.21 //
 
 dvyaṅgule dakṣiṇe †pārśve bastidvārasya cāpyadhaḥ// mūtrasrotaḥpathāccgukraṁ puruṣasya pravartate// [†'dvyaṅgule dakṣiṇe pārśve bastidvārasya cāpyadhaḥ/ mūtrasrotaḥpathācchukraṁ puruṣasya pravartata' ityatra+advyaṅgule dakṣiṇe vāma' ityeva sādhīyān pāṭhaḥ, anyathā pratyakṣavirodhāt svāktivirodhācca/ kṣuyate hi+aśukravahe dve śukraprādurbhāvāya, dve śukravisargāya ca' iti suśrute eva' (pratyakṣaśārīra, upoddhāta, pṛṣṭha 72)/] // 3.4.22 //
 
@@ -7790,7 +7790,7 @@ kṛtsnadehāśritaṁ śukraṁ prasannamanasastathā// strīṣu vyāyacchata�
 
 gṛhītagarbhāṇāmārtavavahānāṁ srotasāṁ vartmānyavarudhyanta garbheṇa, tasmādgṛhītagarbhāṇāmārtavaṁ na dṛśyate; tatastadadhaḥ pratihatamūrdhvamāgatamaparaṁ copacīyamānamaparāîtyabhidhīyate; śeṣaṁ cordhvataramāgataṁ payodharāvabhipratipadyate, tasmādgarbhiṇyaḥ pīnonnatapayodharā bhavanti // 3.4.24 //
 
-garbhasya yakṛtplīhānau śoṇitajau, śoṇitaphenaprabhabhavaḥ †phupphusaḥ, śoṇitāṁkaṭṭaprabhabhva uṇḍukaḥ // 3.4.25 //[^28]
+garbhasya yakṛtplīhānau śoṇitajau, śoṇitaphenaprabhabhavaḥ [^28]phupphusaḥ, śoṇitāṁkaṭṭaprabhabhva uṇḍukaḥ // 3.4.25 //
 
 asṛjaḥ śleṣmaṇaścāpi yaḥ prasādaḥ paro mataḥ// taṁ pacyamānaṁ pittena vāyuścāpyanudhāvati // 3.4.26 //
 
@@ -7806,7 +7806,7 @@ raktamedaḥprasādādvṛkkau; māṁsāsṛkkalhamedaḥprasādādvṛṣaṇa
 
 bhavati cātra/ puṇḍarīkeṇa sadṛśaṁ hṛdayaṁ syādadhomukham// jāgratastadvikasati svapataśca nimīlati // 3.4.32 //
 
-nidrāṁ tu vaiṣṇavīṁ pāpmānamupadiśanti, sā svabhāvata eva sarvaprāṇino+abhispṛśati/ tatra yadā saṁjñāvahāni srotāṁsi tamobhūyiṣṭhaḥ śleṣmā pratipadyate tadā tāmasī nāma nidrā †bhavatyanavabodhinī[^30], sā pralayakāle; tamobhūyiṣṭhānāmahaḥsu niśāsu ca bhavati, rajobhūyiṣṭhānāmanimittaṁ, sattvabhūyiṣṭhānāmardharātre; kṣīṇaśleṣmanilabahulānāṁ manaḥśarīrābhitāpavatāṁ ca naiva, sā vaikārikī bhavati // 3.4.33 //
+nidrāṁ tu vaiṣṇavīṁ pāpmānamupadiśanti, sā svabhāvata eva sarvaprāṇino+abhispṛśati/ tatra yadā saṁjñāvahāni srotāṁsi tamobhūyiṣṭhaḥ śleṣmā pratipadyate tadā tāmasī nāma nidrā [^30]bhavatyanavabodhinī, sā pralayakāle; tamobhūyiṣṭhānāmahaḥsu niśāsu ca bhavati, rajobhūyiṣṭhānāmanimittaṁ, sattvabhūyiṣṭhānāmardharātre; kṣīṇaśleṣmanilabahulānāṁ manaḥśarīrābhitāpavatāṁ ca naiva, sā vaikārikī bhavati // 3.4.33 //
 
 bhavanti cātra/ hṛdayaṁ cetanāsthānamuktaṁ suśruta! dehinām// tamobhibhūte tasmiṁstu nidrā viśati dehinam // 3.4.34 //
 
@@ -7838,7 +7838,7 @@ nidrātiyoge vamanaṁ †hitaṁ saṁśodhanāni ca// laṅghanaṁ raktamok�
 
 kaphamedoviṣārtānāṁ rātrau jāgaraṇaṁ hitam// divāsvapnaśca tṛṭśūlahikkājīrṇātisāriṇām // 3.4.48 //
 
-indriyārtheṣvasaṁprāptirgauravaṁ jṛmbhaṇaṁ klamaḥ// nidrārtasyeva †yasyehā[^31] tasya tandrāṁ vinirdiśet // 3.4.49 //
+indriyārtheṣvasaṁprāptirgauravaṁ jṛmbhaṇaṁ klamaḥ// nidrārtasyeva [^31]yasyehā tasya tandrāṁ vinirdiśet // 3.4.49 //
 
 pītvaikamanilocchvāsamudveṣṭan vivṛtānanaḥ// yaṁ muñcati sanetrāsraṁ sa jṛmbha iti saṁjñitaḥ // 3.4.50 //
 
@@ -7846,11 +7846,11 @@ yo+anāyāsaḥ śramo dehe pravṛddhaḥ śvāsavarjitaḥ// klamaḥ sa iti v
 
 sukhasparśaprasaṅgitvaṁ duḥkhadveṣaṇalolatā// śaktasya cāpyanutsāhaḥ karmasvālasyamucyate // 3.4.52 //
 
-utkliśyānnaṁ na nirgacchet †prasekaṣṭhīvaneritam// hṛdayaṁ pīḍyate cāsya tamutkleśaṁ vinirdiśet // 3.4.53 //[^32]
+utkliśyānnaṁ na nirgacchet [^32]prasekaṣṭhīvaneritam// hṛdayaṁ pīḍyate cāsya tamutkleśaṁ vinirdiśet // 3.4.53 //
 
 vaktre madhuratā tandrā hṛdayodveṣṭanaṁ bhramaḥ// na cānnamabhikāṅkṣeta glāniṁ tasya vinirdiśet // 3.4.54 //
 
-ārdracarbhāvanaddhaṁ vā(hi)yo †gātramabhimanyate// tathā guru śiro+atyarthaṁ gauravaṁ tadvinirdiśet // 3.4.55 //[^33]
+ārdracarbhāvanaddhaṁ vā(hi)yo [^33]gātramabhimanyate// tathā guru śiro+atyarthaṁ gauravaṁ tadvinirdiśet // 3.4.55 //
 
 mūrcchā pittatamaḥprāyā, rajaḥpittānilādbhramaḥ// tamovātakaphāttandrā, nidrā śleṣmatamobhavā // 3.4.56 //
 
@@ -7860,7 +7860,7 @@ bhavanti cātra/ tasyāntareṇa nābhestu jyotiḥsthānaṁ dhruvaṁ smṛtam
 
 ūṣmaṇā sahitaścāpi dārayatyasya mārutaḥ// ūrdhvaṁ tiryagadhastācca srotāṁsyapi yathā tathā // 3.4.59 //
 
-dṛṣṭiśca romakūpāśca na vardhante †kadācana[^34]// dhruvāṇyetāni martyānāmiti dhanvantarermatam // 3.4.60 //
+dṛṣṭiśca romakūpāśca na vardhante [^34]kadācana// dhruvāṇyetāni martyānāmiti dhanvantarermatam // 3.4.60 //
 
 śarīre kṣīyamāṇe+api vardhete dvāvimau sadā// svabhāvaṁ prakṛtiṁ kṛtvā nakhakeśāviti sthitiḥ // 3.4.61 //
 
@@ -7870,9 +7870,9 @@ sapta prakṛtayo bhavanti---doṣaiḥ pṛthak, dviśaḥ, samastaiśca // 3.4
 
 tatra yaḥ prajāgarūkaḥ śītadveṣī durbhagaḥ steno matsaryanāryo gāndharvacittaḥ sphuṭitakaracaraṇo+†alparūkṣaśmaśrunakhakeśaḥ[†'atirūkṣaśmaśrunakhakeśaḥ'iti pā+] †krāthī[^35] dantanakhakhādī ca bhavati // 3.4.64 //
 
-adhṛtiradṛḍhasauhṛdaḥ kṛtaghnaḥ kṛśaparuṣo dhamanītataḥ pralāpī// drutagatiraṭano+anavasthitātmā †viyati ca gacchati saṁbhrameṇa suptaḥ // 3.4.65 //[^36]
+adhṛtiradṛḍhasauhṛdaḥ kṛtaghnaḥ kṛśaparuṣo dhamanītataḥ pralāpī// drutagatiraṭano+anavasthitātmā [^36]viyati ca gacchati saṁbhrameṇa suptaḥ // 3.4.65 //
 
-avyavasthitamatiścaladṛṣṭirmandaratnadhanasaṁcayamitraḥ// kiṁcideva vilapatyanibaddhaṁ †mārutaprakṛtireṣa manuṣyaḥ // 3.4.66 //[^37]
+avyavasthitamatiścaladṛṣṭirmandaratnadhanasaṁcayamitraḥ// kiṁcideva vilapatyanibaddhaṁ [^37]mārutaprakṛtireṣa manuṣyaḥ // 3.4.66 //
 
 vātikāścājagomāyuśaśākhūṣṭraśunāṁ tathā// gṛghrakākakharādīnāmanūkaiḥ kīrtitā narāḥ // 3.4.67 //
 
@@ -7896,7 +7896,7 @@ brahmarudrendravaruṇaiḥ siṁhāśvagajagovṛṣaiḥ// tārkṣyahaṁsasa
 
 dvayorvā tisṛṇāṁ vā+api prakṛtīnāṁ tu lakṣaṇaiḥ// jñātvā saṁsargajā vaidyaḥ prakṛtīrabhinirdiśet // 3.4.77 //
 
-prakopo vā+anyabhāvo †vā kṣayo vā nopajāyate// prakṛtīnāṁ svabhāvena jāyate tu gatāyuṣaḥ // 3.4.78 //[^38]
+prakopo vā+anyabhāvo [^38]vā kṣayo vā nopajāyate// prakṛtīnāṁ svabhāvena jāyate tu gatāyuṣaḥ // 3.4.78 //
 
 viṣajāto yathā kīṭo na viṣeṇa vipadyate// tadvatprakṛtayo martyaṁ śaknuvanti na bādhitum // 3.4.79 //
 
@@ -7912,7 +7912,7 @@ madhyasthatā sahiṣṇutvamarthasyāgamasaṁcayau// mahāprasavaśaktitvaṁ 
 
 gandhamālyapriyatvaṁ ca nṛtyavāditrakāmitā// vihāraśīlatā caiva gāndharvaṁ kāyalakṣaṇam // 3.4.85 //
 
-prāptakārī dṛḍhotthāno nirbhayaḥ smṛtimān śuciḥ// rāgamohamadaddeṣairvarjito †yāmyasattvavān // 3.4.86 //[^39]
+prāptakārī dṛḍhotthāno nirbhayaḥ smṛtimān śuciḥ// rāgamohamadaddeṣairvarjito [^39]yāmyasattvavān // 3.4.86 //
 
 /japavratabrahmacaryahomādhyayanasevinam// jñānavijñānasaṁpannamṛṣisattvaṁ naraṁ viduḥ // 3.4.87 //
 
@@ -7924,7 +7924,7 @@ vihārācāracapalaṁ sarpasattvaṁ vidurnaram// †pravṛddhakāmasevī cāp
 
 amarṣaṇo+anavasthāyī śākunaṁ kāyalakṣaṇam// ekāntagrāhitā raudramasūyā dharmabāhyatā // 3.4.91 //
 
-†bhṛśamātmastavaścāpi rākṣasaṁ kāyalakṣaṇam// ucchiṣṭāhāratā taikṣṇyaṁ sāhasapriyatā tathā // 3.4.92 //[^40]
+[^40]bhṛśamātmastavaścāpi rākṣasaṁ kāyalakṣaṇam// ucchiṣṭāhāratā taikṣṇyaṁ sāhasapriyatā tathā // 3.4.92 //
 
 strīlolupatvaṁ nairlajjyaṁ paiśācaṁ kāyalakṣaṇam// asaṁvibhāgamalasaṁ duḥkhaśīlamasūyakam // 3.4.93 //
 
@@ -7948,11 +7948,11 @@ athātaḥ śarīrasaṁkhyāvyākaraṇaṁ śārīraṁ vyākhyāsyāmaḥ // 
 
 yathovāca bhagavān dhanvantariḥ // 3.5.2 //
 
-śukraśoṇitaṁ garbhāśayasthamātmaprakṛtivikārasaṁmūrcchitaṁ+agarbha'ityucyate/ taṁ cetanāvasthitaṁ vāyurvibhajati, teja enaṁ pacati, āpaḥ kledayanti, pṛthivīsaṁhanti, ākāśaṁ vivardhayati; evaṁ vivardhitaḥ sa yadā †hastapādajihvāghrāṇakarṇanitambādibhiraṅgairupetastadā+aśarīraṁ'iti saṁjñāṁ labhate/[^41] tacca ṣaḍaṅgaṁ---śākhāścatasro, madhyaṁ pañcamaṁ, ṣaṣṭhaṁ śira iti // 3.5.3 //
+śukraśoṇitaṁ garbhāśayasthamātmaprakṛtivikārasaṁmūrcchitaṁ+agarbha'ityucyate/ taṁ cetanāvasthitaṁ vāyurvibhajati, teja enaṁ pacati, āpaḥ kledayanti, pṛthivīsaṁhanti, ākāśaṁ vivardhayati; evaṁ vivardhitaḥ sa yadā [^41]hastapādajihvāghrāṇakarṇanitambādibhiraṅgairupetastadā+aśarīraṁ'iti saṁjñāṁ labhate/ tacca ṣaḍaṅgaṁ---śākhāścatasro, madhyaṁ pañcamaṁ, ṣaṣṭhaṁ śira iti // 3.5.3 //
 
 ataḥ paraṁ pratyaṅgāni vakṣyante---mastakodarapṛṣṭhanābhilalāṭanāsācibukabastigrīvā ityetā ekaikāḥ, karṇanetrabhrūśaṅkhāṁsagaṇḍakakṣastanavṛṣaṇapārśvasphigjānubāhūruprabhṛtayo dve dve, viṁśatiraṅgulayaḥ, srotāṁsi †vakṣyamāṇāni[†'vakṣyante'iti pā+], eṣa pratyaṅgavibhāga uktaḥ // 3.5.4 //
 
-tasya punaḥ †saṁkhyānaṁ[^42]---tvacaḥ kalā dhātavo malā doṣā yakṛtplīhānau phupphusa uṇḍuko hṛdayamāśayā antrāṇi vṛkkau srotāṁsi kaṇḍarā jālāni kūrcā rajjavaḥ sevanyaḥ saṅghātāḥ sīmantā asthīni sandhayaḥ snāyavaḥ peśyo marmāṇi sairā dhamanyo †yogavahāni[^43] srotāṁsi ca // 3.5.5 //
+tasya punaḥ [^42]saṁkhyānaṁ---tvacaḥ kalā dhātavo malā doṣā yakṛtplīhānau phupphusa uṇḍuko hṛdayamāśayā antrāṇi vṛkkau srotāṁsi kaṇḍarā jālāni kūrcā rajjavaḥ sevanyaḥ saṅghātāḥ sīmantā asthīni sandhayaḥ snāyavaḥ peśyo marmāṇi sairā dhamanyo [^43]yogavahāni srotāṁsi ca // 3.5.5 //
 
 tvacaḥ sapta, kalāḥ sapta, āśayāḥ sapta, dhātavaḥ sapta, sapta sirāśatāni, pañca peśīśatāni, nava snāyuśatāni, trīṇyasthiśatāni, dve daśottare saṁdhiśate, saptottaraṁ marmaśataṁ, caturviṁśatirdhamanyaḥ, trayo doṣāḥ, trayo malāḥ, nava srotāṁsi,(††ṣoḍaśa kaṇḍarāḥ, ṣoḍaśa jālāni, ṣaṭ kūrcāḥ, catasro rajjavaḥ, sapta sevanyaḥ, caturdaśa saṅghātāḥ, caturdaśa sīmantāḥ, dvāviṁśatiryogavahāni srotāṁsi, †dvikānyantrāṇi[†dvikānyantrāṇīti sūkṣmasthūlabhedena/]) ceti samāsaḥ//[††ayaṁ pāṭho hastalikhitapustake nopalabhyate/ hārāṇacandrapaṭhitatvādasmābhiḥ paṭhitaḥ/] // 3.5.6 //
 
@@ -7972,13 +7972,13 @@ māṁsasirāsnāyvasthijālāni pratyekaṁ catvāri catvāri, tāni maṇiband
 
 mahatyo māṁsarajjavaścatasraḥ---pṛṣṭhavaṁśamubhayataḥ peśīnibandhanārthaṁ dve bāhye, ābhyantare ca dve // 3.5.14 //
 
-sapta †sevanyaḥ[^45]; sirasi vibhaktāḥ pañca, jihvāśephasorekaikā; tāḥ parihartavyāḥ śastreṇa // 3.5.15 //
+sapta [^45]sevanyaḥ; sirasi vibhaktāḥ pañca, jihvāśephasorekaikā; tāḥ parihartavyāḥ śastreṇa // 3.5.15 //
 
 caturdaśāsthnāṁ saṁghātāḥ; teṣāṁ trayo gulphajānuvaṅkṣaṇeṣu, etenetarasakthi bāhū ca vyākhyātau, trikaśirasorekaikaḥ // 3.5.16 //
 
 ††caturdaśaiva sīmantāḥ; te cāsthisaṅghātavadgaṇanīyāḥ, yatastairyuktā asthisaṁghātāḥ; †ye hyuktāḥ saṁghātāste khalvaṣṭādaśaikeṣām//[††vāgbhaṭastu "gulphajānuvaṁkṣaṇamaṇibandhakūrparakskṣāsu ekaikaḥ, trike ekaḥ, pañca śirasi" ityaṣṭādaśa sīmantānāḥ; saṁghātāṁstu caturdaśaiva//] [^46] // 3.5.17 //
 
-trīṇi †saṣaṣṭīnyasthiśatāni[^47] vedavādino bhāṣante; śalyatantre tu trīṇyeva śatāni/ teṣāṁ saviṁśamasthiśataṁ śākhāsu, saptadaśottaraṁ śataṁ śroṇipārśvapṛṣṭhoraḥsu, grīvāṁ pratyūrdhvaṁ triṣaṣṭiḥ, evamasthnāṁ trīṇi śatāni pūryante // 3.5.18 //
+trīṇi [^47]saṣaṣṭīnyasthiśatāni vedavādino bhāṣante; śalyatantre tu trīṇyeva śatāni/ teṣāṁ saviṁśamasthiśataṁ śākhāsu, saptadaśottaraṁ śataṁ śroṇipārśvapṛṣṭhoraḥsu, grīvāṁ pratyūrdhvaṁ triṣaṣṭiḥ, evamasthnāṁ trīṇi śatāni pūryante // 3.5.18 //
 
 ekaikasyāṁ tu pādāṅgulyāṁ trīṇi trīṇi tāni pañcadaśa, talakūrcagulphasaṁśritāni daśa, pārṣṇyāmekaṁ, jaṅghāyāṁ dve, jānunyekaṁ, ekamūrāviti, triṁśadevamekasmin sakthni bhavanti, etenetarasakthi bāhū ca vyākhyātau; śroṇyāṁ pañca, teṣāṁ †gudabhaganitambeṣu[^48] catvāri, trikasaṁśritamekaṁ, pārśve †ṣaṭtriṁśadekasmin[†pratipārśva dvādaśa paśukāḥ, dvādaśa sthālakāni, dvādaśa sthālakārbudānīti militvā ṣaṭtriṁśadasthīni jñeyāni/], dvitīye+apyevaṁ, pṛṣṭhe triṁśat, †aṣṭāvurasi[†aṣṭāvurasīti uraḥphalake ṣaṭ, akṣakasaṁjñe dve; iti militvā+aṣṭāvurasyasthīni jñeyāni/], dve †aṁśaphalake[†'dve akṣakasaṁjñe' iti pā+], ††grīvāyāṁ nava, kaṇṭhanāḍyāṁ catvāri, dve hanvoḥ, dantā dvātriṁśat, nāsāyāṁ trīṇi, ekaṁ tāluni, gaṇḍakarṇaśaṅkheṣvekaikaṁ, ṣaṭ śirasīti// [††atra+akaṇṭhanāḍyāṁ trīṇi, ekaṁ hanau, dantā dvātriṁśat, nāsāyāṁ nava, tāluni dve, gaṇḍayordve, śaṅkhayordve, karṇayoḥ ṣaṭ, ṣaṭ śirasi' iti pāṭho rasayogasāgarasyopoddhāte vai. paṁ. hariprapannaśarmaṇā saṁśodhitaḥ/] // 3.5.19 //
 
@@ -8026,7 +8026,7 @@ strīṇāṁ tu viṁśatiradhikā/ daśa tāsāṁ stanayorekaikasmin pañca p
 
 tāsāṁ bahalapelavasthūlāṇupṛthuvṛttahrasvadīrghāsthiramṛduślakṣṇakarkaśabhāvāḥ sandhyasthisirāsnāyupracchādakā yathāpradeśaṁ svabhāvata eva bhavanti // 3.5.40 //
 
-bhavati cātra/ puṁsāṁ peśyaḥ purastādyāḥ proktā †lakṣaṇamuṣkajāḥ[^57]// strīṇāmāvṛtya tiṣṭhanti phalamantargataṁ hi tāḥ // 3.5.41 //
+bhavati cātra/ puṁsāṁ peśyaḥ purastādyāḥ proktā [^57]lakṣaṇamuṣkajāḥ// strīṇāmāvṛtya tiṣṭhanti phalamantargataṁ hi tāḥ // 3.5.41 //
 
 marmasirādhamanīsrotasāmanyatra pravibhāgaḥ // 3.5.42 //
 
@@ -8036,11 +8036,11 @@ yathā rohitamatsyasya mukhaṁ bhavati rūpataḥ// tatsaṁsthānāṁ tathār
 
 ābhugno+abhimukhaḥ śete garbho garbhāśaye striyāḥ// sa yoniṁ śirasā yāti svabhāvāt prasavaṁ prati // 3.5.45 //
 
-tvakparyantasya dehasya yo+ayamaṅgaviniścayaḥ// śalyajñānādṛte †naiśa[^58] varṇyate+aṅgeṣu keṣucit // 3.5.46 //
+tvakparyantasya dehasya yo+ayamaṅgaviniścayaḥ// śalyajñānādṛte [^58]naiśa varṇyate+aṅgeṣu keṣucit // 3.5.46 //
 
-tasmānniḥsaṁśayaṁ †jñānaṁ[^59] hartrā śalyasya vāñchatā// śodhayitvā mṛtaṁ †samyagdraṣṭavyayo+aṅgaviniścayaḥ[^60] // 3.5.47 //
+tasmānniḥsaṁśayaṁ [^59]jñānaṁ hartrā śalyasya vāñchatā// śodhayitvā mṛtaṁ [^60]samyagdraṣṭavyayo+aṅgaviniścayaḥ // 3.5.47 //
 
-pratyakṣato hi yaddṛṣṭaṁ śāstradṛṣṭaṁ ca yadbhavet// †samāsatastadubhayaṁ[^61] bhūyo jñānavivardhanam // 3.5.48 //
+pratyakṣato hi yaddṛṣṭaṁ śāstradṛṣṭaṁ ca yadbhavet// [^61]samāsatastadubhayaṁ bhūyo jñānavivardhanam // 3.5.48 //
 
 tasmāt samastagātramaviṣopahatamadīrghavyādhipīḍitamavarṣaśatikaṁ niḥsṛṣṭāntrapurīṣaṁ puruṣamavahantyāmāpagāyāṁ nibaddhaṁ pañjarasthaṁ †muñjavalkalakuśaśaṇādīnāmanyatamenāveṣṭitāṅgapratyaṅgamaprakāśe[†'+balvaja+'iti pā+] deśe kothayet, samyakprakuthitaṁ coddhṛtya tato dehaṁ saptarātrāduśīrabālaveṇuvalkalakūrcānāmanyatamena śanaiḥ śanairavagharṣayaṁstvagādīn sarvāneva bāhyābhyantarānaṅgapratyaṅgaviśeṣān yathoktān lakṣayeccakṣuṣā // 3.5.49 //
 
@@ -8065,13 +8065,13 @@ tatraikādaśa māṁsamarmāṇi, ekacatvāriṁśatsirāmarmāṇi, saptaviṁ
 
 teṣāmekādaśaikasmin sakthni bhavanti, etenetarasakthi bāhū ca vyākhyātau, udarorasordvādaśa, caturdaśa pṛṣṭhe, grīvāṁ pratyūrdhvaṁ saptatriṁśat // 3.6.5 //
 
-tatra sakthimarmāṇi kṣipratalahṛdayakūrcakūrcaśirogulphendrabastijānvāṇyūrvīlohitākṣāṇi viṭapaṁ ceti, etenetaratsakthi vyākhyātam/ udarorasostu gudabastinābhihṛdayastanamūla-†stanarohitāpalāpānyapastambhau ceti[^62]/ pṛṣṭhamarmāṇi tu kaṭīkataruṇakukundaranitambapārśvasandhibṛhatyaṁsaphalakānyaṁsau ceti/ bāhumarmāṇi tu kṣipratalahṛdayakūrcakūrcaśiromaṇibandhendrabastikūrparāṇyūrvīlohitākṣaṇi kakṣadharaṁ ceti; etenetaro bāhurvyākhyātaḥ/ jatruṇa ūrdhvaṁ (marmāṇi) catasro dhamanyo+aṣṭau mātṛkā dve kṛkāṭike dve vidhure dve phaṇe dvāvapāṅgau dvāvāvartau dvāvutkṣepau dvau śaṅkhāvekā sthapanī pañca sīmantāścatvāri śṛṅgāṭakānyeko+adhipatiriti // 3.6.6 //
+tatra sakthimarmāṇi kṣipratalahṛdayakūrcakūrcaśirogulphendrabastijānvāṇyūrvīlohitākṣāṇi viṭapaṁ ceti, etenetaratsakthi vyākhyātam/ udarorasostu gudabastinābhihṛdayastanamūla-[^62]stanarohitāpalāpānyapastambhau ceti/ pṛṣṭhamarmāṇi tu kaṭīkataruṇakukundaranitambapārśvasandhibṛhatyaṁsaphalakānyaṁsau ceti/ bāhumarmāṇi tu kṣipratalahṛdayakūrcakūrcaśiromaṇibandhendrabastikūrparāṇyūrvīlohitākṣaṇi kakṣadharaṁ ceti; etenetaro bāhurvyākhyātaḥ/ jatruṇa ūrdhvaṁ (marmāṇi) catasro dhamanyo+aṣṭau mātṛkā dve kṛkāṭike dve vidhure dve phaṇe dvāvapāṅgau dvāvāvartau dvāvutkṣepau dvau śaṅkhāvekā sthapanī pañca sīmantāścatvāri śṛṅgāṭakānyeko+adhipatiriti // 3.6.6 //
 
 tatra talahṛdayendrabastigudastanarohitāni māṁsamarmāṇi, nīladhamanīmātṛkāśṛṅgāṭakāpāṅgasthapanīphaṇastanamūlāpalāpāpastambhahṛdayanābhipārśvasandhibṛhatīlohitākṣorvyaḥ sirāmarmāṇi, ††āṇīviṭapakakṣadharakūrcakūrcaśirobastikṣiprāṁsavidhurotkṣepāḥ snāyumarmāṇi, kaṭīkataruṇanitambāṁsaphalakaśaṅkhāstvasthimarmāṇi, jānukūrparasīmantādhipatigulphamaṇibandhakukundarānartakṛkāṭikāśceti sandhimarmāṇi// [††'ime sirāmarmaṇī,'grīvāyāṁ ṣoḍaśa avyadhyāḥ' ityatra ḍalhaṇenaiva vidhurayoḥ ṣoḍaśasaṁkhyāyāmeva parigaṇanaṁ kṛtaṁ, snāyumarmasu gaṇanaṁ tu pratisaṁskartṛdoṣakūṣitaṁ pratibhāti'(rasayogasāgara,upoddhāta, pṛ+ 156)/] // 3.6.7 //
 
 tānyetāni pañcavikalpāni marmāṇi bhavanti/ tadyathā---sadyaḥprāṇaharāṇi, kālāntaraprāṇaharāṇi, viśalyaghnāni, vaikalyakarāṇi, rujākarāṇīti/ tatra sadyaḥprāṇaharāṇyekonaviṁśatiḥ, kālāntaraprāṇaharāṇi trayastriṁśat, trīṇi viśalyaghnāni, catuścatvāriṁśadvaikalyakarāṇi, aṣṭau rujākarāṇīti // 3.6.8 //
 
-bhavanti cātra/ śṛṅgāṭakānyadhipatiḥ śaṅkhau kaṇṭhasirā gudam// hṛdayaṁ bastinābhī ca ghnanti †sadyo[^63] hatāni tu // 3.6.9 //
+bhavanti cātra/ śṛṅgāṭakānyadhipatiḥ śaṅkhau kaṇṭhasirā gudam// hṛdayaṁ bastinābhī ca ghnanti [^63]sadyo hatāni tu // 3.6.9 //
 
 vakṣomarmāṇi sīmantatalakṣiprendrabastayaḥ// kaṭīkataruṇe sandhī †pārśvajau[†'pārśvagau'iti+apārśvayoḥ'iti ca pā+] bṛhatī ca yā // 3.6.10 //
 
@@ -8087,9 +8087,9 @@ marmāṇi nāma māṁsasirāsnāyvasthisandhisannipātāḥ; teṣu svabhāvat
 
 tatra sadyaḥprāṇaharāṇyāgneyāni, agniguṇeṣvāśu kṣīṇeṣu kṣapayanti; kālāntaraprāṇaharāṇi saumyāgneyāni, agniguṇeṣvāśu kṣīṇeṣu krameṇa ca somaguṇeṣu kālāntareṇa kṣapayanti; viśalyaprāṇaharāṇi vāyvyāni, śalyamukhāvaruddho yāvadantarvāyustiṣṭhati tāvajjīvati, uddhṛtamātre tu śalye marmasthānāśrito vāyurniṣkrāmati, tasmāt saśalyo jīvatyuddhṛtaśalyo mriyate (†pākātpatitaśalyo vā jīvati)[†ayaṁ pāṭhaḥ keṣucitpustakeṣu nopalabhayate]; vaikalyakarāṇi saumyāni, somo hi sthiratvācchaityācca trāṇāvalambanaṁ karoti; rujākarāṇyagnivāyuguṇabhūyiṣṭhāni, †viśeṣataśca[^64] tau rujākarau, pāñcabhautikīṁ ca rujāmāhureke // 3.6.16 //
 
-kecidāhurmāṁsādīnāṁ pañcānāmapi samastānāṁ †vivṛddhānāṁ[^65] ca samavāyāt sadyaḥprāṇaharāṇi, ekahīnānāmalpānāṁ †vā[^66] kālāntaraprāṇaharāṇi, dvihīnānāṁ †viśalyaprāṇaharāṇi[^67], trihīnānāṁ vaikalyakarāṇi, ekasminneva rujākarāṇīti/ naivaṁ, †yato+asthimarmasvapyabhihateṣu[^68] śoṇitāamanaṁ bhavati // 3.6.17 //
+kecidāhurmāṁsādīnāṁ pañcānāmapi samastānāṁ [^65]vivṛddhānāṁ ca samavāyāt sadyaḥprāṇaharāṇi, ekahīnānāmalpānāṁ [^66]vā kālāntaraprāṇaharāṇi, dvihīnānāṁ [^67]viśalyaprāṇaharāṇi, trihīnānāṁ vaikalyakarāṇi, ekasminneva rujākarāṇīti/ naivaṁ, [^68]yato+asthimarmasvapyabhihateṣu śoṇitāamanaṁ bhavati // 3.6.17 //
 
-bhavanti cātra/ caturvidhā yāstu sirāḥ śarīre prāyeṇa tā marmasu sanniviṣṭāḥ// snāyvasthimāṁsāni tathaiva sandhīn santarpya dehaṁ †pratipālayanti[^69] // 3.6.18 //
+bhavanti cātra/ caturvidhā yāstu sirāḥ śarīre prāyeṇa tā marmasu sanniviṣṭāḥ// snāyvasthimāṁsāni tathaiva sandhīn santarpya dehaṁ [^69]pratipālayanti // 3.6.18 //
 
 tataḥ kṣte marmaṇi tāḥ pravṛddhaḥ samantato vāyurabhistṛṇoti//vivardhamānastu sa mātariśvā rujaḥ sutīvrāḥ pratanoti kāye // 3.6.19 //
 
@@ -8109,7 +8109,7 @@ ata ūrdhvamudarorasor-†marmāṇyanuvyākhyāsyāmaḥ[†'marmasdhānānyanu
 
 [††stanamūlalakṣaṇe+astanayorūrdhvaṁ'iti / stanarohitalakṣaṇe ca+astanacūcukayoradhastāt'iti ca rasayogasāgarasyopoddhāte(pṛ.158) ca saṁśodhitaḥ pāṭhaḥ/ viśeṣavivaraṇaṁ tu tatraiva draṣṭavyam/] // 3.6.25 //
 
-ata ūrdhvaṁ pṛṣṭhamarmāṇi †vyākhyāsyāmaḥ[^74]---tatra pṛṣṭhavaṁśamubhayataḥ pratiśroṇikāṇḍamasthinī kaṭīkataruṇe †nāma[^75] marmāṇī, tatra śoṇitakṣayāt pāṇḍurvivarṇo †hīnarūpaśca[^76] mriyate, pārśvajaghanabahirbhāge pṛṣṭhavaṁśamubhayato (nātinimne) kukundare nāma †marmāṇi[^77], tatra sparśājñānamadhḥkāye ceṣṭopaghātaśca; śroṇīkāṇḍayoruparyāśayācchādanau pārśvāntarapratibaddhau nitambau nāma, tatrādhaḥkāyaśoṣo daurbalyācca maraṇaṁ; adhaḥpārśvāntarapratibaddhau jaghanapārśvamadhyayostiryagūrdhvaṁ ca jaghanāt pārśvasandhī nāma, tatra lohitapūrṇakoṣṭhatayā mriyate; stanamūlādṛjūbhayateḥ pṛṣṭhavaṁśasya †bṛhatyau[^78] nāma, tatra śoṇitātipravṛttinimittairupadravairmriyate; pṛṣṭhopari pṛṣṭhavaṁśamubhayatastrikasaṁbaddhe aṁsaphalake nāma, tatra bāhvoḥ †svāpaśoṣau[^79]; bāhumūrdhagrīvāmadhye+asapīṭhasakandhanibandhanāvaṁsau nāma, tatra stabdhabāhutā; evametāni caturdaśa pṛṣṭhamarmāṇi vyākhyātāni // 3.6.26 //
+ata ūrdhvaṁ pṛṣṭhamarmāṇi [^74]vyākhyāsyāmaḥ---tatra pṛṣṭhavaṁśamubhayataḥ pratiśroṇikāṇḍamasthinī kaṭīkataruṇe [^75]nāma marmāṇī, tatra śoṇitakṣayāt pāṇḍurvivarṇo [^76]hīnarūpaśca mriyate, pārśvajaghanabahirbhāge pṛṣṭhavaṁśamubhayato (nātinimne) kukundare nāma [^77]marmāṇi, tatra sparśājñānamadhḥkāye ceṣṭopaghātaśca; śroṇīkāṇḍayoruparyāśayācchādanau pārśvāntarapratibaddhau nitambau nāma, tatrādhaḥkāyaśoṣo daurbalyācca maraṇaṁ; adhaḥpārśvāntarapratibaddhau jaghanapārśvamadhyayostiryagūrdhvaṁ ca jaghanāt pārśvasandhī nāma, tatra lohitapūrṇakoṣṭhatayā mriyate; stanamūlādṛjūbhayateḥ pṛṣṭhavaṁśasya [^78]bṛhatyau nāma, tatra śoṇitātipravṛttinimittairupadravairmriyate; pṛṣṭhopari pṛṣṭhavaṁśamubhayatastrikasaṁbaddhe aṁsaphalake nāma, tatra bāhvoḥ [^79]svāpaśoṣau; bāhumūrdhagrīvāmadhye+asapīṭhasakandhanibandhanāvaṁsau nāma, tatra stabdhabāhutā; evametāni caturdaśa pṛṣṭhamarmāṇi vyākhyātāni // 3.6.26 //
 
 ata ūrdhvamūrdhvajatrugatāni vyākhyāsyāmaḥ---tatra kaṇṭhanāḍīmubhayataścatasro dhamanyo dve nīle dve ca manye †vyatyāsena[^80], tatra mūkatā svaravaikṛtamarasagrāhitā ca; grīvāyāmubhayataś-†catasraḥ[^81] sirā mātṛkāḥ, tatra sadyomaraṇaṁ; śirogrīvayoḥ sandhāne kṛkāṭike nāma, tatra calamūrdhatā; karṇapṛṣṭhato+adhaḥsaṁśrite vidhure nāma, tatra bādhiryaṁ; ghrāṇamārgamubhayataḥ srotomārgapratibaddhe abhyantarataḥ phaṇe nāma, tatra gandhājñānaṁ; bhrūpucchāntayoradho+akṣṇorbāhyato+apāṅgau nāma, tatrāndhyaṁ dṛṣṭyupaghāto vā; bhruvorupari nimnayorāvartau nāma, tatrāpyāndhyaṁ dṛṣṭyupaghāto vā; bhruvoḥ †pucchāntayorupari[†'bhruvorantopari'iti pā+] karṇalalāṭayormadhye śaṅkhau nāma, tatra sadyomaraṇaṁ; śaṅkhayorupari keśānta utkṣepau nāma, tatra saśalyo jīvati pākāt patitaśalyo vā noddhṛtaśalyaḥ; bhruvormadhye sthapanī nāma, tatrotkṣepavat; pañca sandhayaḥ śirasi vibhaktāḥ sīmantā nāma, tatronmādabhayacittamāśairmaraṇaṁ; ghrāṇaśrotrākṣijihvāsantarpaṇīnāṁ sirāṇāṁ madhye sirāsannipātaḥ †śṛṅgāṭakāni[^82], tāni catvāri marmāṇi, tatrāpi sadyo maraṇaṁ; mastakābhyantarata upariṣṭāt sirāsavdhisannipāto romāvarto+adhipatiḥ, tatrāpi sadya †eva[^83] / evametāni saptatriṁśadūrdhvajatrugatāni marmāṇi vyākhyātāni // 3.6.27 //
 
@@ -8127,7 +8127,7 @@ tasmāttayorabhihatasya tu pāṇipādaṁ chettavyamāśu maṇibandhanagulphad
 
 jīvanti tatra yadi vaidyaguṇena kecitte prāpnuvanti vikalatvamasaṁśayaṁ hi// saṁbhinnajarjaritakoṣṭhaśiraḥkapālā jīvanti śastravi(ni)hataiśca śarīradeśaiḥ // 3.6.34 //
 
-chinnaiśca sakthibhujapādakarair-†aśeṣairyeṣāṁ[^84] na †marmapatitā[^85] vividhāḥ prahārāḥ// somamārutatejāṁsi rajaḥsattvatamāṁsi ca// marmasu prāyaśaḥ puṁsāṁ bhūtātmā cāvatiṣṭhate // 3.6.35 //
+chinnaiśca sakthibhujapādakarair-[^84]aśeṣairyeṣāṁ na [^85]marmapatitā vividhāḥ prahārāḥ// somamārutatejāṁsi rajaḥsattvatamāṁsi ca// marmasu prāyaśaḥ puṁsāṁ bhūtātmā cāvatiṣṭhate // 3.6.35 //
 
 marmasvabhihatāstasmānna jīvanti śarīriṇaḥ// indriyārtheṣvasaṁprāptirmanobuddhiviparyayaḥ // 3.6.36 //
 
@@ -8149,7 +8149,7 @@ marmāṇyadhiṣṭhāya hi ye vikārā mūrcchanti kāye vividhā narāṇām/
 
 ### saptamo+adhyāyaḥ/
 
-athātaḥ †sirāvarṇavibhaktiṁ[^86] nāma śārīraṁ vyākhyāsyāmaḥ // 3.7.1 //
+athātaḥ [^86]sirāvarṇavibhaktiṁ nāma śārīraṁ vyākhyāsyāmaḥ // 3.7.1 //
 
 yathovāca bhagavān dhanvantariḥ // 3.7.2 //
 
@@ -8161,7 +8161,7 @@ nābhisthāḥ prāṇināṁ prāṇāḥ prāṇānnābhirvyupāśritā// sir�
 
 tāsāṁ mūlasirāścatvāriṁśat; tāsāṁ vātavāhinyo daśa, pittavāhinyo daśa, kaphavāhinyo daśa, daśa raktavāhinyaḥ/ tāsāṁ tu vātavāhinīnāṁ vātasthānagatānāṁ pañcasaptatiśataṁ bhavati, tāvatya eva pittavāhinyaḥ pittasthāne, kaphavāhinyaśca kaphasthāne, raktavāhinyaśca yakṛtplīhnoḥ, evametāni sapta sirāśatāni // 3.7.6 //
 
-tatra vātavāhinyaḥ sirā ekasmin sakthni pañcaviṁśatiḥ, etenetarasakthi bāhū ca vyākhyātau/ viśeṣatastu koṣṭhe caturstriṁśat; tāsāṁ gudameḍhrāśritāḥ śroṇyāmaṣṭau, dve dve pārśvayoḥ, ṣaṭ pṛṣṭhe, tāvatya eva codare, daśa vakṣasi/ ekacatvāriṁśajjatruṇa ūrdhvaṁ, tāsāṁ caturdaśa grīvāyāṁ, karṇayoścatasraḥ, nava jihvāyāṁ, ṣaṭ nāsikāyāṁ, aṣṭau netrayoḥ, evametat pañcasaptatiśataṁ †vātavahānāṁ[^87] sirāṇāṁ vyākhyātaṁ bhavati/ eṣa eva vibhāgaḥ śeṣāṇāmapi/ viśeṣatastu pittavāhinyo netrayordaśa, karṇayordve; evaṁ raktavāhāḥ kaphavahāśca/ evametāni sapta sirāśatāni savibhāgāni vyākhyātāni // 3.7.7 //
+tatra vātavāhinyaḥ sirā ekasmin sakthni pañcaviṁśatiḥ, etenetarasakthi bāhū ca vyākhyātau/ viśeṣatastu koṣṭhe caturstriṁśat; tāsāṁ gudameḍhrāśritāḥ śroṇyāmaṣṭau, dve dve pārśvayoḥ, ṣaṭ pṛṣṭhe, tāvatya eva codare, daśa vakṣasi/ ekacatvāriṁśajjatruṇa ūrdhvaṁ, tāsāṁ caturdaśa grīvāyāṁ, karṇayoścatasraḥ, nava jihvāyāṁ, ṣaṭ nāsikāyāṁ, aṣṭau netrayoḥ, evametat pañcasaptatiśataṁ [^87]vātavahānāṁ sirāṇāṁ vyākhyātaṁ bhavati/ eṣa eva vibhāgaḥ śeṣāṇāmapi/ viśeṣatastu pittavāhinyo netrayordaśa, karṇayordve; evaṁ raktavāhāḥ kaphavahāśca/ evametāni sapta sirāśatāni savibhāgāni vyākhyātāni // 3.7.7 //
 
 bhavanti cātra / kriyāṇāmapratīghātamamohaṁ buddhikarmaṇām// karotyanyān guṇāṁścāpi sirāḥ pavanaścaran // 3.7.8 //
 
@@ -8181,7 +8181,7 @@ yadā tu kupitaṁ raktaṁ sevate svavahāḥ sirāḥ// tadā+asya vividhā ro
 
 na hi vātaṁ sirāḥ kāścinna pittaṁ kevalaṁ tathā// śleṣmāṇāṁ vā vahantyetā ataḥ sarvavahāḥ smṛtāḥ // 3.7.16 //
 
-praduṣṭānāṁ hi †doṣāṇāṁ[^88] mūrcchitānāṁ pradhāvatām// dhruvamunmāragagamanamataḥ sarvavahāḥ smṛtāḥ // 3.7.17 //
+praduṣṭānāṁ hi [^88]doṣāṇāṁ mūrcchitānāṁ pradhāvatām// dhruvamunmāragagamanamataḥ sarvavahāḥ smṛtāḥ // 3.7.17 //
 
 tatrāruṇā vātavahāḥ pūryante vāyunā sirāḥ// pittāduṣṇāśca nīlāśca, śītā gauryaḥ sthirāḥ kaphāt// asṛgvahāstu rohiṇyaḥ sirā nātyuṣṇaśītalāḥ // 3.7.18 //
 
@@ -8191,9 +8191,9 @@ sirāśatāni catvāri vidyācchākhāsu buddhimān// ṣaṭtriṁśacca śata�
 
 śākhāsu ṣoḍaśa sirāḥ koṣṭhe dvātriṁśadeva tu// pañcāśajjatruṇaścordhvamavyadhyāḥ parikīrtitāḥ // 3.7.21 //
 
-tatra sirāśatamekasmin sakthni bhavati; tāsāṁ jāladharā tvekā, tisraścābhyantarāḥ---tatrorvīsaṁjñe dve, †lohitākṣasaṁjñā[^89] caikā, etāstvavyadhyāḥ; etenetarasakthi bāhū ca vyākhyātau; evamaśastrakṛtyāḥ ṣoḍaśa śākhāsu/ dvātriṁśacchroṇyāṁ, tāsāmaṣṭāvaśastrakṛtyāḥ---dve dve viṭapayoḥ, kaṭīkataruṇayośca; aṣṭāvaṣṭāvekaikasmin pārśve, tāsāmekaikāmūrdhvagāṁ pariharet, pārśvasandhigate ca dve; catasro viṁśatiśca †pṛṣṭhe[^90] pṛṣṭhavaṁśamubhayataḥ, tāsāmūrdhvagāminyau dve dve pariharedbṛhatīsire; tāvatya evodare, tāsāṁ meḍhopari romarājīmubhayato dve dve pariharet; catvāriṁśadvakṣasi, tāsāṁ caturdaśāśastrakṛtyāḥ---hṛdaye dve, dve dve stanamūle, stanarohitāpalāpastambheṣūbhayato+aṣṭau; evaṁ dvātriṁśadaśastrakṛtyāḥ pṛṣṭhodaroraḥsu bhavanti/
+tatra sirāśatamekasmin sakthni bhavati; tāsāṁ jāladharā tvekā, tisraścābhyantarāḥ---tatrorvīsaṁjñe dve, [^89]lohitākṣasaṁjñā caikā, etāstvavyadhyāḥ; etenetarasakthi bāhū ca vyākhyātau; evamaśastrakṛtyāḥ ṣoḍaśa śākhāsu/ dvātriṁśacchroṇyāṁ, tāsāmaṣṭāvaśastrakṛtyāḥ---dve dve viṭapayoḥ, kaṭīkataruṇayośca; aṣṭāvaṣṭāvekaikasmin pārśve, tāsāmekaikāmūrdhvagāṁ pariharet, pārśvasandhigate ca dve; catasro viṁśatiśca [^90]pṛṣṭhe pṛṣṭhavaṁśamubhayataḥ, tāsāmūrdhvagāminyau dve dve pariharedbṛhatīsire; tāvatya evodare, tāsāṁ meḍhopari romarājīmubhayato dve dve pariharet; catvāriṁśadvakṣasi, tāsāṁ caturdaśāśastrakṛtyāḥ---hṛdaye dve, dve dve stanamūle, stanarohitāpalāpastambheṣūbhayato+aṣṭau; evaṁ dvātriṁśadaśastrakṛtyāḥ pṛṣṭhodaroraḥsu bhavanti/
 
-catuḥṣaṣṭisirāśataṁ jatruṇa ūrdhvaṁ bhavati; tatra †ṣaṭpañcāśacchirodharāyāṁ[^91], tāsāmaṣṭau catasraśca marmasaṁjñāḥ pariharet, dve kṛkāṭikayoḥ, dve vidhurayoḥ, evaṁ grīvāyāṁ ṣoḍaśāvyadhyāḥ; hanvorubhayato+aṣṭāvaṣṭau, tāsāṁ tu sandhidhamanyau dve dve pariharet; ṣaṭtriṁśajjihvāyāṁ, tāsāmadhaḥ ṣoḍaśāśastrakṛtyāḥ, rasavahe dve, vāgvahe ca dve; dvirdvādaśa nāsāyāṁ, tāsāmaupanāsikyaścatasraḥ pariharet, tāsāmeva ca tālunyekāṁ mṛdāvuddeśe; †aṣṭatriṁśadubhayornetrayoḥ[^92], tāsāmekāmapāṅgayoḥ pariharet; karṇayordaśa, tāsāṁ śabdavāhinīmekaikāṁ pariharet; nāsānetragatāstu lalāṭe ṣaṣṭiḥ, tāsāṁ keśāntānugatāścatasraḥ (pariharet), āvartayorekaikā, sthapanyāṁ caikā, parihartavyā; śaṅkhayordaśa, tāsāṁ śaṅkhasandhigatāmekaikāṁ pariharet; (ityetā nāsānetragatā boddhavyāḥ) dvādaśa mūrdhni, tāsāmutkṣepayordve pariharet, sīmanteṣvekaikāṁ, ekāmadhipatāviti; evamaśastrakṛtyāḥ pañcāśajjatruṇa ūrdhvamiti // 3.7.22 //
+catuḥṣaṣṭisirāśataṁ jatruṇa ūrdhvaṁ bhavati; tatra [^91]ṣaṭpañcāśacchirodharāyāṁ, tāsāmaṣṭau catasraśca marmasaṁjñāḥ pariharet, dve kṛkāṭikayoḥ, dve vidhurayoḥ, evaṁ grīvāyāṁ ṣoḍaśāvyadhyāḥ; hanvorubhayato+aṣṭāvaṣṭau, tāsāṁ tu sandhidhamanyau dve dve pariharet; ṣaṭtriṁśajjihvāyāṁ, tāsāmadhaḥ ṣoḍaśāśastrakṛtyāḥ, rasavahe dve, vāgvahe ca dve; dvirdvādaśa nāsāyāṁ, tāsāmaupanāsikyaścatasraḥ pariharet, tāsāmeva ca tālunyekāṁ mṛdāvuddeśe; [^92]aṣṭatriṁśadubhayornetrayoḥ, tāsāmekāmapāṅgayoḥ pariharet; karṇayordaśa, tāsāṁ śabdavāhinīmekaikāṁ pariharet; nāsānetragatāstu lalāṭe ṣaṣṭiḥ, tāsāṁ keśāntānugatāścatasraḥ (pariharet), āvartayorekaikā, sthapanyāṁ caikā, parihartavyā; śaṅkhayordaśa, tāsāṁ śaṅkhasandhigatāmekaikāṁ pariharet; (ityetā nāsānetragatā boddhavyāḥ) dvādaśa mūrdhni, tāsāmutkṣepayordve pariharet, sīmanteṣvekaikāṁ, ekāmadhipatāviti; evamaśastrakṛtyāḥ pañcāśajjatruṇa ūrdhvamiti // 3.7.22 //
 
 bhavati cātra / vyāpnuvantyabhito dehaṁ nābhitaḥ prasṛtāḥ sirāḥ// pratānāḥ padminīkandādbisādīnāṁ yathā jalam // 3.7.23 //
 
@@ -8221,7 +8221,7 @@ tatra pādamīṣatsaṁkucitamuccaiḥ kṛtvā vyadhyasirapādaṁ jānusandhe
 
 avanāmitameḍhrasya meḍhre/ unnamitavidaṣṭajihvāgrasyādhojihvāyām/ ativyātānanasya tāluni dantamūleṣu ca/ evaṁ †yantropāyānanyāṁśca[^94] sirotthāpanahetūn buddhyā+avekṣya śarīravaśena vyādhivaśena ca vidadhyāt // 3.8.8 //
 
-māṁsaleṣvavakāśeṣu yavamātraṁ śastraṁ nidadhyāt, ato+†anyeṣvardhayavamātraṁ[^95] vrīhimātraṁ vā vrīhimukhena, asthnāmupari kuṭhārikayā vidhyedardhayavamātram // 3.8.9 //
+māṁsaleṣvavakāśeṣu yavamātraṁ śastraṁ nidadhyāt, ato+[^95]anyeṣvardhayavamātraṁ vrīhimātraṁ vā vrīhimukhena, asthnāmupari kuṭhārikayā vidhyedardhayavamātram // 3.8.9 //
 
 bhavanti cātra/ vyabhre varṣāsu vidhyeta(ttu) grīṣmakāle tu śītale// hemantakāle madhyāhne śastrakālāstrayaḥ smṛtāḥ // 3.8.10 //
 
@@ -8231,17 +8231,17 @@ yathā kusumbhapuṣpebhayaḥ pūrvaṁ sravati pītikā// tathā sirāsu viddh
 
 mūrcchitasyātibhītasya śrāntasya tṛṣitasya ca // na vahanti sirā viddhāstathā+anutthitayantritāḥ // 3.8.13 //
 
-kṣīṇasya bahudoṣasya mūrcchayā+†abhihatasya[^96] ca// bhūyo+aparāhṇe visrāvyā †sā+aparedyustryahe+api vā[^97] // 3.8.14 //
+kṣīṇasya bahudoṣasya mūrcchayā+[^96]abhihatasya ca// bhūyo+aparāhṇe visrāvyā [^97]sā+aparedyustryahe+api vā // 3.8.14 //
 
-raktaṁ saśeṣadoṣaṁ tu kuryādapi vicakṣaṇaḥ// na †cātiprasrūtaṁ[^98] kuryāccheṣaṁ saṁśamanairjayet // 3.8.15 //
+raktaṁ saśeṣadoṣaṁ tu kuryādapi vicakṣaṇaḥ// na [^98]cātiprasrūtaṁ kuryāccheṣaṁ saṁśamanairjayet // 3.8.15 //
 
 balino bahudoṣasya vayaḥsthasya śarīriṇaḥ// paraṁ pramāṇamicchanti prasthaṁ śoṇitamokṣaṇe // 3.8.16 //
 
-tatra †pādadāhapādaharṣāvabāhukacippavisarpavātaśoṇitavātakaṇṭakavicarcikāpādadārīprabhṛtiṣu kṣipramarmaṇa upariṣṭād dvyaṅgule vrīhimukhena sirāṁ vidhyet,[†'kenacidatrāvabāhuko+api paṭhyate, tatra samīcīnaṁ, pratikāravidhāvasya vyadhena jihāsitatvāt'iti hārāṇacandraḥ/+acippa'iti kvacinna paṭhyate/], ślīpade taccikitsite yathā vakṣyate, kroṣṭukaśiraḥkhañjapaṅulavātavedanāsu jaṅghāyāṁ gulphasyopari caturaṅgule, apacyāmindrabasteradhastād dvyaṅgule, jānusandheruparyadho vā caturaṅgule gṛdhrasyāṁ, ūrumūlasaṁśritāṁ galagaṇḍe, etenetarasakthi bāhū ca vyākhyātau; viśeṣatastu vāmabāhau kūrparasandherabhyantarato bāhūmadhye plīhni kaniṣṭhikānāmikayormadhye vā, evaṁ dakṣiṇabāhau †yakṛdākhye[^99](†kaphodare ca, [†'atra+ayakṛddāsye kaphodare ca' ityanākaraḥ pāṭhaḥ, kaphodare sirāvyadhasyānupayogāt'iti hārāṇacandraḥ]) etāmeva ca kāsaśvāsayorapyādiśanti, gṛdhrasyāmiva viśvācyāṁ, śroṇiṁ prati samantād dvyaṅgule pravāhikāyāṁ śūlinyāṁ, parivartikopadaṁśaśūkadoṣaśukravyāpatsu meḍhramadhye, (vṛṣaṇayoḥ pārśve mūtravṛddhyāṁ, nābheradhaścaturaṅgule sevanyāṁ vāmapārśve †dakodare, [†'aho guroraśrutasuśrutaḥ kaścit mūtravṛddhyāṁ dakodare ca doṣodakāvasecanārthaṁ vidhitsite vyadhane eva sirāvyadhau manyamāno+atra+avṛṣaṇayoḥ pārśve mūtravṛddhyāṁ' tathā+anābheścaturaṅgule sevanyā vāmapārśve dakodare'ityaśrutapūrvamasamañjasamācakṣāṇaḥ svasyaivāśrutatvamadṛṣṭakarmatvamasthānavāditvena purvyadhyasiratvaṁ cākhyāpayatīti' iti hārāṇacandraḥ/]) vāmapārśve kakṣāstanayorantare+antarvidradhau pārśvaśūle †ca[†asyāgra+aetāmeva kaphodare vāmapārśve'ityadhikaṁ paṭhyate kvacitpustake], bāhuśoṣāvabāhukayorapyeke vadantyaṁsayorantare, trikasandhimadhyagatāṁ tṛtīyake, adhaḥskandhasandhigatāmanyatarapārśvasaṁsthitāṁ caturthake, hanusandhimadhyagatāmapasmāre, śaṅkhakeśāntasandhigatāmuro+apāṅgalalāṭeṣu conmāde, jihvārogeṣvadhojihvāyāṁ dantavyādhiṣu ca, tāluni tālvyeṣu, karṇayorupari samantāt karṇaśūle tadrogeṣu ca, gandhāgrahaṇe vāsārogeṣu ca nāsāgre, timirākṣipākaprabhṛtiṣvakṣyāmayeṣūpanāsike lālāṭyāmapāṅgyāṁ vā, etā eva ca śirorogādhimanthaprabhṛtiṣu rogeṣviti // 3.8.17 //
+tatra †pādadāhapādaharṣāvabāhukacippavisarpavātaśoṇitavātakaṇṭakavicarcikāpādadārīprabhṛtiṣu kṣipramarmaṇa upariṣṭād dvyaṅgule vrīhimukhena sirāṁ vidhyet,[†'kenacidatrāvabāhuko+api paṭhyate, tatra samīcīnaṁ, pratikāravidhāvasya vyadhena jihāsitatvāt'iti hārāṇacandraḥ/+acippa'iti kvacinna paṭhyate/], ślīpade taccikitsite yathā vakṣyate, kroṣṭukaśiraḥkhañjapaṅulavātavedanāsu jaṅghāyāṁ gulphasyopari caturaṅgule, apacyāmindrabasteradhastād dvyaṅgule, jānusandheruparyadho vā caturaṅgule gṛdhrasyāṁ, ūrumūlasaṁśritāṁ galagaṇḍe, etenetarasakthi bāhū ca vyākhyātau; viśeṣatastu vāmabāhau kūrparasandherabhyantarato bāhūmadhye plīhni kaniṣṭhikānāmikayormadhye vā, evaṁ dakṣiṇabāhau †yakṛdākhye[^99]\(†kaphodare ca, [†'atra+ayakṛddāsye kaphodare ca' ityanākaraḥ pāṭhaḥ, kaphodare sirāvyadhasyānupayogāt'iti hārāṇacandraḥ]) etāmeva ca kāsaśvāsayorapyādiśanti, gṛdhrasyāmiva viśvācyāṁ, śroṇiṁ prati samantād dvyaṅgule pravāhikāyāṁ śūlinyāṁ, parivartikopadaṁśaśūkadoṣaśukravyāpatsu meḍhramadhye, (vṛṣaṇayoḥ pārśve mūtravṛddhyāṁ, nābheradhaścaturaṅgule sevanyāṁ vāmapārśve †dakodare, [†'aho guroraśrutasuśrutaḥ kaścit mūtravṛddhyāṁ dakodare ca doṣodakāvasecanārthaṁ vidhitsite vyadhane eva sirāvyadhau manyamāno+atra+avṛṣaṇayoḥ pārśve mūtravṛddhyāṁ' tathā+anābheścaturaṅgule sevanyā vāmapārśve dakodare'ityaśrutapūrvamasamañjasamācakṣāṇaḥ svasyaivāśrutatvamadṛṣṭakarmatvamasthānavāditvena purvyadhyasiratvaṁ cākhyāpayatīti' iti hārāṇacandraḥ/]) vāmapārśve kakṣāstanayorantare+antarvidradhau pārśvaśūle †ca[†asyāgra+aetāmeva kaphodare vāmapārśve'ityadhikaṁ paṭhyate kvacitpustake], bāhuśoṣāvabāhukayorapyeke vadantyaṁsayorantare, trikasandhimadhyagatāṁ tṛtīyake, adhaḥskandhasandhigatāmanyatarapārśvasaṁsthitāṁ caturthake, hanusandhimadhyagatāmapasmāre, śaṅkhakeśāntasandhigatāmuro+apāṅgalalāṭeṣu conmāde, jihvārogeṣvadhojihvāyāṁ dantavyādhiṣu ca, tāluni tālvyeṣu, karṇayorupari samantāt karṇaśūle tadrogeṣu ca, gandhāgrahaṇe vāsārogeṣu ca nāsāgre, timirākṣipākaprabhṛtiṣvakṣyāmayeṣūpanāsike lālāṭyāmapāṅgyāṁ vā, etā eva ca śirorogādhimanthaprabhṛtiṣu rogeṣviti // 3.8.17 //
 
-ata ūrdhvaṁ duṣṭavyadhanamanuvyākhyāsyāmaḥ, tatra durviddhā+atividhā kuñcitā piccitā kuṭṭitā+aprasrutā+atyudīrṇā+†ante+abhihatā[^100] pariśuṣkā kūṇitāvepitā+anutthitaviddhā śastrahatā tiryagviddhā+apaviddhā+avyadhyā vidrutā dhenukā punaḥ punarviddhā māṁsasirāsnāyvasthisandhimarmasu ceti viṁśatirduṣṭavyadhāḥ // 3.8.18 //
+ata ūrdhvaṁ duṣṭavyadhanamanuvyākhyāsyāmaḥ, tatra durviddhā+atividhā kuñcitā piccitā kuṭṭitā+aprasrutā+atyudīrṇā+[^100]ante+abhihatā pariśuṣkā kūṇitāvepitā+anutthitaviddhā śastrahatā tiryagviddhā+apaviddhā+avyadhyā vidrutā dhenukā punaḥ punarviddhā māṁsasirāsnāyvasthisandhimarmasu ceti viṁśatirduṣṭavyadhāḥ // 3.8.18 //
 
-tatra yā sūkṣmaśastraviddhā+†avyaktamasṛk[^101] sravatirujāśophavatī ca sā durviddhā, pramāṇātiriktaviddhāyāmantaḥ praviśati śoṇitaṁ †śoṇitātipravṛttirvā[^102] sā+atividdhā, kuñcitāyāmapyevaṁ, kuṇṭhaśastrapramathitā pṛthulībhāvamāpannā piccitā, anāsāditā punaḥ punarantayośca bahuśaḥ śastrābhihatā kuṭṭitā, śītabhayamūrcchābhirapravṛttaśoṇitā+aprasrutā, tīkṣṇamahāmukhaśastraviddhā+atyudīrṇā, alparaktasrāviṇyanteviddhā ante+abhihatā kṣīṇaśoṇitasyānilapūrṇā pariśuṣkā, caturbhāgā(ca)sāditā kiṁcitpravṛttaśoṇitā kūṇitā, duḥsthānabandhanādvepamānāyāḥ śoṇitasaṁmoho bhavati sā vepitā, anutthitaviddhāyāmapyevaṁ, chinnā+atipravṛttaśoṇitā kriyāsaṅgakarī śastrahatā, tiryakpraṇihitaśastrā kiṁciccheṣā tiryagviddhā, bahuśaḥ kṣatā hīnaśastrapraṇidhānenāpaviddhā, aśastrakṛtyā avyadhyā, anavasthitaviddhā vidrutā, pradeśasya bahuśo+avaghaṭṭanādārohadvyadhā muhurmuhurḥ śoṇitasrāvā dhenukā, su kṣmaśastravyadhanādbahuśo †bhinnā[^103] punaḥ punarviddhā, māṁsasnāyvasthisirāsandhimarmasu viddhā rujāṁ śophaṁ vaikalyaṁ maraṇaṁ cāpādayati // 3.8.19 //
+tatra yā sūkṣmaśastraviddhā+[^101]avyaktamasṛk sravatirujāśophavatī ca sā durviddhā, pramāṇātiriktaviddhāyāmantaḥ praviśati śoṇitaṁ [^102]śoṇitātipravṛttirvā sā+atividdhā, kuñcitāyāmapyevaṁ, kuṇṭhaśastrapramathitā pṛthulībhāvamāpannā piccitā, anāsāditā punaḥ punarantayośca bahuśaḥ śastrābhihatā kuṭṭitā, śītabhayamūrcchābhirapravṛttaśoṇitā+aprasrutā, tīkṣṇamahāmukhaśastraviddhā+atyudīrṇā, alparaktasrāviṇyanteviddhā ante+abhihatā kṣīṇaśoṇitasyānilapūrṇā pariśuṣkā, caturbhāgā(ca)sāditā kiṁcitpravṛttaśoṇitā kūṇitā, duḥsthānabandhanādvepamānāyāḥ śoṇitasaṁmoho bhavati sā vepitā, anutthitaviddhāyāmapyevaṁ, chinnā+atipravṛttaśoṇitā kriyāsaṅgakarī śastrahatā, tiryakpraṇihitaśastrā kiṁciccheṣā tiryagviddhā, bahuśaḥ kṣatā hīnaśastrapraṇidhānenāpaviddhā, aśastrakṛtyā avyadhyā, anavasthitaviddhā vidrutā, pradeśasya bahuśo+avaghaṭṭanādārohadvyadhā muhurmuhurḥ śoṇitasrāvā dhenukā, su kṣmaśastravyadhanādbahuśo [^103]bhinnā punaḥ punarviddhā, māṁsasnāyvasthisirāsandhimarmasu viddhā rujāṁ śophaṁ vaikalyaṁ maraṇaṁ cāpādayati // 3.8.19 //
 
 bhavanti cātra / sirāsu śikṣito nāsti calā hyetāḥ svabhāvataḥ// matsyavat parivartante tasmādyatnena tāḍayet // 3.8.20 //
 
@@ -8271,7 +8271,7 @@ tāsāṁ tu khalu nābhiprabhavāṇāṁ dhamanīnāmūrdhvagā daśa, daśa c
 
 ūrdhvagāḥ śabdasparśarūparasagandhapraśvāsocchvāsajṛmbhitakṣuddhasitakathitaruditādīnviśeṣānabhivahantyaḥ śarīraṁ dhārayanti/tāstu hṛdayamabhiprapannāstridhā jāyante, tāstriṁśat/ tāsāṁ tu vātapittakaphaśoṇitarasān dve dve vahatastā daśa, śabdarūparasagandhānaṣṭābhirgṛhṇīte, dvābhyāṁ bhāṣate, dvābhyāṁ ghoṣaṁ karoti, dvābhyāṁ svapiti, dvābhyāṁ pratibudhyate, dve cāśruvāhiṇyau, dve stanyaṁ striyā vahataḥ stanasaṁśrite, te eva śukraṁ narasya stanābhyāmabhivahataḥ, tāstvetāstriṁśat savibhāgā vyākhyātāḥ/ etābhirūrdhvaṁ nābherudarapārśvapṛṣṭhoraḥskandhagrīvābāhavo dhāryante yāpyante ca // 3.9.5 //
 
-bhavati cātra / ūrdhvaṁgamā(tā)stu kurvanti karmāṇyetāni sarvaśaḥ// adhogamāstu vakṣyāmi karma tāsāṁ †yathāyatham[^104] // 3.9.6 //
+bhavati cātra / ūrdhvaṁgamā(tā)stu kurvanti karmāṇyetāni sarvaśaḥ// adhogamāstu vakṣyāmi karma tāsāṁ [^104]yathāyatham // 3.9.6 //
 
 adhogamāstu vātamūtrapurīṣaśukrārtavādīnyadho vahanti/ tāstu pittāśayamabhipra(ti)pannāstatrasthamevānnapānarasaṁ vipakvamauṣṇyādvive(re)cayantyo+abhivahantyaḥ śarīraṁ tarpayanti, arpayanti cordhvagānāṁ †tiryaggāṇāṁ[^105] ca, rasasthānaṁ cābhipūrayanti, mūtrapurīṣasvedāṁśca vive(re)cayanti; āmapakvāśayāntare ca †tridhā[^106] jāyante, tāstriṁśat; tāsāṁ tu vātapittakaphaśoṇitarasān dve dve vahatastā daśa, dve+annavāhinyāvantrāśrite, toyavahe dve, mūtrabastimabhiprapanne mūtravahe dve, śukravahe dve śukraprādurbhāvāya, dve visargāya, †te[†'tā eva raktamabhivahanti'iti pā+] eva raktamabhivahato (†visṛjataśca[^107]) nārīṇāmārtavasaṁjñaṁ, dve varconirasanyau sthūlāntrapratibaddhe, aṣṭāvanyāstiryaggāṇāṁ dhamanīnāṁ svedamarpayanti; tāstvetāstriṁśat savibhāgā vyākhyātāḥ/ etābhiradhovābheḥ pakvāśayakaṭīmūtrapurīṣagudabastimeḍhrasakthīni dhāryante yāpyante ca // 3.9.7 //
 
@@ -8283,7 +8283,7 @@ tiryaggāṇāṁ tu catasṛṇāṁ dhamanīnāmekaikā śatadhā sahasradhā 
 
 pañcābhibhūtāstvatha pañcakṛtvaḥ pañcendriyaṁ pañcasu bhāvayanti// pañcendriyaṁ pañcasu bhāvayitvā pañcatvamāyānti vināśakāle // 3.9.11 //
 
-ata ūrdhvaṁ srotasāṁ mūlaviddhalakṣaṇamupadekṣyāmaḥ/ tāni tu prāṇānnodakarasaraktamāṁsamedomūtrapurīṣaśukrārtavavahāni, yeṣvavikāraḥ; ekeṣāṁ bahūni; eteṣāṁ viśeṣā bahavaḥ / tatra prāṇavahe dve, tayormūlaṁ hṛdayaṁ †rasavāhinyaśca[^108] dhamanyaḥ, tatra viddhyasya krośanavinamanamohanabhramaṇavepanāni maraṇaṁ vā bhavati; annavahe dve, tayormūlamāmāśayo+annavāhinyśca dhamanyaḥ, tatra viddhasyādhmānaṁ śūlānnadveṣau chardiḥpipāsā++āndhyaṁ maraṇaṁ ca; udakavahe dve, tayormūlaṁ tālu kloma ca, tatra viddhasya †pipasā[^109] sadyomaraṇaṁ ca; rasavahe dve, tayormūlaṁ hṛdayaṁ rasavāhinyaśca dhamanyaḥ, tatra viddhasya śoṣaḥ prāṇavahaviddhavacca maraṇaṁ talliṅgāni ca; raktavahe dve, tayormūlaṁ yakṛtplīhānau raktavāhinyaśca dhamanyaḥ, tatra viddhasya śyāvāṅgatā jvaro dāhaḥ pāṇḍutā †śoṇitāgamanaṁ[^110] raktanetratā ca; māṁsavahe dve, tayormūlaṁ snāyutvacaṁ raktavahāśca dhamanyaḥ, tatra viddhasya śvayathurmāṁsaśoṣaḥ sirāgranthayo maraṇaṁ ca; medovahe dve, tayormūlaṁ kaṭī vṛkkau ca, tatra viddhasya svedāgamanaṁ snigdhāṅgatā tāluśoṣaḥ sthūlaśophatā pipāsā ca; mūtravahe dve, tayormūlaṁ bastirmeḍhraṁ ca, tatra viddhasyānaddhabastitā mūtranirodhaḥ stabdhamiḍhratā ca; purīṣavahe dve, tayormūlaṁ pakvāśayo gudaṁ ca, tatra viddhasyānāho durgandhatā grathitāntratā ca; śukravahe dve, tayormūlaṁ stanau vṛṣaṇau ca, tatra viddhasya klībatā cirāt praseko raktaśukratā †ca[^111]; ārtavavahe dve, tayormūlaṁ garbhāśaya ārtavavāhinyaśca dhamanyaḥ, tatra viddhāyā vandhyātvaṁ maithunāsahiṣṇutvamārtavanāśaśca; sevanīcchedādrujāprādurbhāvaḥ; bastigudaviddhalakṣaṇaṁ prāguktamiti/ srotoviddhaṁ tu pratyākhyāyopacaret, uddhṛtaśalyaṁ tu kṣatavidhānenopacaret // 3.9.12 //
+ata ūrdhvaṁ srotasāṁ mūlaviddhalakṣaṇamupadekṣyāmaḥ/ tāni tu prāṇānnodakarasaraktamāṁsamedomūtrapurīṣaśukrārtavavahāni, yeṣvavikāraḥ; ekeṣāṁ bahūni; eteṣāṁ viśeṣā bahavaḥ / tatra prāṇavahe dve, tayormūlaṁ hṛdayaṁ [^108]rasavāhinyaśca dhamanyaḥ, tatra viddhyasya krośanavinamanamohanabhramaṇavepanāni maraṇaṁ vā bhavati; annavahe dve, tayormūlamāmāśayo+annavāhinyśca dhamanyaḥ, tatra viddhasyādhmānaṁ śūlānnadveṣau chardiḥpipāsā++āndhyaṁ maraṇaṁ ca; udakavahe dve, tayormūlaṁ tālu kloma ca, tatra viddhasya [^109]pipasā sadyomaraṇaṁ ca; rasavahe dve, tayormūlaṁ hṛdayaṁ rasavāhinyaśca dhamanyaḥ, tatra viddhasya śoṣaḥ prāṇavahaviddhavacca maraṇaṁ talliṅgāni ca; raktavahe dve, tayormūlaṁ yakṛtplīhānau raktavāhinyaśca dhamanyaḥ, tatra viddhasya śyāvāṅgatā jvaro dāhaḥ pāṇḍutā [^110]śoṇitāgamanaṁ raktanetratā ca; māṁsavahe dve, tayormūlaṁ snāyutvacaṁ raktavahāśca dhamanyaḥ, tatra viddhasya śvayathurmāṁsaśoṣaḥ sirāgranthayo maraṇaṁ ca; medovahe dve, tayormūlaṁ kaṭī vṛkkau ca, tatra viddhasya svedāgamanaṁ snigdhāṅgatā tāluśoṣaḥ sthūlaśophatā pipāsā ca; mūtravahe dve, tayormūlaṁ bastirmeḍhraṁ ca, tatra viddhasyānaddhabastitā mūtranirodhaḥ stabdhamiḍhratā ca; purīṣavahe dve, tayormūlaṁ pakvāśayo gudaṁ ca, tatra viddhasyānāho durgandhatā grathitāntratā ca; śukravahe dve, tayormūlaṁ stanau vṛṣaṇau ca, tatra viddhasya klībatā cirāt praseko raktaśukratā [^111]ca; ārtavavahe dve, tayormūlaṁ garbhāśaya ārtavavāhinyaśca dhamanyaḥ, tatra viddhāyā vandhyātvaṁ maithunāsahiṣṇutvamārtavanāśaśca; sevanīcchedādrujāprādurbhāvaḥ; bastigudaviddhalakṣaṇaṁ prāguktamiti/ srotoviddhaṁ tu pratyākhyāyopacaret, uddhṛtaśalyaṁ tu kṣatavidhānenopacaret // 3.9.12 //
 
 bhavati cātra/ mūlāt khādantaraṁ dehe prasṛtaṁ tvabhivāhi yat// srotastaditi vijñeyaṁ sirādhamanivarjitam // 3.9.13 //
 

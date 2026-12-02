@@ -9,8 +9,8 @@ script: iast
 author: Ratnakīrti
 source_edition: 'Anantalal Thakur (ed.). Ratnakīrtinibandhāvaliḥ (Buddhist Nyāya Works of Ratnakīrti). Patna: Kashi Prasad Jayaswal Research Institute, 1975 (Second Revised Edition; Tibetan Sanskrit Works Series 3)'
 contributors:
-- 'Creation of e-text from the Ratnakīrtinibandhāvali''s second edition (1975, see ).: Jeson Woo'
-- 'Conversion to TEI xml file, various corrections.: Patrick McAllister'
+- 'Creation of e-text from the Ratnakīrtinibandhāvali''s second edition (1975): Jeson Woo'
+- 'Conversion to TEI xml file, various corrections; Maintenance of file for SARIT: Patrick McAllister'
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
@@ -2362,7 +2362,7 @@ abhilāpe] RNAms: abhilāpe; thakur75: abhilāṣe
 
 abhilāpaś] RNAms: abhilāpaś; thakur75: abhilāṣaś
 
-Inserted in bottom margin. Very illegible
+yathā nityaḥ śabdo vastutve saty anupalabhyamānānityadharmatvād ity asya, anityaḥ śabdo vastutve saty anupalabhyamānanityadharmatvād iti pratipakṣakṛtaṃ dharmāntaram asti |] Inserted in bottom margin. Very illegible
 
 buddhimatpūrvakatve … tadviśeṣaṇatvānupapatteḥ |] 150--151 . Sanskrit and translation in 92--97
 
@@ -2432,11 +2432,11 @@ sakalātadrūpaparāvṛttaṃ vastumātraṃ] thakur75: sakalātadrūpaparāv�
 
 cetoguṇa (buehnemann80 RNAms)] thakur75: cetoguṇatva
 
-buehnemann80: citta; thakur75: citya
+citta] buehnemann80: citta; thakur75: citya
 
-RNAms: kāryañca; ĪSD 33.18: kāryatvaṃ ca
+kāryañca] RNAms: kāryañca; ĪSD 33.18: kāryatvaṃ ca
 
-RNAms: boddhavyaṃ{ḥ}; ĪSD 33.18: boddhavyaḥ
+boddhavyaṃ] RNAms: boddhavyaṃ{ḥ}; ĪSD 33.18: boddhavyaḥ
 
 bālādivad ity āha | bālonmattādīnāṃ] RNAms: bālonmattādīnāṃ; ĪSD 34.32: bālādivad ity āha | bālonmattādīnāṃ; NK 150.10--11: bālādivad ity aha---bālonmattādayaśca
 
@@ -2546,17 +2546,17 @@ asannikṛṣṭe 'rthe (thakur75 śabara_bhāṣya)] RNAms: °asannikṛṣṭa
 
 sarvajanānu] RNAms_69a6: sarvajanānu; moriyama11_transl_capv_1: sarvajanāu; sarvajñānu
 
-CAPV 130.28: dhārya; RNAms: dhāryamāṇaṃ
+dhārya] CAPV 130.28: dhārya; RNAms: dhāryamāṇaṃ
 
-RNAms: tidvi; CAPV 131.16: tir dvi
+tidvi] RNAms: tidvi; CAPV 131.16: tir dvi
 
-RNAms: anahaṅkārāspadaḥ; CAPV 130.28 RNAms: anahaṅkārāspadaḥ; NVTṬ 441.19: anahaṅkārāspadaṃ
+anahaṅkārāspadaḥ] RNAms: anahaṅkārāspadaḥ; CAPV 130.28 RNAms: anahaṅkārāspadaḥ; NVTṬ 441.19: anahaṅkārāspadaṃ
 
-RNAms: svalakṣaṇaikatvena; CAPV 135.14: svalakṣaṇakatvena
+svalakṣaṇaikatvena] RNAms: svalakṣaṇaikatvena; CAPV 135.14: svalakṣaṇakatvena
 
-CAPV: tadagrahaṇaṃ; NK1: tadgrahaḥ
+tadagrahaṇaṃ] CAPV: tadagrahaṇaṃ; NK1: tadgrahaḥ
 
-RNAms: śabdapravṛttinimittabhede; CAPV 136.1: śabdapravṛttimittabhede
+śabdapravṛttinimittabhede] RNAms: śabdapravṛttinimittabhede; CAPV 136.1: śabdapravṛttimittabhede
 
 adhyavaseyā] RNAms: adhyavaseya; CAPV: adhyavasāyā
 
@@ -2568,11 +2568,11 @@ tayā so 'rtho] RNAms: tayāsortho; CAPV 140.12: tayātmārtho; SāSiŚā 387.11
 
 bodhe ca bhramābhāvāt (RNAms SāSiŚā 369.23)] CAPV 140.28: buddher atra kramābhāvāt
 
-NK. Cf. 150.9--14
+yadi kulālādīnāṃ katipayopakaraṇādijñānam, na samastopakaraṇādijñatā, tarhi tenaiva nidarśanena īśvarasyāpi tadupakaraṇādimātrajñānam | tanmātrajñāne na sarvajñatāsiddhiḥ | katipayajño hi tathā sati syāt | na vā tanmātrajñānam apīśvarasya bālādivad ity āha | bālonmattādīnāṃ svakāryaprayojanāparijñāne 'pi nirabhiprāyāṇāṃ tatra tatra pravṛttidarśanāt | na ca kulālādayo nidarśanaṃ na bālādaya ity atra niyamahetur astī] NK. Cf. 150.9--14
 
-Corresponds to 157
+prekṣāvatāṃ pravṛttiḥ prayojanavattayā vyāptā | na ceśvarasya prekṣāvato jagannirmāṇe prayojanam utpaśyāmaḥ, prāptanikhilaprāpaṇīyasya prāptavyābhāvāt |] Corresponds to 157
 
-kāśikā: upamānam api sādṛśyam asannikṛṣṭe 'rthe buddhim utpādayati. yathā gavayadarśanaṃ gosmaraṇasyeti bhāṣyam. asyāyaṃ tātparyārthaḥ -- upamānam api na parīkṣaṇīyam, evaṃ lakṣaṇakatvenāvyabhicārād iti. avayavārthas tv ekatra dṛśyamānaṃ sādṛśyaṃ pratiyogyantare dṛśyamānapratiyogisādṛśyaviśiṣṭatayāsannikṛṣṭe 'rthe yāṃ buddhim utpādayati etatsādṛśyaviśiṣṭo 'sāv iti, sopamānam iti yattadoradhyāhāraḥ. na ca vācyaṃ viṣayaviśeṣānupādānāt kathaṃ sādṛśyaviśiṣṭaviṣayā buddhir avagamyata iti, prasiddhapramāṇānuvādena hy atrāparīkṣā pratipādyate. loke ca sādṛśyaviśiṣṭaviṣayaiva
+upamānam api sādṛśyam asannikṛṣṭe 'rthe 'rthe buddhim utpādayati | yathā gavayadarśanaṃ goḥ smaraṇasyeti | asyāyam arthaḥ | ekatra dṛśyamānaṃ sādṛśyaṃ kartṛ | pratiyogyantare dṛśyamānapratiyogisādṛśyaviśiṣṭatayaitatsādṛśyaviśiṣṭo 'sau ity asannikṛṣṭe 'rthe yāṃ buddhim utpādayati tadupamānaṃ pramāṇam iti yat tadoradhyāhāra iti |] kāśikā: upamānam api sādṛśyam asannikṛṣṭe 'rthe buddhim utpādayati. yathā gavayadarśanaṃ gosmaraṇasyeti bhāṣyam. asyāyaṃ tātparyārthaḥ -- upamānam api na parīkṣaṇīyam, evaṃ lakṣaṇakatvenāvyabhicārād iti. avayavārthas tv ekatra dṛśyamānaṃ sādṛśyaṃ pratiyogyantare dṛśyamānapratiyogisādṛśyaviśiṣṭatayāsannikṛṣṭe 'rthe yāṃ buddhim utpādayati etatsādṛśyaviśiṣṭo 'sāv iti, sopamānam iti yattadoradhyāhāraḥ. na ca vācyaṃ viṣayaviśeṣānupādānāt kathaṃ sādṛśyaviśiṣṭaviṣayā buddhir avagamyata iti, prasiddhapramāṇānuvādena hy atrāparīkṣā pratipādyate. loke ca sādṛśyaviśiṣṭaviṣayaiva
 
 vikalpādīnām asambhave 'py] thakur75: vikalpādīnām asambhave sambhave 'py; RNAms: vikalpādīnām asambhave{sambhave} 'py. Thakur 1975 136, n.\~2 notes that sambhave seems to be crossed after sambhave Ms
 

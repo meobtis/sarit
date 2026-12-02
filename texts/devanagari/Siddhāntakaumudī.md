@@ -6,10 +6,10 @@ language: sa
 sarit_id: bhattojidiksita-siddhantakaumudi
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/bhattojidiksita-siddhantakaumudi.xml
 script: deva
-source_edition: Siddhāntakaumudī. Unknown, Unknown
+source_edition: Siddhāntakaumudī
 contributors:
 - 'Creation and updation of XML: Dr. Dhaval Patel'
-- 'Supply of base docx file.: Dr. H. N. Bhat'
+- 'Supply of base docx file: Dr. H. N. Bhat'
 copyright: Copyright 2017 Dr. Dhaval Patel
 licence: MIT
 licence_url: https://opensource.org/license/mit
@@ -609,9 +609,9 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 
 नॄनित्यस्य रुः स्याद्वा पकारे परे ॥
 
-कुप्वोः कपौ च ॥ 142 ॥ (8-3-37)
+कुप्वोः ᳵकᳶपौ च ॥ 142 ॥ (8-3-37)
 
-कवर्गे पवर्गे च परे विसर्जनीयस्य क्रमाज्जिह्वामूलीयोपध्मानीयौ स्तः । चाद्विसर्गः । येन नाप्राप्त इति न्यायेन विसर्जनीयस्य स SKsandarbhaḥ 138 इत्यस्यापवादोऽयम् । न तु शर्परे विसर्जनीय SKsandarbhaḥ 150 इत्यस्य । तेन वासः क्षौममित्यादौ विसर्ग एव । नॄँ पाहि । नॄं पाहि । नॄँःपाहि । नॄन्पाहि ॥
+कवर्गे पवर्गे च परे विसर्जनीयस्य क्रमाज्जिह्वामूलीयोपध्मानीयौ स्तः । चाद्विसर्गः । येन नाप्राप्त इति न्यायेन विसर्जनीयस्य स SKsandarbhaḥ 138 इत्यस्यापवादोऽयम् । न तु शर्परे विसर्जनीय SKsandarbhaḥ 150 इत्यस्य । तेन वासः क्षौममित्यादौ विसर्ग एव । नॄँᳶ पाहि । नॄंᳶ पाहि । नॄँःपाहि । नॄन्पाहि ॥
 
 कानाम्रेडिते ॥ 143 ॥ (8-3-12)
 
@@ -619,7 +619,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 
 कस्कादिषु च ॥ 144 ॥ (8-3-48)
 
-एष्विण उत्तरस्य विसर्गस्य षः स्यादन्यत्र तु सः । कपयोरपवादः । इति सः । काँस्कान् । कांस्कान् । कस्कः । कोतस्कुतः । सर्पिष्कुण्डिका । धनुष्कपालम् । आकृतिगणोऽयम् ॥
+एष्विण उत्तरस्य विसर्गस्य षः स्यादन्यत्र तु सः । ᳵकᳶपयोरपवादः । इति सः । काँस्कान् । कांस्कान् । कस्कः । कोतस्कुतः । सर्पिष्कुण्डिका । धनुष्कपालम् । आकृतिगणोऽयम् ॥
 
 संहितायाम् ॥ 145 ॥ (6-1-72)
 

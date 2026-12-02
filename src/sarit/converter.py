@@ -8,9 +8,11 @@ The Markdown keeps the text and its apparatus and leaves out what only locates i
 - ``note`` elements, apparatus readings and alternative spellings become Markdown footnotes;
 - ``supplied`` text is shown in ⟨angle brackets⟩ and ``surplus`` text in {braces};
 - page, folio and line numbers are left out, and a word they divide is joined;
+- brackets that the source encodes as an attribute (``rend="brackets"``) are written back as brackets;
 - where a reference code is the only carrier of a verse or section number, the number is written once at
   the end of the verse (``// 1.1.3 //``);
-- base-text quotations (``quote``) are blockquotes, which separates root verses from commentary.
+- quotations in prose (``quote``) and the blocks of base-text quotations are blockquotes, which separates
+  root verses and sūtras from commentary.
 
 Text is assembled in a raw form in which the converter's own markup (footnote marks, emphasis, breaks)
 is held by private-use characters, and is escaped only when a block is finished (:func:`render`).
@@ -22,7 +24,7 @@ import re
 import unicodedata
 from collections import Counter
 from dataclasses import dataclass, field
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, Iterable, List, Optional, Tuple
 
 from lxml import etree
 
@@ -42,9 +44,45 @@ LB = "\ue010"  # line break of an edition or manuscript
 NB = "\ue011"  # line break inside a word (break="no")
 MARK = "\ue012"  # a page break or folio mark that has been removed
 NUM_O, NUM_C = "\ue020", "\ue021"  # around the index of a removed reference code
+# Brackets the source encodes as markup. They become real brackets in ``render``; until then the rules that
+# look at the shape of the text pass over them, as they pass over the other markup.
+R_O, R_C, S_O, S_C = "\ue030", "\ue031", "\ue032", "\ue033"
+ROUND, SQUARE = (R_O, R_C), (S_O, S_C)
+BRACKET_CHARS = {R_O: "(", R_C: ")", S_O: "[", S_C: "]"}
+BRACKETS = R_O + R_C + S_O + S_C
 
 FOOT = FN_O + r"\d+" + FN_C
-TAG = rf"(?:{FOOT}|{NUM_O}\d+{NUM_C}|[{B_O}{B_C}{I_O}{I_C}])"
+TAG = rf"(?:{FOOT}|{NUM_O}\d+{NUM_C}|[{B_O}{B_C}{I_O}{I_C}{BRACKETS}])"
+
+# What the ``rend`` of an element says was printed round it.
+REND_BRACKETS = {"brackets": ROUND, "parentheses": ROUND, "squarebrackets": SQUARE}
+# <span rend="k2"> is a square bracket, as the Jñānaśrīmitra header says. "k1", which the header does not
+# describe, holds mostly "?" and short variant letters and is written as a round bracket.
+SPAN_BRACKETS = {"k1": ROUND, "k2": SQUARE}
+# Texts whose header says that bracketed references to other works were encoded as <ref cRef>.
+BRACKETED_REFS = {
+    "dharmottarapradipa", "vadanyayatika", "pramanavarttikaparisista-1", "pramanavarttikasvavrttitika",
+    "nyayamanjari", "nyayavarttikatatparyatika", "vacaspati-tattvavaisaradi", "dvadasara_nayacakra",
+    "nyayakumudacandra", "pramanamimamsa-and-vrtti", "siddhiviniscayatika",
+}
+# Texts whose header says that bracketed margin text of the manuscript was encoded as <add place="margin">.
+BRACKETED_MARGIN = {"pramanavarttikasvavrttitika"}
+# Prose punctuated with full stops, where a long paragraph can only be broken after one.
+FULL_STOP_TEXTS = {"bana-kadambari", "trivikrama-nalacampu"}
+
+# Invisible direction and zero-width characters (not the joiners U+200C and U+200D, which affect spelling),
+# and two signs typed as private-use characters of a font: jihvāmūlīya and upadhmānīya.
+CHARACTERS = {ord(c): None for c in "\u200b\u200e\u200f\u202a\u202b\u202c\u202d\u202e\u2060\ufeff"}
+CHARACTERS.update({0xF131: "\u1cf5", 0xF132: "\u1cf6"})
+# In two texts ञ was typed as न् with candrabindu, followed by an independent vowel: "ज्न्ँआन" is ज्ञान.
+BROKEN_NYA = {"samanyadusana", "avayavinirakarana"}
+MATRA = dict(zip("अआइईउऊऋएऐओऔ", ["", "ा", "ि", "ी", "ु", "ू", "ृ", "े", "ै", "ो", "ौ"]))
+# Backslashes left in the source by an earlier conversion of the e-text.
+ARTEFACTS = {
+    "arunadatta-sarvangasundara": [("\\_", "")],  # a query mark of the encoder
+    "vagbhata-rasaratnasamuccaya-comms": [("-\\-", "--")],
+    "vatsyayana-nyayabhasya": [("\\\\", "//")],
+}
 
 # Letters, with the combining marks that belong to them.
 LETTER = r"(?:[^\W\d_]|[\u0300-\u036f\u0900-\u0903\u093a-\u093c\u093e-\u094f\u0951-\u0957\u0962\u0963\u200c\u200d])"
@@ -130,7 +168,22 @@ TYPED_CODES = {
     "bhelasamhita": r"(?P<open>(?:\|\s*){1,3})?\s*\(?Bhṣ(?P<n>\d+(?:\.[\d?]+)*)\.?\??\)?(?:\s*(?P<close>\|\|?))?",
 }
 # Mahābhārata: book, chapter and verse ("1-1-7"), with half-verse letters in the added passages ("1-64a-39b").
-EPIC_CODE = r"(?<![\d\-])\d+-\d+[a-z]?-(\d+(?:-\d+)?)(?:[a-z]{1,2}\d*)?(?![\d\-])"
+EPIC_CODE = r"(?<![\d\-])\d+-\d+[a-z]?-(\d+(?:-\d+)?)(?:[a-z]{1,2}\d*)?(?!\d|-\d)"
+# In verse lines also a verse number with the letter of a half verse ("109a").
+EPIC_VERSE_CODE = EPIC_CODE + r"|(?<![\w\-])(\d{1,3})[abc](?![\w\-])"
+# Codes typed wrongly, put into the usual form (or removed) before they are read.
+EPIC_REPAIRS = [
+    (r"strIB-(?=\d+-\d+-\d+)", ""),
+    (r"(?<![\d\-])(\d+)--(\d+-\d+x)(?![\w\-])", r"\1-\2"),  # "7--24-22x"
+    (r"(?<![\d\-])(\d+-\d+)-b(\d+)(?![\d\-])", r"\1-\2b"),  # "3-83-b124"
+    (r"(?<![\d\-])(\d+-\d+)--(\d+[a-z])(?![\d\-])", r"\1-\2"),  # "2-2--11c"
+    (r"(?<![\d\-])(\d+)-(\d{3})0(\d{2}[a-z])(?![\d\-])", r"\1-\2-\3"),  # "5-192031c"
+    (r"(?<![\d\-])(\d+)-(\d{2,3})(\d{2}[a-z])(?![\d\-])", r"\1-\2-\3"),  # "3-3783c"
+    (r"(?<![\d\-])\d+-\d+-(?![\d\-])", ""),  # a code with no verse number
+]
+# Elements round which a word may be looked for across a page or line break.
+PASSED = {"lb", "pb", "note", "anchor", "milestone"}
+WORD_BLOCKS = {"p", "l", "ab", "div", "body", "item", "head"}
 # Quotations that are quotations of another text, not layers of this one (root text, commentary, lemma).
 QUOTATION_TYPES = {None, "", "double", "single"}
 # Labels that only count the lines of an electronic text.
@@ -171,9 +224,15 @@ def remove_element(el: etree._Element, replacement: str = "") -> None:
 
 
 class TeiConverter:
-    def __init__(self, root: etree._Element, text_id: str = ""):
+    def __init__(self, root: etree._Element, text_id: str = "", boundaries: Iterable[str] = ()):
+        """``boundaries``: the places, as "before|after", where a break that the source types without spaces
+        stands between two words (``data/word-boundaries.json``)."""
         self.root = root
         self.text_id = text_id
+        self.boundaries = set(boundaries)
+        self.used_boundaries: set = set()
+        self.sigla = witness_sigla(root)
+        self._stream: Optional[Tuple[str, Dict[str, int]]] = None
         self.profile = PROFILES.get(text_id)
         self.notes: List[str] = []
         self.codes: List[Code] = []
@@ -232,9 +291,94 @@ class TeiConverter:
         self.stats[rule] += 1
         remove_element(el, replacement)
 
+    def _repair(self, replacements) -> None:
+        """Apply (pattern, replacement) pairs to every piece of text in the body, recording what changes."""
+        for el in self.body.iter(etree.Element):
+            for attr in ("text", "tail"):
+                value = getattr(el, attr)
+                if not value:
+                    continue
+                for pattern, new in replacements:
+                    for m in re.finditer(pattern, value):
+                        self.removed.append(("repaired", m.group(0)))
+                        self.stats["characters repaired"] += 1
+                    value = re.sub(pattern, new, value)
+                setattr(el, attr, value)
+
+    def _clean_characters(self) -> None:
+        for el in self.body.iter(etree.Element):
+            for attr in ("text", "tail"):
+                value = getattr(el, attr)
+                if value:
+                    setattr(el, attr, value.translate(CHARACTERS))
+        if self.text_id in BROKEN_NYA:
+            self._repair([
+                ("न्ँ([अआइईउऊऋएऐओऔ])", lambda m: "ञ" + MATRA[m.group(1)]),
+                ("न्ँ(?=[क-ह])", "ञ्"),
+            ])
+        if self.text_id in ARTEFACTS:
+            self._repair([(re.escape(a), b.replace("\\", "\\\\")) for a, b in ARTEFACTS[self.text_id]])
+        if self.text_id == "cakrapanidatta-ayurvedadipika":
+            for note in list(self.body.iter(TEI + "note")):
+                if re.fullmatch(r"\s*\\s\(\.\+\);\\s\s*", "".join(note.itertext())):
+                    self._drop(note, "stray search pattern")
+
+    def _space_words(self) -> None:
+        """Sentences (``s``) and words (``w``) that follow one another with no white space between the tags."""
+        for el in self.body.iter(TEI + "s", TEI + "w"):
+            last, nxt = el, el.getnext()
+            while not last.tail and nxt is not None and local(nxt) in {"note", "anchor", "milestone"}:
+                last, nxt = nxt, nxt.getnext()
+            if last.tail or nxt is None or nxt.tag != el.tag:
+                continue
+            # "lokapāla-" + "…" is one compound; a word beginning with the avagraha is written on to the last.
+            if local(el) == "w" and ("".join(el.itertext()).rstrip().endswith("-")
+                                     or "".join(nxt.itertext()).lstrip()[:1] in ("'", "’", "ऽ")):
+                continue
+            last.tail = " "
+            self.stats["space between two sentences or words"] += 1
+
+    def _footnote_markers(self) -> None:
+        """Suśrutasaṃhitā: where a passage has as many printed footnote marks (†) as footnotes, each footnote
+        goes where its mark stood and the mark is left out. Other marks stay: SARIT gives no note for them."""
+        blocks: Dict[etree._Element, Tuple[list, list]] = {}
+        for el in self.body.iter(TEI + "ref", TEI + "note"):
+            marker = local(el) == "ref" and "marker" in el.get("rend", "")
+            if not marker and not (local(el) == "note" and el.get("type") == "footnote"):
+                continue
+            block = el.getparent()
+            while local(block) not in {"ab", "p", "lg", "head", "item", "trailer", "div", "body"}:
+                block = block.getparent()
+            blocks.setdefault(block, ([], []))[0 if marker else 1].append(el)
+        for markers, notes in blocks.values():
+            if len(markers) != len(notes):
+                continue
+            for marker, note in zip(markers, notes):
+                remove_element(note)  # its tail text stays where it was
+                note.tail = marker.tail
+                marker.tail = None
+                self.removed.append(("footnote mark", "".join(marker.itertext())))
+                self.stats["footnote mark replaced by its footnote"] += 1
+                marker.getparent().replace(marker, note)
+
+    def _location_codes(self) -> None:
+        """Padārthadharmasaṅgraha: the location typed at the start of each paragraph and verse line."""
+        for rs in list(self.body.iter(TEI + "rs")):
+            text = "".join(rs.itertext())
+            # "2.3:", "1.1ab:", "8.12.2.2.A:", "8.12.2.2B1:"
+            m = re.fullmatch(rf"\s*(?P<n>{NUMBER}(?:\.?[A-Z]\d?)?)[a-f]*\s*:\s*", text)
+            if rs.get("type") == "text_location" and m:
+                self.removed.append(("reference code", text))
+                self.stats["reference code"] += 1
+                remove_element(rs, self._code(Code(tidy(m.group("n")))))
+
     def _preprocess(self) -> None:
         body = self.body
+        self._clean_characters()
+        self._space_words()
         self._mark_divided_words()
+        if self.text_id == "susrutasamhita":
+            self._footnote_markers()
         # Margin notes giving page ranges of an edition or translation.
         for note in list(body.iter(TEI + "note")):
             if note.get("place") == "margin" and PAGE_NOTE.match("".join(note.itertext())):
@@ -264,7 +408,10 @@ class TeiConverter:
         if self.text_id in TYPED_CODES:
             self._typed_codes(TYPED_CODES[self.text_id])
         if self.text_id.startswith("mahabharata"):
+            self._repair(EPIC_REPAIRS)
             self._epic_codes_in_verses()
+        if self.text_id == "prasastapada-padarthadharmasangraha":
+            self._location_codes()
         if self.text_id in LINE_LABELS:
             for label in list(body.iter(TEI + "label")):
                 if re.fullmatch(LINE_LABELS[self.text_id], "".join(label.itertext()).strip()):
@@ -315,7 +462,10 @@ class TeiConverter:
             if g.get("m"):
                 other = f"[M {tidy(g['m'])}]"
             elif g.get("only"):
-                number = g["only"]
+                # A verse numbered only in Medhātithi's recension keeps the "M", so that it is not taken for
+                # the verse of the same number in Kullūka's.
+                number = tidy(g["only"])
+                other = f"[M {number.split('.', 1)[-1]}]"
         if self.text_id == "bhattojidiksita-siddhantakaumudi" and g.get("m"):
             other = f"({g['m']})"
         return Code(tidy(number), (g.get("label") or "").strip(), other)
@@ -327,11 +477,72 @@ class TeiConverter:
             if el.get("type") == "hyphen":
                 el.set("break", "no")
                 self.stats["word divided by a break the source calls a hyphen"] += 1
-            elif local(el) == "lb" and el.get("break") != "no" and (el.get("ed") or el.get("edRef") or "") in marks:
-                before, after = self._text_before(el), self._text_after(el)
-                if re.search(rf"{LETTER}$", before) and re.match(rf"{LETTER}", after):
-                    el.set("break", "no")
-                    self.stats["word divided by a manuscript line mark without spaces"] += 1
+                continue
+            if el.get("break") == "no":
+                continue
+            inside = local(el) == "lb" and (el.get("ed") or el.get("edRef") or "") in marks
+            if not inside and local(el) != "pb":
+                continue
+            before, after = self._text_before(el), self._text_after(el)
+            if not (re.search(rf"{LETTER}$", before) and re.match(rf"{LETTER}", after)):
+                continue
+            if self._between_words(el):
+                if local(el) == "pb":
+                    el.set("break", "space")
+                self.stats["break typed without spaces between two words, read as a space"] += 1
+            elif inside:
+                el.set("break", "no")
+                self.stats["word divided by a manuscript line mark without spaces"] += 1
+
+    def _between_words(self, el: etree._Element) -> bool:
+        """Whether a break typed without spaces nevertheless stands between two words."""
+        a = re.search(rf"{LETTER}*\Z", self._context(el, -1)).group(0)
+        b = re.match(rf"{LETTER}*", self._context(el, 1)).group(0)
+        if not a or not b:
+            return False
+        if f"{a}|{b}" in self.boundaries:
+            self.used_boundaries.add(f"{a}|{b}")
+            return True
+        if local(el) != "pb":
+            return False
+        # Within a word Devanāgarī writes no independent vowel after a letter, and a visarga only before
+        # क ख प फ and the sibilants.
+        if re.match("[ऄ-औॠॡ]", b):
+            return True
+        return (a.endswith("ः") and not re.match("[कखपफशषस]", b)) or (a.endswith("ḥ") and not re.match("[kpśṣs]", b))
+
+    @staticmethod
+    def _context(el: etree._Element, direction: int, size: int = 60) -> str:
+        """Up to ``size`` characters before (-1) or after (1) ``el`` in its paragraph or line, without notes."""
+        out = ""
+        if direction > 0:
+            out = el.tail or ""
+        while len(out) < size:
+            other = el.getprevious() if direction < 0 else el.getnext()
+            if direction < 0:
+                if other is None:
+                    parent = el.getparent()
+                    out = (parent.text or "") + out
+                    if local(parent) in WORD_BLOCKS:
+                        break
+                    el = parent
+                    continue
+                out = (other.tail or "") + out
+                if local(other) not in PASSED:
+                    out = "".join(other.itertext()) + out
+            else:
+                if other is None:
+                    parent = el.getparent()
+                    if local(parent) in WORD_BLOCKS:
+                        break
+                    el = parent
+                    out += parent.tail or ""
+                    continue
+                if local(other) not in PASSED:
+                    out += "".join(other.itertext())
+                out += other.tail or ""
+            el = other
+        return out[-size:] if direction < 0 else out[:size]
 
     @staticmethod
     def _text_before(el: etree._Element) -> str:
@@ -465,12 +676,12 @@ class TeiConverter:
 
     def _epic_codes_in_verses(self) -> None:
         """Codes typed inside verse lines: the verse number alone is kept, at the end of its words."""
-        regex = re.compile(EPIC_CODE)
+        regex = re.compile(EPIC_VERSE_CODE)
 
         def replace(m: re.Match) -> str:
             self.removed.append(("reference code", m.group(0)))
             self.stats["reference code"] += 1
-            return self._code(Code(m.group(1)))
+            return self._code(Code(m.group(1) or m.group(2)))
 
         for line in self.body.iter(TEI + "l"):
             for el, attr in list(self._text_nodes(line)):
@@ -500,6 +711,7 @@ class TeiConverter:
                     number = "".join(child.itertext()).strip()
                     self.removed.append(("reference code", number))
                     self.stats["reference code"] += 1
+                    remove_element(child)
                     continue
                 if local(child) == "item" and number:
                     child.tag = TEI + "p"
@@ -551,9 +763,14 @@ class TeiConverter:
             out = NB if el.get("break") == "no" else LB
         elif tag == "pb":
             self.stats["page or folio break"] += 1
-            out = NB if el.get("break") == "no" else MARK
+            out = NB if el.get("break") == "no" else " " if el.get("break") == "space" else MARK
         elif tag == "note":
             out = self._note(el)
+        elif tag == "p" and el.get("rend") == "footnotes" and self.text_id.startswith("mahabharata"):
+            # Page-foot commentary inside a note: each verse's comment ends with its number, as elsewhere.
+            pieces: List[Block] = []
+            self._commentary_notes(el, pieces, "")
+            out = " " + " ".join(b.lines[0] for b in pieces) + " "
         elif tag == "ref" and re.fullmatch(r"\s*su(?:per|pper|per)?s?c?ript\s*", el.get("rend", "")) and el.get("cRef") is not None:
             # A reference printed as a superscript mark: a footnote.
             out = self._footnote(self._children(el))
@@ -583,8 +800,21 @@ class TeiConverter:
                 out = emphasised(inner, B_O, B_C)
             elif rend in {"italic", "italics", "it", "i", "simple:italic"}:
                 out = emphasised(inner, I_O, I_C)
+            elif rend in REND_BRACKETS:
+                out = self._bracket(inner, REND_BRACKETS[rend])
             else:
                 out = inner
+        elif tag == "span" and el.get("rend") in SPAN_BRACKETS:
+            out = self._bracket(self._children(el), SPAN_BRACKETS[el.get("rend")])
+        elif tag == "quote" and el.get("rend") in REND_BRACKETS:
+            out = self._bracket(self._children(el), REND_BRACKETS[el.get("rend")])
+        elif tag == "ref" and el.get("rend") in REND_BRACKETS:
+            out = self._bracket(self._children(el), REND_BRACKETS[el.get("rend")])
+        elif tag == "ref" and self._bracketed_ref(el):
+            inner = self._children(el)
+            out = self._bracket(inner, ROUND) if plain(inner) else inner
+        elif tag == "add" and el.get("place") == "margin" and self.text_id in BRACKETED_MARGIN:
+            out = self._bracket(self._children(el), ROUND)
         elif tag in {"emph", "foreign", "title"} and el.get(XML_LANG, "")[:2] != "sa":
             out = emphasised(self._children(el), I_O, I_C)
         else:
@@ -601,6 +831,40 @@ class TeiConverter:
             parts.append(self.inline(ch))
         return "".join(parts)
 
+    @staticmethod
+    def _bracket(inner: str, pair: Tuple[str, str]) -> str:
+        """``inner`` with the brackets that the source encodes in an attribute; breaks and spaces stay outside."""
+        lead, core, trail = re.fullmatch(
+            rf"([\s{LB}{NB}{MARK}]*)(.*?)([\s{LB}{NB}{MARK}]*)", inner, re.S
+        ).groups()
+        shown = plain(core)
+        if not shown and not re.search(FOOT, core):  # printed brackets with nothing between them
+            return f"{lead}{pair[0]} {pair[1]}{trail}"
+        if shown[:1] in ("(", "[") and shown[-1:] in (")", "]"):
+            return inner
+        return f"{lead}{pair[0]}{core}{pair[1]}{trail}"
+
+    def _bracketed_ref(self, el: etree._Element) -> bool:
+        """A reference in the running text that was printed in brackets and has none in the source's text."""
+        if self.text_id not in BRACKETED_REFS or el.get("cRef") is None or self.in_note:
+            return False
+        if any(local(a) in {"note", "app", "listBibl"} for a in el.iterancestors()):
+            return False
+        parent = el.getparent()
+        before = parent.text or ""
+        for x in parent:
+            if x is el:
+                break
+            if local(x) != "note":
+                before += "".join(x.itertext())
+            before += x.tail or ""
+        text = "".join(el.itertext()).strip()
+        if text[:1] in ("(", "["):
+            return False
+        # Already inside brackets typed in the text.
+        opened = sum(before.count(c) for c in "([") - sum(before.count(c) for c in ")]")
+        return opened <= 0 and (el.tail or "").lstrip()[:1] not in (")", "]")
+
     def _footnote(self, raw: str) -> str:
         """A footnote mark for ``raw``; inside a footnote, the text in parentheses."""
         text = self.squash(raw)
@@ -608,6 +872,8 @@ class TeiConverter:
             return ""
         if self.in_note:
             self.stats["note inside a note, in parentheses"] += 1
+            if text.startswith(R_O) and text.endswith(R_C):  # printed in round brackets already
+                return f" {text} "
             return f" ({text}) "
         self.notes.append(text)
         return f"{FN_O}{len(self.notes)}{FN_C}"
@@ -634,6 +900,8 @@ class TeiConverter:
                 self.removed.append(("reference code", m.group(0)))
                 self.stats["reference code"] += 1
                 text = self._numbered_comment([m.group(1)], text[m.end() :])
+        if text and el.get("rend") in REND_BRACKETS:
+            text = self._bracket(text, REND_BRACKETS[el.get("rend")])
         return self._footnote(text)
 
     def _alternative(self, label: str, el: etree._Element) -> str:
@@ -658,6 +926,7 @@ class TeiConverter:
     def _witness(self, el: etree._Element) -> str:
         """The witnesses named in a ``wit`` attribute. A manuscript's folio and line ("19b5") are left out."""
         wit = (el.get("wit") or "").replace("#", "").strip()
+        wit = " ".join(self.sigla.get(w, w.rpartition("__")[2]) for w in wit.split())
         return re.sub(r"\?citedRange=\S+", self._cited_range, wit)
 
     def _cited_range(self, m: re.Match) -> str:
@@ -761,7 +1030,7 @@ class TeiConverter:
             raw,
         )
         # A removed mark with no space around it, after punctuation, stood between words.
-        raw = re.sub(rf"(?<=[।॥|.,;:?!]){MARK}(?=[^\s{LB}{MARK}।॥|.,;:?!)\]⟩}}])", " ", raw)
+        raw = re.sub(rf"(?<=[।॥|.,;:?!]){MARK}(?=[^\s{LB}{MARK}{R_C}{S_C}।॥|.,;:?!)\]⟩}}])", " ", raw)
         return raw
 
     def squash(self, raw: str) -> str:
@@ -815,9 +1084,13 @@ class TeiConverter:
             self._text_block(raw, out, prefix, el.getparent() if local(el) in {"p", "ab"} else el)
 
         for ch in el:
-            # A bibliographic reference inside a sentence is part of it.
+            # A bibliographic reference inside a sentence is part of it, and so is a quotation with its reference.
             inline_bibl = local(ch) == "bibl" and local(el) not in {"listBibl", "div", "body"}
-            if (local(ch) in BLOCKS and not inline_bibl) or self._holds_blocks(ch):
+            if local(ch) == "cit" and local(el) in {"p", "ab"} and not any(
+                local(x) in BLOCKS - {"bibl", "label", "cit"} for x in ch.iter(etree.Element)
+            ):
+                buf.append(self.inline(ch))
+            elif (local(ch) in BLOCKS and not inline_bibl) or self._holds_blocks(ch):
                 flush()
                 self.block(ch, depth, out, prefix)
                 after_block = True
@@ -874,8 +1147,15 @@ class TeiConverter:
                     b.parent = -1
         elif tag == "figDesc":
             self._text_block(self._children(el), out, prefix, el)
-        elif tag == "p" and self.text_id.startswith("mahabharata") and re.search(EPIC_CODE, "".join(el.itertext())):
-            self._commentary_notes(el, out, prefix)
+        elif tag == "p" and self.text_id.startswith("mahabharata") and (
+            el.get("rend") == "footnotes" or re.search(EPIC_CODE, "".join(el.itertext()))
+        ):
+            if el.get("rend") == "footnotes":  # commentary printed at the foot of the page: a blockquote
+                prefix = "> "
+            if re.search(EPIC_CODE, "".join(el.itertext())):
+                self._commentary_notes(el, out, prefix)
+            else:
+                self.flow(el, depth, out, prefix)
         elif tag in {"supplied", "surplus", "del"}:
             start = len(out)
             self.flow(el, depth, out, prefix)
@@ -893,18 +1173,30 @@ class TeiConverter:
         start = len(out)
         self.flow(el, depth, out, prefix)
         found = [b for b in out[start:] if b.kind != "break"]
-        # Verse typed as a paragraph for each line.
+        base = el.get("type") == "base-text"
+        # Verse typed as a paragraph for each line. A quotation that the source marks as a layer of the text
+        # (root text, commentary) is set as verse only if its lines scan: it is often headings and prose.
         if (
-            len(found) > 1 and all(b.kind == "p" and len(b.lines[0]) < 120 for b in found)
+            len(found) > 1 and all(b.kind == "p" and b.parent != -1 and len(b.lines[0]) < 120 for b in found)
             and re.search(r"(?:\|\||//|॥)(?:[^|/।॥]{0,12}(?:\|\||//|॥))?(?:\s*iti|\s*इति)?\s*[|/।]?$", plain(found[-1].lines[0]))
+            and (el.get("type") in QUOTATION_TYPES or metre([plain(b.lines[0]) for b in found]))
         ):
             lines = [line for b in found for line in b.lines]
-            out[start:] = [Block("v", lines, prefix, parent=id(el))]
-            return
-        if el.get("type") in QUOTATION_TYPES and not (el.get("ana") or "").startswith("nb"):
+            found = [Block("v", lines, "> " + prefix if base else prefix, parent=id(el))]
+            out[start:] = found
+        elif base:
+            for b in found:
+                b.prefix = "> " + b.prefix
+        elif el.get("type") in QUOTATION_TYPES and not (el.get("ana") or "").startswith("nb"):
             for b in found:
                 if b.kind in {"p", "list", "table"}:
                     b.prefix = "> "
+        if el.get("rend") in REND_BRACKETS:
+            texts = [b for b in found if b.kind in {"p", "v", "l", "h"} and b.lines]
+            if texts:
+                left, right = REND_BRACKETS[el.get("rend")]
+                texts[0].lines[0] = left + texts[0].lines[0]
+                texts[-1].lines[-1] += right
 
     def _commentary_notes(self, el: etree._Element, out: List[Block], prefix: str) -> None:
         """Mahābhārata: commentary and added passages, in which each verse is introduced by its code.
@@ -955,6 +1247,8 @@ class TeiConverter:
             lemma = self.squash(self._children(lem)) if lem is not None else ""
         finally:
             self.in_note -= 1
+        if lem is None:
+            lemma = self._anchored(app.get("from"), app.get("to"))
         readings, others = self._apparatus(app)
         if lem is not None and lem.get("wit"):
             wit = self._witness(lem)
@@ -968,6 +1262,44 @@ class TeiConverter:
         if text:
             out.append(Block("p", [text], prefix, parent=-1))
 
+    def _anchored(self, start: Optional[str], end: Optional[str]) -> str:
+        """The words of the text between two anchors, for an apparatus entry that names them only so."""
+        if not start or not end:
+            return ""
+        if self._stream is None:
+            parts: List[str] = []
+            positions: Dict[str, int] = {}
+            length = 0
+
+            def add(value: Optional[str]) -> None:
+                nonlocal length
+                if value:
+                    parts.append(value)
+                    length += len(value)
+
+            def walk(el: etree._Element) -> None:
+                tag = local(el)
+                if tag == "anchor":
+                    positions[el.get(XML_ID) or ""] = length
+                elif tag in {"lb", "pb"}:
+                    add(NB if el.get("break") == "no" else " " if tag == "lb" or el.get("break") == "space" else MARK)
+                elif tag not in {"note", "listApp", "rdg", "del", "sic", "orig", "abbr"}:
+                    add(el.text)
+                    for child in el:
+                        walk(child)
+                        add(child.tail)
+
+            walk(self.body)
+            self._stream = ("".join(parts), positions)
+        text, positions = self._stream
+        a, b = positions.get(start.lstrip("#")), positions.get(end.lstrip("#"))
+        if a is None or b is None or b <= a:
+            return ""
+        lemma = self.squash(text[a:b])
+        if lemma:
+            self.added.append(("apparatus lemma", lemma))
+        return lemma
+
     def _list(self, el: etree._Element, depth: int, out: List[Block], prefix: str) -> None:
         items: List[Tuple[str, List[Block]]] = []
         label = ""
@@ -978,6 +1310,11 @@ class TeiConverter:
             if tag == "label":
                 label = " ".join(x for x in [label, self.squash(self._children(child))] if x)
             elif tag == "item":
+                # A number or letter that opens the item is its label.
+                if len(child) and local(child[0]) == "label" and not (child.text or "").strip():
+                    first = child[0]
+                    label = " ".join(x for x in [label, self.squash(self._children(first))] if x)
+                    remove_element(first)
                 blocks: List[Block] = []
                 self.flow(child, depth, blocks)
                 items.append((label, blocks))
@@ -1146,6 +1483,9 @@ class TeiConverter:
             suffix = ""
             last = plain(group["end"][0][group["end"][1]])
             own = re.search(r"\d[\d.+\-()ū\u0306]*[a-f]*\s*(?:\|\||//|॥)?$", last)
+            if self.text_id == "prasastapada-padarthadharmasangraha":
+                # Section numbers of four parts: a "2" printed in a verse of the section is not one of them.
+                printed, missing, own = [], list(numbers), None
             # A number cut short in the source ("|| 5.1" for 5.12.1) gives way to the full one.
             short = re.search(r"(?:\|\||//|॥)\s*([\d.]+)$", last)
             if short and not (numbers and numbers[0] != short.group(1) and numbers[0].startswith(short.group(1))):
@@ -1185,7 +1525,8 @@ class TeiConverter:
                         line = f"{stem[: -len(danda)].rstrip()} {suffix}{notes}"
                     else:
                         line = f"{line} {suffix}"
-                parts[i] = " ".join([line.strip()] + others)
+                lead = re.match(r"\s*", parts[i]).group(0)
+                parts[i] = lead + " ".join([line.strip()] + others)
             group = None
 
         def ends_double(s: str) -> bool:
@@ -1231,6 +1572,12 @@ class TeiConverter:
                         group["covered"].append((parts, k))
                         group["end"] = (parts, k)
                         group["block"] = b
+                # Mahābhārata: a code numbers one verse, so it is written before any speaker line that follows.
+                if (
+                    self.text_id.startswith("mahabharata") and group is not None and group["end"] is not None
+                    and group["end"][0] is parts and ends_double(parts[group["end"][1]])
+                ):
+                    close()
             if group is None:
                 continue
             nxt = blocks[index + 1] if index + 1 < len(blocks) else None
@@ -1309,6 +1656,8 @@ class TeiConverter:
             if not b.lines or not b.lines[0]:
                 return []
             pieces = balanced(readable.paragraphs(b.lines[0]))
+            if self.text_id in FULL_STOP_TEXTS:
+                pieces = balanced([y for x in pieces for y in sentences(x)])
             if len(pieces) > 1:
                 self.stats["long paragraph broken after a sentence"] += len(pieces) - 1
             return [b.prefix + render(x) for x in pieces]
@@ -1317,7 +1666,7 @@ class TeiConverter:
             lines = [x for x in lines if x]
             if not lines:
                 return []
-            return readable.stanzas(lines)
+            return ["\n".join(b.prefix + ln for ln in stanza.split("\n")) for stanza in readable.stanzas(lines)]
         if b.kind == "table":
             width = max(len(r) for r in b.lines)
             rows = [[render(c).replace("|", "\\|") for c in r] + [""] * (width - len(r)) for r in b.lines]
@@ -1389,12 +1738,34 @@ def emphasised(text: str, opening: str, closing: str) -> str:
     return f"{left}{opening}{stripped}{closing}{right}"
 
 
+def sentences(text: str, target: int = readable.PARAGRAPH_TARGET, limit: int = readable.PARAGRAPH_LIMIT) -> List[str]:
+    """``readable.paragraphs`` for prose whose sentences end in a full stop."""
+    if len(text) <= limit:
+        return [text]
+    result: List[str] = []
+    current = ""
+    for piece in re.split(rf"(?<=[.!?]) (?![\d{FN_O}])", text):
+        current = f"{current} {piece}" if current else piece
+        if len(current) >= target:
+            result.append(current)
+            current = ""
+    if current:
+        if result and len(current) < target // 3:
+            result[-1] += " " + current
+        else:
+            result.append(current)
+    return result
+
+
 def balanced(pieces: List[str]) -> List[str]:
-    """Rejoin pieces of a long paragraph that were cut inside emphasis or before a footnote mark."""
+    """Rejoin pieces of a long paragraph cut inside emphasis, before a footnote mark or inside a reference
+    number written with dandas ("४ । १ । ६")."""
     out: List[str] = []
     open_bold = False
     for piece in pieces:
-        if out and (open_bold or piece.startswith(FN_O)):
+        if out and (open_bold or piece.startswith(FN_O) or (
+            re.search(r"[\d०-९]\s*[।|]$", plain(out[-1])) and re.match(r"[\d०-९]", plain(piece))
+        )):
             out[-1] += " " + piece
         else:
             out.append(piece)
@@ -1476,6 +1847,7 @@ def _flanked(s: str, opening: str, closing: str) -> str:
 def render(raw: str, start: bool = True) -> str:
     """Escape a finished line of raw text and write the converter's own markup into it."""
     raw = re.sub(rf"{NUM_O}\d+{NUM_C}", "", raw).strip()
+    raw = raw.translate(str.maketrans(BRACKET_CHARS))
     if not raw:
         return ""
     # A footnote mark never comes between a letter and its vowel sign.
@@ -1488,55 +1860,119 @@ def render(raw: str, start: bool = True) -> str:
     if start and text[:1] not in ("*", "\\"):
         text = readable.escape_start(text)
     text = re.sub(rf"^({FOOT}):", r"\1 :", text)  # not a footnote definition
+    text = re.sub(rf"({FOOT})\(", r"\1\\(", text)  # a footnote mark before a bracket is not a link
     return re.sub(rf"{FN_O}(\d+){FN_C}", r"[^\1]", text)
 
 
 def text_of(el: Optional[etree._Element]) -> str:
-    return re.sub(r"\s+", " ", "".join(el.itertext())).strip() if el is not None else ""
+    if el is None:
+        return ""
+    return re.sub(r"\s+", " ", "".join(el.itertext()).translate(CHARACTERS)).strip()
 
 
-def header_metadata(root: etree._Element) -> Dict[str, object]:
-    """Contributors, funder, licence and source edition from the TEI header."""
+def witness_sigla(root: etree._Element) -> Dict[str, str]:
+    """The siglum of each witness that the header declares with one ("nyāma-wit__ka" is क)."""
+    sigla: Dict[str, str] = {}
+    for witness in root.iter(TEI + "witness"):
+        key = witness.get(XML_ID)
+        name = text_of(witness.find(TEI + "abbr"))
+        if not name and not len(witness):
+            # The siglum alone, or followed by an explanation ("X: Placeholder used when …").
+            name = text_of(witness).split(":", 1)[0]
+        if key and name and len(name) <= 4:
+            sigla[key] = name
+    return sigla
+
+
+def _resolve_references(el: etree._Element, root: etree._Element) -> str:
+    """The text of a ``resp``, an empty reference to the bibliography filled with its editor and year."""
+    parts = [el.text or ""]
+    for child in el:
+        if not isinstance(child.tag, str):
+            parts.append(child.tail or "")
+            continue
+        inner = text_of(child)
+        if local(child) == "ref" and not inner:
+            key = (child.get("target") or "").lstrip("#")
+            target = next((x for x in root.iter(etree.Element) if x.get(XML_ID) == key), None) if key else None
+            if target is not None:
+                who = next(target.iter(TEI + "editor"), None)
+                who = who if who is not None else next(target.iter(TEI + "author"), None)
+                date = next(iter(target.iter(TEI + "date")), None)
+                inner = " ".join(x for x in [text_of(who), text_of(date)] if x)
+        parts.append(inner)
+        tail = child.tail or ""
+        if local(child) == "ref" and inner and tail[:1].isalnum():
+            tail = ", " + tail  # "grant no. HG-11232164" and "2013–2016" are not one number
+        parts.append(tail)
+    text = re.sub(r"\s+", " ", "".join(parts).translate(CHARACTERS)).strip()
+    text = re.sub(r",?\s*\bsee(?=\s*\))", "", text)  # a "see" whose reference is empty and points nowhere
+    return re.sub(r"\s+([,)])", r"\1", text.replace("( )", "").replace("()", "")).strip()
+
+
+def header_metadata(root: etree._Element, all_volumes: bool = False) -> Dict[str, object]:
+    """Contributors, funders, licence, copyright notice and source edition from the TEI header."""
     meta: Dict[str, object] = {}
 
     contributors: List[str] = []
     for resp in root.xpath("//t:teiHeader//t:titleStmt/t:respStmt", namespaces=NS):
-        what = text_of(resp.find(f"{TEI}resp"))
-        who = text_of(resp.find(f"{TEI}name")) or text_of(resp.find(f"{TEI}persName"))
-        if what and who:
-            item = f"{what}: {who}"
-            if item not in contributors:
+        roles: List[str] = []
+        others: List[Tuple[str, str]] = []  # a role that names its person inside the ``resp``
+        for r in resp.findall(f"{TEI}resp"):
+            if r.find(f".//{TEI}q") is not None or "rights statement" in text_of(r):
+                continue  # a statement about rights typed as a role
+            inside = r.find(f"{TEI}persName")
+            what = _resolve_references(r, root).rstrip(" .:;,")
+            if inside is not None and what.startswith(text_of(inside)):
+                others.append((what[len(text_of(inside)) :].strip(" .:;,"), text_of(inside)))
+            elif what:
+                roles.append(what)
+        who = ", ".join(dict.fromkeys(
+            x for x in (text_of(n) for n in resp if local(n) in {"name", "persName", "orgName"}) if x
+        ))
+        for what, name in [("; ".join(roles), who)] + others:
+            item = ": ".join(x for x in [what, name] if x)
+            if name and item not in contributors:
                 contributors.append(item)
     if contributors:
         meta["contributors"] = contributors
 
-    funder = text_of(root.find(f".//{TEI}titleStmt/{TEI}funder"))
+    funders = [text_of(f) for f in root.findall(f".//{TEI}titleStmt/{TEI}funder")]
+    funder = "; ".join(dict.fromkeys(f for f in funders if f))
     if funder:
         meta["funder"] = funder
 
     pub = root.find(f".//{TEI}publicationStmt")
     if pub is not None:
-        pub_text = text_of(pub)
-        licence = licence_of(pub_text)
+        licence = licence_of(text_of(pub))
         if licence:
             meta["licence"], meta["licence_url"] = licence
-        c = re.search(r"Copyright (?!Notice)[^.]*?(?=Distributed|$)", pub_text)
-        if not c:  # e.g. "Copyright 2017 Dr. Dhaval Patel Distributed by …": the title "Dr." contains a full stop
-            c = re.search(r"Copyright (?!Notice).{0,100}?(?=\s+Distributed)", pub_text)
-        if c:
-            meta["copyright"] = c.group(0).strip().rstrip(".:")
+        notice = copyright_of(pub)
+        if notice:
+            meta["copyright"] = notice
 
     # Source edition: editor, title, place: publisher, year (edition; series).
     sd = root.find(f".//{TEI}sourceDesc")
-    described = describe_edition(sd) if sd is not None else ""
-    if not described and sd is not None:
-        # No structured bibliography: use the description as it is, cut at a word boundary.
-        raw = text_of(sd)
-        if raw:
-            described = raw if len(raw) <= 300 else raw[:300].rsplit(" ", 1)[0] + " …"
+    described = describe_edition(sd, all_volumes) if sd is not None else ""
     if described:
         meta["source_edition"] = described
     return meta
+
+
+def copyright_of(pub: etree._Element) -> str:
+    """The copyright notices of the paragraphs of a publicationStmt, without the heading and the licence."""
+    found: List[str] = []
+    for p in pub.iter(TEI + "p", TEI + "licence", TEI + "ab"):
+        if any(local(x) in {"p", "ab", "licence"} for x in p.iterdescendants(etree.Element)):
+            continue
+        text = re.sub(r"^Copyright Notice\s*:?", "", text_of(p)).strip()
+        text = re.split(r"\s*(?:Distributed\b|\bCC[ -]BY\b|This (?:work|file) is licen[cs]ed)", text)[0]
+        if re.search(r"assumes? no responsibility", text) or not re.search(r"[Cc]opyright (?:\(|©|\d|[A-Z])", text):
+            continue
+        text = text.strip().rstrip(" .:|;,")
+        if text and text not in found:
+            found.append(text)
+    return "; ".join(found)
 
 
 def header_authors(root: etree._Element) -> str:
@@ -1552,27 +1988,71 @@ def _clean(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip(" :>.,;")
 
 
-def describe_edition(sd: etree._Element) -> str:
-    """Describe the printed edition a text is based on, from the first ``bibl``/``biblStruct`` in sourceDesc."""
-    node = sd.find(f"{TEI}biblStruct")
-    if node is not None:
+def _bibliography(el: etree._Element) -> List[etree._Element]:
+    """The ``bibl`` and ``biblStruct`` entries of a sourceDesc, in the order of the document."""
+    found: List[etree._Element] = []
+    for child in el:
+        if not isinstance(child.tag, str):
+            continue
+        if local(child) in {"bibl", "biblStruct"}:
+            found.append(child)
+        elif local(child) in {"p", "listBibl"}:
+            found += _bibliography(child)
+    return found
+
+
+def describe_edition(sd: etree._Element, all_volumes: bool = False) -> str:
+    """Describe the printed edition a text is based on: the first bibliography entry of sourceDesc, or all of
+    them where the manifest says that they are the volumes of the edition (``all_volumes``)."""
+    entries = _bibliography(sd)
+    if not entries:
+        return _clean(text_of(sd))
+    chosen = entries if all_volumes else entries[:1]
+    described = [x for x in (_describe(node) for node in chosen) if x]
+    if not all_volumes and described:
+        # A note beside the entry, such as "Sanskrit with Braj translation."
+        note = entries[0].getnext()
+        if note is not None and local(note) == "note" and local(entries[0].getparent()) == "p" and text_of(note):
+            described[0] = f"{described[0].rstrip('.')}. {text_of(note)}"
+    return " | ".join(described) if len(described) > 1 else "".join(described)
+
+
+def _describe(node: etree._Element) -> str:
+    if local(node) == "biblStruct":
         mono = node.find(f"{TEI}monogr")
         if mono is None:
-            return ""
+            return _clean(text_of(node))
         series_parent = node
     else:
-        node = sd.find(f"{TEI}bibl")
-        if node is None:
-            return ""
         mono = series_parent = node
 
+    ms = node.find(f".//{TEI}msIdentifier")
+    if ms is not None:
+        parts = [", ".join(x for x in (text_of(c) for c in ms) if x)]
+        parts.append(text_of(node.find(f"{TEI}extent")))
+        owner = text_of(node.find(f"{TEI}persName"))
+        parts.append(f"Owner: {owner}" if owner else "")
+        ref = node.find(f"{TEI}ref")
+        if ref is not None:
+            parts.append(" ".join(x for x in [text_of(ref), f"({ref.get('target')})" if ref.get("target") else ""] if x))
+        return ". ".join(x.rstrip(".") for x in parts if x)
+
     titles = [_clean(text_of(t)) for t in mono.findall(f"{TEI}title") if t.get("level") != "s"]
+    if not titles and not mono.findall(f"{TEI}editor"):  # a description in running words
+        return re.sub(r"(?<!\.)\.\.(?!\.)", ".", text_of(node))
     editors = [_clean(text_of(e)) for e in mono.findall(f"{TEI}editor")]
     imprint = mono.find(f"{TEI}imprint")
     scope = imprint if imprint is not None else mono
+
+    def known(value: str) -> str:
+        return "" if value.lower() == "unknown" else value
+
     place = _clean(text_of(scope.find(f"{TEI}pubPlace"))) or _clean(text_of(scope.find(f"{TEI}address")))
-    publisher = _clean(text_of(scope.find(f"{TEI}publisher")))
-    date = _clean(text_of(scope.find(f"{TEI}date")))
+    publisher = known(_clean(text_of(scope.find(f"{TEI}publisher"))))
+    dates = sorted(scope.findall(f"{TEI}date"), key=lambda d: d.get("calendar") is not None)
+    date = ""
+    if dates:
+        date = known(_clean(text_of(dates[0]) or dates[0].get("when") or dates[0].get("when-iso") or ""))
     edition = _clean(text_of(mono.find(f"{TEI}edition")))
     series = series_parent.find(f"{TEI}series")
     series_text = ""
@@ -1580,15 +2060,24 @@ def describe_edition(sd: etree._Element) -> str:
         st = _clean(text_of(series.find(f"{TEI}title")))
         sn = _clean(text_of(series.find(f"{TEI}biblScope")))
         series_text = f"{st} {sn}".strip() if st else _clean(text_of(series))
+    scope_el = mono.find(f"{TEI}biblScope")
+    volume = _clean(text_of(scope_el))
+    pages = ""
+    if volume and scope_el.get("unit") in {"p", "pp", "page"}:
+        volume, pages = "", f"pp. {volume}"
 
     parts = []
     if editors:
         parts.append(f"{' and '.join(e for e in editors if e)} (ed.)")
     if titles:
         parts.append(". ".join(t.rstrip(".") for t in titles if t))
+    if volume:
+        parts.append(volume)
     imprint_text = ", ".join(x for x in [": ".join(y for y in [place, publisher] if y), date] if x)
     if imprint_text:
         parts.append(imprint_text)
+    if pages:
+        parts.append(pages)
     line = ". ".join(parts)
     extra = "; ".join(x for x in [edition, series_text] if x)
     return f"{line} ({extra})" if extra and line else line

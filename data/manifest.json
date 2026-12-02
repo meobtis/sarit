@@ -205,7 +205,8 @@
   "title": "Tantravārttika",
   "category": "Hindu Philosophy",
   "buddhist": false,
-  "language": "sa"
+  "language": "sa",
+  "all_volumes": true
  },
  {
   "id": "vidhiviveka-and-nyayakanika",
@@ -431,7 +432,8 @@
   "title": "Rasārṇava",
   "category": "Medicine and Alchemy",
   "buddhist": false,
-  "language": "sa"
+  "language": "sa",
+  "author": ""
  },
  {
   "id": "nityanatha-rasaratnakara-rasayanakhanda",
@@ -516,7 +518,8 @@
   "title": "Skandapurāṇa",
   "category": "Epic and Purāṇa",
   "buddhist": false,
-  "language": "sa"
+  "language": "sa",
+  "all_volumes": true
  },
  {
   "id": "bandimocana",

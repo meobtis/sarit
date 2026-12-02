@@ -8,11 +8,11 @@ source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4
 script: iast
 source_edition: 'Richard W. Lariviere (ed.). The Nāradasmṛti, critically edited with an introduction, annotated translation, and appendices by Richard W. Lariviere. Part One, Text. Philadelphia: Department of South Asia Regional Studies, University of Pennsylvania, 1989'
 contributors:
-- 'Compilation, data entry, proof correction.: Yasuke Ikari'
+- 'Compilation, data entry, proof correction: Yasuke Ikari'
 - 'Initial editing and conversion to Text Encoding Initiative (TEI) markup: Richard Mahoney, Indica et Buddhica'
-- 'Maintenance of file for SARIT.: Patrick McAllister (pma@rdorte.org)'
-- 'Maintenance of file for SARIT.: Dominik Wujastyk'
-funder: The British Association for South Asian Studies
+- 'Maintenance of file for SARIT: Patrick McAllister (pma@rdorte.org)'
+- 'Maintenance of file for SARIT: Dominik Wujastyk'
+funder: The British Association for South Asian Studies; The British Academy
 copyright: Copyright (C) Richard W. Lariviere and Yasuke Ikari and SARIT
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/

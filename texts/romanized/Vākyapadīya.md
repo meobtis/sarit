@@ -9,8 +9,8 @@ script: iast
 author: Bhartṛhari
 source_edition: 'Wilhelm Rau (ed.). Bhartṛharis Vākyapadīya. Wiesbaden: Deutsche Morgenlaendischen Gesellschaft, 1977'
 contributors:
-- 'Creation of machine-readable version.: Somadeva Vasudeva (start - 3.7)'
-- 'Editing and conversion to TEI-conformant markup.: Dominik Wujastyk'
+- 'Creation of machine-readable version: Somadeva Vasudeva (start - 3.7), Yves Ramseier (3.8 - end)'
+- 'Editing and conversion to TEI-conformant markup: Dominik Wujastyk'
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363

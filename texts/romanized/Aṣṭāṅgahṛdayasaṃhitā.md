@@ -9,11 +9,11 @@ script: iast
 author: Vāgbhaṭa
 source_edition: 'R. P. Das and R. E. Emmerick (ed.). A machine-readable transcription of the Aṣṭāṅgahṛdaya by Vāgbhaṭa. London: INDOLOGY: Resources for Indological Scholarship, 1997'
 contributors:
-- 'Editing and conversion to Text Encoding Initiative (TEI) markup: Richard Mahoney'
-- 'Maintenance of file for SARIT.: Patrick McAllister (pma@rdorte.org)'
+- 'Editing and conversion to Text Encoding Initiative (TEI) markup: Richard Mahoney, Indica et Buddhica'
+- 'Maintenance of file for SARIT: Patrick McAllister (pma@rdorte.org)'
 - 'Updating the TEI file: Dominik Wujastyk'
-- 'Markup update according to the SARIT-Guidelines.: Jinkyoung Choi'
-funder: The British Association for South Asian Studies
+- 'Markup update according to the SARIT-Guidelines: Jinkyoung Choi'
+funder: The British Association for South Asian Studies; The British Academy
 copyright: Copyright 2014-2018 SARIT
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/

@@ -184,7 +184,7 @@ kathaṃ tarhi jvālādiviṣayāyāḥ pratyabhijñāyāḥ[^229] pratyakṣāy
 [^49]: te yadi I
 [^50]: te yadi I
 [^51]: samāna I
-[^52]: °dhānaṃ I, °dhāna*lacuna*m eva T
+[^52]: °dhānaṃ I, °dhāna(*lacuna*)m eva T
 [^53]: sāmānyena I
 [^54]: aprayukteḥ I, apravṛtteḥ T
 [^55]: fehlt I, T
@@ -200,7 +200,7 @@ kathaṃ tarhi jvālādiviṣayāyāḥ pratyabhijñāyāḥ[^229] pratyakṣāy
 [^65]: dharma° MS
 [^66]: °nnāḥ I
 [^67]: kim tu samānena punā I; °nena punā T
-[^68]: °ṇā I, MS ?
+[^68]: °ṇā I, MS (?)
 [^69]: tena kri° T
 [^70]: atra fehlt I
 [^71]: kriyanta I
@@ -254,7 +254,7 @@ kathaṃ tarhi jvālādiviṣayāyāḥ pratyabhijñāyāḥ[^229] pratyakṣāy
 [^119]: cf. 33.16
 [^120]: T fehlt ein größerer Abschnitt.
 [^121]: udyo° I
-[^122]: cf.NV II.2.65 p.318. 17-25: yad idaṃ gotvaṃ goṣv anuvṛttipratyayakāraṇaṃ tat kiṃ gavi varttate āhosvid agavi yadi tāvad gavi prāk gotvayogād gaur evāsāv iti vyarthaṃ gotvam |...na ca prāk gotvayogād vastu vidyate na cāvidyamānaṃ gaur ity agaur iti ca śakyaṃ vyapadeṣṭuṃ yadaiva vastu tadaiva gotvenābhisaṃbadhyate...
+[^122]: cf.NV II.2.65 (p.318. 17-25): (yad idaṃ gotvaṃ goṣv anuvṛttipratyayakāraṇaṃ tat kiṃ gavi varttate āhosvid agavi) yadi tāvad gavi prāk gotvayogād gaur evāsāv iti vyarthaṃ gotvam |...(na ca prāk gotvayogād vastu vidyate) na cāvidyamānaṃ gaur ity agaur iti ca śakyaṃ vyapadeṣṭuṃ yadaiva vastu tadaiva gotvenābhisaṃbadhyate...
 [^123]: fehlt MS
 [^124]: yo na MS
 [^125]: na ca go°...vastv asti I
@@ -326,7 +326,7 @@ kathaṃ tarhi jvālādiviṣayāyāḥ pratyabhijñāyāḥ[^229] pratyakṣāy
 [^191]: ŚV śūnyavāda 219cd u. 220ab
 [^192]: ekākāraṃ ŚV.
 [^193]: etad I
-[^194]: tat tathaiva prapattavyaṃ I, hi tathā hi MS, tathaiva ŚV
+[^194]: tat tathaiva prapattavyaṃ I, hi tathā (hi) MS, tathaiva ŚV
 [^195]: upe° I, ŚV, T
 [^196]: pratiṣedha° I, T
 [^197]: tat kathaṃ I

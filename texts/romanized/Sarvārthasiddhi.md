@@ -10,7 +10,7 @@ author: Pūjyapāda
 source_edition: '[Digambara] edition by Phūlcandra Śāstrī: Srīmadācāryapūjyapādaviracitā sarvārthasiddhiḥ [with a Hindi translation, not included here]. Delhi: Bhāratīya Jñānapīṭha (fifth edition, 1991, pp. 1–375).'
 contributors:
 - 'data entry: Jayandra Soni'
-- 'proof-reading: Jayandra Soni'
+- 'proof-reading: Jayandra Soni, Himal Trikha'
 - 'contribution: Jayandra Soni'
 - 'normalization and conversion to TEI-conformant markup: Maximilian Mehner'
 copyright: Copyright Jayandra Soni 2022

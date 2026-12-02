@@ -9,7 +9,7 @@ script: iast
 author: Śrīdharadāsa
 source_edition: 'Sures Chandra Banerji (ed.). Sadukti-karṇāmṛta of Śrīdharadāsa. Calcutta: Firma K. L. Mukhopadhyaya, 1965'
 contributors:
-- 'Creation of machine-readable version.: Jagadananda Das'
+- 'Creation of machine-readable version: Jagadananda Das'
 copyright: Copyright 2017 Jagadananda Das, Gaudiya Grantha Mandir and SARIT
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/

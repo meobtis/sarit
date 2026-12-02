@@ -10,8 +10,9 @@ author: Kauṭalya
 source_edition: 'Muneo Tokunaga et al (ed.). The Kauṭilīya Arthaśāstra - Kyoto Digital Version. Kyoto: Joint Seminar on "Law (dharma) and Society in Classical India", Institute for Research in Humanities, Kyoto University, 1993'
 contributors:
 - 'Editing and conversion to Text Encoding Initiative (TEI) markup: Richard Mahoney, Indica et Buddhica'
-- 'Markup update according to the SARIT-Guidelines.: Jinkyoung Choi'
-funder: The British Association for South Asian Studies
+- 'Markup update according to the SARIT-Guidelines: Jinkyoung Choi'
+funder: The British Association for South Asian Studies; The British Academy
+copyright: Copyright (C) 2014-2018 SARIT; Copyright (C) 1992-1993 members of the Joint Seminar on "Law (dharma) and Society in Classical India", coordinated by Y. Ikari at the Institute for Research in Humanities, Kyoto University
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
