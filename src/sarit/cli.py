@@ -4,6 +4,7 @@ import shutil
 import subprocess
 import tempfile
 import unicodedata
+from collections import Counter
 from pathlib import Path
 
 import click
@@ -209,7 +210,7 @@ def make_romanized(texts_dir: Path = TEXTS_DIR, only: str = "*.md") -> int:
 def transliterate():
     """Write an IAST version of every Devanāgarī text to texts/romanized/ with Aksharamukha."""
     n = make_romanized()
-    write_catalog(git("rev-parse", "HEAD", cwd=CORPUS_DIR) if (CORPUS_DIR / ".git").exists() else "")
+    write_catalog("")  # the texts stay at the commit they were converted from
     click.echo(f"Transliterated {n} texts.")
 
 
@@ -218,7 +219,9 @@ def write_catalog(commit: str):
     for path in TEXTS_DIR.glob("*/*.md"):
         fm, _ = read_text(path)
         rows.append((path, fm))
-    commit = commit or rows[0][1].get("sarit_commit", "")
+    if not commit:  # not a full conversion: the commit that most of the texts were converted from
+        found = Counter(fm["sarit_commit"] for _, fm in rows if fm.get("sarit_commit"))
+        commit = max(sorted(found), key=found.__getitem__, default="")
     rows.sort(key=lambda r: (not r[1].get("buddhist", True), r[1]["category"], r[1]["title"].lower(), r[0].parent.name))
     buddhist = sum(1 for _, fm in rows if fm.get("buddhist", True) and "transliterated_from" not in fm)
     texts = sum(1 for _, fm in rows if "transliterated_from" not in fm)
