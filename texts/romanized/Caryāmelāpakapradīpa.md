@@ -7,19 +7,50 @@ sarit_id: caryamelapakapradipa
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/caryamelapakapradipa.xml
 script: iast
 author: Āryadeva
-source_edition: 'Christian K. Wedemeyer (ed.). Āryadeva''s Lamp that Integrates the Practices (Caryāmelāpakapradīpa) : The Gradual Path of Vajrayāna Buddhism According to the Esoteric Community Noble Tradition - Part Three : Critically Edited Sanskrit Text of Āryadeva''s Caryāmelāpakapradīpa. New York: The American Institute of Buddhist Studies at Columbia University in New York with Columbia University''s Center for Buddhist Studies and Tibet House US, 2007 (Tengyur Translation Initiative, Treasury of the Buddhist Sciences series)'
+source_edition: "Christian K. Wedemeyer (ed.). Āryadeva's Lamp that Integrates the Practices (Caryāmelāpakapradīpa) : The Gradual Path of Vajrayāna Buddhism According to the Esoteric Community Noble Tradition - Part Three : Critically Edited Sanskrit Text of Āryadeva's Caryāmelāpakapradīpa. New York: The American Institute of Buddhist Studies at Columbia University in New York with Columbia University's Center for Buddhist Studies and Tibet House US, 2007 (Tengyur Translation Initiative, Treasury of the Buddhist Sciences series)"
 contributors:
-- 'Editing and conversion to Text Encoding Initiative (TEI) markup: Richard Mahoney, Indica et Buddhica'
-- 'Maintenance of file for SARIT: Patrick McAllister (pma@rdorte.org)'
+  - "Editing and conversion to Text Encoding Initiative (TEI) markup: Richard Mahoney, Indica et Buddhica"
+  - "Maintenance of file for SARIT: Patrick McAllister (pma@rdorte.org)"
 funder: Indica et Buddhica Limited
 copyright: Copyright 2007-2017 Christian K. Wedemeyer
 licence: CC BY-SA 3.0
 licence_url: https://creativecommons.org/licenses/by-sa/3.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
 changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
+english_title: Lamp that Integrates the Practices
+summary: An eleven-chapter Vajrayāna treatise attributed to Āryadeva in the Noble Guhyasamāja tradition, setting out the gradual completion-stage path across the isolation of body, speech, and mind, the two truths, and non-elaborated conduct.
+intro_updated: 2026-12-30
 ---
 
 # Caryāmelāpakapradīpa
+
+## Introduction
+
+### Background
+
+The *Caryāmelāpakapradīpa* ("Lamp that Integrates the Practices", also transmitted under the title *Caryāmelāvaṇapradīpa*) is a Sanskrit tantric treatise attributed to Āryadeva and placed within the Noble (*ārya*) exegetical lineage of the *Guhyasamāja Tantra* associated with Nāgārjuna.[^wedemeyer2007] Alongside Nāgārjuna's *Pañcakrama* ("Five Stages"), it serves as a systematic manual of the *Guhyasamāja* completion stage (*niṣpannakrama*), correlating tantric yogic practices with Mahāyāna sūtra and śāstra teachings.[^wedemeyer2007]
+
+Although traditional Tibetan historians often identified its author with the third-century Madhyamaka philosopher Āryadeva, modern scholarship distinguishes this tantric author from the earlier philosopher.[^wedemeyer2007] Examining the treatise's citations of figures such as Buddhajñānapāda and Padmavajra alongside its relationship to Nāgārjuna's *Pañcakrama*, Christian K. Wedemeyer places the *Caryāmelāpakapradīpa* after the mid-ninth century, noting that it is among the earliest surviving Sanskrit prose works to lay out the gradual stages of the mantra path.[^wedemeyer2007]
+
+In Tibet, Śraddhākaravarman and Rin chen bzang po (958–1055) translated the treatise into Tibetan for the Tengyur (*Spyod pa bsdus pa'i sgron ma*, Toh 1803) during the later propagation of Buddhism, and Chag Lo-tsā-ba also made a translation.[^wedemeyer2007] Wedemeyer shows that the text subsequently shaped *Guhyasamāja* exegesis across Tibetan traditions, particularly in the Gelug lineage, where Tsongkhapa drew closely upon it in his *Rim lnga gsal sgron* ("Lamp Thoroughly Illuminating the Five Stages").[^wedemeyer2007]
+
+### Summary
+
+The *Caryāmelāpakapradīpa* opens with a salutation to Śrī Vajrasattva and two homage verses to the empty, unconditioned reality beyond words, then proceeds through eleven chapters (*pariccheda*) structured largely as a dialogue between a *vajra* pupil (*vajraśiṣya*) and a *vajra* teacher (*vajraguru*). The author states that in the present degenerate age people cannot fathom teachings wrapped in erotic or cryptic literary language, so—having received the completion-stage focus through the generation stage in the lineage of Nāgārjuna—he sets out a plain synthesis (*sūtramelāpaka*) clarifying the five stages and the truths of mantra, *mudrā*, self, and deity for both prepared and unprepared students (1.1–1.4). The extant Sanskrit text ends mid-sentence at the close of chapter eleven (11.77).
+
+- **Gradual training and the five stages (chapter 1):** Defines truth (*tattva*) through the *Vajroṣṇīṣa Tantra* as the union of conventional truth (illusion-like focus rooted in the four divine abidings) and ultimate truth (free from conceptual extremes), and cites the *Laṅkāvatāra* and *Śūraṅgama* sūtras to argue that practitioners train sequentially rather than all at once—progressing from the Buddha-vehicle disposition and preliminary yogas through the isolation of body, speech, and mind, conventional and ultimate truth, and the union (*yuganaddha*) of the completion stage.
+- **Isolation of body, speech, and mind (chapters 2–4):** Chapter 2 (*kāyaviveka*) analyses the body as a heap of physical constituents, five collections (*skandha*), four components (*dhātu*), six sense bases, and sense objects, then correlates their hundredfold subdivisions with the five buddhas and their consorts (Locanā, Māmakī, Pāṇḍarā, Tārā) so the pupil learns to view the body as buddha-natures. Chapter 3 (*vāgviveka*) moves from coarse deity yoga to the subtle yoga of breath-control (*prāṇāyāma*) and *vajra* recitation (*vajrajāpa*) using the three syllables and vowels and consonants (*ālikāli*). Chapter 4 (*cittaviveka*) cites the *Tattvasaṅgraha*, *Vairocanābhisambodhi*, *Laṅkāvatāra*, and *Bhadrapāliparipṛcchā* sūtras to explain the three luminances (*vijñānatraya*), natural manifestations (*prakṛtyābhāsa*), and how deluded beings driven by karma cycle through the intermediate state (*antarābhava*).
+- **Action, conventional truth, ultimate truth, and non-abiding extinguishment (chapters 5–8):** Chapter 5 (*karmāntavibhāga*) explains how non-material mind and wind carry wholesome and unwholesome actions across lives, classifying the ten paths of action via the *Vajroṣṇīṣa Tantra* and showing mental constructions arising from the three emptinesses and dissolving back into clear light (*prabhāsvara*). Chapter 6 (*saṃvṛtisatya*) explains how a mind-made, rainbow-like *vajra* body arises from mind and wind alone, illustrated by the *Vijñānasaṅkrānti Sūtra* and dream states. Chapter 7 (*paramārthasatya*) explains that ultimate truth is formless and known directly through the teacher's instruction and tantric consecration rites. Chapter 8 (*apratiṣṭhitanirvāṇadhātu*) describes emerging from clear light into the union (*yuganaddha*) of non-abiding extinguishment, freed from cyclic bondage.
+- **Three grades of conduct (chapters 9–11):** Chapter 9 (*bodhisattvacarita* / *prapañcatā*) explains why non-dual realisation still requires disciplined conduct (*vratacaryā*), contrasts hearer (*śrāvaka*), Mahāyāna, and mantra-vehicle paths, and sets out elaborated ritual conduct with a consort and assembly. Chapter 10 (*niṣprapañcacaryā*) describes unelaborated practice in secluded groves or mountains, engaging the five sense qualities or a single partner while setting aside external *mudrā*, *maṇḍala*, and image-worship. Chapter 11 (*atyantaniṣprapañcacaryā*) describes solitary conduct in mountain retreats or charnel grounds—renouncing worldly desires and minor powers (*siddhi*), dissolving mind and mental factors into clear light, practising the *bhusuku* and *unmatta* observances, and watching for dream signs of attainment—closing with the teaching that seeing reality directly (*bhūtadarśana*) frees the practitioner from views of eternalism, annihilationism, and transmigration.
+
+### About this edition
+
+The SARIT file reproduces the critically edited Sanskrit text published by Christian K. Wedemeyer as part three of his study (New York: American Institute of Buddhist Studies, 2007). It was converted to TEI markup by Richard Mahoney of Indica et Buddhica, funded by Indica et Buddhica Limited, and is maintained by Patrick McAllister.[^sarit-carya]
+
+[^wedemeyer2007]: Wedemeyer, C. K. (2007). *Āryadeva’s Lamp that Integrates the Practices (Caryāmelāpakapradīpa): The gradual path of Vajrayāna Buddhism according to the Esoteric Community Noble Tradition*. American Institute of Buddhist Studies.
+[^sarit-carya]: Wedemeyer, C. K. (Ed.). (2007). *Caryāmelāpakapradīpa* [TEI XML, SARIT]. SARIT: Search and Retrieval of Indic Texts. Retrieved November 13, 2026, from https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/caryamelapakapradipa.xml
+
+## Text
 
 The Caryāmelāpakapradīpa - SARIT transcript
 

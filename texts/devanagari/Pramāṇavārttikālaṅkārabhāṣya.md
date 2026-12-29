@@ -7,20 +7,54 @@ sarit_id: pramanavarttikalankarabhasya
 source_url: https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanavarttikalankarabhasya.xml
 script: deva
 author: Prajñākaragupta
-source_edition: 'Rāhula Sāṅkṛtyāyana (ed.). Pramāṇavārtikabhāshyam or Vārtikālaṅkāraḥ of Prajñākaragupta (Being a Commentary on Dharmakīrti''s Pramāṇavārtikam). Patna: Kashi Prasad Jayaswal Research Institute, 1953 (Tibetan Sanskrit Works Series 1)'
+source_edition: "Rāhula Sāṅkṛtyāyana (ed.). Pramāṇavārtikabhāshyam or Vārtikālaṅkāraḥ of Prajñākaragupta (Being a Commentary on Dharmakīrti's Pramāṇavārtikam). Patna: Kashi Prasad Jayaswal Research Institute, 1953 (Tibetan Sanskrit Works Series 1)"
 contributors:
-- 'Creation of e-text from Rāhula Sāṅkṛtyāyana 1953, funded within DFG/NEH project SARIT (grant no. HG-11232164, 2013–2016): SWIFT Information Technologies, Mumbai'
-- 'prepared for SARIT by: Patrick McAllister'
-- 'editor: Rāhula Sāṅkṛtyāyana'
+  - "Creation of e-text from Rāhula Sāṅkṛtyāyana 1953, funded within DFG/NEH project SARIT (grant no. HG-11232164, 2013–2016): SWIFT Information Technologies, Mumbai"
+  - "prepared for SARIT by: Patrick McAllister"
+  - "editor: Rāhula Sāṅkṛtyāyana"
 funder: 'German Research Foundation (DFG); Project "SARIT: Enriching Digital Text Collections in Indology" (Bilalteral Digital Humanities Programme DFG/NEH), 2013-2017; Cluster of Excellence "Asia and Europe in a Global Context", University of Heidelberg, 2012-2017'
 copyright: Copyright 2014-2018 SARIT
 licence: CC BY-SA 4.0
 licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
 changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
+summary: Prajñākaragupta's Sanskrit commentary in verse and prose on chapters two to four of Dharmakīrti's Pramāṇavārttika, covering the establishment of valid cognition, perception, and inference for others.
+intro_updated: 2026-12-30
 ---
 
 # Pramāṇavārttikālaṅkārabhāṣya
+
+## Introduction
+
+### Background
+
+The *Pramāṇavārttikālaṅkārabhāṣya*, also known as the *Vārttikālaṅkāra* or *Pramāṇavārttikālaṅkāra*, is a Sanskrit commentary in mixed verse and prose by Prajñākaragupta on Dharmakīrti's *Pramāṇavārttika*.[^tillemans2026] Unlike commentaries that cover all four chapters of Dharmakīrti's treatise, Prajñākaragupta comments only on the chapters on establishing valid cognition (*pramāṇasiddhi*), perception (*pratyakṣa*), and inference for others (*parārthānumāna*), leaving aside the opening chapter on inference for oneself, on which Dharmakīrti had already written his own prose autocommentary.
+
+Prajñākaragupta's exact dates are uncertain. The *Epistemology and Argumentation in South Asia and Tibet* (EAST) database places him roughly between 750 and 810 CE,[^east-persons] while Eli Franco situates him broadly between the second half of the eighth century and the end of the ninth.[^franco1997] Studying Prajñākaragupta's treatment of compassion and rebirth, Franco shows that he frequently departs from earlier commentators on Dharmakīrti by introducing distinctive positions of his own, including the idea that a future effect can serve as a cause (*bhāvikāraṇavāda*, or backward causation) to account for rebirth and yogic perception.[^franco1997] Motoi Ono and Shinya Moriyama have likewise examined his opening discussions of valid cognition, omniscience, and scriptural authority, tracing how Prajñākaragupta weaves non-dual consciousness (*citrādvaita*) into Dharmakīrti's epistemological framework.[^ono2000][^moriyama2014]
+
+In Tibet, Prajñākaragupta's commentary was translated into Tibetan in the eleventh century by the Indian scholar Bhavyarāja and the Tibetan translator Blo ldan shes rab (Ngok Lotsawa, 1059–1109), and preserved in the Tengyur as *Tshad ma rnam 'grel gyi rgyan* (Toh 4221). In India, the work received two sub-commentaries, the second and last of which is the *Pramāṇavārttikālaṅkāranibandha* by Yamāri (c. 1000–1060 CE).[^franco2026] Editing the opening portion of Yamāri's sub-commentary, Eli Franco, Hiroko Matsuoka, Junjie Chu, and Xuezhu Li document how later Indian epistemologists read Prajñākaragupta's arguments and continued to debate the sequence of chapters in Dharmakīrti's root work.[^franco2026]
+
+### Summary
+
+The *Pramāṇavārttikālaṅkārabhāṣya* has no narrative setting; it opens with homage to the Buddha and two introductory verses bowing to the Bhagavān as valid cognition (*pramāṇabhūta*) and promising to set out the establishment of valid cognition out of compassion for people confused by bad reasoning. Prajñākaragupta then comments in verse and prose across three chapters (numbered 2 to 4 in the main headings and 1 to 3 in the sub-headings):
+
+- **Establishment of Valid Cognition (*Pramāṇasiddhipariccheda*):** Defines valid cognition (*pramāṇa*) as unbelying knowledge (*avisaṃvādi jñānam*), explaining unbelyingness as reliable causal efficacy (*arthakriyāsthiti*) rather than mere awareness or uncontradicted cognition (which dreams also possess). Prajñākaragupta distinguishes conventional from ultimate validity, argues against an eternal creator god (*īśvara*) or eternal scripture as valid authorities, and establishes the Bhagavān as a valid authority on account of his intention, practice, compassion, and direct knowledge of the four realisations (*āryasatya*) and path.
+- **Perception (*Pratyakṣapariccheda*):** Establishes that there are exactly two means of valid cognition—perception and inference—corresponding to two kinds of knowable object: the causally efficacious particular (*svalakṣaṇa*) and the constructed universal (*sāmānyalakṣaṇa*). It refutes real universals (*sāmānya*) and external wholes, analyses concept-free perception (*nirvikalpaka*), mental perception, yogic perception, and self-awareness (*svasaṃvedana*), and argues for non-duality of consciousness against external-object realism.
+- **Inference for Others (*Parārthānumānapariccheda*):** Defines inference for others as verbally communicating a three-faceted inferential sign (*trirūpa liṅga*) that one has oneself ascertained. It examines the thesis (*pakṣa*) and its faults, argues that verbal testimony and the Vedas are not independent means of valid cognition, analyses conceptual exclusion (*anyāpoha*) and universals in language, classifies valid reasons and fallacies (*hetvābhāsa*), treats non-apprehension (*anupalabdhi*), and closes with verses dedicating the work to the welfare of all beings.
+
+### About this edition
+
+The Devanāgarī text, which is authoritative. It was keyed from Rāhula Sāṅkṛtyāyana's edition (Patna: Kashi Prasad Jayaswal Research Institute, 1953; Tibetan Sanskrit Works Series 1) by SWIFT Information Technologies, Mumbai, within the DFG/NEH SARIT project, and prepared for SARIT by Patrick McAllister.[^sarit-pvab]
+
+[^tillemans2026]: Tillemans, T. (2026). Dharmakīrti. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy*. Stanford University. https://plato.stanford.edu/entries/dharmakiirti/
+[^east-persons]: Epistemology and Argumentation in South Asia and Tibet. (n.d.). *Persons*. Austrian Academy of Sciences. https://east.ikga.oeaw.ac.at/data/persons/
+[^franco1997]: Franco, E. (1997). *Dharmakīrti on compassion and rebirth* (Wiener Studien zur Tibetologie und Buddhismuskunde 38). Arbeitskreis für Tibetische und Buddhistische Studien, Universität Wien.
+[^ono2000]: Ono, M. (2000). *Prajñākaraguptas Erklärung der Definition gültiger Erkenntnis: (Pramāṇavārttikālaṃkāra zu Pramāṇavārttika II 1–7). Teil I: Sanskrit-Text und Materialien*. Verlag der Österreichischen Akademie der Wissenschaften.
+[^moriyama2014]: Moriyama, S. (2014). *Omniscience and religious authority: A study on Prajñākaragupta's Pramāṇavārttikālaṅkārabhāṣya ad Pramāṇavārttika II 8–10 and 29–33* (Leipziger Studien zur Kultur und Geschichte Süd- und Zentralasiens 4). LIT Verlag.
+[^franco2026]: Franco, E., Matsuoka, H., Chu, J., & Li, X. (2026). *Yamāri's Pramāṇavārttikālaṅkāranibandha: Pramāṇasiddhi chapter. Diplomatic edition with critical notes. Part 1* (Sanskrit Texts from the Tibetan Autonomous Region 28). Austrian Academy of Sciences Press. https://doi.org/10.1553/978OEAW96020
+[^sarit-pvab]: SARIT Project. (n.d.). *Pramāṇavārttikālaṅkārabhāṣya* [TEI XML]. SARIT: Search and Retrieval of Indic Texts. Retrieved November 13, 2026, from https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanavarttikalankarabhasya.xml
+
+## Text
 
 प्रमाणवार्त्तिकभाष्यम् (वार्त्तिकालङ्कारः)
 
