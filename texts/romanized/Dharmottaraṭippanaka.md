@@ -38,7 +38,7 @@ Unless otherwise indicated, references are by page and line number of the editio
 - **NBTT** Anonymous, Nyayabinduṭīkāṭippaṇī. Stcherbatsky, Th., ed. 1909. Nyāyabinduṭīkāṭippaṇī. BB11 (repr. Tokyo 1977).
 - **NBT-Vi** Vinītadeva, Nyāyabinduṭīkā. de La Vallée Poussin, L., ed. 1907. Tibetan Translation of the Nyayabindu of Dharmakīrti with the Commentary of Vinītadeva: Edited with Appendices. Calcutta: Asiatic Society.
 - **PS** Dignāga, Pramāṇasamuccaya. Kitagawa Hidenori. 1965. ‘Indo koten ronrigaku no kenkyū: Jinna no taikei [Studies in Classical Indian logic: Dignāga’s System]’. Suzuki Gakujutsu Zaidan: 73-404. And Hattori, Masaaki. 1968. Dignāga, On Perception: Being the Pratyakṣapariccheda of Dignāga’s Pramāṇasamuccaya from the Sanskrit Fragments and the Tibetan Versions, Translated and Annotated. HOS, Harvard Oriental Series 47. Cambridge, Mass.: Harvard University Press.
-- **PV** Dharmakīrti, Pramāṇavārttika. Miyasaka, Y., ed. 1971/72. Pramāṇavārttika-kārikā (Sanskrit and Tibetan), AI 2: 1-206. (Chapters I —>II; II—>III; III—>I
+- **PV** Dharmakīrti, Pramāṇavārttika. Miyasaka, Y., ed. 1971/72. Pramāṇavārttika-kārikā (Sanskrit and Tibetan), AI 2: 1-206. (Chapters I —⟩II; II—⟩III; III—⟩I
 - **PVSV** Dharmakīrti, Pramāṇavārttikasvavṛtti. Gnoli, Raniero. 1960. The Pramāṇavārttikam of Dharmakīrti: The First Chapter with the Autocommentary. Text and Critical Notes. SOR, Serie Orientale Roma 23. Roma: IsMEO.
 - **R** Ratnakīrtinibandhāvali. Thakur, Anantalal, ed. 1957. Ratnakīrti-nibandhāvalī: (Buddhist Nyāya Works of Ratnakīrti). Deciphered and ed. TSWS, Tibetan Sanskrit Works Series 3. Patna: K. P. Jayaswal Research Institute. 1st edition.
 - **Tātparya** Tātparyanibandhanaṭippana, anonymous commentary on Nyāyabinduṭīkā

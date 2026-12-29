@@ -879,7 +879,7 @@ tvatpādapadmasaṁparśasaṁpannānugrahaṁ gr̥ham
 
 yataḥ samastamunimanujavr̥ndārakavr̥ndavandanīyapādāravindāḥ, paramānandaparispandabhājaḥ pāṁsūn iva pārthivān, tr̥ṇam iva straiṇam, nidhanabhiva dhanam, rōgān iva bhōgān, rājayakṣmāṇam iva lakṣmīm, ākalayantaḥ sakalasaṁsārasukhavimukhāḥ kasya bhavādr̥śā bhavanamavataranti.
 
-\>tadhamadyānavadyasya bhagavannabhūvaṁ bhūmnō yaśōrāśērbhājanam, ārūḍhaḥ padaṁ ślāghārham, āgatō guṇiṣu gauravam, upalabdhavāndhanyatām, saṁpannaḥ puṇyavatāmagraṇīḥ, jātō janasya vandanīyaḥ.
+⟩tadhamadyānavadyasya bhagavannabhūvaṁ bhūmnō yaśōrāśērbhājanam, ārūḍhaḥ padaṁ ślāghārham, āgatō guṇiṣu gauravam, upalabdhavāndhanyatām, saṁpannaḥ puṇyavatāmagraṇīḥ, jātō janasya vandanīyaḥ.
 
 taditthamanēka prakārōpakāriṇāṁ kiṁ bravīmi, kiṁkarō ’smīti paunaruttarya sarvasvāminām. kēnārthitvam ittyanucitādarō niḥspr̥hāṇām. idaṁ mē sarvasva mātmīkriyatām iti svalpōpacāraḥ svādhīnāṣṭaguṇaiśvaryāṇāṁ bhavatām. tathāpi praṇayēna bhaktyā ca mukharitaḥ kiṁcid vijñāpayāmi.
 
@@ -958,7 +958,7 @@ parihitasitavāsāḥ svalpamāṅgalyabhūṣaḥ
 śucirucitavidhijñaḥ sa svayaṁ svasthacittaḥ  
 kuśakusumakaraḥ sankarma dharmyaṁ cakāra
 
-\>anantaramāvatartitā nē kasvarṇavallabhō vallabhō janasya bhōjanasya samayē sa mayēna nirmitayā tathā sagharmāṇaṁ dharmasutasabhayā sabhayāgatajanajanitārambhōraṁ bhōjanasthāna vēdardī janasthānavēdī gatavān.
+⟩anantaramāvatartitā nē kasvarṇavallabhō vallabhō janasya bhōjanasya samayē sa mayēna nirmitayā tathā sagharmāṇaṁ dharmasutasabhayā sabhayāgatajanajanitārambhōraṁ bhōjanasthāna vēdardī janasthānavēdī gatavān.
 
 tasyāṁ ca vahuvistīrṇasvarṇabhōjanapātrapatra śaṅkhaśuktisanāthāyāmupaviṣṭasyāsya kramēṇa parikaramāvadhya gāḍhamāḍhaukanta svasya svasthānuhāriṇō ’nnaviśēṣānādāya sūpakārāḥ sūpakārāṅganāś ca.
 

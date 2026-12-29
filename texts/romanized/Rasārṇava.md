@@ -4619,7 +4619,7 @@ gātrasya tasya prasvedāt aṣṭau lohās tu kāñcanam // 14.55 //
 Entfernen von grauen Haaren durch vajrabhasma vajrabhasma tathā sūtaṃ kāñcanena samanvitam /  
 vaktrasthaṃ kurute yas tu so 'bdāt palitavarjitaḥ // 14.56 //
 
-khoṭa aus abhraka usw. -> Langlebigkeit kṛṣṇābhrakasya sattvaṃ ca tāraṃ tāmraṃ ca hāṭakam /  
+khoṭa aus abhraka usw. → Langlebigkeit kṛṣṇābhrakasya sattvaṃ ca tāraṃ tāmraṃ ca hāṭakam /  
 mākṣikaṃ kāntatīkṣṇaṃ ca samabhāgāni kārayet // 14.57 //
 
 andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt /  
@@ -4714,7 +4714,7 @@ tāmrapātreṇa tat kṛtvā mardayellohamuṣṭinā // 14.87 //
 
 mṛdvagninā tataḥ pācyaṃ yāvannāgena melanam // 14.88 //
 
-mit diesem Produkt: śulba -> kanaka tadbhasmabhāgamekaṃ tu bhāgaikaṃ hemagolakam /  
+mit diesem Produkt: śulba → kanaka tadbhasmabhāgamekaṃ tu bhāgaikaṃ hemagolakam /  
 ekīkṛtyātha saṃmardya krāmaṇena sahaikataḥ // 14.89 //
 
 tārāriṣṭaṃ tu tenaiva sahasrāṃśena kāñcanam /  
@@ -5004,7 +5004,7 @@ kāntaṃ rūpyaṃ sakanakaṃ pāradaṃ caiva yojayet /
 śulvaṃ tṛtīyabhāgaṃ tu srotoñjanasamanvitam /  
 tat dhmātaṃ khoṭatāṃ yāti dehalohakaraṃ bhavet // 15.11 //
 
-śvetavaikrānta -> agnisaharasa -> vedha, gegen jarā etc. śvetavaikrāntacūrṇaṃ tu hayamūtreṇa mardayet /  
+śvetavaikrānta → agnisaharasa → vedha, gegen jarā etc. śvetavaikrāntacūrṇaṃ tu hayamūtreṇa mardayet /  
 ādau susvinnam ādāya pale palaśataṃ kṣipet // 15.12 //
 
 tārasya jāyate bhasma viśuddhasphaṭikākṛti /  
@@ -5035,7 +5035,7 @@ raktavaikrāntasattvaṃ ca hemnā tu saha melayet /
 samaṃ taṃ jārayet sūtaṃ sārayitvā samena tu /  
 sahasrāṃśena lohāni vedhayen nātra saṃśayaḥ // 15.21 //
 
-kṛṣṇavaikrānta -> khoṭa -> sarvalohavedha kṛṣṇavaikrāntabhāgaikaṃ śuddhasūtapalāṃśakam /  
+kṛṣṇavaikrānta → khoṭa → sarvalohavedha kṛṣṇavaikrāntabhāgaikaṃ śuddhasūtapalāṃśakam /  
 ekatra mardayet khalle cūrṇaṃ ca bhavati dvayam // 15.22 //
 
 asya cūrṇasya bhāgaikaṃ hemabhāgasahasrakam /  
@@ -5046,14 +5046,14 @@ dhamettaccāndhamūṣāyāṃ yāvat khoṭo bhaviṣyati // 15.24 //
 samāṃśabhakṣaṇaṃ tasya śuddhasūtaṃ tu kārayet /  
 vedhayet sarvalohāni sparśamātreṇa pārvati // 15.25 //
 
-eben hergestellter Stoff -> sarvalohavedha taccūrṇam abhrakaṃ caiva rasena saha mardayet /  
+eben hergestellter Stoff → sarvalohavedha taccūrṇam abhrakaṃ caiva rasena saha mardayet /  
 ekatra mardayet tāvad yāvad bhasma prajāyate // 15.26 //
 
 dhamet tad andhamūṣāyāṃ yāvat khoṭo bhaviṣyati /  
 samāṃśaṃ bhakṣaṇaṃ tasya piṣṭikāṃ kārayed budhaḥ // 15.27 //
 
 vedhayet sarvalohāni sparśamātreṇa hematā /  
-eben hergestellter Stoff -> sarvalohavedha taccūrṇam abhrakaṃ caiva rasena saha mardayet // 15.28 //
+eben hergestellter Stoff → sarvalohavedha taccūrṇam abhrakaṃ caiva rasena saha mardayet // 15.28 //
 
 svedayejjārayeccaiva tato vahnisaho bhavet /  
 sa rasaḥ sāritaś caiva sarvalohāni vidhyati // 15.29 //
@@ -5085,7 +5085,7 @@ rasamṛtyuṃjayo mantraḥ sadā japyo hṛdantare /
 paśūnāṃ vimukhastatra strīṇāṃ caiva na darśanam /  
 bhasmoddhūlitasarvāṅgo mantradhyānaparāyaṇaḥ /  
 vatsaraṃ kramate martyastasya siddhirna saṃśayaḥ /  
-rasabandhana -> bhūmicchidradarśana vaikrāntasattvasaṃyuktaṃ luṅgāmle mardayed rasam /  
+rasabandhana → bhūmicchidradarśana vaikrāntasattvasaṃyuktaṃ luṅgāmle mardayed rasam /  
 tāpayet koṣṇatāpena jalena paripūrayet // 15.38 //
 
 sattvaṃ sūtaṃ ca saṃmiśrya dhamet syād rasabandhanam /  
@@ -5107,7 +5107,7 @@ nikṣipya vajramūṣāyāṃ dhamitvā khoṭatāṃ nayet // 15.43 //
 baddhaṃ rasaṃ mukhe kṣiptvā hy ajarāmaratāṃ vrajet // 15.44 //
 
 tenaiva bhasma saṃmiśrya kṛṣṇābhrakasamaṃ bhavet /  
-eben hergest. Produkt (?) -> bandhana, Verzehr -> koṭivedhirasa śalyāviśalyāmūlasya vāriṇā mardayed dinam // 15.45 //
+eben hergest. Produkt (?) → bandhana, Verzehr → koṭivedhirasa śalyāviśalyāmūlasya vāriṇā mardayed dinam // 15.45 //
 
 bhramarāyantramadhyasthaṃ puṭaṃ saptadinaṃ bhavet /  
 tacchuddhaṃ bhasma sevyaṃ syāt guñjāmānaṃ tu maṇḍalam // 15.46 //
@@ -5125,7 +5125,7 @@ guṭikāṃ dhārayed vaktre jīvedvarṣasahasrakam // 15.49 //
 pītavarṇamayaskāntaṃ bhinnaṃ hemasamaprabham /  
 vedhayet sarvalohāni sparśamātreṇa sundari // 15.50 //
 
-rasakhoṭa -> schrittweiser vedha bis hin zu Gold lāṅgalī karavīraṃ ca citrakaṃ girikarṇikā /  
+rasakhoṭa → schrittweiser vedha bis hin zu Gold lāṅgalī karavīraṃ ca citrakaṃ girikarṇikā /  
 strīstanyaṃ ṭaṅkasauvīraṃ mūṣālepaṃ tu kārayet // 15.51 //
 
 capalāddviguṇaṃ sūtaṃ sūtāddviguṇakāñcanam /  
@@ -5216,7 +5216,7 @@ caturguṇena tenaiva sahasrāṃśena kāñcanam // 15.78 //
 anena kramayogeṇa sapta saṃkalikā yadi /  
 kurute kāñcanaṃ divyamaṣṭau lohāni sundari // 15.79 //
 
-Weiterverarbeitung des Prod. -> Langlebigkeit, G￶ttlichkeit taṃ punaś cūrṇayitvā tu puṭedbhasma prajāyate /  
+Weiterverarbeitung des Prod. → Langlebigkeit, G￶ttlichkeit taṃ punaś cūrṇayitvā tu puṭedbhasma prajāyate /  
 sarvavyādhiharo devi palaike tasya bhakṣite // 15.80 //
 
 dvipale brāhmamāyuṣyaṃ tripale vaiṣṇavaṃ bhavet /  
@@ -5283,7 +5283,7 @@ lepayen nāgapattrāṇi chāyāyāṃ śoṣayet tataḥ // 15.99 //
 
 tannāgaṃ mriyate divyaṃ sindūrāruṇasaṃnibham // 15.101 //
 
-Weiterverarbeitung von nāgabhasma -> kanaka tannāgapalamekaṃ tu śulvacūrṇapalāṣṭakam /  
+Weiterverarbeitung von nāgabhasma → kanaka tannāgapalamekaṃ tu śulvacūrṇapalāṣṭakam /  
 vāsakasya rasenaiva praharaikaṃ tu mardayet /  
 mārayet pātanāyantre śulvaṃ tanmriyate kṣaṇāt // 15.102 //
 
@@ -5312,17 +5312,17 @@ vaṅgaṃ tāraṃ ca śulvaṃ ca kramaśo vedhayed rasaḥ // 15.108 //
 dvipalaṃ tālakaṃ caiva unmattarasamarditam /  
 mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // 15.109 //
 
-piṣṭī aus haritāla und gandha -> khoṭa tālapiṣṭīpalaikaṃ tu palaikaṃ gandhakasya ca /  
+piṣṭī aus haritāla und gandha → khoṭa tālapiṣṭīpalaikaṃ tu palaikaṃ gandhakasya ca /  
 dve pale śuddhasūtasya dinamekaṃ tu tena vai // 15.110 //
 
 ekīkṛtyātha saṃmardya unmattakarasena ca /  
 mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // 15.111 //
 
-piṣṭī aus nāga, sūta und manaḥśilā -> khoṭa śuddhanāgapalaikaṃ ca palaikaṃ sūtakasya ca /  
+piṣṭī aus nāga, sūta und manaḥśilā → khoṭa śuddhanāgapalaikaṃ ca palaikaṃ sūtakasya ca /  
 paladvayaṃ kunaṭyāś ca sarvamekatra mardayet /  
 mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // 15.112 //
 
-piṣṭī aus heman und gandha -> khoṭa hemapiṣṭipalaikaṃ tu palaikaṃ gandhakasya ca /  
+piṣṭī aus heman und gandha → khoṭa hemapiṣṭipalaikaṃ tu palaikaṃ gandhakasya ca /  
 ekīkṛtyātha saṃmardya dhuttūrakarasena ca /  
 mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // 15.113 //
 
@@ -5330,7 +5330,7 @@ kṛṣṇābhrakasya sattvaṃ ca kāntaṃ tīkṣṇaṃ ca hāṭakam /
 śuddhaśulvaṃ ca tāraṃ ca mākṣikaṃ samabhāgikam /  
 andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 15.114 //
 
-Weiterverarbeitung dieses khoṭas -> khoṭa tatkhoṭapalamekaṃ tu palaikaṃ sūtakasya ca /  
+Weiterverarbeitung dieses khoṭas → khoṭa tatkhoṭapalamekaṃ tu palaikaṃ sūtakasya ca /  
 paladvayaṃ kunaṭyāś ca sarvam ekatra mardayet /  
 mārayet pātanāyantre dhamanāt khoṭatāṃ nayet // 15.115 //
 
@@ -5343,7 +5343,7 @@ mardayed dinamekaṃ tu ṭaṅkaṇena samanvitam // 15.117 //
 guṭikāṃ kārayed devi chāyāśuṣkāṃ tu kārayet /  
 mahāvahnigataṃ dhmātaṃ khoṭo bhavati sūtakam // 15.118 //
 
-Weiterverarbeitung dieses khoṭas -> koṭivedhirasa taṃ khoṭaṃ śodhayec chvetakācaṭaṅkaṇayogataḥ /  
+Weiterverarbeitung dieses khoṭas → koṭivedhirasa taṃ khoṭaṃ śodhayec chvetakācaṭaṅkaṇayogataḥ /  
 hemnā saha samāvartya sāraṇātrayasāritam // 15.119 //
 
 sahasrāṃśena tenaiva śulvavedhaṃ pradāpayet /  
@@ -6300,7 +6300,7 @@ cāṅgerīsvarasenaiva mardayed vāsaratrayam // 17.118 //
 plutaṃ citrarasenaiva lepayed dhema pāṇḍuram /  
 paktvā pañcamṛdā devi hemotkarṣaṇam uttamam // 17.119 //
 
-gold:: vedha:: pāṇḍura => divya (improvement of colour) hema śulvaṃ tathā tīkṣṇaṃ samabhāgāni kārayet /  
+gold:: vedha:: pāṇḍura ⇒ divya (improvement of colour) hema śulvaṃ tathā tīkṣṇaṃ samabhāgāni kārayet /  
 andhamūṣāgataṃ dhmātaṃ khoṭo bhavati tatkṣaṇāt // 17.120 //
 
 khoṭasya bhāgamekaṃ tu rasahemasamanvitam /  
@@ -6413,7 +6413,7 @@ uddhṛtya punarudghāṭya vikreyaṃ tat sureśvari // 17.157 //
 
 punar anyaṃ pravakṣyāmi rasavedho yathā bhavet // 17.158 //
 
-lead => gold, vedha with mercury tilasarṣapacūrṇasya dve pale ca pradāpayet /  
+lead ⇒ gold, vedha with mercury tilasarṣapacūrṇasya dve pale ca pradāpayet /  
 dve pale ca haridrāyā ekatraiva tu mardayet // 17.159 //
 
 mardayen mṛnmaye pātre palapañcakapannagam /  

@@ -9419,7 +9419,7 @@ deho'pyutpattimānasya dehatvāccaitradehavat || 143 ||
 
 dūrīkṛtatvādityarthaḥ | tena—etādṛśākartṛkatṛṇādidṛṣṭāntena | avipre puruṣatvavaditi akartṛke kāryatvasya dṛṣṭāntaḥ ||
 
-viśeṣaviruddhateti | viśeṣaḥ—sādhyaṃ heturvā | sādhyaṃ heturvā yādṛśaṃ loke dṛṣṭaṃ, tādṛśameva pakṣe tena hetunā tādṛśaṃ siddhyet | no cet tādṛśaviśeṣaviruddhatā | tataśca ghaṭādau yādṛśaṃ sakartṛkatvaṃ dṛṣṭaṃ, tādṛśameva nagādāvapi siddhyet | anyathā tu virodha eva | yadyapi viśeṣaviruddhatāyā hetvābhāsatā nirākariṣyate (11 āhnike)k1>, anumānasāmānyocchedaprasaṅgāditi; athāpi pūrvapakṣiṇastasyeṣṭatvāt sa doṣastasya sammataḥ | kleśakarmavipākāśayāparāmṛṣṭaḥ iti pūrvaṃ (484 pu) kathanāt śarīrakleśasaṃkulaḥ ityuktam | viśeṣasādhyatāyāṃ—tādṛśakartṛviśeṣasya sādhane | viśeṣaḥ—kleśādyaparāmarśaḥ ||
+viśeṣaviruddhateti | viśeṣaḥ—sādhyaṃ heturvā | sādhyaṃ heturvā yādṛśaṃ loke dṛṣṭaṃ, tādṛśameva pakṣe tena hetunā tādṛśaṃ siddhyet | no cet tādṛśaviśeṣaviruddhatā | tataśca ghaṭādau yādṛśaṃ sakartṛkatvaṃ dṛṣṭaṃ, tādṛśameva nagādāvapi siddhyet | anyathā tu virodha eva | yadyapi viśeṣaviruddhatāyā hetvābhāsatā nirākariṣyate (11 āhnike)k1⟩, anumānasāmānyocchedaprasaṅgāditi; athāpi pūrvapakṣiṇastasyeṣṭatvāt sa doṣastasya sammataḥ | kleśakarmavipākāśayāparāmṛṣṭaḥ iti pūrvaṃ (484 pu) kathanāt śarīrakleśasaṃkulaḥ ityuktam | viśeṣasādhyatāyāṃ—tādṛśakartṛviśeṣasya sādhane | viśeṣaḥ—kleśādyaparāmarśaḥ ||
 
 aśarīrasyeti | tathāca anityaśarīravattvapakṣa eva śiṣṭaḥ | sa
 
@@ -13101,7 +13101,7 @@ anyakarmānarthakyaśaṃsī ca kaścidarthavādo bhavati—pūrṇāhutyā sarv
 
 api ca na pṛthivyāmagniścetavyaḥ nāntarikṣe na divi (tai. saṃ. 5-2-7) iti vede [^332]cayananiṣedha evātra bhaṅgyā bhavet | divi cāntarikṣe ca tāvat cayanaprayoga eva nāsti, kiṃ tanniṣedhena ? pṛthivīcayananiṣedhārthaṃ ca yadvākyaṃ, tat cayanapratiṣedhārthameva bhavet, apṛthivyadhikaraṇakasya cayanasyānupapatteḥ ||
 
-api ca yajamānaḥ prastaraḥ (tai. saṃ. 2-6-5)k1>, ādityo yūpaḥ (tai. brā. 2-1-5) ityevaṃjātīyakānāṃ pratyakṣaviruddhārthābhidhāyināṃ arthavādānāṃ kā pariniṣṭheti | tasmānna svarūpaparatvaṃ teṣāmupapadyate ||
+api ca yajamānaḥ prastaraḥ (tai. saṃ. 2-6-5)k1⟩, ādityo yūpaḥ (tai. brā. 2-1-5) ityevaṃjātīyakānāṃ pratyakṣaviruddhārthābhidhāyināṃ arthavādānāṃ kā pariniṣṭheti | tasmānna svarūpaparatvaṃ teṣāmupapadyate ||
 
 **arthavādebhya eva vidhikalpanamapi na saṃbhavati**
 
@@ -32561,7 +32561,7 @@ prapannajanasaṃkalpakalpavṛkṣāya śambhave ||
 [^232]: tadāgameti | kaulādyāgametyarthaḥ | āgamāntaraniṣedhaḥ āgamāntaroktadharme nādharmatvamāvahediti bhāvaḥ ||
 [^233]: śatā—śatṛpratyayaḥ | śatṛpratyayena vartamānakālabodhanāt tadānīṃ abhicari pravṛttatvasiddhyā laṅghitaniṣedhaśāstraḥ puruṣaḥ labhyate ||
 [^234]: sarvasvāraḥ | kratuviśeṣaḥ jyotiṣṭomaprakṛtikaḥ | maraṇakāmo hyetena yajeta yaḥ kāmayetānāmayaḥ svargaṃ lokamiyāmiti śā. bhā. 10-2-52 ||
-[^235]: karuṇātiśayeti | śuni caiva śvapāke ca paṇḍitāḥ samadarśinaḥ gī. 5-18, 'māṃ hi pāthaṃ vyapāśritya ye'pi syuḥ pāpayonayaḥ | vaiśyāḥ tathā śūdraḥ te'pi yānti parāṃ gatim' gī. 9-40k1>, api cet sudurācāraḥ bhavate māmananyabhāk | sādhureva sa mantavyaḥ gī. 9-42 ityādivadityarthaḥ ||
+[^235]: karuṇātiśayeti | śuni caiva śvapāke ca paṇḍitāḥ samadarśinaḥ gī. 5-18, 'māṃ hi pāthaṃ vyapāśritya ye'pi syuḥ pāpayonayaḥ | vaiśyāḥ tathā śūdraḥ te'pi yānti parāṃ gatim' gī. 9-40k1⟩, api cet sudurācāraḥ bhavate māmananyabhāk | sādhureva sa mantavyaḥ gī. 9-42 ityādivadityarthaḥ ||
 [^236]: dharmarūpeṇeti | rāmo vigrahavān dharmaḥ rā. ara. 38-93, kṛṣṇaṃ dharmaṃ sanātanam ityādyatra smartavyam ||
 [^237]: āgamāntareṣu—bauddhādyāgameṣu ||
 [^238]: tādṛśaḥ—yādṛśo vedasya tādṛśaḥ ||

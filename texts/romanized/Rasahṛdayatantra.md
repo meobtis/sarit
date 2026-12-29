@@ -778,7 +778,7 @@ sa śrīmān kārayāmāsa vṛttiṃ mugdhāvabodhinīm //
 
 āryādvayena rasāṣṭādaśasaṃskāroddeśaḥ kṛtaḥ // 2.1-2 //
 
-> 1\. svedana>  
+> 1\. svedana⟩  
 > āsurīpaṭukaṭukatrayacitrārdrakamūlakaiḥ kalāṃśaistu /  
 > sūtasya kāñjikena tridinaṃ mṛduvahninā svedaḥ // 2.3 //
 
@@ -2741,7 +2741,7 @@ raktagaṇādhikyaṃ darśayannāha ya ityādi //
 
 ye kecidviḍayogā atra granthāntareṣvapi ca kathitāḥ tathā kṣārāmpapavaṇāni kathitāni kṣārā yavakṣārādayaḥ atha ca vṛkṣauṣadhisamudbhavāḥ ampā jambīrādayaḥ ampavṛkṣaśākasamudbhavāśca yānyetāni kathitāni ca punarye dīptavargāḥ kathitā dīptikarā yogā abhihitāḥ te sarve biḍakṣārāmpapavaṇadīptavargāḥ śatanirvyūḍhā garbhadrutikārakāḥ garbhe rasodare drutaṃ dravarūpaṃ kurvanti dhātumaṇiratnādīnīti śeṣaḥ // 5.30 //
 
-> **Menge nirvāhaṇa => grāsa, der assimiliert wird**
+> **Menge nirvāhaṇa ⇒ grāsa, der assimiliert wird**
 
 > śatanirvyūḍhe ca samaṃ pādonaṃ pañcasaptativyūḍhe /  
 > pañcāśati tadardhaṃ pādaḥ syātpañcaviṃśatike // 5.31 //
@@ -4227,7 +4227,7 @@ etaiḥ kaiḥ ūrṇādibhiḥ //
 
 kiṃviśiṣṭaiḥ nārīpayasā strīdugdhena piṣṭaiḥ kapkitaiḥ trayo+api dvandvamepāpakayogā iti // 12.4 //
 
-> **dva.\~ of rasavaikrānta and gold => bandhana of mercury**
+> **dva.\~ of rasavaikrānta and gold ⇒ bandhana of mercury**
 
 > rasavaikrāntakamevaṃ milati dvandvānvitaṃ samaṃ hemnā /  
 > nirvyūḍhaṃ tatsatvaṃ tena raso bandhamupayāti // 12.5 //
@@ -4808,7 +4808,7 @@ vidhinā grāsajārito raso guṇavānityāha athetyādi //
 
 atha drutiyogānantaraṃ rasaḥ sūtaḥ pūrvoktagrāsakramāt yojitakavapakramāt vidhivat śāstroktavidhānena biḍādinā jarate ca punaretāḥ pūrvoktadrutayo rasarājaphapadā bhavanti sūte prayuktāḥ phapadāḥ syurityarthaḥ // 15.14 //
 
-> **drutijāraṇa => vedha potency**
+> **drutijāraṇa ⇒ vedha potency**
 
 > samajīrṇaḥ śatavedhī dviguṇena rasaḥ sahasravedhī ca /  
 > kramaśo hi koṭivedhī dviguṇadviguṇadruteścaraṇāt // 15.15 //
@@ -5048,7 +5048,7 @@ athānyadyantram āha athavetyādi //
 
 vidhinā sāraṇavidhānena ḍamarukayantre uktapakṣaṇapātanakaraṇocite yantre sūto niyojitaḥ san sarati bījena mipati // 16.24 //
 
-> **jāraṇā after sāraṇā => vedha potency**
+> **jāraṇā after sāraṇā ⇒ vedha potency**
 
 > tatsāritaṃ rasendraṃ grāsavidhānena jārayettadanu /  
 > punarapi sāritasūto vidhyati koṭyaṃśataḥ śulbam // 16.25 //
@@ -5377,7 +5377,7 @@ jyeṣṭhena hemnā pravarakanakena taddapaṃ rañjitapatraṃ miśrayitvā pu
 
 punaḥ kṣitikhagapaṭuraktamṛdā kṛtvā kṣitiḥ sphaṭikaḥ khagaḥ pītakāsīsaṃ paṭu saindhavaṃ pavaṇaṃ raktamṛt gairikaṃ ekavadbhāvadvandvaḥ tena kṣityādinopari piptaṃ dapaṃ prati ayaṃ puṭo deyaḥ vanopapair iti śeṣaḥ // 18.11 //
 
-> **vedha:: white gold => red gold**
+> **vedha:: white gold ⇒ red gold**
 
 > bhūpativartakacūrṇaṃ śirīṣapuṣparasabhāvitaṃ bahuśaḥ /  
 > sadyaḥ karoti raktaṃ sitakanakam aśītibhāgena // 18.12 //
@@ -5388,7 +5388,7 @@ bhūpativartakacūrṇaṃ rājāvartarajaḥ bahuśo bahuvāraṃ śirīṣapu�
 
 bhāvitaṃ gharmapuṭitamiti vidhānavit iti śeṣaḥ // 18.12 //
 
-> **vedha:: silver => gold**
+> **vedha:: silver ⇒ gold**
 
 > rasadaradavimalatāpyaṃ paṭuśilāmākṣīkanṛpāścaiva /  
 > pravālakaṃkuṣṭhaṭaṅkaṇagairikaprativāpitaṃ sitaṃ kanakam // 18.13 //
@@ -5419,7 +5419,7 @@ vaṅgābhramiti vaṅgaṃ trapu abhraṃ śvetābhraṃ punaḥ sitamākṣīk
 
 punardaśāṃśena etadauṣadhanicayaṃ tārato daśamavibhāgena kṛtvā hi niścitaṃ tārotkarṣaṃ karoti hīnavarṇata uttamaṃ karotītyabhiprāyaḥ // 18.15 //
 
-> **nirvāhaṇa of diff. substances => phys. results**
+> **nirvāhaṇa of diff. substances ⇒ phys. results**
 
 > nāgaḥ karoti mṛdutāṃ nirvyūḍhastāṃ ca raktatāṃ ca raviḥ /  
 > tāṃ pītatāṃ ca tīkṣṇaṃ kācastatkālikavināśaṃ ca // 18.16 //
@@ -5476,7 +5476,7 @@ anyaccāha rasaketyādi //
 
 tato+anantaraṃ arkacandrapepena kanakaṃ rasakasamaṃ dhmātaṃ kuryāt punaretadauṣadhaṃ bhuktvā kanakaṃ syāt punarmākṣikasattvaṃ hemnā saha jīrṇaṃ rasaṃ śatāṃśena vidhyatītyarthaḥ // 18.20 //
 
-> **vedha; silver => gold**
+> **vedha; silver ⇒ gold**
 
 > aṣṭaguṇaṃ mṛtaśulbaṃ kaladhautena mūkamūṣayā liptam /  
 > tatṣoḍaśāṃśajīrṇaṃ vidhyati tāraṃ śatārdhena // 18.21 //
@@ -5485,7 +5485,7 @@ anyaccāha aṣṭaguṇetyādi //
 
 aṣṭaguṇaṃ mṛtaśupbaṃ arivargeṇa saha hataṃ yat śupbaṃ tāmraṃ tataḥ kapadhautena ṣoḍaśāṃśena jīrṇaṃ śatārdhena pañcāśadvibhāgena tāraṃ vidhyati kanakaṃ karotītyarthaḥ // 18.21 //
 
-> **vedha:: daśāṃśa\~; silver => gold**
+> **vedha:: daśāṃśa\~; silver ⇒ gold**
 
 > āvṛtya kanakakariṇau śilayā prativāpitau tato bhuktvā /  
 > dolāyantre gandhakajīrṇastāre daśāṃśavedhī syāt // 18.22 //
@@ -5494,7 +5494,7 @@ anyaccāha āvṛtyetyādi //
 
 kanakakariṇau samahemanāgau āvṛtya gāpayitvā śipayā manohvayā prativāpitau tato+anantaraṃ dopāyantre kanakakariṇau bhuktvā gandhakajīrṇo yo rasaḥ sa tāre daśāṃśavedhī syāt daśāṃśena vidhyatītyarthaḥ // 18.22 //
 
-> **vedha:: śatāṃśa; bronze => gold**
+> **vedha:: śatāṃśa; bronze ⇒ gold**
 
 > ripunihatalohaṣaṭkaṃ jīrṇo dhānyasthitaścaturmāsam /  
 > sahitaḥ purasurābhyāṃ vidhyati ghoṣaṃ śatāṃśena // 18.23 //
@@ -5516,7 +5516,7 @@ tatkiṃ saṃprati yad bījaṃ samarase tupyasūte samyak jīrṇaṃ jāraṇ
 
 punaḥ piṣṭistambhādividhiṃ piṣṭistambha ādir yasya vidhestaṃ vidhiṃ pāṭakhoṭajapaukākhyaṃ ca vakṣye // 18.24 //
 
-> **vedha; ghoṣākṛṣṭa => gold**
+> **vedha; ghoṣākṛṣṭa ⇒ gold**
 
 > rājāvartakavimalapītābhragandhatāpyarasakaiśca /  
 > kāṃkṣīkāsīsaśilādaradaiśca samanvitaṃ nāgam // 18.25 //
@@ -5631,7 +5631,7 @@ pūrvakapkasaṃyutāṃ piṣṭiṃ kiyatkāpaṃ pacet yāvadraktā bhavati n
 
 puṃstvādyān ākāśagamanaparyantān bhogān dadātītyabhiprāyaḥ // 18.41-46 //
 
-> **silver => gold**
+> **silver ⇒ gold**
 
 > abhrakamākṣikakanakaṃ nāgayutaṃ militaṃ vidhinā /  
 > sūte piṣṭiḥ kāryā divyauṣadhiyogataḥ puṭitā // 18.47 //
@@ -5647,7 +5647,7 @@ tāre hemākṛṣṭim āha ṣaḍityādi //
 
 pūrvoktāyāṃ piṣṭyāṃ ṣaḍguṇagandhakadāhaḥ kāryaḥ punaḥ ṣaḍguṇaśipayā kṛtvā nāgaṃ samuttārya sīsakamapahāya sā niṣpannā piṣṭī ṣoḍaśāṃśena tāre rūpye mipitā satī hemākṛṣṭiḥ syātkanakoddhāraṇaṃ bhavet tāmranāgādiṣu dhātuṣu hema sthitameva tata ākṛṣṭiśabdo yuktaḥ // 18.47-48 //
 
-> **silver => gold**
+> **silver ⇒ gold**
 
 > mākṣikanihataṃ śulbaṃ śilayā nihataṃ ca nāgatulyāṃśam /  
 > puṭitaṃ jambīrarasaiḥ saindhavasahitaṃ pacetsthālyām // 18.49 //
@@ -5661,7 +5661,7 @@ mākṣikeṇa nihataṃ māritaṃ yat śupvaṃ śipayā manaḥśipayā nāga
 
 kva sthāpyāṃ mṛdbhājane ityarthaḥ // 18.49-50 //
 
-> **copper + silver => gold**
+> **copper + silver ⇒ gold**
 
 > śulbaṃ balinā nihataṃ tīkṣṇaṃ daradena nihatasamabhāgam /  
 > ekīkṛtvā puṭayetpacen mātārasenaiva // 18.51 //
@@ -5681,7 +5681,7 @@ pūrvoktaṃ cūrṇaṃ śupbajaṃ tīkṣṇajaṃ vā tāre triguṇaṃ vy�
 
 hemārdhena mātrayā tārārdhabhāgena parimāṇena hemnā tupyam anyūnādhikaṃ rasena payasā // 18.51-52 //
 
-> **lead => gold**
+> **lead ⇒ gold**
 
 > liptaṃ tadanu puṭitaṃ nāgaṃ hi rasena pādayuktena /  
 > kharparakasthaṃ kṛtvā kāryaṃ vidhinā dṛḍhaṃ tāpyam // 18.53 //
@@ -5708,7 +5708,7 @@ tannirutthanāgacūrṇaṃ yāvatpītaṃ pītavarṇaṃ tāraṃ bhavet tāva
 
 punarhemasamena kanakatupyāṃśena mātrātupyaṃ mipitaṃ sat ruciraṃ manoramaṃ kanakaṃ sarvaṃ bhavedityarthaḥ // 18.53-55 //
 
-> **svarṇamākṣika => gold**
+> **svarṇamākṣika ⇒ gold**
 
 > tāpyaṃ cāṃgulisaṃjñaṃ cūrṇaṃ kṛtvā tadantare dattvā /  
 > śulbasya guptamūṣā kāryā puṭitāpyatha ca dhmātā // 18.56 //
@@ -5868,7 +5868,7 @@ tāravedhaniṣekānyāha chagaṇam ityādi //
 
 chagaṇaṃ vanotpannaṃ māhiṣaṃ takraṃ mahiṣyāḥ idaṃ māhiṣaṃ snuhikṣīreṇa sehuṇḍadugdhena saha punaḥ sarpiṣā ghṛtena saha guḍadugdhamadhubhir miśraiḥ mipitaṃ kṛtvā kramaśo vedhakarmaṇi niṣekaḥ kāryaḥ // 18.71-72 //
 
-> **tārakṛṣṭī; copper => silver**
+> **tārakṛṣṭī; copper ⇒ silver**
 
 > kāñcī brāhmī kuṭilaṃ tālakaṃ samabhāgayojitaṃ dhmātam /  
 > śulbaṃ viddhamanena tu tārākṛṣṭirbhaveddivyā // 18.73 //

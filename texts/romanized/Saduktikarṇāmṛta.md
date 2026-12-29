@@ -13729,7 +13729,7 @@ mādhavasenasya |
 
 pūtaḥ śrautapariṣkriyābhir avahībhāvāya yo dīkṣitaḥ  
 ślāghyā yasya gayāśiraḥ sahacarī tulyo’śvamedhena yaḥ |  
-m>as>av edjamataś cireṇa kalitaś cakratriśūlāṅkito  
+m⟩as⟩av edjamataś cireṇa kalitaś cakratriśūlāṅkito  
 dhik karmāṇi turuṣkaveśmani surākāṇḍālavāhī vṛṣaḥ ||1879||
 
 sājokasya |

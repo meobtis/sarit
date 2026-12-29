@@ -9092,7 +9092,7 @@ bhavaty ācāravān nityaṃ yathā.iṣṭāṃ prāpnuyād gatim || 126 ||
 [^234]: M: graseta-arthaṃ
 [^235]: M: sākṣiṇam
 [^236]: M: apadiśya-apadeśaṃ
-[^237]: M: jñātāraḥ santi mety\*] \*{mety < ma ity ?}
+[^237]: M: jñātāraḥ santi mety\*] \*{mety ⟨ ma ity ?}
 [^238]: M: tam iti nirdiśet
 [^239]: M: bandhyo daṇḍyaś ca
 [^240]: M: tv asākṣī

@@ -2619,7 +2619,7 @@ catuḥsatyaprakāśaka eva mumukṣūṇāmupāsya iti tāyitvamuktaṃ |
 
 **ṅa. tāyāt sugatatvasiddhiḥ**
 
-tadevamanulomataḥ >pramāṇabhūtāye tyādi pañcapadāni vyākhyāya pratilomato liṅgalaiṅgikatvaṃ darśayannāha (|)
+tadevamanulomataḥ ⟩pramāṇabhūtāye tyādi pañcapadāni vyākhyāya pratilomato liṅgalaiṅgikatvaṃ darśayannāha (|)
 
 > tāyāt tattvasthirāśeṣaviśeṣajñānasādhanam || 282 ||
 
@@ -3165,7 +3165,7 @@ sāmānyaṃ vinaikakāryataiva na syādityāha (|)
 
 pratyāsattirvinā jānyā | cakṣurādiryeṣāṃ viṣayālokamanaskārāṇāṃ teṣu jñānakāryeṣu jñānahetuṣu jātyādi vinā rūpajñānaikakāryajanakatvaṃ pratyāsattiryatheṣṭā | yathā vā śāvaleyādbāhuleyādīnāṃ karkādīnāñca tulye bhede yathā pratyāsatyā jātyantaraṃ vinaiva vibhāgato jātiranveti | śāvaleyabāhuleyādiṣveva gotvaṃ samavetaṃ na karkādiṣu | saivānugāmipratyayanibandhanamāstāmalaṃ jātyā | (47)
 
-**>ga. na cakṣurādibhiḥ pratyeyaṃ sāmānyam**
+**⟩ga. na cakṣurādibhiḥ pratyeyaṃ sāmānyam**
 
 itaśca na vastu sāmānyaṃ (|)
 

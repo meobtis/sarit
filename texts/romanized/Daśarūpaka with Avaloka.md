@@ -2793,7 +2793,7 @@ tadvyavahāro vistarataḥ śāstrāntare nidarśitaḥ | diṅmātraṃ tu—
 
 channaṃ ye kāmayante te channakāmāḥ śrotriyavaṇigliṅgiprabhṛtayaḥ, sukhārthaḥ= aprayāsāvāptadhanaḥ sukhaprayojano vā, ajñaḥ=mūrkhaḥ, svatantraḥ = niraṅkuśaḥ, ahaṃyuḥ = ahaṃkṛtaḥ, paṇḍakaḥ = [^588]bālaṣaṇḍādiḥ, etān bahuvittān rakteva rañjayedarthārtham | tatpradhānatvāttadvṛtteḥ | gṛhītārthān kuṭṭinyādinā niṣkāsayet punaḥ pratisaṃdhānāya | idaṃ tāsāmautsargikaṃ rūpam |
 
-channakāma ityatra kāmasya channatve pravṛttyanupapatteḥ channatvaṃ kriyāviśeṣaṇamityāha channaṃ ye kāmayanta iti | sukhārtha ityatra arthaśabdaḥ prayojanavācī dhanavācī vetyāha aprayāsāvāptadhana ityādinā | paṇḍakaśabdaḥ stryayogyatāmātravacana ityāha paṇḍako bālaṣaṇḍādiriti | vastuto rāgavirahe kāraṇamāha arthārthamiti | svayamaniṣkāsane kāraṇamāha >punaḥ pratisaṃdhānāyeti | āsāṃ rūpasya kvacidapavādaṃ vaktumāha idaṃ tāsāmiti |
+channakāma ityatra kāmasya channatve pravṛttyanupapatteḥ channatvaṃ kriyāviśeṣaṇamityāha channaṃ ye kāmayanta iti | sukhārtha ityatra arthaśabdaḥ prayojanavācī dhanavācī vetyāha aprayāsāvāptadhana ityādinā | paṇḍakaśabdaḥ stryayogyatāmātravacana ityāha paṇḍako bālaṣaṇḍādiriti | vastuto rāgavirahe kāraṇamāha arthārthamiti | svayamaniṣkāsane kāraṇamāha ⟩punaḥ pratisaṃdhānāyeti | āsāṃ rūpasya kvacidapavādaṃ vaktumāha idaṃ tāsāmiti |
 
 rūpakeṣu tu—
 
@@ -3758,7 +3758,7 @@ snehasya lalito mārgaḥ kāma ityabhidhīyate ||
 
 > [^715]evaṃ pi ṇa jāṇe |
 
-> **>rājā**
+> **⟩rājā**
 
 > vayasya, icchāprabhavaḥ sa iti |
 
@@ -5226,7 +5226,7 @@ bibhrāṇāṃ mukhamindusundararucaṃ candrātmacakṣurdadhat sthāne yāṃ
 
 ityādau | tadevamuktaprakāreṇa ratyādyupanibandhe sarvatrāvirodhaḥ | yathā vā śrūyamāṇaratyādipadeṣvapi vākyeṣu tatraiva tātparyaṃ tathāgre darśayiṣyāmaḥ |
 
-nanu aṅgatayā [^951]khalu virodhaḥ parihṛtaḥ | aṅgatvarahitānāmapyanekeṣāmekāśrayatvenānyatātparyavidhurāṇāmapi darśanāt sa kathaṃ parihriyata iti codayati nanvityādinā | eteṣvapyekatraiva tātparyaṃ kathayan pariharati atrocyata iti | ekkato ruaï piā ityādāviti | atra khalu vīro rasaḥ | tadārambhakasthāyī utsāhaḥ | sa tu vibhāvānubhāvavyabhicārisaṃyogena hi rasībhavati | tasyotsāhasya vyabhicāribhāvo yo vitarkaḥ saḥ anavadhāraṇātmakatvāt koṭidvayāvalambinā saṃdehenaiva samutpadyate | tasya saṃdehasyotpādakatayā [^952]>karuṇasaṃgrāmatūryayorupādānam | amuṃ cārthaṃ bhaṭaśabdo vyañjayatīti | api caikasmin vākye dvayostātparyārthayorupādānaṃ[^953] na yujyate | na khalu samapradhānayoḥ saṃbandhaḥ saṃbhavati |
+nanu aṅgatayā [^951]khalu virodhaḥ parihṛtaḥ | aṅgatvarahitānāmapyanekeṣāmekāśrayatvenānyatātparyavidhurāṇāmapi darśanāt sa kathaṃ parihriyata iti codayati nanvityādinā | eteṣvapyekatraiva tātparyaṃ kathayan pariharati atrocyata iti | ekkato ruaï piā ityādāviti | atra khalu vīro rasaḥ | tadārambhakasthāyī utsāhaḥ | sa tu vibhāvānubhāvavyabhicārisaṃyogena hi rasībhavati | tasyotsāhasya vyabhicāribhāvo yo vitarkaḥ saḥ anavadhāraṇātmakatvāt koṭidvayāvalambinā saṃdehenaiva samutpadyate | tasya saṃdehasyotpādakatayā [^952]⟩karuṇasaṃgrāmatūryayorupādānam | amuṃ cārthaṃ bhaṭaśabdo vyañjayatīti | api caikasmin vākye dvayostātparyārthayorupādānaṃ[^953] na yujyate | na khalu samapradhānayoḥ saṃbandhaḥ saṃbhavati |
 
 ataḥ [^954]tayorekīkaraṇaṃ nāvakalpate | [^955]tenāpyekatraiva tātparyamiti | kiṃ ca samaropakrame taṃ vihāya śṛṅgāraparatvamiti subhaṭatvavyāghātakaram | ataḥ priyatamākaruṇo'pi vīrasyāṅgamityāha kiṃ ca [^956]saṃgrāmopakrama iti | [^957]raudravyābhicāribhāveti | raudrarasasyotpadyamānasya yo vyabhicāribhāvo vitarkaḥ taddhetutayā ratikrodhayorupādānaṃ raudraparameveti | śamasthasyāpīti | yadyapi śamastha eva śaṃbhuḥ | tathāpi śamasthayogyantaravyāvṛttāvupayujyate dhyānamiti tatrāpi śamaikaparataiva |
 
@@ -6706,7 +6706,7 @@ ramyajugupsitādirūpaṃ vastu avastu vā rasībhūya kavibhāvena anākrānta�
 [^643]: N.S.P. vibhramāṇām ājñākṣarāṇi paramāṇy athavā smarasya. Sarasvatīkaṇṭhābharaṇa of Bhoja (Kāvyamālā 94, 1925, p. 260) has ratanāṭakavighnaśāntāv ājñākṣarāṇi paramãṇy athavā smarasya … vidhutāgrapãṇi sītkāra-, etc.
 [^644]: A.T.A. reads … -tilakān akālavirataṃ lolāṇgulībhiḥ spṛśan, … prodañcicīnāṃśukam.
 [^645]: N.S.P. sthitam api.
-[^646]: tantraṃ svarāṣṭracintāyām āvāpas tv aricintane is *>Vaijayantīkośa*. See Mallinātha also on *Śiśupāvadha* II. 28.
+[^646]: tantraṃ svarāṣṭracintāyām āvāpas tv aricintane is *⟩Vaijayantīkośa*. See Mallinātha also on *Śiśupāvadha* II. 28.
 [^647]: ‘saparigrahaḥ’ iti pāṭhaḥ.
 [^648]: The portion from mṛduḥ śṛṅgāraceṣṭitaiḥ up to kāmaphalāvacchinno vyāpāraḥ is missing in A.T.A.
 [^649]: ‘narmatatsphañja’ iti pāṭhaḥ.
@@ -6755,7 +6755,7 @@ ramyajugupsitādirūpaṃ vastu avastu vā rasībhūya kavibhāvena anākrānta�
 [^692]: T.MS. gives clearly tṛtīyaḥ paricchedaḥ.
 [^693]: This is the reading in A.T.A. and in B.M.’s. N.S.P. reads kāvyam āsthāpayennaṭaḥ. See Abhinavabhāratī on 162. Abhinavagupta seems to have a different view about sūtradhāra and sthāpaka,as he takes only the appearance to be different, and not the person.
 [^694]: Up to nāṭyaśālāyāṃ tātsthyāt is clear in A.T.A. The next line is not very clear. N.S.P. reads here pūrvaraṅgo nāṭyaśālā. tatsthaprathamaprayogavyutthāpanādau pūrvaraṅgatā. A.T.A. reading seems to be confirmed by Bh. Nṛ.
-[^695]: Only T.M.S. reads prayoge ’bhirajyata iti. See *>Nāṭyaśāstra* (G.O.S.) V. 22, etc. and *Abhinavabhāratī* on page 216.
+[^695]: Only T.M.S. reads prayoge ’bhirajyata iti. See *⟩Nāṭyaśāstra* (G.O.S.) V. 22, etc. and *Abhinavabhāratī* on page 216.
 [^696]: N.S.P. does not give it. But according to Bh.Nṛ. it seems it has to be.
 [^697]: See also *Abhinavabhāratī* under X. 53.
 [^698]: 1|7

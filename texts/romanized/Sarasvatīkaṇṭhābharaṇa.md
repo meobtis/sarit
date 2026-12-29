@@ -6777,7 +6777,7 @@ atrāhāryābhinayānāṃ pratipāditatvādidamāhāryābhinayam ||
 sāmānyābhinayavadyathā—
 
 ‘rāhoścandrakalāmivānanacarīṃ daivātsamāsādya me dasyorasya kṛpāṇapātaviṣayādācchindataḥ preyasīm |  
-ātaṅkādvikalaṃ drutaṃ karuṇayā vikṣobhitaṃ vismayātkrodhena jvalitaṃ mudā vikasitaṃ cetaḥ kathaṃ vartatām 400’>
+ātaṅkādvikalaṃ drutaṃ karuṇayā vikṣobhitaṃ vismayātkrodhena jvalitaṃ mudā vikasitaṃ cetaḥ kathaṃ vartatām 400’⟩
 
 atra caturṇāmabhinayānāṃ prayogādidaṃ sāmānyābhinayam ||
 

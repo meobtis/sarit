@@ -379,7 +379,7 @@ atha niyojakadharmatvepi niyojyaviṣayāpekṣayā niyogastathātvaṃ pratilab
 
 niyuktohamanenātra viṣaya (ye niyoga) iti pratītiḥ |
 
-\>yataḥ (|)
+⟩yataḥ (|)
 
 niyogaḥ preraṇārūpo vinā na viṣayaṃ kvacit |
 
@@ -17833,7 +17833,7 @@ yathāśvo na viṣāṇitvādeṣa piṇḍo viṣāṇavān || 187 ||[^1540]
 
 yadi nāma pakṣaviśeṣaṇaṃ viṣāṇitvaṃ piṇḍāntaravyavacchedāya tathāpi hetutvaṃ na virudhyate | sādhyapratibaddho hi hetustathā pratīyamānaḥ sādhyasādhakaḥ | sa ca pratibandhaḥ sādhyāṅgatvepi na virudhyate | tato hetureva bhinnadharmiṇi dharmiviśeṣaṇaṃ sādhyakālāṅgatāyāmapi |
 
-\>sādhyakālāṅgatā vā na nivṛtterupalakṣya tat |
+⟩sādhyakālāṅgatā vā na nivṛtterupalakṣya tat |
 
 na khalu viśeṣaṇaṃ viśeṣakālabhāvyevāṅgam | tadupalakṣya prāgeva nivṛtteḥ yathā kataraddevadattasya gṛhaṃ yatra kākaḥ parirāraṭīti | sa idānīṃ devadattādigṛhamupalakṣya nivṛttopi tadupalakṣayatyeva kālāntaropi |
 
