@@ -1,6 +1,6 @@
 ---
 title: Sarvajñasiddhi
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: jitari-sarvajnasiddhi
@@ -20,6 +20,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Proof of the All-Knowing One
 summary: A short Sanskrit prose-and-verse treatise by the tenth-century Buddhist logician Jitāri arguing that an all-knowing teacher must exist because valid, determinate statements such as the momentariness of all mental constructions trace back to someone who has directly seen them.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Sarvajñasiddhi

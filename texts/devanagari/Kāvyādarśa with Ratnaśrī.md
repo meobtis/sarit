@@ -1,6 +1,6 @@
 ---
 title: Kāvyādarśa with Ratnaśrī
-category: Poetics
+category: other/sciences
 buddhist: true
 language: sa
 sarit_id: ratnasritika-dn
@@ -21,6 +21,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Mirror of Poetry
 summary: Daṇḍin's three-chapter Sanskrit treatise on poetics accompanied by the tenth-century commentary Ratnaśrī by the Sinhalese scholar-bhikṣu Ratnaśrījñāna.
 intro_updated: 2026-12-30
+source_category: Poetics
 ---
 
 # Kāvyādarśa with Ratnaśrī

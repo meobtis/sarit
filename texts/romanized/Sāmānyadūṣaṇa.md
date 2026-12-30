@@ -1,6 +1,6 @@
 ---
 title: Sāmānyadūṣaṇa
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: samanyadusana-iast
@@ -26,6 +26,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Exposition of the Refutation of Universals
 summary: A short Sanskrit philosophical treatise by Paṇḍita Aśoka refuting real, permanent, pervasive universals (sāmānya) by undermining opponents' inferences and establishing the non-apprehension (anupalabdhi) of any universal alongside distinct particulars.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Sāmānyadūṣaṇa

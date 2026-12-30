@@ -1,6 +1,6 @@
 ---
 title: Pramāṇavārttika Pariśiṣṭa 1
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: pramanavarttikaparisista-1
@@ -20,6 +20,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Appendix to the Pramāṇavārttika
 summary: A collection of Sanskrit scholarly notes and sub-commentarial glosses by Vibhūticandra on Manorathanandin's Pramāṇavārttikavṛtti, commenting on the structure of Dharmakīrti's Pramāṇavārttika and select epistemological passages.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Pramāṇavārttika Pariśiṣṭa 1

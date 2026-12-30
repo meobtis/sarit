@@ -1,6 +1,6 @@
 ---
 title: Pramāṇāntarbhāva
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: pramanantarbhava
@@ -19,6 +19,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Inclusion of Other Means of Valid Knowledge
 summary: An anonymous epistemological treatise in four chapters arguing that perception and inference are the only two valid means of knowledge and subsuming verbal testimony, comparison, presumption, and non-apprehension within them.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Pramāṇāntarbhāva

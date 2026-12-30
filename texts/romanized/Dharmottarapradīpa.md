@@ -1,6 +1,6 @@
 ---
 title: Dharmottarapradīpa
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: dharmottarapradipa-iast
@@ -27,6 +27,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Lamp on Dharmottara
 summary: A Sanskrit subcommentary by Durvekamiśra on Dharmottara's Nyāyabinduṭīkā, itself a commentary on Dharmakīrti's short treatise on perception and inference, the Nyāyabindu.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Dharmottarapradīpa

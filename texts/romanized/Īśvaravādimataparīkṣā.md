@@ -1,6 +1,6 @@
 ---
 title: Īśvaravādimataparīkṣā
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: jitari-isvaravadimatapariksa
@@ -21,6 +21,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Examination of the Doctrine of God
 summary: A short Sanskrit prose treatise by Jitāri examining and rejecting the Nyāya inference that natural phenomena such as plants and mountains must have an intelligent maker, Īśvara.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Īśvaravādimataparīkṣā

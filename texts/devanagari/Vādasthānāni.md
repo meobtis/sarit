@@ -1,6 +1,6 @@
 ---
 title: Vādasthānāni
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: vadasthana
@@ -20,6 +20,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Topics of Debate
 summary: Two short Sanskrit dialectical treatises attributed to Jitāri, refuting the existence of real universals and the Digambara Jain doctrine of many-sidedness, followed by the opening words of a discussion on recognition.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Vādasthānāni

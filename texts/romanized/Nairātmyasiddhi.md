@@ -1,6 +1,6 @@
 ---
 title: Nairātmyasiddhi
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: jitari-nairatmyasiddhi
@@ -20,6 +20,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Proof of Not-Self
 summary: A short Sanskrit prose treatise by Jitāri arguing that no permanent self can be connected to a living body through identity, causation, conjunction, or inherence.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Nairātmyasiddhi

@@ -1,6 +1,6 @@
 ---
 title: Avayavinirākaraṇa
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: avayavinirakarana
@@ -20,6 +20,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Refutation of the Whole
 summary: A Buddhist logical treatise by Paṇḍitāśoka refuting the Vaiśeṣika doctrine of a single whole (avayavin) distinct from its parts, showing that gross objects with contradictory properties cannot be unitary.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Avayavinirākaraṇa

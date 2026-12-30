@@ -1,6 +1,6 @@
 ---
 title: Tattvasaṅgrahapañjikā
-category: Buddhist Philosophy
+category: sastra/madhyamaka-yogacara
 buddhist: true
 language: sa
 sarit_id: tattvasangrahapanjika
@@ -21,6 +21,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Commentary on the Compendium of Principles
 summary: Kamalaśīla's prose commentary on Śāntarakṣita's Tattvasaṃgraha, quoting all 3,646 verses across twenty-six chapters, explaining their arguments word by word, identifying the opposing schools addressed, and expanding the logical proofs.
 intro_updated: 2026-12-30
+source_category: Buddhist Philosophy
 ---
 
 # Tattvasaṅgrahapañjikā

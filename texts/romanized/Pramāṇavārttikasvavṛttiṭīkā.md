@@ -1,6 +1,6 @@
 ---
 title: Pramāṇavārttikasvavṛttiṭīkā
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: pramanavarttikasvavrttitika-iast
@@ -25,6 +25,7 @@ sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
 changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept. Transliterated from Devanāgarī to IAST with Aksharamukha 2.3.
 summary: Karṇakagomin's Sanskrit sub-commentary explaining Dharmakīrti's Pramāṇavārttikasvavṛtti phrase by phrase across all 340 verses of the chapter on inference for oneself.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Pramāṇavārttikasvavṛttiṭīkā

@@ -1,6 +1,6 @@
 ---
 title: Jātinirākṛti
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: jitari-jatinirakrti
@@ -20,6 +20,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Refutation of Universals
 summary: A short Sanskrit philosophical treatise by Jitāri refuting the realist claim that a universal (jāti or sāmānya) exists over and above individual things, arguing against Nyāya-Vaiśeṣika, Sāṃkhya, Jaina, and Mīmāṃsā positions.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Jātinirākṛti

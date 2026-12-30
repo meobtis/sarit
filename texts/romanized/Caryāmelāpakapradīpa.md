@@ -1,6 +1,6 @@
 ---
 title: Caryāmelāpakapradīpa
-category: Buddhist Tantra
+category: tantra/sadhana
 buddhist: true
 language: sa
 sarit_id: caryamelapakapradipa
@@ -20,6 +20,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Lamp that Integrates the Practices
 summary: An eleven-chapter Vajrayāna treatise attributed to Āryadeva in the Noble Guhyasamāja tradition, setting out the gradual completion-stage path across the isolation of body, speech, and mind, the two truths, and non-elaborated conduct.
 intro_updated: 2026-12-30
+source_category: Buddhist Tantra
 ---
 
 # Caryāmelāpakapradīpa

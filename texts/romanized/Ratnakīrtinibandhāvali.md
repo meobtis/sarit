@@ -1,6 +1,6 @@
 ---
 title: Ratnakīrtinibandhāvali
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: ratnakirti-nibandhavali
@@ -18,6 +18,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Garland of Ratnakīrti's Treatises
 summary: Ten philosophical treatises by the eleventh-century logician Ratnakīrti on omniscience, refuting a creator god, exclusion theory (apoha), momentariness, means of cognition, invariable concomitance, enduring objects, variegated non-duality, and other mindstreams.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Ratnakīrtinibandhāvali

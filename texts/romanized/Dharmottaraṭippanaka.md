@@ -1,6 +1,6 @@
 ---
 title: Dharmottaraṭippanaka
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: dharmottaratippanaka
@@ -18,6 +18,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Running Gloss on Dharmottara
 summary: A Sanskrit running gloss (ṭippaṇa) attributed to Mallavādin on Dharmottara's Nyāyabinduṭīkā, proceeding lemma by lemma through the three chapters of Dharmakīrti's Nyāyabindu.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Dharmottaraṭippanaka

@@ -1,6 +1,6 @@
 ---
 title: Jñānaśrīmitranibandhāvali
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: jnanasrimitra-nibandhavali
@@ -20,6 +20,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Collected Treatises of Jñānaśrīmitra
 summary: Twelve Sanskrit treatises by the Vikramaśīla logician Jñānaśrīmitra on momentariness, inferential pervasion, exclusion, non-apprehension, causality, the refutation of a creator god, and variegated non-duality (citrādvaita).
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Jñānaśrīmitranibandhāvali

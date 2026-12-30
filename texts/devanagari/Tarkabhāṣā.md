@@ -1,6 +1,6 @@
 ---
 title: Tarkabhāṣā
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: tarkabhasa
@@ -20,6 +20,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: The Language of Reasoning
 summary: Mokṣākaragupta's concise Sanskrit handbook of Buddhist epistemology and logic in the tradition of Dharmakīrti, covering valid cognition and perception, inference for oneself, and inference for others across three chapters.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Tarkabhāṣā

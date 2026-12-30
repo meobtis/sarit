@@ -1,6 +1,6 @@
 ---
 title: Pramāṇavārttikālaṅkārabhāṣya
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: pramanavarttikalankarabhasya
@@ -20,6 +20,7 @@ sarit_commit: 1eac9ee0b055c8d11147edac4a75c76008ccc363
 changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and alternative readings are footnotes; supplied text is in ⟨⟩ and surplus text in {}; page, folio and line numbers are omitted and section and verse numbers are kept.
 summary: Prajñākaragupta's Sanskrit commentary in verse and prose on chapters two to four of Dharmakīrti's Pramāṇavārttika, covering the establishment of valid cognition, perception, and inference for others.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Pramāṇavārttikālaṅkārabhāṣya

@@ -1,6 +1,6 @@
 ---
 title: Vādanyāyaṭīkā Vipañcitārthā
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: vadanyayatika-iast
@@ -26,6 +26,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Commentary on the Vādanyāya
 summary: Śāntarakṣita's detailed Sanskrit commentary, titled Vipañcitārthā, explaining Dharmakīrti's Vādanyāya phrase by phrase across two parts on the definition of defeat-grounds and the refutation of Nyāya debate theory.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Vādanyāyaṭīkā Vipañcitārthā

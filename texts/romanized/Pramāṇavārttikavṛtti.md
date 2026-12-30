@@ -1,6 +1,6 @@
 ---
 title: Pramāṇavārttikavṛtti
-category: Buddhist Epistemology and Logic
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: pramanavarttikavrtti-iast
@@ -26,6 +26,7 @@ changes: Converted from SARIT TEI XML to Markdown. Notes of the apparatus and al
 english_title: Commentary on the Pramāṇavārttika
 summary: Manorathanandin's prose commentary on Dharmakīrti's Pramāṇavārttika, presented alongside the four chapters of root verses on valid knowledge, perception, inference for oneself, and inference for others.
 intro_updated: 2026-12-30
+source_category: Buddhist Epistemology and Logic
 ---
 
 # Pramāṇavārttikavṛtti
