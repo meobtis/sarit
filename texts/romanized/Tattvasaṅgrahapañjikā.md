@@ -1,6 +1,6 @@
 ---
 title: Tattvasaṅgrahapañjikā
-category: sastra/madhyamaka-yogacara
+category: sastra/pramana
 buddhist: true
 language: sa
 sarit_id: tattvasangrahapanjika-iast
